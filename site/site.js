@@ -910,3 +910,16 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
+
+(function () {
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.copybtn');
+    if (!b || !navigator.clipboard) return;
+    navigator.clipboard.writeText(b.dataset.copy).then(function () {
+      var u = b.querySelector('use');
+      b.classList.add('done'); u.setAttribute('href', '#i-check'); b.title = 'Copied';
+      clearTimeout(b._t);
+      b._t = setTimeout(function () { b.classList.remove('done'); u.setAttribute('href', '#i-copy'); b.title = 'Copy'; }, 1500);
+    });
+  });
+})();
