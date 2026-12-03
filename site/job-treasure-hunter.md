@@ -131,7 +131,7 @@ Reacts to treasure boxes on the same map.
 - Hits the same target several times with a whip.
 - Treasure Master adds +10% damage per Treasure Master level to each hit.
 
-| Lv | SP | Cast time | Cooldown | Hits | Damage per hit | With Treasure Master Lv 5 |
+| Lv | SP | Cast time | Cooldown | Hits | Damage per hit | With [Treasure Master](job-strider.md#skill:992) Lv 5 |
 |---|---|---|---|---|---|---|
 | 1 | 14 | 1 sec | 1.5 sec | 2 | 110% | 160% |
 | 2 | 18 | 1 sec | 1.5 sec | 3 | 120% | 170% |
@@ -185,7 +185,7 @@ Reacts to treasure boxes on the same map.
 - Sweeps the whip around the caster, hitting valid enemies in a 3x3 area.
 - Treasure Master adds +10% damage per Treasure Master level.
 
-| Lv | SP | Cast time | Cooldown | Damage rate | With Treasure Master Lv 5 |
+| Lv | SP | Cast time | Cooldown | Damage rate | With [Treasure Master](job-strider.md#skill:992) Lv 5 |
 |---|---|---|---|---|---|
 | 1 | 10 | 0.5 sec | 1 sec | 230% | 280% |
 | 2 | 16 | 1 sec | 1 sec | 265% | 315% |
@@ -200,7 +200,7 @@ Reacts to treasure boxes on the same map.
 - A monster can only be successfully snatched once.
 - Treasure Master adds +10% damage per Treasure Master level.
 
-| Lv | SP | Cast time | Cooldown | Damage rate | With Treasure Master Lv 5 | Steal chance |
+| Lv | SP | Cast time | Cooldown | Damage rate | With [Treasure Master](job-strider.md#skill:992) Lv 5 | Steal chance |
 |---|---|---|---|---|---|---|
 | 1 | 14 | 1 sec | 1 sec | 100% | 150% | 4% |
 | 2 | 18 | 1 sec | 1 sec | 120% | 170% | 8% |
@@ -226,7 +226,7 @@ Raises DEF and prevents incoming critical hits from staying critical while the b
 - Non-boss monsters are also inflicted with Stiffness for 1.5 seconds.
 - Learned Monster Catch increases the damage formula, and Treasure Master adds +10% damage per Treasure Master level.
 
-| Lv | SP | Cast time | Cooldown | Base damage | With Monster Catch Lv 5 | With Monster Catch Lv 5 + Treasure Master Lv 5 |
+| Lv | SP | Cast time | Cooldown | Base damage | With Monster Catch Lv 5 | With Monster Catch Lv 5 + [Treasure Master](job-strider.md#skill:992) Lv 5 |
 |---|---|---|---|---|---|---|
 | 1 | 22 | 1 sec | 1 sec | 180% | 215% | 265% |
 | 2 | 24 | 1 sec | 1 sec | 250% | 290% | 340% |
