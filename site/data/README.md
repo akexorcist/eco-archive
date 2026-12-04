@@ -58,7 +58,7 @@ Fields: id, name, subtitle, filters, images, sections, refs, page. filters hold 
 
 Every item in the game data.
 
-Fields: id (`item:N`), name, type, price, weight, description; equip (req_lv, rebirth, races, genders, jobs, stats, elements, req_stats, two_handed, durability, iris_slots) for gear; partner_id for partner items.
+Fields: id (`item:N`), name, type, price, weight, description; equip (req_lv, rebirth, races, genders, jobs, stats, elements, req_stats, two_handed, durability, iris_slots, payload, capacity) for gear; weight, payload and capacity are raw client values, 10 × what the game shows; partner_id for partner items.
 
 ## jobs.json
 
