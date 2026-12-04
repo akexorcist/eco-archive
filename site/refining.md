@@ -11,7 +11,6 @@ Source page: [refining.html](refining.html)
    - [Miner (Tatarabe)](job-miner.md): Job Level 20
    - [Ranger](job-ranger.md): Job Level 20
 - Each skill level opens the recipes of that level. The [Crafting](crafting.md) page lists every [Item Refining](job-miner.md#skill:2009) recipe.
-- Most recipes succeed 90% of the time. A failed try usually gives a **Failure Compound**.
 
 ## Refine with an NPC
 

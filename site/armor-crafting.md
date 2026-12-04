@@ -8,7 +8,7 @@ Source page: [armor-crafting.html](armor-crafting.html)
 
 - [Armor Construction](job-blacksmith.md#skill:2017) is a [Blacksmith](job-blacksmith.md) skill, learned at Job Level 15, with 10 levels. Its recipes go up to Lv 5.
 - Each skill level opens the recipes of that level. The [Crafting](crafting.md) page lists every [Armor Construction](job-blacksmith.md#skill:2017) recipe.
-- Armor succeeds 100% of the time. Most pieces come out better some of the time:
+- Armor succeeds 100% of the time, except [Silver Parts](materials.html#item:10018002) at 77%. Most pieces come out better some of the time:
    - 5%: the +1 version, such as **Leather Armor +1**
    - 3%: the +2 version
    - 1%: the +3 version
