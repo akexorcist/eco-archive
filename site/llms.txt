@@ -271,5 +271,5 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 - [data/partners.json](data/partners.json): Partners (674 entries)
 - [data/quests.json](data/quests.json): Quest counter quests from the client data (1377 entries)
 - [data/shops.json](data/shops.json): Shops and merchants (143 entries)
-- [data/skills.json](data/skills.json): Every job skill (862 entries)
+- [data/skills.json](data/skills.json): Every job skill (861 entries)
 - [data/stamps.json](data/stamps.json): Stamps (218 entries)

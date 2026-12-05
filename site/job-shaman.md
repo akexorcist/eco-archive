@@ -112,7 +112,7 @@ Improves minimum ATK and S.HIT while using mace-compatible weapon types.
 | 4 | +20 | +8 |
 | 5 | +30 | +12 |
 
-**Job Lv 12 Elemental Knowledge Passive · Max Lv 1**
+**Job Lv 12 Fairy Knowledge Passive · Max Lv 1**
 
 - Lets the character obtain special knowledge drops from Element monsters.
 - When a killed monster matches this type, the game checks that monster's special drop list before its normal drop list.

@@ -1216,7 +1216,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 
 **Cleaning the Warehouse Lv 30–49**
 
-- **Hunt**: 100 × [Gold Insmouse](monsters.html#monster:26100019)
+- **Hunt**: 100 × **Gold Insmouse**
 - **Time**: 120 min
 - **Quest points**: 1
 - **Reward**: 2,000 EXP 6,500 Job EXP 2,000 G 6 EP
@@ -1941,7 +1941,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 
 **Cleaning the Warehouse Lv 50–69**
 
-- **Hunt**: 100 × [Gold Insmouse](monsters.html#monster:26100020)
+- **Hunt**: 100 × **Gold Insmouse**
 - **Time**: 120 min
 - **Quest points**: 1
 - **Reward**: 5,000 EXP 8,500 Job EXP 4,000 G 6 EP
@@ -2823,7 +2823,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 
 **Cleaning the Warehouse Lv 70–110**
 
-- **Hunt**: 100 × [Gold Insmouse](monsters.html#monster:26100021)
+- **Hunt**: 100 × **Gold Insmouse**
 - **Time**: 120 min
 - **Quest points**: 1
 - **Reward**: 7,000 EXP 10,500 Job EXP 6,000 G 6 EP
@@ -4829,7 +4829,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 
 **Show your Strength! (Party) Any level**
 
-- **Hunt**: 1 × [Existence Aiming for the Top](monsters.html#monster:19010051)
+- **Hunt**: 1 × **Existence Aiming for the Top**
 - **Time**: 30 min
 - **Quest points**: 0
 

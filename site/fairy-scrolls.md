@@ -11,7 +11,7 @@ Four [Sage](job-sage.md) skills seal an element spell into a scroll.
    - [Water Fairys Scroll](job-sage.md#skill:2031): Job Level 6
    - [Wind Fairys Scroll](job-sage.md#skill:2032): Job Level 9
    - [Fire Fairys Scroll](job-sage.md#skill:2030): Job Level 12
-- Each try uses 1 × [Scroll](crafting.html#recipe:1406) and 1 summonstone of the same element. It costs no fee.
+- Each try uses 1 × [Scroll](materials.html#item:10020700) and 1 summonstone of the same element. It costs no fee.
 - The skill level decides the spell on the scroll (table below).
 - A try gives one of these:
    - 80%: the spell scroll
@@ -24,7 +24,7 @@ Four [Sage](job-sage.md) skills seal an element spell into a scroll.
 
 ## Blank scrolls
 
-Buy a [Scroll](crafting.html#recipe:1406) for 1,500 G from the **Sage Master** in the [Master Sage's House](maps.html#map:10023000), [Uptown](maps.html#map:10023000).
+Buy a [Scroll](materials.html#item:10020700) for 1,500 G from the **Sage Master** in the [Master Sage's House](maps.html#map:10023000), [Uptown](maps.html#map:10023000).
 
 **Sage Master**
 
@@ -37,10 +37,10 @@ Any of the four skills can also make one at Lv 1 ([recipe](crafting.html#recipe:
 
 | Item | Materials | Tool | Recipe |
 |---|---|---|---|
-| [Fire Spell Scroll](crafting.html#recipe:1401) | 1 × [Scroll](crafting.html#recipe:1406) 1 × [Flame Summonstone](materials.html#item:10011201) | - | [Lv 1](crafting.html#recipe:1401) |
-| [Water Spell Scroll](crafting.html#recipe:1411) | 1 × [Scroll](crafting.html#recipe:1406) 1 × [Water Summonstone](materials.html#item:10011203) | - | [Lv 1](crafting.html#recipe:1411) |
-| [Wind Spell Scroll](crafting.html#recipe:1421) | 1 × [Scroll](crafting.html#recipe:1406) 1 × [Wind Summonstone](materials.html#item:10011207) | - | [Lv 1](crafting.html#recipe:1421) |
-| [Earth Spell Scroll](crafting.html#recipe:1431) | 1 × [Scroll](crafting.html#recipe:1406) 1 × [Earth Summonstone](materials.html#item:10011205) | - | [Lv 1](crafting.html#recipe:1431) |
+| [Fire Spell Scroll](crafting.html#recipe:1401) | 1 × [Scroll](materials.html#item:10020700) 1 × [Flame Summonstone](materials.html#item:10011201) | - | [Lv 1](crafting.html#recipe:1401) |
+| [Water Spell Scroll](crafting.html#recipe:1411) | 1 × [Scroll](materials.html#item:10020700) 1 × [Water Summonstone](materials.html#item:10011203) | - | [Lv 1](crafting.html#recipe:1411) |
+| [Wind Spell Scroll](crafting.html#recipe:1421) | 1 × [Scroll](materials.html#item:10020700) 1 × [Wind Summonstone](materials.html#item:10011207) | - | [Lv 1](crafting.html#recipe:1421) |
+| [Earth Spell Scroll](crafting.html#recipe:1431) | 1 × [Scroll](materials.html#item:10020700) 1 × [Earth Summonstone](materials.html#item:10011205) | - | [Lv 1](crafting.html#recipe:1431) |
 
 ## Spells by skill level
 

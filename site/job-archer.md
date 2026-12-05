@@ -120,7 +120,7 @@ Improves minimum ATK and S.HIT while using a dagger-type weapon.
 | 4 | +20 | +8 |
 | 5 | +30 | +12 |
 
-**Job Lv 8 Archer's Aura Active self-buff · Max Lv 5**
+**Job Lv 8 Archers Aura Active self-buff · Max Lv 5**
 
 Increases L.HIT.
 
