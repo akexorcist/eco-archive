@@ -202,13 +202,13 @@ Improves ATK, S.HIT, and critical hit while using a sword or axe.
 
 | Affected skill group | Kensei bonus | Extra combo routes enabled |
 |---|---|---|
-| Quick Slash Combo 1 , Quick Slash Combo 2 , Quick Slash Combo 3 | +300% + 100% x Kensei Lv | Omnislash, God Speed Slash, Zillion Blade |
-| Head Crusher, Lumberjack Slash, Eagle Strike, Swallow Snatcher, Beast Jawbreaker | +300% + 100% x Kensei Lv | Maximize Spirit Sword |
+| Quick Slash Combo 1 Quick Slash Combo 2 Quick Slash Combo 3 | +300% + 100% x Kensei Lv | Omnislash God Speed Slash Zillion Blade |
+| Head Crusher Lumberjack Slash Eagle Strike Swallow Snatcher Beast Jawbreaker | +300% + 100% x Kensei Lv | Maximize Spirit Sword |
 | Specter Sword | +30% + 10% x Kensei Lv | Zillion Blade |
 | Omnislash | +10% + 10% x Kensei Lv | God Speed Slash |
-| Brandish | +700% + 100% x Kensei Lv | Quick Slash Combo 1, Quick Slash Combo 2, Quick Slash Combo 3 |
-| God Speed Slash | +50% x Kensei Lv | Brandish, Zillion Blade, Quick Slash Combo 1, Quick Slash Combo 2, Quick Slash Combo 3 |
-| Zillion Blade | No direct damage bonus | Brandish, Specter Sword, God Speed Slash, Quick Slash Combo 1, Quick Slash Combo 2, Quick Slash Combo 3 |
+| Brandish | +700% + 100% x Kensei Lv | Quick Slash Combo 1 Quick Slash Combo 2 Quick Slash Combo 3 |
+| God Speed Slash | +50% x Kensei Lv | Brandish Zillion Blade Quick Slash Combo 1 Quick Slash Combo 2 Quick Slash Combo 3 |
+| Zillion Blade | No direct damage bonus | Brandish Specter Sword God Speed Slash Quick Slash Combo 1 Quick Slash Combo 2 Quick Slash Combo 3 |
 
 **Job Lv 50 Zillion Blade Active physical attack · Max Lv 5**
 

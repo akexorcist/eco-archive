@@ -444,6 +444,7 @@ details.skill .tablewrap th {
 details.skill .tablewrap td { padding: 8px 16px; border-top: 1px solid var(--outline-variant); text-align: center; white-space: nowrap; }
 details.skill .tablewrap th:first-child, details.skill .tablewrap td:first-child { padding-inline: 16px; }
 details.skill .tablewrap td:first-child { font-weight: 600; color: var(--primary); }
+details.skill .tablewrap th.tx, details.skill .tablewrap td.tx { text-align: left; vertical-align: top; }
 details.skill .tablewrap tbody tr:hover td { background: color-mix(in srgb, var(--on-surface) 5%, transparent); }
 
 .kindline { margin: 0 0 8px; }

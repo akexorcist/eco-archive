@@ -230,8 +230,8 @@ Reduces the chance that the character is chosen as the possession target when an
 | Lv | MP | Cast time | Cooldown | Combat stat rate | Copy skills |
 |---|---|---|---|---|---|
 | 1 | 25 | 3 sec | 1.5 sec | 90% | Energy Bolt |
-| 2 | 30 | 2.5 sec | 1.5 sec | 95% | Energy Bolt, Energy Barrier |
-| 3 | 35 | 2 sec | 1.5 sec | 100% | Energy Bolt, Energy Barrier, Energy Flare |
+| 2 | 30 | 2.5 sec | 1.5 sec | 95% | Energy Bolt Energy Barrier |
+| 3 | 35 | 2 sec | 1.5 sec | 100% | Energy Bolt Energy Barrier Energy Flare |
 
 **Job Lv 45 Luminary Nova Active magic attack · Max Lv 5**
 

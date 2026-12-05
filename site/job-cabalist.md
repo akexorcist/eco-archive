@@ -148,9 +148,9 @@ Strikes one target with Dark physical damage.
 
 | Lv | MP | Cast time | Cooldown | Granted skills | Duration |
 |---|---|---|---|---|---|
-| 1 | 30 | 0.5 sec | 0.5 sec | Exsanguinate, Enshroud | 300 sec |
-| 2 | 30 | 0.5 sec | 0.5 sec | Bestial Wrath, Growl | 300 sec |
-| 3 | 30 | 0.5 sec | 0.5 sec | Energy Shield, Magic Shield, Mystical Shockwave | 300 sec |
+| 1 | 30 | 0.5 sec | 0.5 sec | Exsanguinate Enshroud | 300 sec |
+| 2 | 30 | 0.5 sec | 0.5 sec | Bestial Wrath Growl | 300 sec |
+| 3 | 30 | 0.5 sec | 0.5 sec | Energy Shield Magic Shield Mystical Shockwave | 300 sec |
 
 **Job Lv 20 Dark Pain Active · Max Lv 5**
 
