@@ -8,11 +8,11 @@ Switching between your **Expert job** and its **Technical job**, such as [Blade 
 
 ## How to switch
 
-- Talk to the **Sage Master** in the [Master Sage's House](maps.html#map:10023000), [Uptown](maps.html#map:10023000) and choose to change to your Technical job.
+- Buy a **Forbidden Book** from the **Sage Master** in the [Master Sage's House](maps.html#map:10023000), [Uptown](maps.html#map:10023000) for **100,000 gold**. You need it before you switch.
    **Sage Master**
-- Take off all your equipment first.
-- Each switch needs a **Forbidden Book**. The **Sage Master** sells it for **100,000 gold**.
-- The first switch doesn't use up the **Forbidden Book**. It's used up on the next switch.
+- Take off all your equipment.
+- Talk to the **Sage Master** again and choose to switch jobs. He asks for the **Forbidden Book**.
+   - The first switch doesn't use up the **Forbidden Book**. It's used up on the next switch.
 - To switch back to the other job, repeat the same steps.
 
 ## What happens when you switch
@@ -34,12 +34,12 @@ When you switch, you can take some skills from the job you're leaving. They go i
 
 | Job Level of the job you leave | Skills you can take |
 |---|---|
-| 1–9 | 1 |
-| 10–19 | 2 |
-| 20–29 | 3 |
-| 30–39 | 4 |
-| 40–49 | 5 |
-| 50 | 6 |
+| 1–9 | 0 |
+| 10–19 | 1 |
+| 20–29 | 2 |
+| 30–39 | 3 |
+| 40–49 | 4 |
+| 50 | 5 |
 
 - Only skills you've already learned can be taken, at the level you learned them. Max out a skill before you switch if you want to take it.
 - You choose them once, when you switch. To choose different ones, switch back and switch again.

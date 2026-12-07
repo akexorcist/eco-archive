@@ -371,6 +371,8 @@ ul, ol.plainlist { padding-left: 28px; }
 
 figure.scene { margin: 16px 0; }
 figure.scene img { display: block; border-radius: 12px; max-width: 100%; }
+/* in-game window renders keep the window art's own corners */
+figure.scene img[src*="ui_img/"] { border-radius: 0; }
 figcaption { color: var(--on-surface-variant); font-size: 16px; margin-top: 8px; }
 .mapfigs { display: flex; flex-wrap: wrap; gap: 16px; margin: 16px 0; }
 .map img { border-radius: 12px; display: block; }
@@ -828,7 +830,8 @@ details.skill .icon.noicon { display: block; width: 40px; height: 40px; border-r
 .racebody { min-width: 0; }
 @container (max-width: 560px) { .racerow { grid-template-columns: minmax(0, 1fr); } }
 /* section headings in primary (user, 2026-11-15) */
-.content h2, .content h3 { color: var(--primary); }
+.content h2, .content h3, .content > h4 { color: var(--primary); }
+.content > h4 { font-size: 18px; margin: 24px 0 8px; }
 /* races: card grid with stat bars (user, 2026-11-15) */
 .rc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin: 16px 0 24px; }
 .rc { background: var(--surface-container-low); border-radius: 16px; padding: 16px; display: flex; flex-direction: column; min-width: 0; }
@@ -2127,8 +2130,8 @@ details.sagacard .sagajp > summary:hover { background: color-mix(in srgb, var(--
 .dmap .where .mmbox { width: calc(300px * min(1, var(--ar))) !important; height: calc(300px * min(1, 1 / var(--ar))) !important; }
 .dmap .where figcaption { display: none; }
 .dmap .pin.warp { width: 9px; height: 9px; }
-.dmap .pin.warp:hover { z-index: 3; }
-.dmap .pin.warp:hover::after {
+.dmap .pin.warp:hover, .dmap .pin.npin:hover { z-index: 3; }
+.dmap .pin.warp:hover::after, .dmap .pin.npin:hover::after {
   content: attr(data-name); position: absolute; left: 50%; bottom: calc(100% + 10px); transform: translateX(-50%);
   white-space: nowrap; padding: 4px 8px; border-radius: 4px; background: var(--inverse-surface); color: var(--inverse-on-surface);
   font-size: 16px; line-height: 1.2; pointer-events: none;

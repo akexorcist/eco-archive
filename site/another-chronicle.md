@@ -24,7 +24,7 @@ A power-up mode for reborn characters: complete **Another Pages** in the **Anoth
    - FT: Fighter
    - SU: Spell User
    - BP: Backpacker
-   - NV/JK: Novice and Joker
+   - NV/JO: Novice and Joker
 - You can use pages from outside your job's category.
 - Each page can be completed up to **5** times.
 - Each completion raises the page's stat bonus.
@@ -45,7 +45,7 @@ A power-up mode for reborn characters: complete **Another Pages** in the **Anoth
 | FT | Bastet Captain Kid Werewolf Lucifer |
 | SU | Alucard Kiyohime Le Fay Lorelai |
 | BP | Tamamo Paracelsus Mephistopheles Stella |
-| NV/JK | Iris |
+| NV/JO | Iris |
 
 ## Another Chronicle mode
 
