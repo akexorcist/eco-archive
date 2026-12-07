@@ -283,3 +283,14 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 - [data/shops.json](data/shops.json): Shops and merchants (143 entries)
 - [data/skills.json](data/skills.json): Every job skill (861 entries)
 - [data/stamps.json](data/stamps.json): Stamps (218 entries)
+
+## Database (per-entry pages)
+
+One small page per entry for tools that read only the start of a page. People use the list pages above.
+
+- [Database hub](db/index.html): all per-entry indexes
+- [Monsters index](db/monster/index.html): 1315 pages
+- [Items index](db/item/index.html): 28724 pages
+- [Recipes index](db/recipe/index.html): 1751 pages
+- [NPCs index](db/npc/index.html): 1352 pages
+- [Maps index](db/map/index.html): 206 pages
