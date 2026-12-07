@@ -55,7 +55,7 @@ Help Rita's marionette Hallely get his airship flying.
 - Talk to **Emil**.
 - Enter the [Light Tower](light-tower.md).
 - Go to [Main Floor 4F](maps.html#map:20143000). Take the north-west warp to [Light Tower Bottom Floor](maps.html#map:20146000), the outer area with [Onyx](monsters.html#monster:26090900) and [Incubus](monsters.html#monster:10410200).
-- Destroy the [Machinery Cluster (Event)](monsters.html#monster:30330002).
+- Destroy the **Machinery Cluster (Event)**.
 - Pick up the **Computer ROM(Event)**.
 
 ### 6. Fly Hallely's airship

@@ -80,7 +80,7 @@ Save your lost body from a cave of souls.
 
 - Step on the warp after the Lala game. It takes you to **? ? ? ?**.
 - Go to the middle of the room. Talk to your body.
-- Defeat [Marl Ramuros](monsters.html#monster:10451200).
+- Defeat **Marl Ramuros**.
    - It is weak to **Light**.
    - It often uses a gas that causes **Deadly Poison**.
 
