@@ -11,6 +11,12 @@ The tower stands on [Sky Tower Island](maps.html#map:10058000). Its [Elevator Ro
 2. Walk into the **Sky Tower Door** in the middle of the island with the stone. Choose to **raise the stone**. It breaks, and you arrive in the boss room of the [Elevator Room](maps.html#map:10058000). Each try uses one stone.
    [Sky Tower Island](maps.html#map:10058000)
 
+## Save point when you change worlds
+
+- Going to the Dominion World saves your save point on [Sky Tower Island](maps.html#map:12058000) (Dominion World).
+- Coming back from the Dominion World saves your save point on [Sky Tower Island](maps.html#map:10058000) (Emil World).
+- Going to the Titania World doesn't change your save point.
+
 ## Bosses
 
 ### [Elevator Room](maps.html#map:10058000)

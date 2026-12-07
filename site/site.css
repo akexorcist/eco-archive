@@ -2281,3 +2281,16 @@ table.cmds th:first-child, table.cmds td:first-child { width: 280px; }
 @media (prefers-reduced-motion: reduce) { .pin.hl { animation: none; } }
 /* Maps: hovering Buildings lights every door; their names stay hidden so the labels don't pile up */
 .pin.hl.nolbl::after { display: none; }
+/* Save Points page: the map heading already names the place, so no caption under each block minimap */
+.content:has(> h2#save-points) .npc figure.mm figcaption { display: none; }
+@container (min-width: 641px) {
+  .content:has(> h2#save-points) .npc:not(.noscene) .mm { height: auto; }
+  .content:has(> h2#save-points) .npc:not(.noscene) .scene { height: 0; min-height: 100%; }
+  .content:has(> h2#save-points) .npc:not(.noscene) .scene img { height: 100%; }
+}
+.content:has(> h2#save-points) h4 { margin-top: 48px; margin-bottom: 12px; }
+.content:has(> h2#save-points) h3 + h4 { margin-top: 16px; }
+/* single-pin minimaps (NPC blocks, spot figures): plain pin, no green pulse; the pulse is for maps with many pins */
+figure.mm .pin.hl { animation: none; box-shadow: 0 0 0 2px #fff, 0 0 0 6px color-mix(in srgb, var(--pin) 35%, transparent); }
+:is(.dmap, .lf-mapfigs, .mapbody) figure.mm .pin.hl { animation: pin-pulse 1s ease-in-out infinite; box-shadow: 0 0 0 3px var(--primary), 0 0 0 5px rgb(0 0 0 / 0.55); }
+@media (prefers-reduced-motion: reduce) { :is(.dmap, .lf-mapfigs, .mapbody) figure.mm .pin.hl { animation: none; } }

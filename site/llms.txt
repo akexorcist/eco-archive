@@ -35,6 +35,7 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 - [Races](races.md): [HTML](races.html)
 - [Status Points](stat-points.md): [HTML](stat-points.html)
 - [Chat Commands](chat-commands.md): [HTML](chat-commands.html)
+- [Save Points](save-points.md): [HTML](save-points.html)
 
 ## Game systems
 

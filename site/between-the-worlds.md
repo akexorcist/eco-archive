@@ -10,6 +10,7 @@ The three worlds meet at [Sky Tower Island](maps.html#map:10058000). Each world 
 3. Use the control panel in the [Elevator Room](maps.html#map:10058000):
    - **Upper button**: [Sky Tower Island](maps.html#map:11058000) in the Titania World.
    - **Lower button**: [Sky Tower Island](maps.html#map:12058000) in the Dominion World. You can't be possessing anyone or have a quest in progress.
+4. Going to the Dominion World saves your save point on [Sky Tower Island](maps.html#map:12058000) (Dominion World). Going to the Titania World doesn't change it.
 
 ## Back to the Emil World
 
@@ -19,6 +20,7 @@ Use the keyhole on the island and choose to **return**:
    **Sky Tower Keyhole**
 - **Sky Tower Keyhole** on [Sky Tower Island](maps.html#map:12058000) (Dominion World). You can't be possessing anyone or have a quest in progress.
    **Sky Tower Keyhole**
+- Returning from the Dominion World saves your save point on [Sky Tower Island](maps.html#map:10058000) (Emil World).
 
 ## First trip to each world
 
