@@ -158,6 +158,7 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 - [Catty (Akane) Quest](quest-catty-akane.md): [HTML](quest-catty-akane.html)
 - [Catty (Anzu) Quest](quest-catty-anzu.md): [HTML](quest-catty-anzu.html)
 - [Catty (Kurumi Wakana) Quest](quest-catty-kurumi.md): [HTML](quest-catty-kurumi.html)
+- [Catty (Midori Rebirth) Quest](quest-catty-midori-rebirth.md): [HTML](quest-catty-midori-rebirth.html)
 - [Catty (Momo) Quest](quest-catty-momo.md): [HTML](quest-catty-momo.html)
 - [Catty (Sora) Quest](quest-catty-sora.md): [HTML](quest-catty-sora.html)
 - [Catty (Sumire) Quest](quest-catty-sumire.md): [HTML](quest-catty-sumire.html)

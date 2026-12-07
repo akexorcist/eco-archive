@@ -134,7 +134,7 @@ Source page: [catties.html](catties.html)
 ### Midori Rebirth
 
 - **Item:** [Catty (Midori Rebirth)](partners.html#item:10017918)
-- **How to get:** a quest that starts at the **Cardboard** in [Sky Tower Island](maps.html#map:12058000) (Dominion). Needs level 30 and 20 Fame.
+- **How to get:** [Catty (Midori Rebirth) Quest](quest-catty-midori-rebirth.md). Needs level 30 and 20 Fame.
 - At first she only has Heal. She is shy, and has the most skills of any Catty.
 - **Skills:**
    - Heal

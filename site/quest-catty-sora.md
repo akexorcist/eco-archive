@@ -2,80 +2,90 @@
 
 Source page: [quest-catty-sora.html](quest-catty-sora.html)
 
-A book pulls you into the World of Books, where you save a princess from a demon.
+Save a princess from a demon in the World of Books.
 
 ## Before you start
 
-- Finish the [Catty (Momo) Quest](quest-catty-momo.md) and **equip a Catty** for the whole quest.
-- No Catty? Possess a player who has done the [Catty (Momo) Quest](quest-catty-momo.md), then enter the bookstore.
-- Finish any other quest you have open. The bookstore won't start this one until you do.
-- Hit hard enough to beat a demon with **very high magic defense**.
+- **Equip a Catty** for the whole quest.
+- Finish any other quest you have open.
 
 ## Walkthrough
 
-### 1. The job board
+### 1. Check the job board
 
-- Go to [Uptown](maps.html#map:10023000) and check the **Job Request Board** on the east side. Choose the **first topic**.
+- Go to [Uptown](maps.html#map:10023000).
+- Check the **Job Request Board**.
    **Job Request Board**
+- Choose the **first memo**.
 
-### 2. The Rental Library
+### 2. Enter the book
 
-- Go to [Lake Utena](maps.html#map:10032000). The [Rental Library](maps.html#map:10032000) is in the house up the cliffs in the northeast.
-- Wear your Catty and talk to the **Rental Bookstore Owner**. Choose to enter the World of Books.
+- Go to the [Rental Library](maps.html#map:10032000) in [Lake Utena](maps.html#map:10032000).
+- Talk to the **Rental Bookstore Owner**.
    **Rental Bookstore Owner**
-- Inside the book, **"Stop reading"** takes you back to the real world. **"Turn to the next page"** goes on with the quest.
+- Choose to enter the World of Books.
 
-### 3. The Queen's chamber
+### 3. Go to the Queen's Chamber
 
-- In [Acronia Royal Palace (Queen Chamber)](maps.html#map:10030002), talk to the **Maid** and the **Queen**.
+- You arrive in the [Acronia Royal Palace (Queen Chamber)](maps.html#map:10030002). Talk to the **Maid**.
    **Maid**
+- Talk to the **Queen**.
    **Queen**
-- The Queen lets you open one **Treasure Chest**. The **big chest** gives 100 G. The **small chest** gives a [Pururu Staff](equipment.html#item:60072500).
+- Open one **Treasure Chest**. Pick the **small chest** for a [Pururu Staff](equipment.html#item:60072500).
+- Take the portal to [Acronia Kingdom Territory](maps.html#map:10030002).
 
-### 4. Across the kingdom
+### 4. Cross the kingdom
 
-- Take the portal into [Acronia Kingdom Territory](maps.html#map:10030002) and go to the end.
-- An [Sinister-looking Adventurer](maps.html#map:10030002) and a [Sinister-looking Merchant](maps.html#map:10030002) guard the next portal. They ask for 10 mushrooms or this much gold: gold = base level × 1,000 ÷ 2 Sneak behind them and you don't pay.
-- If you die in the book, you go back to your save point.
+- Walk around **behind** the [Sinister-looking Adventurer](maps.html#map:10030002) and the [Sinister-looking Merchant](maps.html#map:10030002). Take the portal at the end.
+   **Sinister-looking Adventurer**
+   **Sinister-looking Merchant**
 
-### 5. The Holy Volcano
+### 5. Climb the Holy Volcano
 
-- Climb to the top of [Holy Volcano](maps.html#map:10064002). Wear your Catty and talk to **both** maidens, [Shrine Maiden](maps.html#map:10064002) and [Shrine Maiden](maps.html#map:10064002). Leave with them.
+- Go to the top of [Holy Volcano](maps.html#map:10064002).
+- Talk to one of the two [Shrine Maiden](maps.html#map:10064002)s.
    **Shrine Maiden**
+   **Shrine Maiden**
+- Leave with her to the [Cursed Castle](maps.html#map:10064002).
 
 ### 6. Save the princess
 
-- In the [Cursed Castle](maps.html#map:10064002), talk to the **Princess**. A demon appears.
+- Talk to the **Princess**. The Demon King appears.
    **Princess**
-- Defeat the demon and pick up its drop. **Hit it yourself.** If only your pet kills it, nothing drops and you must fight it again.
-- Leave through the portal and talk to the **Princess** again. You leave the World of Books.
+- Defeat the Demon King.
+   - It uses **Water** magic such as Aqua Storm and Ice Globe.
+   - It has very high magic defense.
+- Pick up the **Holy Water of Awakening**.
+- Talk to the **Princess**. You leave the World of Books.
 
-### 7. The blue bandana
+### 7. Get the blue bandana
 
 - Talk to the **Rental Bookstore Owner**.
-- Bring your Catty to the **Seamstress** in [Uptown](maps.html#map:10023000). She gives you a **Blue Triangle Bandana**.
+- Go to the [Seamstress' House](maps.html#map:10023000) in [Uptown](maps.html#map:10023000).
+- Talk to the **Seamstress**. You receive a **Blue Triangle Bandana**.
    **Seamstress**
 
 ### 8. Read the book again
 
-- Go back to the [Rental Library](maps.html#map:10032000) and enter the book again. Bring the Catty **whose colour you want for your coat**.
-- Talk to the **Queen**. Equip that Catty and talk to the **Maid**. You get the **Acronia Coat** in that Catty's colour, from [Acronia Coat (Momo)](equipment.html#item:60108800) to [Acronia Coat (Sora)](equipment.html#item:60108807). See [Acronia Coat colours](#acronia-coat-colours).
-- Cross [Acronia Kingdom Territory](maps.html#map:10030002) and climb [Holy Volcano](maps.html#map:10064002) again. In the kingdom, go around behind the [Sinister-looking Adventurer](maps.html#map:10030002) and the [Sinister-looking Merchant](maps.html#map:10030002); you don't pay a second time.
-- Talk to the **Princess**. Defeat the demon again and pick up its drop. This time the demon is [Catty (Sora)](partners.html#item:10017910) in human form.
+- Equip the Catty **whose colour you want for your coat**.
+- Go to the [Rental Library](maps.html#map:10032000).
+- Talk to the **Rental Bookstore Owner**. Enter the book.
+- Talk to the **Maid**. You receive an Acronia Coat in that Catty's colour.
+- Cross [Acronia Kingdom Territory](maps.html#map:10030002) behind the [Sinister-looking Adventurer](maps.html#map:10030002) and the [Sinister-looking Merchant](maps.html#map:10030002).
+- Talk to one of the [Shrine Maiden](maps.html#map:10064002)s on top of [Holy Volcano](maps.html#map:10064002).
+- Talk to the **Princess**. Defeat the Demon King again.
+   **Princess**
+- Talk to the **Princess**. Catty (Sora) appears in human form. Talk to her.
 
-### 9. Back to the bookstore
+### 9. Return to the bookstore
 
-- When the book sends you out, talk to the **Rental Bookstore Owner**. You receive [Catty (Sora)](partners.html#item:10017910).
+- Talk to the **Rental Bookstore Owner**. You receive [Catty (Sora)](partners.html#item:10017910).
 
 ## Rewards
 
-| Reward | Notes |
-|---|---|
-| [Catty (Sora)](partners.html#item:10017910) | Skills and details on [Catties](catties.md#sora) |
-| [Pururu Staff](equipment.html#item:60072500) or 100 G | From the Queen's chest. Pick one |
-| One Acronia Coat:[Acronia Coat (Momo)](equipment.html#item:60108800) [Acronia Coat (Midori)](equipment.html#item:60108801) [Acronia Coat (Ai)](equipment.html#item:60108802) [Acronia Coat (Yamabuki)](equipment.html#item:60108803) [Acronia Coat (Sumire)](equipment.html#item:60108804) [Acronia Coat (Akane)](equipment.html#item:60108805) [Acronia Coat (Anzu)](equipment.html#item:60108806) [Acronia Coat (Sora)](equipment.html#item:60108807) | The colour of the Catty you wear. [Catty (Sora)](partners.html#item:10017910) counts as blue |
-
-## Acronia Coat colours
+- [Catty (Sora)](partners.html#item:10017910): skills and details on [Catties](catties.md#sora)
+- [Pururu Staff](equipment.html#item:60072500) or 100 G from the Queen's chest
+- One Acronia Coat in the colour of the Catty you wear
 
 Pink Catty (Momo)
 
@@ -93,12 +103,14 @@ Orange Catty (Anzu)
 
 Dark blue Catty (Sora)
 
-## Good to know
-
-- **[Catty (Sora)](partners.html#item:10017910) is one per account.**
-- **Use the old [Catty (Midori)](partners.html#item:10017902) for the green coat.** The new Midori can't get a coat.
-- **Sketch the demon.** Catty (Sora) in human form can be drawn with [Monster Sketch](job-sage.md#skill:2294) for your [Flying Garden](flying-garden.md). Draw it before you kill it, or leave the quest open to draw again.
-- **The [Pururu Staff](equipment.html#item:60072500) fits any job.** It needs level 30 and has 35 magic attack.
+- [Acronia Coat (Momo)](equipment.html#item:60108800)
+- [Acronia Coat (Midori)](equipment.html#item:60108801)
+- [Acronia Coat (Ai)](equipment.html#item:60108802)
+- [Acronia Coat (Yamabuki)](equipment.html#item:60108803)
+- [Acronia Coat (Sumire)](equipment.html#item:60108804)
+- [Acronia Coat (Akane)](equipment.html#item:60108805)
+- [Acronia Coat (Anzu)](equipment.html#item:60108806)
+- [Acronia Coat (Sora)](equipment.html#item:60108807)
 
 ## Related
 

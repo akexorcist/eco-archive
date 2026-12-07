@@ -2,54 +2,84 @@
 
 Source page: [quest-catty-akane.html](quest-catty-akane.html)
 
-Help [Rita's Marionette Craftshop](maps.html#map:10062000) find a computer part for an airship.
+Help Rita's marionette Hallely get his airship flying.
 
 ## Before you start
 
-- Finish the [Catty (Momo) Quest](quest-catty-momo.md) and **equip a Catty** for the whole quest.
-- Part of the quest takes place in the **[Light Tower](light-tower.md)**, among [Onyx](monsters.html#monster:26090900) and [Incubus](monsters.html#monster:10410200).
+- **Equip a Catty** for the whole quest.
 
 ## Walkthrough
 
-### 1. Rita's craftshop
+### 1. Go to Rita's craftshop
 
-- Go to [Tonka Island](maps.html#map:10062000) and enter the [Rita's Marionette Craftshop](maps.html#map:10062000) in the middle of the town. Talk to **Rita** and her [Hallely](maps.html#map:10062000) helper.
-   **Rita**
+- Go to the [Rita's Marionette Craftshop](maps.html#map:10062000) in [Tonka Island](maps.html#map:10062000).
+- Talk to **Rita's Hallely**. Choose **Talk**.
+   **Rita's Hallely**
+- Choose to **guide him**. You receive **Rita Hallely(Event)**.
 
-### 2. Ask around
+### 2. Ask the airship builders
 
-- Talk to [Meister Will](maps.html#map:10062000) in the **northwest** of [Tonka Island](maps.html#map:10062000).
+- Go to the north-west of [Tonka Island](maps.html#map:10062000).
+- Talk to [Meister Will](maps.html#map:10062000).
    **Meister Will**
-- Go to [Fareast Main Street](maps.html#map:10017000) and talk to the [Airship Engineer](maps.html#map:10017000).
+- Go to [Fareast Main Street](maps.html#map:10017000).
+- Talk to the [Airship Engineer](maps.html#map:10017000).
    **Airship Engineer**
-- Go back to [Tonka Island](maps.html#map:10062000) and talk to the [Hallely](maps.html#map:10062000) helper again. You board his airship. He asks you to find **Marcia**.
 
-### 3. Find Marcia
+### 3. Visit Hallely's airship
 
-- Go to [Downtown](maps.html#map:10024000) and talk to the [Elegant Lady](maps.html#map:10024000).
+- Go back to the [Rita's Marionette Craftshop](maps.html#map:10062000).
+- Talk to **Rita**.
+   **Rita**
+- Talk to **Rita's Hallely**. He takes you to **Hallely's Airship**.
+- Talk to **Rita's Hallely**. He asks you to find **Marcia**.
+   **Rita's Hallely**
+
+### 4. Find Marcia
+
+- Go to [Downtown](maps.html#map:10024000).
+- Talk to the [Elegant Lady](maps.html#map:10024000).
    **Elegant Lady**
-- Go to the [South Faction Command Center Entrance](maps.html#map:10023300) on the [Acropolis South Bridge](maps.html#map:10023300) and talk to **Marcia**. You board her airship.
-- On her airship, talk to **Emil**, then to **Marcia** again. They take you to the **[Light Tower](light-tower.md)**.
+- Go to the [South Faction Command Center Entrance](maps.html#map:10023300) on [Acropolis South Bridge](maps.html#map:10023300). You enter the **South Faction Commander's Office**.
+- Talk to **Marcia**. Choose to **go** to **Marcia's Airship**.
+   **Marcia**
+- Talk to **Emil**.
+   **Emil**
+- Talk to **Marcia**. She flies you to the [Light Tower](light-tower.md).
+   **Marcia**
 
-### 4. The Light Tower
+### 5. Get the Computer ROM
 
-- Go down the stairs, through the room, and out to the open area of the **4th floor**, where [Onyx](monsters.html#monster:26090900) and [Incubus](monsters.html#monster:10410200) live.
-- Destroy the [Machine Cluster](monsters.html#monster:30330003) that appears in the **northwest** and pick up the **Computer ROM(Event)**.
-- If you die here, come back to the [Light Tower](light-tower.md) yourself, without anyone possessing you, and look for the Computer ROM again.
+- Talk to **Marcia**.
+   **Marcia**
+- Talk to **Emil**.
+- Enter the [Light Tower](light-tower.md).
+- Go to [Main Floor 4F](maps.html#map:20143000). Take the north-west warp to [Light Tower Bottom Floor](maps.html#map:20146000), the outer area with [Onyx](monsters.html#monster:26090900) and [Incubus](monsters.html#monster:10410200).
+- Destroy the [Machinery Cluster (Event)](monsters.html#monster:30330002).
+- Pick up the **Computer ROM(Event)**.
 
-### 5. Back to Rita
+### 6. Fly Hallely's airship
 
-- Go back to the [Rita's Marionette Craftshop](maps.html#map:10062000) and give the **Computer ROM(Event)** to the [Hallely](maps.html#map:10062000) helper.
-- Talk to **Rita** and choose to board the airship. Talk to **Rita** there, then talk to her again back in the shop. You receive [Catty (Akane)](partners.html#item:10017907).
+- Go back to the [Rita's Marionette Craftshop](maps.html#map:10062000).
+- Talk to **Rita's Hallely**. He takes the **Computer ROM(Event)**. You go to **Hallely's Airship**.
+- Talk to **Rita**. You go back to the craftshop.
+   **Rita**
+- Talk to **Rita**.
+- You receive [Catty (Akane)](partners.html#item:10017907).
 
 ## Rewards
 
-- [Catty (Akane)](partners.html#item:10017907): a hasty, sharp-tongued cat spirit. She can Heal, Revive herself and cast Solid Aura
+- [Catty (Akane)](partners.html#item:10017907): skills and details on [Catties](catties.md#akane)
+
+## Good to know
+
+- **If you die in the tower, go back in without possessing anyone.** Then look for the ROM again.
 
 ## Related
 
 - [Catties](catties.md#akane)
 - [Catty (Momo) Quest](quest-catty-momo.md)
+- [Catty (Anzu) Quest](quest-catty-anzu.md)
 - [Fame](fame.md)
-- [Catty (Sumire) Quest](quest-catty-sumire.md)
+- [Light Tower](light-tower.md)
 - [Tonka Island](maps.html#map:10062000)

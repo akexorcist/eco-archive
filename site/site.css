@@ -363,6 +363,17 @@ ul, ol.plainlist { padding-left: 28px; }
   background: var(--pin); box-shadow: 0 0 0 2px #fff, 0 0 0 6px color-mix(in srgb, var(--pin) 35%, transparent);
 }
 .pin.warp { background: var(--portal); border-radius: 3px; }
+.rbox { position: relative; width: 640px; max-width: 100%; }
+.rclip { position: absolute; inset: 0; overflow: hidden; border-radius: 12px; background: #000; }
+.rclip img { position: absolute; max-width: none; image-rendering: pixelated; }
+.rline { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.rline polyline { fill: none; stroke: var(--secondary); stroke-width: 4px; stroke-linejoin: round; stroke-linecap: round; }
+.rline polygon { fill: var(--secondary); }
+.route .pin { width: 16px; height: 16px; }
+.pin.hl.lleft::after { left: auto; right: calc(100% + 10px); bottom: 50%; transform: translateY(50%); }
+.pin.hl.lright::after { left: calc(100% + 10px); bottom: 50%; transform: translateY(50%); }
+.pin.hl.lbelow::after { bottom: auto; top: calc(100% + 10px); }
+.pin.rstart { background: var(--primary); border-radius: 3px; }
 .pin.hl::after {
   content: attr(data-name); position: absolute; left: 50%; bottom: calc(100% + 10px); transform: translateX(-50%);
   white-space: nowrap; padding: 4px 8px; border-radius: 4px; background: var(--inverse-surface); color: var(--inverse-on-surface);
@@ -2273,11 +2284,11 @@ table.cmds th:first-child, table.cmds td:first-child { width: 280px; }
 .lf-secd > summary { min-height: 32px; }
 .lf-secd[open] > summary { margin-bottom: 6px; }
 /* a highlighted pin (its NPC line or door hovered) gets a thick yellow ring, unlike any red NPC or blue portal pin */
-.pin.hl, .mapbody .pin.hl, .lf-mapfigs .pin.hl { box-shadow: 0 0 0 3px var(--primary), 0 0 0 5px rgb(0 0 0 / 0.55); }
+.lf-mapfigs .pin.hl { box-shadow: 0 0 0 3px var(--primary), 0 0 0 5px rgb(0 0 0 / 0.55); }
 /* columns stacked: Shops -> NPCs as tight as NPCs -> Buildings */
 .lf-body.lf-wide > .lf-secs.lf-mapgrid:has(.lf-secd) { row-gap: 4px; }
 @keyframes pin-pulse { 0%, 100% { box-shadow: 0 0 0 3px var(--primary), 0 0 0 5px rgb(0 0 0 / 0.55); } 50% { box-shadow: 0 0 0 6px var(--primary), 0 0 0 8px rgb(0 0 0 / 0.35); } }
-.pin.hl { animation: pin-pulse 1s ease-in-out infinite; }
+.lf-mapfigs .pin.hl { animation: pin-pulse 1s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) { .pin.hl { animation: none; } }
 /* Maps: hovering Buildings lights every door; their names stay hidden so the labels don't pile up */
 .pin.hl.nolbl::after { display: none; }
@@ -2292,5 +2303,5 @@ table.cmds th:first-child, table.cmds td:first-child { width: 280px; }
 .content:has(> h2#save-points) h3 + h4 { margin-top: 16px; }
 /* single-pin minimaps (NPC blocks, spot figures): plain pin, no green pulse; the pulse is for maps with many pins */
 figure.mm .pin.hl { animation: none; box-shadow: 0 0 0 2px #fff, 0 0 0 6px color-mix(in srgb, var(--pin) 35%, transparent); }
-:is(.dmap, .lf-mapfigs, .mapbody) figure.mm .pin.hl { animation: pin-pulse 1s ease-in-out infinite; box-shadow: 0 0 0 3px var(--primary), 0 0 0 5px rgb(0 0 0 / 0.55); }
-@media (prefers-reduced-motion: reduce) { :is(.dmap, .lf-mapfigs, .mapbody) figure.mm .pin.hl { animation: none; } }
+.lf-mapfigs figure.mm .pin.hl { animation: pin-pulse 1s ease-in-out infinite; box-shadow: 0 0 0 3px var(--primary), 0 0 0 5px rgb(0 0 0 / 0.55); }
+@media (prefers-reduced-motion: reduce) { .lf-mapfigs figure.mm .pin.hl { animation: none; } }

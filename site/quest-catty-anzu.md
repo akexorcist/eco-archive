@@ -2,71 +2,95 @@
 
 Source page: [quest-catty-anzu.html](quest-catty-anzu.html)
 
-A strange pot turns you into a cat spirit, and you must get your body back.
+A cat spirit in a pot takes over your body. Gather your Catties' hearts to get it back.
 
 ## Before you start
 
-- Finish the [Catty (Momo) Quest](quest-catty-momo.md) and **equip a Catty**.
-- Carry **only the Catty you wear.** Later you collect a heart for every Catty you carry.
-- Get a **Piece of Mind**. It's a somewhat rare drop from [Angel Feather](monsters.html#monster:10270000). You can't use it on a Flying Garden.
-- Free up **200 capacity and weight**. You receive two quest items of 100 each.
+- **Equip [Catty (Momo)](partners.html#item:10017900)** to start the quest.
+- Carry only the Catty you wear. Put your other Catties in storage.
+- Get 1 × **Piece of Mind**. It drops from [Angel Feather](monsters.html#monster:10270000).
+- Free up **200** weight and capacity.
 
 ## Walkthrough
 
-### 1. The pot on Tonka Island
+### 1. Go to the Seamstress
 
-- Go to [Uptown](maps.html#map:10023000) and talk to the **Seamstress**. Choose the **second answer twice**.
+- Go to the [Seamstress' House](maps.html#map:10023000) in [Uptown](maps.html#map:10023000).
+- Talk to the **Seamstress**. Choose **I'll listen**, then **Accept**.
    **Seamstress**
-- Go to [Tonka Island](maps.html#map:10062000) and talk to [Miranda the Flower Lover](maps.html#map:10062000) in the south of the island, then enter her house.
+
+### 2. Find the pot
+
+- Go to [Tonka Island](maps.html#map:10062000).
+- Talk to [Miranda the Flower Lover](maps.html#map:10062000).
    **Miranda the Flower Lover**
-- Talk to the **pot** inside and choose to take it. You turn into Catty (Anzu). Your stats and equipment stay the same.
+- Choose to **enter** her house.
+- Talk to the pot. Choose to **pick it up**.
+- Talk to your body on the floor. Choose **Where are you talking from?**
+- You become Catty (Anzu).
+- Leave the house. Talk to [Miranda the Flower Lover](maps.html#map:10062000).
 
-### 2. To Titania
+### 3. Go to Titania
 
-- Go back to the **Seamstress** in [Uptown](maps.html#map:10023000). She gives you an apricot-coloured triangle bandage.
-- Go to the **5th floor** of the Guild Palace and talk to the **Titanian Committee President**.
+- Go back to the [Seamstress' House](maps.html#map:10023000) in [Uptown](maps.html#map:10023000).
+- Talk to the **Seamstress**. You receive the **Apricot-colored Triangle Bandage**.
+- Go to the 5th floor of the Guild Palace in [Uptown](maps.html#map:10023000).
+- Talk to the **Titanian Committee President**.
    **Titanian Committee President**
-- Use the **Piece of Mind**. Talk to **Titus** and **Tita**.
-- Talk to **Titus** again to leave. He gives you a **Titus Crystal(Event)**.
-- Talk to **Emil**, then go inside the house and talk to **Marcia**. Talk to **Emil** again: he sends you to [North Mountain](maps.html#map:10050000).
+- Use the **Piece of Mind**. You go to the **Titania Transfer Room**.
+- Talk to **Tita**.
+   **Tita**
+- Talk to **Titus**. You receive the **Titus Crystal(Event)**.
+   **Titus**
+- Choose to **be sent**. You go to **Marsha's Sky Garden**.
 
-### 3. Icy Island
+### 4. Talk to Emil and Marcia
 
-- Go to [Eternal North Boundary](maps.html#map:10051000) and take the northwest exit toward [Icy Island](maps.html#map:10051100). Use the **Titus Crystal(Event)** to pass the invisible wall.
-- Talk to the [Icy Chief](maps.html#map:10051100). He gives you an **Icy Prism(Event)**.
+- Talk to **Emil**.
+   **Emil**
+- Go into the house. Talk to **Marcia**.
+   **Marcia**
+- Go back out. Talk to **Emil**. Choose to **get off**. You go to [North Mountain](maps.html#map:10050000).
+
+### 5. Go to Icy Island
+
+- Go to [Eternal North Boundary](maps.html#map:10051000).
+- Walk through the invisible wall to [Underground Path to Icy Island](maps.html#map:10051000).
+- Go to [Icy Island](maps.html#map:10051100).
+- Talk to the [Icy Chief](maps.html#map:10051100). He takes the **Titus Crystal(Event)**. You receive an **Icy Prism(Event)**.
    **Icy Chief**
 
-### 4. Collect the Catty hearts
+### 6. Collect the Catty hearts
 
-- Collect a heart for each Catty you carry. Carry that Catty and talk to:
-   | Catty you carry | Talk to |
-   |---|---|
-   | [Catty (Momo)](partners.html#item:10017900) | Any **Trash Can** |
-   | [Catty (Ai)](partners.html#item:10017903) | The [Broken Electell](maps.html#map:10030000) in [Fruit Forest](maps.html#map:10030000) |
-   | [Catty (Yamabuki)](partners.html#item:10017905) | The [Senior Merchant](maps.html#map:10035000) on [Battleship Island](maps.html#map:10035000) |
-   | [Catty (Sumire)](partners.html#item:10017906) | [Ghost Buster Gadoo](maps.html#map:10061000) at [Ghost Shelter](maps.html#map:10061000) |
-   | [Catty (Akane)](partners.html#item:10017907) | **Rita** in the [Rita's Marionette Craftshop](maps.html#map:10062000) on [Tonka Island](maps.html#map:10062000) |
-- If you wear [Catty (Midori)](partners.html#item:10017902), you don't need any hearts.
-- **Rita** is also on [Tonka Island](maps.html#map:10062000), so collect her heart last.
+- Carry each Catty you have with you and talk to its NPC. You get its heart.
+   - [Catty (Momo)](partners.html#item:10017900): any **Trash Can**
+   - [Catty (Ai)](partners.html#item:10017903): the [Broken Electell](maps.html#map:10030000) in [Fruit Forest](maps.html#map:10030000)
+   - [Catty (Yamabuki)](partners.html#item:10017905): the [Senior Merchant](maps.html#map:10035000) on [Battleship Island](maps.html#map:10035000)
+   - [Catty (Sumire)](partners.html#item:10017906): [Ghost Buster Gadoo](maps.html#map:10061000) at [Ghost Shelter](maps.html#map:10061000)
+   - [Catty (Akane)](partners.html#item:10017907): **Rita** in the [Rita's Marionette Craftshop](maps.html#map:10062000)
+- Get Akane's heart last. It is on [Tonka Island](maps.html#map:10062000) too.
 
-### 5. Back to your body
+### 7. Get your body back
 
-- Go back to Miranda's house on [Tonka Island](maps.html#map:10062000). Talk to **your own body** and enter it.
-- Talk to the pot again. The hearts gather around it, and you receive [Catty (Anzu)](partners.html#item:10017908).
+- Go to [Tonka Island](maps.html#map:10062000).
+- Talk to [Miranda the Flower Lover](maps.html#map:10062000). Choose to **enter** her house.
+- Talk to your body. Choose to **use the **Icy Prism(Event)****. You go back into your body.
+- Talk to the pot. It takes the **Apricot-colored Triangle Bandage**.
+- You receive [Catty (Anzu)](partners.html#item:10017908).
 
 ## Rewards
 
-- [Catty (Anzu)](partners.html#item:10017908): the first boy Catty. Skills and details on [Catties](catties.md#anzu)
+- [Catty (Anzu)](partners.html#item:10017908): the first boy Catty, skills and details on [Catties](catties.md#anzu)
 
 ## Good to know
 
-- **Logging out keeps your progress.** You are still Catty (Anzu) and still on the quest when you log back in.
-- **Check the pot before you finish.** It tells you which Catties are missing if you don't carry them all.
+- **Logging out keeps your progress.** You are still Catty (Anzu) when you log back in.
+- **The pot tells you which hearts are missing.**
 
 ## Related
 
 - [Catties](catties.md#anzu)
 - [Catty (Momo) Quest](quest-catty-momo.md)
-- [Fame](fame.md)
 - [Catty (Akane) Quest](quest-catty-akane.md)
+- [Fame](fame.md)
 - [Tonka Island](maps.html#map:10062000)
