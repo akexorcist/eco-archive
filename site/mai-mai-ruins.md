@@ -44,4 +44,5 @@ Ruins on [Mai Mai Island](maps.html#map:10059000).
 - [Lv 90 Weapon Quest](quest-lv90-weapon.md)
 - [Bosses](bosses.md)
 - [Airships & Rides](airships-and-rides.md)
+- [Baobab Forest](baobab-forest.md)
 - [All Maps](maps.md)

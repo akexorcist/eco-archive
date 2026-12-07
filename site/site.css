@@ -1965,7 +1965,7 @@ details.sagacard .sagajp > summary:hover { background: color-mix(in srgb, var(--
 }
 /* NPC lines: the padding is always there (transparent), so the highlight pill appears without moving text, icons or bullets */
 .lf-body ul.cellist.lf-cols > li:has(> .lf-ncard) { margin-bottom: 6px; }
-.lf-ncard { display: inline-block; max-width: 100%; box-sizing: border-box; padding: 5px 9px; border-radius: 8px; background: transparent; }
+.lf-ncard { display: block; width: fit-content; max-width: 100%; box-sizing: border-box; padding: 5px 9px; border-radius: 8px; background: transparent; }
 .lf-ncard.hl { background: color-mix(in srgb, var(--secondary) 18%, transparent); }
 /* Maps minimap: the hovered pin (and its name label) stacks above every other pin and portal; each pin's transform makes its own stacking context, so the z-index goes on the pin itself */
 .lf-mapfigs .pin:hover, .lf-mapfigs .pin.hl { z-index: 10; }
@@ -2249,3 +2249,35 @@ details.mview-wrap > summary:focus-visible { outline: 3px solid var(--primary); 
 /* Chat Commands: every table on the page shares one width and the same first column */
 table.cmds { width: min(100%, 640px); table-layout: fixed; }
 table.cmds th:first-child, table.cmds td:first-child { width: 280px; }
+/* Maps: an indoor room's name above its NPC lines in the NPCs column */
+.lf-sech.lf-floorh { margin: 8px 0 6px 12px; font-size: 16px; font-weight: 600; color: var(--on-surface-variant); }
+.lf-sech.lf-floorh + ul.cellist { margin-left: 12px; }
+.lf-sec .lf-sech.lf-roomh { margin: 8px 0 6px 24px; font-size: 16px; font-weight: 400; color: var(--on-surface-variant); }
+.lf-sech.lf-roomh + ul.cellist { margin-left: 24px; }
+/* Maps: Shops / NPCs / Buildings and each building are toggles in the Show all look, with a muted count */
+.lf-bldd { margin: 12px 0 0; }
+.lf-bldd > summary { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; margin-left: -14px; border-radius: 20px;
+  color: var(--secondary); font-size: 16px; font-weight: 500; cursor: pointer; list-style: none; }
+.lf-bldd > summary::-webkit-details-marker { display: none; }
+.lf-bldd > summary::before { content: ""; width: 12px; height: 12px; flex: none;
+  background: linear-gradient(var(--secondary), var(--secondary)) center / 12px 2px no-repeat, linear-gradient(var(--secondary), var(--secondary)) center / 2px 12px no-repeat; }
+.lf-bldd[open] > summary::before { background: linear-gradient(var(--secondary), var(--secondary)) center / 12px 2px no-repeat; }
+.lf-bldd > summary:hover, .lf-bldd > summary.hl, .lf-sech.hl { background: color-mix(in srgb, var(--secondary) 12%, transparent); }
+.lf-bldd > summary .n { color: var(--on-surface-variant); font-weight: 400; }
+.lf-bldd > .lf-floorh:first-of-type, .lf-bldd > ul:nth-child(2) { margin-top: 0; }
+.lf-bldd .lf-bldd { margin: 4px 0 0 12px; }
+.lf-bldd .lf-bldd > summary { min-height: 36px; }
+/* Shops / NPCs / Buildings toggles stack tight (the column's 24px section gap and the building toggle's 12px margin are dropped) */
+.lf-secs.lf-mapgrid > .lf-mapcol:has(.lf-secd) { gap: 4px; }
+.lf-bldd.lf-secd { margin: 0; }
+.lf-secd > summary { min-height: 32px; }
+.lf-secd[open] > summary { margin-bottom: 6px; }
+/* a highlighted pin (its NPC line or door hovered) gets a thick yellow ring, unlike any red NPC or blue portal pin */
+.pin.hl, .mapbody .pin.hl, .lf-mapfigs .pin.hl { box-shadow: 0 0 0 3px var(--primary), 0 0 0 5px rgb(0 0 0 / 0.55); }
+/* columns stacked: Shops -> NPCs as tight as NPCs -> Buildings */
+.lf-body.lf-wide > .lf-secs.lf-mapgrid:has(.lf-secd) { row-gap: 4px; }
+@keyframes pin-pulse { 0%, 100% { box-shadow: 0 0 0 3px var(--primary), 0 0 0 5px rgb(0 0 0 / 0.55); } 50% { box-shadow: 0 0 0 6px var(--primary), 0 0 0 8px rgb(0 0 0 / 0.35); } }
+.pin.hl { animation: pin-pulse 1s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .pin.hl { animation: none; } }
+/* Maps: hovering Buildings lights every door; their names stay hidden so the labels don't pile up */
+.pin.hl.nolbl::after { display: none; }

@@ -39,7 +39,7 @@ You get the **Airship Key** in the last part of the beginner tutorial.
    - [Enigma Group Fortress](maps.html#map:10054001)
    - [North Mountain](maps.html#map:10050000)
    - [Tonka Island](maps.html#map:10062000)
-   - **Shop Zone**
+   - [Shop Zone](maps.html#map:11027000)
    - [West Settlement](maps.html#map:10005000)
 - One garden per account, shared by its characters. Each character needs its own **Airship Key**; you can get it again any time.
 - To fly to other cities, see [Flying Garden Remodel](flying-garden-remodel.md).

@@ -215,6 +215,7 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 ### Travel
 
 - [Airships & Rides](airships-and-rides.md): [HTML](airships-and-rides.html)
+- [Baobab Forest](baobab-forest.md): [HTML](baobab-forest.html)
 - [Between the Worlds](between-the-worlds.md): [HTML](between-the-worlds.html)
 - [City Passes](city-passes.md): [HTML](city-passes.html)
 - [Dominion World](dominion-world.md): [HTML](dominion-world.html)

@@ -27,4 +27,5 @@ Airships, the Tonka Express and other rides from [Uptown](maps.html#map:10023000
 - [Between the Worlds](between-the-worlds.md)
 - [Light Tower](light-tower.md)
 - [Tiny Island](tiny-island.md)
+- [Baobab Forest](baobab-forest.md)
 - [All Maps](maps.md)
