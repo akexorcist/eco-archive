@@ -6,7 +6,7 @@ The first chapter of the Main Story, from [Fareast City](maps.html#map:10057000)
 
 | Chapter | 1 |
 |---|---|
-| Next chapter | [The World Begins to Move](story-the-world-begins-to-move.md) |
+| Next chapter | [World in Motion](story-the-world-begins-to-move.md) |
 
 ## Story
 
@@ -36,8 +36,12 @@ Emil's close friend, a Dominion you meet in [Morg City](maps.html#map:10060000).
 
 A Titania who can't return to the Titania World.
 
+**Yoko**
+
+You talk to her on the way to [Yoko's House](maps.html#map:10054001).
+
 ## Related
 
 - [Tutorial Quests](quest-tutorial.md): the lessons before this chapter.
-- [The World Begins to Move](story-the-world-begins-to-move.md): the next chapter.
+- [World in Motion](story-the-world-begins-to-move.md): the next chapter.
 - [Story Overview](story.md): every chapter and the SAGA timeline.

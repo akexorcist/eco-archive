@@ -9,16 +9,16 @@ The SAGA updates that built the world of ECO, and the Main Story chapters that t
 You play the chapters from the event navigator.
 
 1. [The Path We Walk](story-the-path-we-walk.md)
-2. [The World Begins to Move](story-the-world-begins-to-move.md)
+2. [World in Motion](story-the-world-begins-to-move.md)
 3. [Beyond the Truth](story-beyond-the-truth.md)
 4. [Final Battle](story-final-battle.md)
 
 ## Bonus stories
 
-- [Gate of Emerald Forest](story-saga14.md) (SAGA 14)
-- [Everlasting Union](story-saga15.md) (SAGA 15)
-- [Memories of the Ice Queen](story-saga16.md) (SAGA 16)
-- [Carmine Brick](story-saga18.md) (SAGA 18)
+- [Deep Green Door](story-saga14.md) (SAGA 14)
+- [Eternal Bond](story-saga15.md) (SAGA 15)
+- [Ice Queen Memories](story-saga16.md) (SAGA 16)
+- [Red Rusted City](story-saga18.md) (SAGA 18)
 
 ## SAGA timeline
 
@@ -42,9 +42,9 @@ Dates are the Japanese release.
 | 11 | Time to Rouse | August 19, 2010 |
 | 12 | Reviving Pulse and Guardian of Heaven | December 16, 2010 |
 | 13 | Lands for Groundbreaker | Chapter 1: April 14, 2011 Chapter 2: May 19, 2011 |
-| 14 | Gate of Emerald Forest | July 21, 2011 |
-| 15 | Everlasting Union | November 24, 2011 |
-| 16 | Memories of the Ice Queen | May 31, 2012 |
+| 14 | Deep Green Door | July 21, 2011 |
+| 15 | Eternal Bond | November 24, 2011 |
+| 16 | Ice Queen Memories | May 31, 2012 |
 | 17 | The Ancient Seal and the Eternal Keep | September 20, 2012 |
 | 18 | Rust on Mirage | Chapter 1: August 22, 2013 Chapter 2: September 26, 2013 Chapter 3: November 21, 2013 |
 
@@ -338,7 +338,7 @@ The past and the future slowly intersect, and upon the newly opened land, dawn i
 
 失われた翼は取り戻され、一時の平穏が訪れました。 飛空城の修理やメンテナンスを行ったり、今まで行っていなかった土地を巡ってみたりと、穏やかな時間が流れていきます。 そんな時、タイタニアドラゴンが指し示したのは失われた土地に眠る、世界に隠された秘密。 タイタニア世界から失われた都「ＥＣＯタウン」。 世界の壁も、次元の溝も、断ち切ることの出来ぬもの。 存在しない道をつなぐ虹色の糸、それは人の絆。 絆の糸をたぐり寄せた先に、意外な再開が訪れます。 くじら岩の深奥に座すエミルドラゴン。 彼が抱えた秘密とは、何なのか。 ……そして、それを知ったとき。 今まで通りでいることはできるのでしょうか？ 今までとこれからが、ゆっくりと交差していき、拓かれた大地に、夜明けが訪れようとしています。
 
-**SAGA 14: Gate of Emerald Forest**
+**SAGA 14: Deep Green Door**
 
 The path to the Mai Mai Hinterlands, long concealed behind a veil of mystery, has finally opened.
 
@@ -352,7 +352,7 @@ On a distant island, and in a nearby village, brand-new adventures are beginning
 
 神秘のヴェールに隠されていた、マイマイ奥地への道が開かれました。 まだ見ぬ財宝や名誉を求める者、冒険心や野心で動く者、 様々な思いを秘めた冒険者達は未知の領域に足を踏み入れていきます。 そんな冒険者達の中に、長い眠りから目覚めた一人の少女がいます。 新しく出会った旅の仲間と、再び出会えたあなたと共に。 一方、遠くマイマイでの冒険とは別に、開拓村で小さな事件がありました。 インスマウスたちと長く地道な交渉を続けた人達がもちこんだ、 釣りという文化がこのアクロニアに花開こうとしているのです。 遠くの島で、近くの村で、新しい冒険が始まりだしています。 深緑の扉の向こうには、どんな景色が広がるのでしょうか。
 
-**SAGA 15: Everlasting Union**
+**SAGA 15: Eternal Bond**
 
 To the north of the Acronia Western Plains, a long-sealed path has finally opened.
 
@@ -372,7 +372,7 @@ An eternal bond is now being passed down to the adventurers.
 
 西アクロニア平原の北、閉ざされていた道が開かれました。 土砂によって閉じた道は再び切り開かれ、新しい開拓が始まろうとしています。 同時期に、冒険者のもとに奇妙な再会が訪れます。 再会から始まる冒険は、新しい出会いへの序曲。 新たに見出されるものは、今まで共にあった仲間との絆。 力を取り戻すため、他人の心を支配する黒い影。 大切なものを見つけ出すため、黒い影を追う青年。 事件に巻き込まれる中で、冒険者は「それ」を見つけ出します。 魂と魂をより近づけ、心の結びつきを強く保つことで、言葉だけではなく、魂で分かり合う頼れる仲間との連携。 永遠の絆が、冒険者たちに伝わっていくのです。
 
-**SAGA 16: Memories of the Ice Queen**
+**SAGA 16: Ice Queen Memories**
 
 A long, long time has passed.
 

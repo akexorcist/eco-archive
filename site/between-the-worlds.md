@@ -33,7 +33,7 @@ Use the keyhole on the island and choose to **return**:
       **Skuld**
    - Bring a present to the [Guidance Mermaid](maps.html#map:11053000) in the [Water Layer](maps.html#map:11053000).
       **Guidance Mermaid**
-- **Dominion World:** the Main Story chapter [The World Begins to Move](story-the-world-begins-to-move.md) takes you there from [Sky Tower Island](maps.html#map:10058000).
+- **Dominion World:** the Main Story chapter [World in Motion](story-the-world-begins-to-move.md) takes you there from [Sky Tower Island](maps.html#map:10058000).
 - **Dominion level:** in the Dominion World you play at your separate Dominion level and job level. Equipment above your Dominion level comes off when you arrive.
 
 ## Related
@@ -42,5 +42,5 @@ Use the keyhole on the island and choose to **return**:
 - [Titania World](titania-world.md)
 - [Dominion World](dominion-world.md)
 - [Sky Tower](sky-tower.md)
-- [The World Begins to Move](story-the-world-begins-to-move.md)
+- [World in Motion](story-the-world-begins-to-move.md)
 - [All Maps](maps.md)

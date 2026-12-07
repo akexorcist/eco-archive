@@ -14,37 +14,7 @@ A long-range job with bows and guns that supports the party and hits enemies wit
 
 ## Job change
 
-**Requirement:** Lv 100 or higher, Job Level 50 in either [Striker](job-striker.md) or [Gunner](job-gunner.md), and at least one win over the [Emil Dragon](monsters.html#monster:14520000).
-
-1. Travel to [Northern Promenade](maps.html#map:10065000). When you meet the requirements, a **mysterious creature** (a cat) appears there for you to talk to. If it doesn't appear, you don't meet them yet.
-2. Talk to the creature until it runs away.
-   **? ? ?**
-3. Go to the [Northern Cafe](maps.html#map:10065000) in [Northern Promenade](maps.html#map:10065000) and talk to **Valeria**.
-   **Valeria**
-4. Chase the creature: find it again in [Northern Promenade](maps.html#map:10065000) and follow it into the [Queen Audience Room](maps.html#map:10065000).
-5. Follow the creature into the **magic circle**.
-6. In the [White World](maps.html#map:10065000), walk straight ahead to the creature sleeping there. It asks you 3 questions.
-   **? ? ?**
-   - Answers: choose **not to wake it**, then answer that **it is real**. Any answer works for the third question.
-   - A wrong answer sends you back. Walk to the creature again.
-7. In the room with the book ([White World](maps.html#map:10065000)), talk to **Mucha**.
-   **Mucha**
-8. Look inside the **White Book**. It sends you to face **Griver**, the opponent of the Archer line. Then return to the room with the book.
-   **White Book**
-9. Talk to **Mucha** again.
-10. Look inside the **White Book** and choose **Moment of Emptiness (Time)**. There you earn two proofs of strength: the **Hero Proof** and the **Soul Proof**.
-11. Defeat the monsters in that room for **small fire orbs** and **large fire orbs**.
-12. Combine **50** small fire orbs or **1** large fire orb into **1 talisman**. A golem there also sells talismans.
-   - The talisman comes out **red** or **blue** at random.
-   - **Archer line:** you need the **red** one, like every Fighter line.
-13. Use the talisman to fight a **copy of yourself**. You have **10 minutes**.
-   - **Archer line:** you fight the copy.
-   - Each talisman works once. Everyone who enters needs their own talisman and the quest.
-14. Fight **Griver**, the opponent of your line.
-   **Griver**
-   - HP regenerates on its own on this map.
-15. Look inside the **White Book** again. **Take off your equipment** first. You become a Hawkeye and reincarnate into the higher form of your race (see [Races](races.md)). Your level and Job Level go back to **1**.
-   - You keep your skills, but you raise them again.
+Change jobs through the [Reincarnation Quest](quest-reincarnation.md).
 
 ## Skills
 

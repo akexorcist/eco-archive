@@ -45,7 +45,7 @@
 {"id":"quest:10010015","name":"Protect Utena Lake (Party)","type":1,"minutes":120,"min_lv":16,"max_lv":35,"job":null,"race":null,"gender":null,"quest_points":1,"reward":null},
 {"id":"quest:10010016","name":"Beach Monster Hunt (Party)","type":1,"minutes":120,"min_lv":19,"max_lv":35,"job":null,"race":null,"gender":null,"quest_points":1,"reward":null},
 {"id":"quest:10010017","name":"Eliminate Kool!","type":1,"minutes":120,"min_lv":12,"max_lv":30,"job":null,"race":null,"gender":null,"quest_points":1,"reward":null},
-{"id":"quest:10010018","name":"Hadapi White Fang!","type":1,"minutes":120,"min_lv":16,"max_lv":35,"job":"FIGHTER","race":null,"gender":null,"quest_points":1,"reward":null},
+{"id":"quest:10010018","name":"Face White Fang!","type":1,"minutes":120,"min_lv":16,"max_lv":35,"job":"FIGHTER","race":null,"gender":null,"quest_points":1,"reward":null},
 {"id":"quest:10010019","name":"Destroy Crash Ice","type":1,"minutes":120,"min_lv":14,"max_lv":30,"job":"SPELLUSER","race":null,"gender":null,"quest_points":1,"reward":null},
 {"id":"quest:10010020","name":"Destroy Polar Bear!","type":1,"minutes":120,"min_lv":19,"max_lv":35,"job":"FIGHTER","race":null,"gender":null,"quest_points":1,"reward":null},
 {"id":"quest:10010021","name":"Ice Smile! Crystal Hunt!","type":1,"minutes":120,"min_lv":19,"max_lv":35,"job":"SPELLUSER","race":null,"gender":null,"quest_points":1,"reward":null},
@@ -75,7 +75,7 @@
 {"id":"quest:10010045","name":"S. Land Cinnamon Hunt","type":1,"minutes":120,"min_lv":39,"max_lv":-1,"job":"SPELLUSER","race":null,"gender":null,"quest_points":1,"reward":null},
 {"id":"quest:10010046","name":"Queen of the Ice Temple (Party)","type":1,"minutes":360,"min_lv":44,"max_lv":-1,"job":"SPELLUSER","race":null,"gender":null,"quest_points":1,"reward":null},
 {"id":"quest:10010047","name":"My Good Friend, Chimera...","type":1,"minutes":120,"min_lv":49,"max_lv":-1,"job":"SPELLUSER","race":null,"gender":null,"quest_points":1,"reward":null},
-{"id":"quest:10010048","name":"Munculnya Thunderbird!","type":1,"minutes":120,"min_lv":34,"max_lv":-1,"job":"FIGHTER","race":null,"gender":null,"quest_points":1,"reward":null},
+{"id":"quest:10010048","name":"Thunderbird Appears!","type":1,"minutes":120,"min_lv":34,"max_lv":-1,"job":"FIGHTER","race":null,"gender":null,"quest_points":1,"reward":null},
 {"id":"quest:10010049","name":"Brilliant! Tropical Fish!","type":1,"minutes":120,"min_lv":39,"max_lv":-1,"job":"FIGHTER","race":null,"gender":null,"quest_points":1,"reward":null},
 {"id":"quest:10010050","name":"Full house! (Party)","type":1,"minutes":120,"min_lv":44,"max_lv":-1,"job":"FIGHTER","race":null,"gender":null,"quest_points":1,"reward":null},
 {"id":"quest:10010051","name":"Zircon Assassination","type":1,"minutes":120,"min_lv":49,"max_lv":-1,"job":"FIGHTER","race":null,"gender":null,"quest_points":1,"reward":null},
@@ -1375,5 +1375,10 @@
 {"id":"quest:25100015","name":"Help the Supervisor! (Party)","type":1,"minutes":-1,"min_lv":74,"max_lv":110,"job":null,"race":null,"gender":null,"quest_points":1,"reward":{"id":"item:10048009","name":"Northern Magic Ticket","qty":1}},
 {"id":"quest:25100016","name":"Sound Pururu Dungeon (Party)","type":4,"minutes":10,"min_lv":-1,"max_lv":-1,"job":null,"race":null,"gender":null,"quest_points":0,"reward":null},
 {"id":"quest:12010084","name":"Obtaining the fishing pond","type":2,"minutes":900,"min_lv":-1,"max_lv":-1,"job":null,"race":null,"gender":null,"quest_points":3,"reward":{"id":"item:30300000","name":"Fishing Pond","qty":1}},
+{"id":"quest:25100017","name":"Gift Delivery 1","type":4,"minutes":20,"min_lv":5,"max_lv":-1,"job":null,"race":null,"gender":null,"quest_points":1,"reward":{"id":"item:10049100","name":"Christmas Card","qty":1}},
+{"id":"quest:25100018","name":"Gift Delivery 2","type":4,"minutes":20,"min_lv":5,"max_lv":-1,"job":null,"race":null,"gender":null,"quest_points":1,"reward":{"id":"item:10049100","name":"Christmas Card","qty":1}},
+{"id":"quest:25100019","name":"Gift Delivery 3","type":4,"minutes":20,"min_lv":5,"max_lv":-1,"job":null,"race":null,"gender":null,"quest_points":1,"reward":{"id":"item:10049100","name":"Christmas Card","qty":1}},
+{"id":"quest:25100020","name":"Gift Delivery 4","type":4,"minutes":20,"min_lv":5,"max_lv":-1,"job":null,"race":null,"gender":null,"quest_points":1,"reward":{"id":"item:10049100","name":"Christmas Card","qty":1}},
+{"id":"quest:25200001","name":"Autumn Mushroom Picking!","type":2,"minutes":-1,"min_lv":-1,"max_lv":-1,"job":null,"race":null,"gender":null,"quest_points":1,"reward":{"id":"item:10033905","name":"Partner Food","qty":1}},
 {"id":"quest:10032650","name":"Fairy Farm Flower Pig Cleanup","type":1,"minutes":-1,"min_lv":-1,"max_lv":-1,"job":null,"race":null,"gender":null,"quest_points":0,"reward":null}
 ]

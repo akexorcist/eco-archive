@@ -1,4 +1,4 @@
-# Memories of the Ice Queen
+# Ice Queen Memories
 
 Source page: [story-saga16.html](story-saga16.html)
 
@@ -34,6 +34,6 @@ The last one to give permission, at the **Barracks**.
 
 ## Related
 
-- [Everlasting Union](story-saga15.md): the SAGA 15 bonus story.
+- [Eternal Bond](story-saga15.md): the SAGA 15 bonus story.
 - [Final Battle](story-final-battle.md): the last chapter of the Main Story.
 - [Story Overview](story.md): every chapter and the SAGA timeline.

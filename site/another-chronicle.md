@@ -1,0 +1,75 @@
+# Another Chronicle
+
+Source page: [another-chronicle.html](another-chronicle.html)
+
+A power-up mode for reborn characters: complete **Another Pages** in the **Another Book** to gain stats and a short burst of special skills.
+
+## How it works
+
+- **Collect Another Pieces.** They come from the EX Capture in the Ancient Ark. Each Another has its own 8 pieces.
+- **Complete an Another Page.** Put all 8 pieces of one Another into the **Another Book**.
+- **Equip the page.** It raises your stats while equipped and adds an **Another** tab to your skills.
+- **Use the skill in that tab.** You enter **Another Chronicle** for a short time: much higher stats, and that page's **Another skills**.
+- **Level it up with Page EXP.** You earn it together with base EXP, and spend it on the page's Another skills.
+
+## Who can use it
+
+- Chronicle jobs at Base Lv 100+.
+- A DEM that cleared the Lv 100 parts event.
+- It's unlocked through the Another Chronicle event navigation after the EX Capture **Inquisitive Girl**.
+
+## Another Pages
+
+- Pages are grouped into 4 categories by job type:
+   - FT: Fighter
+   - SU: Spell User
+   - BP: Backpacker
+   - NV/JK: Novice and Joker
+- You can use pages from outside your job's category.
+- Each page can be completed up to **5** times.
+- Each completion raises the page's stat bonus.
+- Each completion raises its Another skill level cap by **3**.
+- From the 2nd completion, each one also uses a Fountain Pen of Feelings:
+   - **Fountain Pen of Feelings (Copper)** (2nd)
+   - **Fountain Pen of Feelings (Silver)** (3rd)
+   - **Fountain Pen of Feelings (Gold)** (4th)
+   - **Fountain Pen of Feelings (Rainbow)** (5th)
+- Pens come from the EX Capture, or from trading pieces with an NPC in the Ancient Ark lobby.
+- A pen traded for pieces only works on that Another's page.
+- You can change pages once a minute.
+
+### The Anothers
+
+| Category | Anothers |
+|---|---|
+| FT | Bastet Captain Kid Werewolf Lucifer |
+| SU | Alucard Kiyohime Le Fay Lorelai |
+| BP | Tamamo Paracelsus Mephistopheles Stella |
+| NV/JK | Iris |
+
+## Another Chronicle mode
+
+- Your stats rise sharply.
+- The stat rise is random within the page's range each time.
+- You can use the page's Another skills.
+- Buff-removal skills can't remove it.
+- You can't change pages during it.
+- It ends on:
+   - Timeout
+   - KO
+   - Logout
+   - Map move
+   - Possession
+
+## Page EXP
+
+- After you unlock the book, you earn Page EXP equal to the base EXP from monsters and quests.
+- You spend it to level Another skills.
+- Leveling the Another Book skill makes the mode last longer and give more stats.
+- You also spend it on [Increase Rebirth Privilege](quest-reincarnation.md#increase-rebirth-privilege).
+
+## Related
+
+- [Reincarnation](quest-reincarnation.md)
+- [Game Basics](game-basics.md#levels-and-exp)
+- [Possession](possession.md)

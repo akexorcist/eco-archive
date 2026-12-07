@@ -1,4 +1,4 @@
-# Flying Garden
+# Flying Garden Basics
 
 Source page: [flying-garden.html](flying-garden.html)
 
@@ -26,8 +26,23 @@ You get the **Airship Key** in the last part of the beginner tutorial.
    - Pack the garden up again
    - Choose who may come aboard
    - Show a sign with a name on the rope
-- You can fly between towns that have landing spots, and take **4–5 friends** with you.
-- Friends can come along even if their level is more than 30 apart from yours.
+- You can call your garden with the key on these maps:
+   - [Uptown](maps.html#map:10023000)
+   - [Cape Northerin](maps.html#map:10001000)
+   - [East Cape](maps.html#map:10018000)
+   - [Island of the Undead](maps.html#map:10019000)
+   - [Battleship Island](maps.html#map:10035000)
+   - [Cape Southerin](maps.html#map:10046000)
+   - [Momo Plains](maps.html#map:10056000)
+   - [Ghost Shelter](maps.html#map:10061000)
+   - [Upper Iron City](maps.html#map:10063100)
+   - [Enigma Group Fortress](maps.html#map:10054001)
+   - [North Mountain](maps.html#map:10050000)
+   - [Tonka Island](maps.html#map:10062000)
+   - **Shop Zone**
+   - [West Settlement](maps.html#map:10005000)
+- One garden per account, shared by its characters. Each character needs its own **Airship Key**; you can get it again any time.
+- To fly to other cities, see [Flying Garden Remodel](flying-garden-remodel.md).
 
 ## Storage
 
@@ -45,13 +60,3 @@ The edit window has these parts:
 - Room floor
 - Base
 - Sail
-
-Some tips:
-
-- Double-click furniture to place it. You can turn it in 4 directions and set snap or exact positions.
-- Paint the base and the sails with a paint can while you're on board.
-- Seeds can't be planted, but flower seeds for greenhouses make decorative flower pots.
-
-## Recommendations
-
-- Use your Flying Garden to buy goods in far towns: let another character wait in that town, buy there, and put the goods in the garden's storage.

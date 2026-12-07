@@ -19,7 +19,7 @@ Turn an **Ancient Weapon** from the Whale Dungeon into a **Lv 99 weapon**.
 
 ### 1. Defeat the Emil Dragon
 
-- Go to [Abyss of the Depth](maps.html#map:11027000), the deepest area of the Whale Dungeon. Talk to the **Emil Dragon**. On the first talk he only invites you to a fight.
+- Go to [Abyss of the Depth](maps.html#map:21193000), the deepest area of the Whale Dungeon. Talk to the [Emil Dragon](maps.html#map:21193000). On the first talk he only invites you to a fight.
    **Emil Dragon**
 - Talk to him again and choose **Challenge**. You must be **Lv 84** or higher. This starts the quest **Strongest Dragon End (Party)**: a party hunt with a **60-minute** limit.
 - Defeat the [Emil Dragon](monsters.html#monster:14520000) (Lv 113).
@@ -27,16 +27,16 @@ Turn an **Ancient Weapon** from the Whale Dungeon into a **Lv 99 weapon**.
 
 ### 2. Ask Hagan about the materials
 
-- Talk to **Hagan** in [Abyss of the Depth](maps.html#map:11027000) and ask about the **Dragon Jewel**. He tells you what else he needs.
+- Talk to [Hagan](maps.html#map:21193000) in [Abyss of the Depth](maps.html#map:21193000) and ask about the **Dragon Jewel**. He tells you what else he needs.
    **Hagan**
 
 ### 3. Collect the season items
 
-Three people in [Abyss of the Depth](maps.html#map:11027000) each trade one material for a small favour. You need **two** of these items for one weapon. Which two decides the weapon group (see [Rewards](#rewards)).
+Three people in [Abyss of the Depth](maps.html#map:21193000) each trade one material for a small favour. You need **two** of these items for one weapon. Which two decides the weapon group (see [Rewards](#rewards)).
 
-- **Spring:** **Louise** wants **10** × **Seismic Throat Candy**. She gives you an **Iron Cloth**.
+- **Spring:** [Louise](maps.html#map:21193000) wants **10** × **Seismic Throat Candy**. She gives you an **Iron Cloth**.
    **Louise**
-   - **Seismic Throat Candy** drops from these monsters in [Abyss of the Depth](maps.html#map:11027000):
+   - **Seismic Throat Candy** drops from these monsters in [Abyss of the Depth](maps.html#map:21193000):
       - [Tiduce Butterfly](monsters.html#monster:14540000)
       - [Teriable Butterfly](monsters.html#monster:14540100)
       - [Robe Night](monsters.html#monster:14570000)
@@ -45,9 +45,9 @@ Three people in [Abyss of the Depth](maps.html#map:11027000) each trade one mate
       - [Devil Baku Baku](monsters.html#monster:14580100)
       - [Acid Baku Baku](monsters.html#monster:14580200)
       - [Demice](monsters.html#monster:19080900)
-- **Summer:** **Shiki** wants **10** × [Super Moisture Drink](materials.html#item:10067200). She gives you a **Heavenly Pearl**.
+- **Summer:** [Shiki](maps.html#map:21193000) wants **10** × [Super Moisture Drink](materials.html#item:10067200). She gives you a **Heavenly Pearl**.
    **Shiki**
-   - [Super Moisture Drink](materials.html#item:10067200) drops from these monsters in [Abyss of the Depth](maps.html#map:11027000):
+   - [Super Moisture Drink](materials.html#item:10067200) drops from these monsters in [Abyss of the Depth](maps.html#map:21193000):
       - [Cyclone](monsters.html#monster:14530000)
       - [Death Schyte](monsters.html#monster:14530100)
       - [Dryad](monsters.html#monster:14560000)
@@ -55,7 +55,7 @@ Three people in [Abyss of the Depth](maps.html#map:11027000) each trade one mate
       - [Alcid](monsters.html#monster:14560500)
       - [Robe Night](monsters.html#monster:14570000)
       - [Doom Night](monsters.html#monster:14570100)
-- **Winter:** **Cole** asks you to fetch a parcel. Talk to [Erick](maps.html#map:10058000) in [Sky Tower Island](maps.html#map:10058000) to get the **Dominion String (Quest)**, then bring it back to **Cole**. He gives you an **Illusion Flame**.
+- **Winter:** [Cole](maps.html#map:21193000) asks you to fetch a parcel. Talk to [Erick](maps.html#map:10058000) in [Sky Tower Island](maps.html#map:10058000) to get the **Dominion String (Quest)**, then bring it back to [Cole](maps.html#map:21193000). He gives you an **Illusion Flame**.
    **Cole**
    **Erick**
 - Each season quest has no time limit.
@@ -64,7 +64,7 @@ Three people in [Abyss of the Depth](maps.html#map:11027000) each trade one mate
 
 - Go to the [Attraction Zone](maps.html#map:11027000) in ECO Town and talk to **Fuuka**. Pay **10,000 eCoin** for a **Rainbow Piece**.
    **Fuuka**
-- Return to [Abyss of the Depth](maps.html#map:11027000) and talk to **Loewen**. Give him the **Rainbow Piece** and **10,000 eCoin**. He makes a **Rainbow Thread**.
+- Return to [Abyss of the Depth](maps.html#map:21193000) and talk to [Loewen](maps.html#map:21193000). Give him the **Rainbow Piece** and **10,000 eCoin**. He makes a **Rainbow Thread**.
    **Loewen**
 
 ### 5. Buy the Dragon Scale
@@ -74,7 +74,7 @@ Three people in [Abyss of the Depth](maps.html#map:11027000) each trade one mate
 
 ### 6. Have Hagan forge the weapon
 
-- Bring everything to **Hagan** in [Abyss of the Depth](maps.html#map:11027000):
+- Bring everything to [Hagan](maps.html#map:21193000) in [Abyss of the Depth](maps.html#map:21193000):
    - **Dragon Jewel**
    - **Rainbow Thread**
    - **Dragon Scale**
@@ -85,7 +85,7 @@ Three people in [Abyss of the Depth](maps.html#map:11027000) each trade one mate
 
 ### 7. Free the weapon
 
-- Talk to the **Emil Dragon** while you carry the Ancient Weapon. Pay **10,000 eCoin**, and he turns it into its Lv 99 weapon.
+- Talk to the [Emil Dragon](maps.html#map:21193000) while you carry the Ancient Weapon. Pay **10,000 eCoin**, and he turns it into its Lv 99 weapon.
 
 ## Rewards
 
@@ -198,7 +198,7 @@ Weapons
 
 ### Swords and spears
 
-Three Ancient Weapons don't come from **Hagan**. **Supplier Doga** in [Silk Gate Passage](maps.html#map:12021000) sells them for **15,000 CP** each. To free one, take it to the **Emil Dragon** and defeat his true form in a second fight.
+Three Ancient Weapons don't come from [Hagan](maps.html#map:21193000). **Supplier Doga** in [Silk Gate Passage](maps.html#map:12021000) sells them for **15,000 CP** each. To free one, take it to the [Emil Dragon](maps.html#map:21193000) and defeat his true form in a second fight.
 
 - **Ancient Two Handed Sword** →
 - [Apocalypse Sword: Black Wolf](equipment.html#item:60021500)
@@ -214,7 +214,7 @@ Three Ancient Weapons don't come from **Hagan**. **Supplier Doga** in [Silk Gate
 
 ## Good to know
 
-- **You need a new set of materials for every weapon.** **Hagan** takes the **Dragon Jewel**, **Rainbow Thread**, **Dragon Scale** and both season items each time.
+- **You need a new set of materials for every weapon.** [Hagan](maps.html#map:21193000) takes the **Dragon Jewel**, **Rainbow Thread**, **Dragon Scale** and both season items each time.
 - **The spring and summer items can be traded.** The season quests can be repeated for more.
 
 ## Related
@@ -223,4 +223,4 @@ Three Ancient Weapons don't come from **Hagan**. **Supplier Doga** in [Silk Gate
 - [Lv 60 Weapon Quest](quest-lv60-weapon.md)
 - [Lv 99 Armor Quest](quest-lv99-armor.md)
 - [Weapons & Armor](equipment.md)
-- [Abyss of the Depth](maps.html#map:11027000)
+- [Abyss of the Depth](maps.html#map:21193000)

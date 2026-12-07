@@ -458,4 +458,4 @@ Lv 99
 ##### How to get
 
 - All pieces come from the [Lv 99 Armor Quest](quest-lv99-armor.md)
-   - Trade a **Jewel of Hope** to **Strong Inspiration Man** for a random set from the job group you pick
+   - Trade a **Jewel of Hope** to [Strong Inspiration Man](maps.html#map:21193000) for a random set from the job group you pick

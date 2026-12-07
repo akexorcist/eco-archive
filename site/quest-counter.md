@@ -620,7 +620,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 - **Only for**: Spelluser series
 - **Reward**: 11,412 EXP 11,412 Job EXP 5,040 G 3 EP
 
-**Hadapi White Fang! Lv 16–35**
+**Face White Fang! Lv 16–35**
 
 - **Hunt**: 10 × [White Fang](monsters.html#monster:10130400)
 - **Where**: [Cape Northerin](maps.html#map:10001000) [Snov Snowfield](maps.html#map:10002000) [Snov Mountain Road](maps.html#map:10003000)
@@ -1430,15 +1430,6 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 - **Quest points**: 1
 - **Reward**: 33,053 EXP 33,053 Job EXP 8,400 G 3 EP
 
-**Munculnya Thunderbird! Lv 34**
-
-- **Hunt**: 1 × [Thunderbird](monsters.html#monster:10140400)
-- **Where**: [North Mountain](maps.html#map:10050000)
-- **Time**: 120 min
-- **Quest points**: 1
-- **Only for**: Fighter series
-- **Reward**: 26,442 EXP 26,442 Job EXP 8,400 G 3 EP
-
 **N. Mountain Center (Party) Lv 34–50**
 
 - **Hunt**: 2 × [Angel Feather](monsters.html#monster:10270000) 2 × [Thunderbird](monsters.html#monster:10140400) 2 × [Skeleton Archer](monsters.html#monster:10350000)
@@ -1469,6 +1460,15 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 - **Time**: 360 min
 - **Quest points**: 1
 - **Reward**: 35,256 EXP 35,256 Job EXP 8,400 G 3 EP
+
+**Thunderbird Appears! Lv 34**
+
+- **Hunt**: 1 × [Thunderbird](monsters.html#monster:10140400)
+- **Where**: [North Mountain](maps.html#map:10050000)
+- **Time**: 120 min
+- **Quest points**: 1
+- **Only for**: Fighter series
+- **Reward**: 26,442 EXP 26,442 Job EXP 8,400 G 3 EP
 
 **Water Crystals Lv 34–50**
 
@@ -1514,7 +1514,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Battle Clean-up Plan 1 (Party) Lv 39–55**
 
 - **Hunt**: 5 × [Ant Dyna](monsters.html#monster:14680000) 3 × [Centipede Dyna](monsters.html#monster:14640000)
-- **Where**: [Underground Water Facility](maps.html#map:22198000) [Underground Waterway](maps.html#map:12035000)
+- **Where**: [Underground Water Facility](maps.html#map:22198000) [Underground Waterway](maps.html#map:22199000)
 - **Time**: 120 min
 - **Quest points**: 1
 - **Reward**: 37,620 EXP 76,691 Job EXP 11,520 G 3 EP
@@ -1586,7 +1586,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Pull Out the Evil Tongue (Party) Lv 39–55**
 
 - **Hunt**: 8 × [Dominion Toad](monsters.html#monster:14660000)
-- **Where**: [Underground Water Facility](maps.html#map:22198000) [Underground Waterway](maps.html#map:12035000)
+- **Where**: [Underground Water Facility](maps.html#map:22198000) [Underground Waterway](maps.html#map:22199000)
 - **Time**: 90 min
 - **Quest points**: 1
 - **Reward**: 37,620 EXP 76,691 Job EXP 11,520 G 3 EP
@@ -1970,7 +1970,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Ariari Panic Attack (Party) Lv 54**
 
 - **Hunt**: 6 × [Ant Dyna](monsters.html#monster:14680000) 1 × [Ant Litter](monsters.html#monster:14680001)
-- **Where**: [Underground Water Facility](maps.html#map:22198000) [Underground Waterway](maps.html#map:12035000) [Old Acropolis B1F](maps.html#map:22200000)
+- **Where**: [Underground Water Facility](maps.html#map:22198000) [Underground Waterway](maps.html#map:22199000) [Old Acropolis B1F](maps.html#map:22200000)
 - **Time**: 180 min
 - **Quest points**: 1
 - **Reward**: 67,726 EXP 143,507 Job EXP 15,840 G 3 EP
@@ -2021,7 +2021,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Dokudoku Panic Attack (Party) Lv 54**
 
 - **Hunt**: 6 × [Centipede Dyna](monsters.html#monster:14640000) 1 × [Centipede Litter](monsters.html#monster:14640001)
-- **Where**: [Underground Water Facility](maps.html#map:22198000) [Underground Waterway](maps.html#map:12035000) [Old Acropolis B1F](maps.html#map:22200000)
+- **Where**: [Underground Water Facility](maps.html#map:22198000) [Underground Waterway](maps.html#map:22199000) [Old Acropolis B1F](maps.html#map:22200000)
 - **Time**: 180 min
 - **Quest points**: 1
 - **Reward**: 67,726 EXP 143,507 Job EXP 15,840 G 3 EP
@@ -2171,7 +2171,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Water Dragon Destruction (Party) Lv 54–70**
 
 - **Hunt**: 4 × [Ikuchi](monsters.html#monster:14170900)
-- **Where**: [Underground Water Facility](maps.html#map:22198000) [Underground Waterway](maps.html#map:12035000)
+- **Where**: [Underground Water Facility](maps.html#map:22198000) [Underground Waterway](maps.html#map:22199000)
 - **Time**: 90 min
 - **Quest points**: 1
 - **Reward**: 67,726 EXP 143,507 Job EXP 15,840 G 3 EP
@@ -2433,7 +2433,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Worst Drowning (Party) Lv 59**
 
 - **Hunt**: 3 × [Metaphora](monsters.html#monster:14670000)
-- **Where**: [Underground Waterway](maps.html#map:12035000)
+- **Where**: [Underground Waterway](maps.html#map:22199000)
 - **Time**: 120 min
 - **Quest points**: 1
 - **Reward**: 87,700 EXP 163,314 Job EXP 17,280 G 3 EP
@@ -3492,7 +3492,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Dancer Seed (Party) Lv 89**
 
 - **Hunt**: 5 × [Dryad](monsters.html#monster:14560000)
-- **Where**: **Irregular Abyss: Astray** [Old Acropolis B2F](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:11027000)
+- **Where**: **Irregular Abyss: Astray** [Old Acropolis B2F](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:21193000)
 - **Time**: 120 min
 - **Quest points**: 1
 - **Reward**: 53,661 EXP 160,983 Job EXP 21,600 G 3 EP
@@ -3500,7 +3500,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Illusion Butterfly (Party) Lv 89**
 
 - **Hunt**: 2 × [Tiduce Butterfly](monsters.html#monster:14540000) 3 × [Teriable Butterfly](monsters.html#monster:14540100)
-- **Where**: **Irregular Abyss: Astray** [Old Acropolis B2F](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:11027000)
+- **Where**: **Irregular Abyss: Astray** [Old Acropolis B2F](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:21193000)
 - **Time**: 180 min
 - **Quest points**: 1
 - **Reward**: 53,661 EXP 160,983 Job EXP 21,600 G 3 EP
@@ -3508,7 +3508,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Phantom Butterfly (Party) Lv 89**
 
 - **Hunt**: 6 × [Tiduce Butterfly](monsters.html#monster:14540000)
-- **Where**: **Irregular Abyss: Astray** [Old Acropolis B2F](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:11027000)
+- **Where**: **Irregular Abyss: Astray** [Old Acropolis B2F](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:21193000)
 - **Time**: 120 min
 - **Quest points**: 1
 - **Reward**: 53,661 EXP 160,983 Job EXP 21,600 G 3 EP
@@ -3516,7 +3516,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Plant Duet (Party) Lv 89**
 
 - **Hunt**: 2 × [Dryad](monsters.html#monster:14560000) 3 × [Feeler Plant](monsters.html#monster:14560300)
-- **Where**: [Old Acropolis Command Room](maps.html#map:11027000) [Old Acropolis B2F](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:11027000)
+- **Where**: [Old Acropolis Command Room](maps.html#map:11027000) [Old Acropolis B2F](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:21193000)
 - **Time**: 180 min
 - **Quest points**: 1
 - **Reward**: 53,661 EXP 160,983 Job EXP 21,600 G 3 EP
@@ -3524,7 +3524,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Scythe Dancer (Party) Lv 89**
 
 - **Hunt**: 2 × [Cyclone](monsters.html#monster:14530000) 3 × [Death Schyte](monsters.html#monster:14530100)
-- **Where**: **Irregular Abyss: Warship** [Old Acropolis B2F](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:11027000)
+- **Where**: **Irregular Abyss: Warship** [Old Acropolis B2F](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:21193000)
 - **Time**: 180 min
 - **Quest points**: 1
 - **Reward**: 53,661 EXP 160,983 Job EXP 21,600 G 3 EP
@@ -3539,7 +3539,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Tornado in the Abyss (Party) Lv 89**
 
 - **Hunt**: 6 × [Cyclone](monsters.html#monster:14530000)
-- **Where**: **Irregular Abyss: Astray** [Old Acropolis B2F](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:11027000)
+- **Where**: **Irregular Abyss: Astray** [Old Acropolis B2F](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:21193000)
 - **Time**: 120 min
 - **Quest points**: 1
 - **Reward**: 53,661 EXP 160,983 Job EXP 21,600 G 3 EP
@@ -3621,7 +3621,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Approaching Death (Party) Lv 94**
 
 - **Hunt**: 2 × [Alcid](monsters.html#monster:14560500) 2 × [Robe Night](monsters.html#monster:14570000) 2 × [Doom Night](monsters.html#monster:14570100)
-- **Where**: [Old Acropolis Command Room](maps.html#map:11027000) [Old Acropolis B2F](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:11027000)
+- **Where**: [Old Acropolis Command Room](maps.html#map:11027000) [Old Acropolis B2F](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:21193000)
 - **Time**: 90 min
 - **Quest points**: 1
 - **Reward**: 67,464 EXP 202,392 Job EXP 22,800 G 3 EP
@@ -3629,7 +3629,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Between Dream Reality (Party) Lv 94**
 
 - **Hunt**: 3 × [Teriable Butterfly](monsters.html#monster:14540100) 2 × [Feeler Plant](monsters.html#monster:14560300) 2 × [Baku Baku](monsters.html#monster:14580000)
-- **Where**: [Old Acropolis Command Room](maps.html#map:11027000) **Irregular Abyss: Astray** [Abyss of the Depth](maps.html#map:11027000)
+- **Where**: [Old Acropolis Command Room](maps.html#map:11027000) **Irregular Abyss: Astray** [Abyss of the Depth](maps.html#map:21193000)
 - **Time**: 90 min
 - **Quest points**: 1
 - **Reward**: 67,464 EXP 202,392 Job EXP 22,800 G 3 EP
@@ -3637,7 +3637,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Between Life and Death (Party) Lv 94**
 
 - **Hunt**: 3 × [Death Schyte](monsters.html#monster:14530100) 2 × [Feeler Plant](monsters.html#monster:14560300) 2 × [Acid Baku Baku](monsters.html#monster:14580200)
-- **Where**: [Old Acropolis Command Room](maps.html#map:11027000) **Irregular Abyss: Warship** [Abyss of the Depth](maps.html#map:11027000)
+- **Where**: [Old Acropolis Command Room](maps.html#map:11027000) **Irregular Abyss: Warship** [Abyss of the Depth](maps.html#map:21193000)
 - **Time**: 90 min
 - **Quest points**: 1
 - **Reward**: 67,464 EXP 202,392 Job EXP 22,800 G 3 EP
@@ -3652,7 +3652,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Center of Distortion (Party) Lv 94**
 
 - **Hunt**: 3 × [Death Schyte](monsters.html#monster:14530100) 2 × [Alcid](monsters.html#monster:14560500) 2 × [Baku Baku](monsters.html#monster:14580000)
-- **Where**: [Old Acropolis Command Room](maps.html#map:11027000) **Irregular Abyss: Warship** [Abyss of the Depth](maps.html#map:11027000)
+- **Where**: [Old Acropolis Command Room](maps.html#map:11027000) **Irregular Abyss: Warship** [Abyss of the Depth](maps.html#map:21193000)
 - **Time**: 90 min
 - **Quest points**: 1
 - **Reward**: 67,464 EXP 202,392 Job EXP 22,800 G 3 EP
@@ -3668,7 +3668,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Dream Eater (Party) Lv 94**
 
 - **Hunt**: 2 × [Baku Baku](monsters.html#monster:14580000) 2 × [Devil Baku Baku](monsters.html#monster:14580100) 2 × [Acid Baku Baku](monsters.html#monster:14580200)
-- **Where**: [Old Acropolis B2F](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:11027000)
+- **Where**: [Old Acropolis B2F](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:21193000)
 - **Time**: 90 min
 - **Quest points**: 1
 - **Reward**: 67,464 EXP 202,392 Job EXP 22,800 G 3 EP
@@ -3676,7 +3676,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Empty Dream (Party) Lv 94**
 
 - **Hunt**: 3 × [Teriable Butterfly](monsters.html#monster:14540100) 2 × [Devil Baku Baku](monsters.html#monster:14580100) 1 × [Demice](monsters.html#monster:19080900)
-- **Where**: **Irregular Abyss: Body** [Old Acropolis B2F](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:11027000)
+- **Where**: **Irregular Abyss: Body** [Old Acropolis B2F](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:21193000)
 - **Time**: 90 min
 - **Quest points**: 1
 - **Reward**: 67,464 EXP 202,392 Job EXP 22,800 G 3 EP
@@ -3700,7 +3700,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Something Dangerous (Party) Lv 94**
 
 - **Hunt**: 1 × [Demice](monsters.html#monster:19080900) 2 × [Baku Baku](monsters.html#monster:14580000)
-- **Where**: [Old Acropolis Command Room](maps.html#map:11027000) [Old Acropolis B2F](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:11027000)
+- **Where**: [Old Acropolis Command Room](maps.html#map:11027000) [Old Acropolis B2F](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:21193000)
 - **Time**: 90 min
 - **Quest points**: 1
 - **Reward**: 67,464 EXP 202,392 Job EXP 22,800 G 3 EP
@@ -3708,7 +3708,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Temptation of the Earth (Party) Lv 94**
 
 - **Hunt**: 2 × [Feeler Plant](monsters.html#monster:14560300) 3 × [Alcid](monsters.html#monster:14560500)
-- **Where**: [Old Acropolis Command Room](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:11027000)
+- **Where**: [Old Acropolis Command Room](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:21193000)
 - **Time**: 120 min
 - **Quest points**: 1
 - **Reward**: 67,464 EXP 202,392 Job EXP 22,800 G 3 EP
@@ -3716,7 +3716,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **The Shadow Creator (Party) Lv 94**
 
 - **Hunt**: 1 × [Shadow](monsters.html#monster:14550000) 1 × [Apparition](monsters.html#monster:14550200) 1 × [Phantom](monsters.html#monster:14550900)
-- **Where**: [Old Acropolis Command Room](maps.html#map:11027000) [Old Acropolis B2F](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:11027000)
+- **Where**: [Old Acropolis Command Room](maps.html#map:11027000) [Old Acropolis B2F](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:21193000)
 - **Time**: 180 min
 - **Quest points**: 1
 - **Reward**: 67,464 EXP 202,392 Job EXP 22,800 G 3 EP
@@ -3724,7 +3724,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Request from Alfonso (Party) Lv 95**
 
 - **Hunt**: 300 × any monster
-- **Where**: [Abyss of the Depth](maps.html#map:11027000)
+- **Where**: [Abyss of the Depth](maps.html#map:21193000)
 - **Time**: None
 - **Quest points**: 0
 
@@ -4692,7 +4692,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 
 **New Species Data (Party) Any level**
 
-- **Hunt**: 5 × [Guttinger μＥ](monsters.html#monster:10850004)
+- **Hunt**: 5 × [Guttinger μE](monsters.html#monster:10850004)
 - **Where**: [Undergound Ruins Lower Part](maps.html#map:20141001)
 - **Time**: 45 min
 - **Quest points**: 1
@@ -4709,7 +4709,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Piece Disaster Hunt (Party) Any level**
 
 - **Hunt**: 20 × [Misfortune Piece](monsters.html#monster:30760000)
-- **Where**: **On the Roof**
+- **Where**: [Attic](maps.html#map:20032002)
 - **Time**: 10 min
 - **Quest points**: 0
 - **Reward**: 1 EP
@@ -4717,7 +4717,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Piece Disaster Hunt 1 (Party) Any level**
 
 - **Hunt**: 20 × [Misfortune Piece](monsters.html#monster:30760000)
-- **Where**: **On the Roof**
+- **Where**: [Attic](maps.html#map:20032002)
 - **Time**: 10 min
 - **Quest points**: 0
 - **Reward**: 50 EXP 50 Job EXP 1 EP
@@ -4725,7 +4725,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Piece Disaster Hunt 2 (Party) Any level**
 
 - **Hunt**: 20 × [Misfortune Piece](monsters.html#monster:30760000)
-- **Where**: **On the Roof**
+- **Where**: [Attic](maps.html#map:20032002)
 - **Time**: 7 min
 - **Quest points**: 0
 - **Reward**: 100 EXP 100 Job EXP 1 EP
@@ -4733,7 +4733,7 @@ Most hunt quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 **Piece Disaster Hunt 3 (Party) Any level**
 
 - **Hunt**: 20 × [Misfortune Piece](monsters.html#monster:30760000)
-- **Where**: **On the Roof**
+- **Where**: [Attic](maps.html#map:20032002)
 - **Time**: 5 min
 - **Quest points**: 0
 - **Reward**: 300 EXP 300 Job EXP 1 EP
@@ -8876,6 +8876,13 @@ Most collect quests pay **EXP, Job EXP and gold**. Some also give a reward item.
 - **Quest points**: 1
 - **Reward**: 200 EXP 200 Job EXP 200 G 3 EP
 
+**Autumn Mushroom Picking! Any level**
+
+- **Bring**: 5 × [Mushroom](materials.html#item:10006900)
+- **Time**: None
+- **Quest points**: 1
+- **Reward**: [Partner Food](crafting.html#recipe:550)
+
 **Baby with a Bouquet of Love! Any level**
 
 - **Bring**: 5 × **Love Bouquet**
@@ -9507,6 +9514,42 @@ Most delivery quests pay **EXP, Job EXP and gold**. Some also give a reward item
 - **Time**: 15 min
 - **Quest points**: 1
 - **Reward**: 984 EXP 984 Job EXP 6,000 G 3 EP 7 × [Butter](materials.html#item:10008450)
+
+**Gift Delivery 1 Lv 5**
+
+- **Carry**: 1 × **Gift Box(Quest)**
+- **Pick up**: **Gift Delivery Man**
+- **Deliver to**: [Vladimir](maps.html#map:10065000)
+- **Time**: 20 min
+- **Quest points**: 1
+- **Reward**: 820 EXP 820 Job EXP 12,000 G **Christmas Card**
+
+**Gift Delivery 2 Lv 5**
+
+- **Carry**: 1 × **Gift Box(Quest)**
+- **Pick up**: **Gift Delivery Woman**
+- **Deliver to**: **Village Boy**
+- **Time**: 20 min
+- **Quest points**: 1
+- **Reward**: 820 EXP 820 Job EXP 12,000 G **Christmas Card**
+
+**Gift Delivery 3 Lv 5**
+
+- **Carry**: 1 × **Gift Box(Quest)**
+- **Pick up**: **Gift Delivery Man**
+- **Deliver to**: **Village Girl**
+- **Time**: 20 min
+- **Quest points**: 1
+- **Reward**: 820 EXP 820 Job EXP 12,000 G **Christmas Card**
+
+**Gift Delivery 4 Lv 5**
+
+- **Carry**: 1 × **Gift Box(Quest)**
+- **Pick up**: **Gift Delivery Man**
+- **Deliver to**: **Loner Pino**
+- **Time**: 20 min
+- **Quest points**: 1
+- **Reward**: 820 EXP 820 Job EXP 12,000 G **Christmas Card**
 
 **Almina's Use~West~ Lv 7**
 
@@ -10662,7 +10705,7 @@ Most delivery quests pay **EXP, Job EXP and gold**. Some also give a reward item
 
 - **Carry**: 1 × **Dominion String (Quest)**
 - **Pick up**: [Erick](maps.html#map:10058000)
-- **Deliver to**: **Cole**
+- **Deliver to**: [Cole](maps.html#map:21193000)
 - **Time**: None
 - **Quest points**: 0
 

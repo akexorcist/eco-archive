@@ -21,7 +21,7 @@ Bring a second fairy-filled Crystal to **Talented Astrologer Remia**. See [Lv 55
 
 8 points
 
-Finish the 8 Endless Corridor quests from [D Master](maps.html#map:10042000) and give each ring to the [Old Man](maps.html#map:10023000) at the east gate of [Uptown](maps.html#map:10023000): 1 point per ring
+Finish the 8 [Endless Corridor quests](quest-endless-corridor.md) from [D Master](maps.html#map:10042000) and give each ring to the [Old Man](maps.html#map:10023000) at the east gate of [Uptown](maps.html#map:10023000): 1 point per ring
 
 ## Northern Kingdom
 

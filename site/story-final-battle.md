@@ -10,13 +10,13 @@ The last chapter of the Main Story: **Hastur** wakes **Cthulhu**, and you fight 
 
 ## Story
 
-The stakes reach their peak as the villain in yellow robes, **Hastur**, steals the energy of human hopes and dreams, unleashing a "Yellow Wind of Ruin" across every world. He turns El Ciel's sealing barrier into a power source to awaken **Cthulhu**, a terrifying entity that once devoured the Titania World.
+The stakes reach their peak as the villain in yellow robes, **Hastur**, steals the energy of human hopes and dreams, unleashing a "Yellow Ruin Wind" across every world. He turns El Ciel's sealing barrier into a power source to awaken **Cthulhu**, a terrifying entity that once devoured the Titania World.
 
 Initially outmatched by Hastur's power, your team trains with the **Titania Dragon** and travels the skies in a Flying Garden to rescue besieged towns and free possessed allies. Even gaining the aid of another Hastur who fights on your side, you and your companions make one final stand. Carrying everyone's hopes and connected feelings, you defeat Hastur and Cthulhu to save all the worlds.
 
 ## Characters
 
-**Emil**
+[Emil](maps.html#map:10023000)
 
 Part of your team from the earlier chapters.
 
@@ -52,23 +52,31 @@ The villain in yellow robes who wants to destroy the world.
 
 Repairs El Ciel's barrier and trains your team.
 
-**Emil Dragon**
+[Emil Dragon](maps.html#map:21193000)
 
 Helps you hold back **Cthulhu**.
 
-**Sharon**
+[Sharon](maps.html#map:10057000)
 
 Someone you meet while you chase **Hastur**.
 
-**Dionys**
+[Dionys](maps.html#map:10018000)
 
 Someone you meet while you chase **Hastur**.
+
+[Tonka Express Officer](maps.html#map:10023000)
+
+Takes you to [Tonka Island](maps.html#map:10062000), and later you rescue its people.
+
+[Morg Border Guard](maps.html#map:10035000)
+
+You talk to him on the way to [Morg City](maps.html#map:10060000).
 
 ## After the story
 
-- Once you finish the story, talk to **Emil** in [Uptown](maps.html#map:10023000) to open **\[HIGH LEVEL\] Decisive Battle - Connecting Feelings -**. It's a much harder version of the final battle for Rebirth Lv 110+, with 8 players recommended.
+- Once you finish the story, talk to [Emil](maps.html#map:10023000) in [Uptown](maps.html#map:10023000) to open **\[HIGH LEVEL\] Decisive Battle - Shared Feelings -**. It's a much harder version of the final battle for Rebirth Lv 110+, with 8 players recommended.
 - Clear it for a title and a **Soul of the Strong**, which gives a special ride partner.
-- **Emil** also gives a Chronicle armor set when you finish the story.
+- [Emil](maps.html#map:10023000) also gives a Chronicle armor set when you finish the story.
 
 ## Chronicle armor
 

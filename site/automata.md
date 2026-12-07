@@ -85,10 +85,10 @@ Automata are five partners that only DEM characters can get.
 | Automata | Places you visit |
 |---|---|
 | [Automata (Amethyst)](partners.html#item:10080100) | [Downtown](maps.html#map:10024000) [Electell Laboratory](maps.html#map:10024000) |
-| [Automata (Ruby)](partners.html#item:10080101) | [DEM Customized Room](maps.html#map:12021000) [West Fort City](maps.html#map:12021000), with [Snub](maps.html#map:12021000), **Resistance Investigator** and **Instructor Gunbal** |
-| [Automata (Topaz)](partners.html#item:10080102) | [DEM Customized Room](maps.html#map:12021000) [Light Tower Grounds](maps.html#map:10070000) [Hell Desert](maps.html#map:12020000), with **Mysterious Woman** [Factory Lobby](maps.html#map:10066000), [Lower Part of Iron City](maps.html#map:10066000), with **Worker Jose** |
-| [Backpack Familiar: Automata (Sapphire)](partners.html#item:10080103) | [DEM Customized Room](maps.html#map:12021000) [Between Dimensions (Northern Underground)](maps.html#map:10051000), with **Ice Pick ＤＥＭ** |
-| [Backpack Familiar: Automata (Diamond)](partners.html#item:10080104) | [DEM Customized Room](maps.html#map:12021000) [Abyss of the Depth](maps.html#map:11027000), with **A Call from Someone** |
+| [Automata (Ruby)](partners.html#item:10080101) | [DEM Customization Room](maps.html#map:12021000) [West Fort City](maps.html#map:12021000), with [Snub](maps.html#map:12021000), **Resistance Investigator** and [Instructor Gunbal](maps.html#map:12021000) |
+| [Automata (Topaz)](partners.html#item:10080102) | [DEM Customization Room](maps.html#map:12021000) [Light Tower Grounds](maps.html#map:10070000) [Hell Desert](maps.html#map:12020000), with **Mysterious Woman** [Factory Lobby](maps.html#map:10066000), [Lower Part of Iron City](maps.html#map:10066000), with **Worker Jose** |
+| [Backpack Familiar: Automata (Sapphire)](partners.html#item:10080103) | [DEM Customization Room](maps.html#map:12021000) [Dimensional Rift (Northern Underground)](maps.html#map:10051000), with **Ice Pick DEM** |
+| [Backpack Familiar: Automata (Diamond)](partners.html#item:10080104) | [DEM Customization Room](maps.html#map:12021000) [Abyss of the Depth](maps.html#map:21193000), with **A Call from Someone** |
 
 - The [Automata (Ruby)](partners.html#item:10080101) quest takes place in the Dominion world.
 - The [Backpack Familiar: Automata (Diamond)](partners.html#item:10080104) quest asks for 9 × **Fear Butterfly Wings** and other dimension materials before the final fight.

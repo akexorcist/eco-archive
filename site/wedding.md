@@ -52,15 +52,15 @@ The wedding dresses are rented during the event.
 
 Dresses you can rent:
 
-- **Wedding Dress(F)**
-- **Titania Wedding Dress(F)**
-- **Dominion Dress(F)**
-- **DEM Dress (F)**
-- **Gothic Dress(F)**
-- **Emil Wedding Dress (with Bouquet)**
-- **Titania Wedding Dress (with Bouquet)**
-- **Dominion Wedding Dress (with Bouquet)**
-- **Gothic Wedding Dress (with Bouquet)**
+- ****Wedding Dress(F)****
+- ****Titania Wedding Dress(F)****
+- ****Dominion Dress(F)****
+- ****DEM Dress (F)****
+- ****Gothic Dress(F)****
+- ****Emil Wedding Dress (with Bouquet)****
+- ****Titania Wedding Dress (with Bouquet)****
+- ****Dominion Wedding Dress (with Bouquet)****
+- ****Gothic Wedding Dress (with Bouquet)****
 
 ## Sound Pururu quest
 

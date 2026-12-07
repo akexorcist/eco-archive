@@ -36,7 +36,7 @@ The battle to defend [West Fort City](maps.html#map:12021000) from the DEM, and 
    - The DEM you hit and the damage you deal
    - The Symbols you repair, 12 CP per repair
    - Your deaths: each one lowers your CP
-- The main story in the Dominion World, [The World Begins to Move](story-the-world-begins-to-move.md), gives a one-time 50 CP.
+- The main story in the Dominion World, [World in Motion](story-the-world-begins-to-move.md), gives a one-time 50 CP.
 
 ### CP quests
 

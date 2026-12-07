@@ -1,4 +1,4 @@
-# The World Begins to Move
+# World in Motion
 
 Source page: [story-the-world-begins-to-move.html](story-the-world-begins-to-move.html)
 
@@ -17,7 +17,7 @@ After regrouping at the Resistance headquarters in [West Fort City](maps.html#ma
 
 ## Characters
 
-**Emil**
+[Emil](maps.html#map:10023000)
 
 Your friend from the first chapter.
 
@@ -37,9 +37,41 @@ Your friend from the first chapter.
 
 Your friend from the first chapter.
 
+[Lux](maps.html#map:10022000)
+
+A mysterious boy who fights at your side.
+
 [Dr. Stein](maps.html#map:12021000)
 
 A scientist in [West Fort City](maps.html#map:12021000) who takes you on as his assistant.
+
+[Resistance Sentinel](maps.html#map:12021000)
+
+Resistance guard in [West Fort City](maps.html#map:12021000) who tells you where Rajoumon is.
+
+[Resistance Receptionist](maps.html#map:12058000)
+
+Resistance receptionist you ask about **Belial** and the others.
+
+[Ada](maps.html#map:12021000)
+
+Gives you information in [West Fort City](maps.html#map:12021000).
+
+[Instructor Gunbal](maps.html#map:12021000)
+
+Gives you information in [West Fort City](maps.html#map:12021000).
+
+[Resistance](maps.html#map:12035000)
+
+Resistance member you meet in [Battleship Island](maps.html#map:12035000).
+
+[Erick](maps.html#map:10058000)
+
+Helps you look for [Marsha](maps.html#map:10024000) in [Sky Tower Island](maps.html#map:10058000).
+
+[Hershel](maps.html#map:11027000)
+
+You look for him on the way to the Titania World.
 
 ## Related
 

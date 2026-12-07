@@ -30,6 +30,19 @@ Some values get an extra bonus each time a status reaches a multiple of a number
 | AGI | Short Range Dodge and ATK Speed every 9 AGI |
 | MAG | Maximum MATK every 6 MAG (7, 13, 19, 25, …) Minimum MATK every 8 MAG (7, 15, 23, 31, …) |
 
+### Levels and EXP
+
+- **Base EXP** comes from monsters and quests, and raises your Base Level.
+   - Each Base Level gives [status points](#status-points).
+   - The cap is Base Lv **110**.
+- **Job EXP** raises your Job Level, which gives [skill points](#skill-points).
+   - Each job keeps its own Job Level.
+   - The cap is Job Lv **50** for Base, Expert and Technical jobs.
+   - A [Dual Job](dual-job.md) has a Job Level cap of **110**.
+- **Page EXP** comes after [Reincarnation](quest-reincarnation.md), once the [Another Book](another-chronicle.md) is unlocked.
+   - You earn the same amount as your Base EXP.
+   - You spend it on [Another skills](another-chronicle.md#page-exp) or [Increase Rebirth Privilege](quest-reincarnation.md#increase-rebirth-privilege).
+
 ### Status points
 
 - Each level-up gives **3** status points at first, then **1 more** every 3 levels. For the level you reach, you get: points = ⌊(new level − 1) ÷ 3⌋ + 3

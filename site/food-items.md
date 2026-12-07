@@ -100,14 +100,14 @@ These monsters drop [Resurrection Potion](materials.html#item:10000604):
 | [Arcana Queen](monsters.html#monster:10320001) | 41 | [Northern Dungeon](maps.html#map:20014000) |
 | [Luminous Feather](monsters.html#monster:10275000) | 54 | [Undead Castle](maps.html#map:10069000) |
 | [Chaos Feather](monsters.html#monster:10276000) | 62 | [Poison Swamp](maps.html#map:20091000) [Virgin Forest](maps.html#map:20092000) |
-| [Toad King](monsters.html#monster:14660001) | 65 | [Underground Waterway](maps.html#map:12035000) |
+| [Toad King](monsters.html#monster:14660001) | 65 | [Underground Waterway](maps.html#map:22199000) |
 | [Sadma Snaky](monsters.html#monster:15440001) | 70 | [Carmine Desert (Day)](maps.html#map:10090000) |
 | [Advanced Orcus](monsters.html#monster:10250503) | 96 | [Endless Corridor B88F](maps.html#map:10042000) |
-| [Demice](monsters.html#monster:19080900) | 115 | [Old Acropolis B2F](maps.html#map:11027000) [Old Acropolis Command Room](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:11027000) |
-| [Robe Night](monsters.html#monster:14570000) | 136 | [Old Acropolis Command Room](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:11027000) |
-| [Shadow](monsters.html#monster:14550000) | 145 | [Old Acropolis Command Room](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:11027000) |
-| [Doom Night](monsters.html#monster:14570100) | 148 | [Old Acropolis B2F](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:11027000) |
-| [Phantom](monsters.html#monster:14550900) | 160 | [Abyss of the Depth](maps.html#map:11027000) |
+| [Demice](monsters.html#monster:19080900) | 115 | [Old Acropolis B2F](maps.html#map:11027000) [Old Acropolis Command Room](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:21193000) |
+| [Robe Night](monsters.html#monster:14570000) | 136 | [Old Acropolis Command Room](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:21193000) |
+| [Shadow](monsters.html#monster:14550000) | 145 | [Old Acropolis Command Room](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:21193000) |
+| [Doom Night](monsters.html#monster:14570100) | 148 | [Old Acropolis B2F](maps.html#map:11027000) [Abyss of the Depth](maps.html#map:21193000) |
+| [Phantom](monsters.html#monster:14550900) | 160 | [Abyss of the Depth](maps.html#map:21193000) |
 
 Many [D-Dungeon](dimension-dungeons.md) monsters of Lv 89 and above also drop it.
 

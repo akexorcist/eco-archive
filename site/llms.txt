@@ -18,25 +18,27 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 ### Main Story
 
 - [The Path We Walk](story-the-path-we-walk.md): [HTML](story-the-path-we-walk.html)
-- [The World Begins to Move](story-the-world-begins-to-move.md): [HTML](story-the-world-begins-to-move.html)
+- [World in Motion](story-the-world-begins-to-move.md): [HTML](story-the-world-begins-to-move.html)
 - [Beyond the Truth](story-beyond-the-truth.md): [HTML](story-beyond-the-truth.html)
 - [Final Battle](story-final-battle.md): [HTML](story-final-battle.html)
 
 ### Bonus Story
 
-- [Gate of Emerald Forest](story-saga14.md): [HTML](story-saga14.html)
-- [Everlasting Union](story-saga15.md): [HTML](story-saga15.html)
-- [Memories of the Ice Queen](story-saga16.md): [HTML](story-saga16.html)
-- [Carmine Brick](story-saga18.md): [HTML](story-saga18.html)
+- [Deep Green Door](story-saga14.md): [HTML](story-saga14.html)
+- [Eternal Bond](story-saga15.md): [HTML](story-saga15.html)
+- [Ice Queen Memories](story-saga16.md): [HTML](story-saga16.html)
+- [Red Rusted City](story-saga18.md): [HTML](story-saga18.html)
 
 ## Getting started
 
 - [Game Basics](game-basics.md): [HTML](game-basics.html)
 - [Races](races.md): [HTML](races.html)
 - [Status Points](stat-points.md): [HTML](stat-points.html)
+- [Chat Commands](chat-commands.md): [HTML](chat-commands.html)
 
 ## Game systems
 
+- [Another Chronicle](another-chronicle.md): [HTML](another-chronicle.html)
 - [Arena PvP](arena-pvp.md): [HTML](arena-pvp.html)
 - [Automata](automata.md): [HTML](automata.html)
 - [Bosses](bosses.md): [HTML](bosses.html)
@@ -52,8 +54,6 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 - [Fame](fame.md): [HTML](fame.html)
 - [Farming](farming.md): [HTML](farming.html)
 - [Fishing](fishing.md): [HTML](fishing.html)
-- [Flying Garden](flying-garden.md): [HTML](flying-garden.html)
-- [Flying Garden Parts](flying-garden-parts.md): [HTML](flying-garden-parts.html)
 - [Furniture](furniture.md): [HTML](furniture.html)
 - [Hair Dye](hair-dye.md): [HTML](hair-dye.html)
 - [Hairstyles](hairstyles.md): [HTML](hairstyles.html)
@@ -75,6 +75,13 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 - [Tiny Island](tiny-island.md): [HTML](tiny-island.html)
 - [Titles](titles.md): [HTML](titles.html)
 - [Wedding](wedding.md): [HTML](wedding.html)
+
+### Flying Garden
+
+- [Flying Garden Basics](flying-garden.md): [HTML](flying-garden.html)
+- [Flying Garden Remodel](flying-garden-remodel.md): [HTML](flying-garden-remodel.html)
+- [Second Flying Garden](flying-garden-second.md): [HTML](flying-garden-second.html)
+- [Flying Garden Parts](flying-garden-parts.md): [HTML](flying-garden-parts.html)
 
 ## Jobs
 
@@ -261,15 +268,15 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 - [data/equipment.json](data/equipment.json): Weapons and armor from the Weapons & Armor page (1852 entries)
 - [data/fishing.json](data/fishing.json): Fishing catches (192 entries)
 - [data/iris-cards.json](data/iris-cards.json): Iris cards (1039 entries)
-- [data/items.json](data/items.json): Every item in the game data (28722 entries)
+- [data/items.json](data/items.json): Every item in the game data (28725 entries)
 - [data/jobs.json](data/jobs.json): Every job (52 entries)
-- [data/maps.json](data/maps.json): Every map (190 entries)
+- [data/maps.json](data/maps.json): Every map (206 entries)
 - [data/marionettes.json](data/marionettes.json): Marionettes and golems (56 entries)
 - [data/materials.json](data/materials.json): Crafting materials from Crafting Materials (1027 entries)
 - [data/monsters.json](data/monsters.json): Every monster (1311 entries)
-- [data/npcs.json](data/npcs.json): Every NPC in the client data (5797 entries)
+- [data/npcs.json](data/npcs.json): Every NPC in the client data (5808 entries)
 - [data/partners.json](data/partners.json): Partners (674 entries)
-- [data/quests.json](data/quests.json): Quest counter quests from the client data (1377 entries)
+- [data/quests.json](data/quests.json): Quest counter quests from the client data (1382 entries)
 - [data/shops.json](data/shops.json): Shops and merchants (143 entries)
 - [data/skills.json](data/skills.json): Every job skill (861 entries)
 - [data/stamps.json](data/stamps.json): Stamps (218 entries)

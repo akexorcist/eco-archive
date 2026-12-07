@@ -4,6 +4,7 @@ Source page: [dual-job.html](dual-job.html)
 
 A **Dual Job** lets you use skills from a second job line while you keep your own job.
 
+- Your Job Level starts again from **1** in the Dual Job, and the cap becomes Job Lv **110**.
 - Each skill unlocks one level at a time as your Dual Job Level goes up. In the game's Dual Job window, skills whose maximum level differs from the original job's are shown in red.
 
 ## Requirements

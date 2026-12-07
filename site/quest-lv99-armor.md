@@ -2,11 +2,11 @@
 
 Source page: [quest-lv99-armor.html](quest-lv99-armor.html)
 
-Earn a **Jewel of Hope** from the **Emil Dragon** and trade it for a **Lv 99 job outfit**.
+Earn a **Jewel of Hope** from the [Emil Dragon](maps.html#map:21193000) and trade it for a **Lv 99 job outfit**.
 
 ## Before you start
 
-- Defeat the **Emil Dragon** once first, in the [Lv 99 Weapon Quest](quest-lv99-weapon.md) (**Strongest Dragon End (Party)**).
+- Defeat the [Emil Dragon](maps.html#map:21193000) once first, in the [Lv 99 Weapon Quest](quest-lv99-weapon.md) (**Strongest Dragon End (Party)**).
 - Bring **3 quest points** for the book and **1** for the dragon fight.
 - Bring a **party** for the dragon fight.
 
@@ -14,19 +14,19 @@ Earn a **Jewel of Hope** from the **Emil Dragon** and trade it for a **Lv 99 job
 
 ### 1. Talk to the Strong Inspiration Man
 
-- Go to [Abyss of the Depth](maps.html#map:11027000) and talk to **Strong Inspiration Man**.
+- Go to [Abyss of the Depth](maps.html#map:21193000) and talk to [Strong Inspiration Man](maps.html#map:21193000).
    **Strong Inspiration Man**
 
 ### 2. Collect the Fragments of Courage
 
-- In [Abyss of the Depth](maps.html#map:11027000), enter the house at **(134, 207)**. Read the book on the round table in the middle of the room. It costs **3 quest points** and takes you into the book world.
+- In [Abyss of the Depth](maps.html#map:21193000), enter the house at **(134, 207)**. Read the book on the round table in the middle of the room. It costs **3 quest points** and takes you into the book world.
 - You go in alone. Your HP, MP and SP recover all the time, as in a town.
 - Defeat the **Unknown** monsters there. They look like your own character. Each can drop a **Fragment of Courage**.
 - Collect **100** × **Fragment of Courage**.
 
 ### 3. Defeat the Emil Dragon's human form
 
-- Bring the fragments to the **Emil Dragon** in [Abyss of the Depth](maps.html#map:11027000).
+- Bring the fragments to the [Emil Dragon](maps.html#map:21193000) in [Abyss of the Depth](maps.html#map:21193000).
    **Emil Dragon**
 - He gives you the quest **Strongest Dragon's End (Party)**: a party hunt with a **60-minute** limit.
 - Enter the dungeon behind him and defeat the [Emil Dragon - Arma](monsters.html#monster:14520002) (Lv 250).
@@ -34,7 +34,7 @@ Earn a **Jewel of Hope** from the **Emil Dragon** and trade it for a **Lv 99 job
 
 ### 4. Trade the Jewel of Hope
 
-- Return to **Strong Inspiration Man** in [Abyss of the Depth](maps.html#map:11027000).
+- Return to [Strong Inspiration Man](maps.html#map:21193000) in [Abyss of the Depth](maps.html#map:21193000).
 - Choose **Male** or **Female**, then **Fighter**, **Spell User** or **Backpacker**. He takes the **Jewel of Hope** and gives you the full set of one random job line from that group.
    - Make room in your inventory first.
 
@@ -109,4 +109,4 @@ Names with (M) are for men and (F) for women, but [Sword Emperors Armor: Black D
 - [Lv 90 Weapon Quest](quest-lv90-weapon.md)
 - [Lv 85 Armor Quest](quest-lv85-armor.md)
 - [Weapons & Armor](equipment.md)
-- [Abyss of the Depth](maps.html#map:11027000)
+- [Abyss of the Depth](maps.html#map:21193000)
