@@ -14,7 +14,7 @@ Turning food ingredients into dishes.
 
 ## Cook with an NPC
 
-Any character can bring the ingredients to one of these NPCs and order a dish. They cook every recipe up to Lv 5.
+Any character can bring the ingredients to 1 of these NPCs and order a dish. They cook every recipe up to Lv 5.
 
 - You pay the fee once per order, however many dishes you make.
 - The fee depends on the recipe level:
@@ -69,7 +69,7 @@ A cooking NPC stands in each of these places:
 
 - [Mix Juice](crafting.html#recipe:418) restores HP and SP.
 - [Partner Food](crafting.html#recipe:550) feeds partners. See [Pet Raising](pet-raising.md).
-- [Pizza(Magical 4 ECO)](crafting.html#recipe:491) heals every player around you. Each of its four pizzas needs [Pizza Dough](materials.html#item:10052700) and [Pizza Topping](materials.html#item:10052800), both Lv 4 recipes.
+- [Pizza(Magical 4 ECO)](crafting.html#recipe:491) heals every player around you. Each of its 4 pizzas needs [Pizza Dough](materials.html#item:10052700) and [Pizza Topping](materials.html#item:10052800), both Lv 4 recipes.
 - A few Lv 5 dishes fail often: [Mixed Stew](crafting.html#recipe:481) succeeds 10% of the time and [Miso Soup](crafting.html#recipe:485) 33%.
 
 ## Related
@@ -79,3 +79,4 @@ A cooking NPC stands in each of these places:
 - [Farmer](job-farmer.md)
 - [Pet Raising](pet-raising.md)
 - [Crafting Materials](materials.md)
+- [Juice Creation](juice-creation.md)

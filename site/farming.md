@@ -10,7 +10,7 @@ Growing vegetables, fruit and grain on your ring's **Flying Castle**.
    **Farm Fairy**
    - Get the Farm from the request of the [Farm Fairy](maps.html#map:10022000) in [Acronia Western Plains](maps.html#map:10022000).
    - Only members who can spend Expansion Points can place it.
-- Get **seeds**. There are vegetable, fruit and grain seeds, in three patterns (Stripe, Prickle and Gloss), plus Large and Rare seeds.
+- Get **seeds**. There are vegetable, fruit and grain seeds, in 3 patterns (Stripe, Prickle and Gloss), plus Large and Rare seeds.
 
 ## How to grow crops
 
@@ -30,8 +30,6 @@ Growing vegetables, fruit and grain on your ring's **Flying Castle**.
 
 - Crops go to the ring's **Harvest Box**: up to 30 kinds, 99 of each.
 - Removing the Farm deletes its crops and the Harvest Box contents.
-- Ring members who **Talk** to the crops on another ring's farm get **2 points** per plant, up to 80 points a day.
-- When players from another ring Talk to the crops on your farm, your ring gets **2 points** per plant, up to 100 points a day.
 
 ## Seeds
 

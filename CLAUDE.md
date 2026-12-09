@@ -18,6 +18,7 @@ Every page should let them act without reading paragraphs.
 - Bold only the thing the player must choose or notice (dialogue choices, key requirements).
 - A page intro is one short line that doesn't repeat what the sections say.
 - Use the names the wiki already uses for items, NPCs, maps, monsters, quests and jobs; keep one name per thing across all pages.
+- Write counts as digits (5 maps, 1 of these NPCs, gets 1); keep words in names, compounds (one-handed), and phrases like each one / one at a time / only one.
 
 ## Linking
 

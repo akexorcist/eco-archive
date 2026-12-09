@@ -21,7 +21,7 @@ A job that buys and sells at the best prices and fights alongside hired mercenar
 3. Enter the room on the **north side** of the 4th floor. This is the [Merchant Guild](maps.html#map:10023000).
 4. Talk to the **Merchant Master**, choose to change your job and accept the trial. He asks you to bring **10** × [Crest Paper](materials.html#item:10024900) to **Gordo**, the guild's top trader.
    **Merchant Master**
-5. Make the five deliveries **in this order**. Each delivery tells you where the next one goes.
+5. Make the 5 deliveries **in this order**. Each delivery tells you where the next one goes.
    - If you talk to **Gordo** out of order, he only acts as a shop.
 6. Bring **10** × [Crest Paper](materials.html#item:10024900) to **Busy Gordo** in the [Northern Cafe](maps.html#map:10065000) in [Northern Promenade](maps.html#map:10065000).
    **Busy Gordo**
@@ -386,8 +386,7 @@ Lv 65
 
 ##### How to get
 
-- All pieces come from the [Lv 65 Armor Quest](quest-lv65-armor.md)
-   - One piece per **Queen Key**
+- All pieces come from the [Lv 65 Armor Quest](quest-lv65-armor.md), 1 piece per **Queen Key**
 
 #### Casino set
 

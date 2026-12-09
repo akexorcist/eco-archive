@@ -6,7 +6,7 @@ Source page: [game-basics.html](game-basics.html)
 
 ### Status
 
-Your character has six status values: **STR**, **DEX**, **INT**, **VIT**, **AGI** and **MAG**. You raise them with [status points](stat-points.md) from leveling up.
+Your character has 6 status values: **STR**, **DEX**, **INT**, **VIT**, **AGI** and **MAG**. You raise them with [status points](stat-points.md) from leveling up.
 
 | Status | Raises |
 |---|---|
@@ -41,7 +41,7 @@ Some values get an extra bonus each time a status reaches a multiple of a number
    - A [Dual Job](dual-job.md) has a Job Level cap of **110**.
 - **Page EXP** comes after [Reincarnation](quest-reincarnation.md), once the [Another Book](another-chronicle.md) is unlocked.
    - You earn the same amount as your Base EXP.
-   - You spend it on [Another skills](another-chronicle.md#page-exp) or [Increase Rebirth Privilege](quest-reincarnation.md#increase-rebirth-privilege).
+   - You spend it on [Another skills](another-chronicle.html#page-exp) or [Increase Rebirth Privilege](quest-reincarnation.md#increase-rebirth-privilege).
 
 ### Status points
 
@@ -63,7 +63,7 @@ Talk to the **Sorcerer's Subordinate** in the [Sorcerer Master Room](maps.html#m
 
 ### Payload and capacity
 
-Everything you carry counts against two limits:
+Everything you carry counts against 2 limits:
 
 | Limit | What it measures | Raised by |
 |---|---|---|
@@ -98,7 +98,7 @@ Everything you carry counts against two limits:
 
 ### Damage and DEF
 
-The status window shows DEF as two numbers: **% DEF** and **Add DEF**. MDEF works the same way.
+The status window shows DEF as 2 numbers: **% DEF** and **Add DEF**. MDEF works the same way.
 
 Physical damage works out as:
 
@@ -109,9 +109,9 @@ physical damage = (ATK − Add DEF) × (1 − % DEF ÷ 100) − ⌊VIT ÷ 3⌋
 
 ### Elements
 
-There are seven elements: **Neutral**, **Fire**, **Water**, **Wind**, **Earth**, **Light** and **Darkness**.
+There are 7 elements: **Neutral**, **Fire**, **Water**, **Wind**, **Earth**, **Light** and **Darkness**.
 
-Each arrow points from an element to the one it is strong against. Light and Darkness sit outside the cycle of the four elements.
+Each arrow points from an element to the one it is strong against. Light and Darkness sit outside the cycle of the 4 elements.
 
 Damage you deal, as a % of normal, against a target with element strength 100 (approximate):
 

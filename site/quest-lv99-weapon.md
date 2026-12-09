@@ -7,7 +7,7 @@ Turn an **Ancient Weapon** from the Whale Dungeon into a **Lv 99 weapon**.
 ## Before you start
 
 - Bring **eCoin**, the casino coin of ECO Town. 100 G buys 1 eCoin, and eCoin can't be changed back into gold.
-- One weapon costs **50,000 eCoin** in fees:
+- 1 weapon costs **50,000 eCoin** in fees:
    - 10,000 for the **Rainbow Piece**
    - 10,000 to turn it into **Rainbow Thread**
    - 20,000 for the forging
@@ -32,7 +32,7 @@ Turn an **Ancient Weapon** from the Whale Dungeon into a **Lv 99 weapon**.
 
 ### 3. Collect the season items
 
-Three people in [Abyss of the Depth](maps.html#map:21193000) each trade one material for a small favour. You need **two** of these items for one weapon. Which two decides the weapon group (see [Rewards](#rewards)).
+3 people in [Abyss of the Depth](maps.html#map:21193000) each trade 1 material for a small favour. You need **2** of these items for 1 weapon. Which 2 decides the weapon group (see [Rewards](#rewards)).
 
 - **Spring:** [Louise](maps.html#map:21193000) wants **10** × **Seismic Throat Candy**. She gives you an **Iron Cloth**.
    **Louise**
@@ -78,9 +78,9 @@ Three people in [Abyss of the Depth](maps.html#map:21193000) each trade one mate
    - **Dragon Jewel**
    - **Rainbow Thread**
    - **Dragon Scale**
-   - Two season items
+   - 2 season items
    - **20,000 eCoin**
-- Choose **the group** you want. He forges one Ancient Weapon from that group at random.
+- Choose **the group** you want. He forges 1 Ancient Weapon from that group at random.
    - If you don't have the season items for that group, nothing happens and you keep everything.
 
 ### 7. Free the weapon
@@ -198,7 +198,7 @@ Weapons
 
 ### Swords and spears
 
-Three Ancient Weapons don't come from [Hagan](maps.html#map:21193000). **Supplier Doga** in [Silk Gate Passage](maps.html#map:12021000) sells them for **15,000 CP** each. To free one, take it to the [Emil Dragon](maps.html#map:21193000) and defeat his true form in a second fight.
+3 Ancient Weapons don't come from [Hagan](maps.html#map:21193000). **Supplier Doga** in [Silk Gate Passage](maps.html#map:12021000) sells them for **15,000 CP** each. To free 1, take it to the [Emil Dragon](maps.html#map:21193000) and defeat his true form in a second fight.
 
 - **Ancient Two Handed Sword** →
 - [Apocalypse Sword: Black Wolf](equipment.html#item:60021500)

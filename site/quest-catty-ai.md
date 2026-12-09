@@ -52,7 +52,7 @@ Rebuild a broken robot to free the cat spirit inside.
 ### 4. Repair the robot
 
 - Go to [Fruit Forest](maps.html#map:10030000).
-- Talk to the [Broken Electell](maps.html#map:10030000). It takes the [Galvanized Iron Body](materials.html#item:10030003), the [Tin Heart](materials.html#item:10047200) and the four crystals.
+- Talk to the [Broken Electell](maps.html#map:10030000). It takes the [Galvanized Iron Body](materials.html#item:10030003), the [Tin Heart](materials.html#item:10047200) and the 4 crystals.
 - Go to [Acronia Southern Plains](maps.html#map:10031000).
 - Talk to [Niccolo](maps.html#map:10031000) twice.
 

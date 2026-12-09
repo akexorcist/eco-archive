@@ -9,7 +9,7 @@ The **Endless Corridor** is a deep dungeon from Endless Corridor B1F down to End
 
 ## Rings by floor
 
-On B1F to B39F, each floor has one ring monster. Its ring opens the portal to the next floor. You need 1 ring, plus 1 for each player possessing you.
+On B1F to B39F, each floor has 1 ring monster. Its ring opens the portal to the next floor. You need 1 ring, plus 1 for each player possessing you.
 
 | Floors | Monster | Rings |
 |---|---|---|

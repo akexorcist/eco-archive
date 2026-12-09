@@ -2,7 +2,7 @@
 
 Source page: [element-fairies.html](element-fairies.html)
 
-The six **element fairies** of the Acronia continent, one for each element.
+The 6 **element fairies** of the Acronia continent, 1 for each element.
 
 ## The fairies
 

@@ -24,7 +24,7 @@ A light magic job that heals, cures and attacks, with low physical power.
    **Light Fairy**
 5. The **White Church Vates** sends you to [Sailor](maps.html#map:10024000) in [Downtown](maps.html#map:10024000). Talk to her and choose to hear about healing magic.
    **Sailor**
-6. Return to the **White Church Vates** in the [White Church](maps.html#map:10023000) ([Uptown](maps.html#map:10023000)). Answer his three questions: **I want to heal as many people as possible** → **Light Fairy** → **Yes**.
+6. Return to the **White Church Vates** in the [White Church](maps.html#map:10023000) ([Uptown](maps.html#map:10023000)). Answer his 3 questions: **I want to heal as many people as possible** → **Light Fairy** → **Yes**.
    - If you give a wrong answer, talk to [Sailor](maps.html#map:10024000) again before you retry.
 7. Choose to become a Vates. When asked, **take off your armor**.
 8. Talk to him again. You are now a Vates and receive a [Holy Hat](equipment.html#item:50021300). You also learn [Heal](job-vates.md#skill:3054).

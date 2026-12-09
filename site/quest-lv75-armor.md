@@ -13,25 +13,24 @@ Pass [Princess Chunsoon](maps.html#map:10023000)'s tests to buy the **Lv 75 armo
 
 ### 1. Accept her challenge
 
-- Go to [Uptown](maps.html#map:10023000) and talk to [Princess Chunsoon](maps.html#map:10023000). Accept her challenge, **Princess Chunson Challenge! (Party)**.
+- Talk to [Princess Chunsoon](maps.html#map:10023000) in [Uptown](maps.html#map:10023000). Accept **Princess Chunson Challenge! (Party)**.
    **Princess Chunsoon**
 
 ### 2. Defeat 999 monsters
 
-- Defeat **999 monsters** of any kind. There is no time limit. Trees, grass, boxes and rocks don't count.
-- Report back to [Princess Chunsoon](maps.html#map:10023000). She gives you the **Princess Chunsoon Airship Key**.
+- Defeat **999 monsters** of any kind. Trees, grass, boxes and rocks don't count.
+- Report back to [Princess Chunsoon](maps.html#map:10023000). You get the **Princess Chunsoon Airship Key**.
 
 ### 3. Her last challenge
 
-- Talk to her again and accept **Selfish Princess' Last Challenge!**. You can't have anyone possessing you for this part.
-- She takes the key back and sends you to her airship garden. You have **3 minutes**.
-- A chicken and its chicks run around the garden. Defeating them changes nothing: **wait until the time runs out**.
-- Talk to [Princess Chunsoon](maps.html#map:10023000). She wants you to defeat another 999 monsters, but her grandfather steps in and ends the quest.
+- Talk to her again and accept **Selfish Princess' Last Challenge!**. Nobody can be possessing you.
+- She sends you to her airship garden for **3 minutes**.
+- Don't attack the chicken and chicks. **Wait until the time runs out.**
+- Talk to [Princess Chunsoon](maps.html#map:10023000). Her grandfather ends the quest.
 
 ### 4. Buy your armor
 
-- Talk to [Princess Chunsoon](maps.html#map:10023000) again. She opens the shop for your job line. Each shop covers **two job lines**, chosen by your base job:
-   Names with (M) are for men and (F) for women, but [Rodeo Jacket](equipment.html#item:60101500), [Rodeo Boots(M)](equipment.html#item:50016000), [Shadow Robe(M)](equipment.html#item:60103200) and the 50,000 G [Ethnic Shoes(M)](equipment.html#item:50065700) are for women.
+- Talk to [Princess Chunsoon](maps.html#map:10023000) again. She sells the armor for your job line:
    **Swordsman, Blade Master, Bounty Hunter**
    [**Hunter Pants(M)** 13,000 G](equipment.html#item:50015700) [**Fluffy Headband** 42,000 G](equipment.html#item:50038500) [**Bounty Hunter Shoes(M)** 62,000 G](equipment.html#item:50065600) [**Hunter Boots(F)** 62,000 G](equipment.html#item:50016600) [**Hunter Jacket(M)** 84,000 G](equipment.html#item:60101300) [**Hunter Suit(F)** 97,000 G](equipment.html#item:60102400)
    **Fencer, Knight, Dark Stalker**

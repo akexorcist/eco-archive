@@ -2,7 +2,7 @@
 
 Source page: [automata.html](automata.html)
 
-Automata are five partners that only DEM characters can get.
+Automata are 5 partners that only DEM characters can get.
 
 ## How Automata work
 
@@ -95,14 +95,14 @@ Automata are five partners that only DEM characters can get.
 
 ## Combining Automata
 
-Once you have all five, they can join into DEM parts.
+Once you have all 5, they can join into DEM parts.
 
 | You get | What it is | What it takes |
 |---|---|---|
-| **Set Automata Night Form** | One set of DEM parts made from all five Automata | You must be Lv 99 to finish.Bring:All five Automata The five Optimization Modules, one from each Automata's quest Pay **Dr. Disciple** in [DEM Customize Room](maps.html#map:10024000):10,000,000 base EXP 10,000,000 job EXP |
-| **Automata Boost** | Back part that turns the five Automata into a fast form; the Ignition skill raises your movement speed | Bring to [Snub](maps.html#map:12021000) in [West Fort City](maps.html#map:12021000):5 × **Broken Flight Unit** 10 × **Power Unit** 20 × **Heat Exhaust Unit** |
+| [Set Automata Night Form](dem-parts.html#item:81800100) | 1 set of DEM parts made from all 5 Automata | You must be Lv 99 to finish.Bring:All 5 Automata The 5 Optimization Modules, 1 from each Automata's quest Pay **Dr. Disciple** in [DEM Customize Room](maps.html#map:10024000):10,000,000 base EXP 10,000,000 job EXP |
+| [Automata Boost](dem-parts.html#item:81301900) | Back part that turns the 5 Automata into a fast form; the Ignition skill raises your movement speed | Bring to [Snub](maps.html#map:12021000) in [West Fort City](maps.html#map:12021000):5 × **Broken Flight Unit** 10 × **Power Unit** 20 × **Heat Exhaust Unit** |
 
-The five Optimization Modules:
+The 5 Optimization Modules:
 
 - **Optimization Module (Amethyst)**
 - **Optimization Module (Ruby)**

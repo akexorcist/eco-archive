@@ -2,7 +2,7 @@
 
 Source page: [weapon-crafting.html](weapon-crafting.html)
 
-Four crafting skills make weapons, bows, staves, arrows and throwing weapons.
+4 crafting skills make weapons, bows, staves, arrows and throwing weapons.
 
 ## How it works
 
@@ -14,7 +14,7 @@ Four crafting skills make weapons, bows, staves, arrows and throwing weapons.
 
 ## Craft with an NPC
 
-Talk to one of these NPCs with the materials and the tool in your inventory. Each makes every recipe of the four skills, and also [Armor Construction](job-blacksmith.md#skill:2017) and [Advanced Metal Refining](job-miner.md#skill:2051) recipes.
+Talk to 1 of these NPCs with the materials and the tool in your inventory. Each makes every recipe of the 4 skills, and also [Armor Construction](job-blacksmith.md#skill:2017) and [Advanced Metal Refining](job-miner.md#skill:2051) recipes.
 
 The fee depends on the recipe level:
 

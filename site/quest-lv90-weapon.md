@@ -29,7 +29,7 @@ Clear the arsenal in [Mai Mai Ruins 1st Deck](maps.html#map:20164000) for a rand
 
 ## Rewards
 
-Use the **Vacuum Pack (Private)**. It gives one of these weapons at random:
+Use the **Vacuum Pack (Private)**. It gives 1 of these weapons at random:
 
 | Weapon type | Weapons |
 |---|---|

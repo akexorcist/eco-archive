@@ -6,9 +6,9 @@ Help shopkeepers in Acropolis open their **armor and shoe** shops.
 
 ## Before you start
 
-- Talk to each shopkeeper once. He or she picks **one request at random** and keeps asking for it until you bring it.
+- Talk to each shopkeeper once. He or she picks **1 request at random** and keeps asking for it until you bring it.
 - What they ask for depends on your level **when you first talk to them**. The level 20+ requests are smaller and easier to collect.
-- You don't have to open all four.
+- You don't have to open all 4.
 
 ## Walkthrough
 
@@ -16,8 +16,8 @@ Help shopkeepers in Acropolis open their **armor and shoe** shops.
 
 - Go to [Uptown](maps.html#map:10023000) and talk to [Apprentice Blacksmith Arus](maps.html#map:10023000) on the south side.
    **Apprentice Blacksmith Arus**
-- He asks for one of these:
-   | Your level | He asks for one of |
+- He asks for 1 of these:
+   | Your level | He asks for 1 of |
    |---|---|
    | Below 20 | 170 × [Tree Branch](materials.html#item:10016605) 10 × [Timber](materials.html#item:10016300) 40 × [Pebble](materials.html#item:10014600) 10 × [Solid Pebble](materials.html#item:10014650) 10 × [Iron Lump](materials.html#item:10015600) 40 × [Bone](materials.html#item:10006600) |
    | 20 and higher | 1 of each:[Flame Summonstone](materials.html#item:10011201) [Water Summonstone](materials.html#item:10011203) [Earth Summonstone](materials.html#item:10011205) [Wind Summonstone](materials.html#item:10011207) or 1 of each:[Light Summonstone](materials.html#item:10011210) [Dark Summonstone](materials.html#item:10011209) |
@@ -37,8 +37,8 @@ Help shopkeepers in Acropolis open their **armor and shoe** shops.
 
 - Talk to [Sapane](maps.html#map:10023000) on the east side of [Uptown](maps.html#map:10023000).
    **Sapane**
-- She asks for one of these:
-   | Your level | She asks for one of |
+- She asks for 1 of these:
+   | Your level | She asks for 1 of |
    |---|---|
    | Below 20 | 12 × [Needle](materials.html#item:10019700) 60 × [Flower](materials.html#item:10005300) 3 × [Orange Powder](materials.html#item:10001108) 3 × [Blue Powder](materials.html#item:10001103) 3 × [Lime Green Powder](materials.html#item:10001106) 60 × [Cloth](materials.html#item:10021300) |
    | 20 and higher | 10 × [Bouquet](materials.html#item:10005400) 15 × [Leather](materials.html#item:10020300) |
@@ -60,8 +60,8 @@ Help shopkeepers in Acropolis open their **armor and shoe** shops.
 
 - Talk to [Solo](maps.html#map:10023000) on the west side of [Uptown](maps.html#map:10023000).
    **Solo**
-- He asks for one of these:
-   | Your level | He asks for one of |
+- He asks for 1 of these:
+   | Your level | He asks for 1 of |
    |---|---|
    | Below 20 | 60 × [Muddy Water](materials.html#item:10000210) 60 × [Wild Rosebush Thorn](materials.html#item:10025205) 20 × [Charcoal](materials.html#item:10016800) 170 × [Urchin Throw](equipment.html#item:61010300) |
    | 20 and higher | 60 × [Mana Water](materials.html#item:10002202) 10 × [Wisp Dust](materials.html#item:10001150) |
@@ -79,8 +79,8 @@ Help shopkeepers in Acropolis open their **armor and shoe** shops.
 
 - Go to [Northern Promenade](maps.html#map:10065000) and enter the [Northern Cafe](maps.html#map:10065000). Talk to **Kuma Taro**.
    **Kuma Taro**
-- He asks for one of these:
-   | Your level | He asks for one of |
+- He asks for 1 of these:
+   | Your level | He asks for 1 of |
    |---|---|
    | Below 20 | 30 × [Jam](crafting.html#recipe:448) 30 × **Apple Jam** 30 × **Orange Jam** 30 × **Apricot Jam** 30 × [Fruit Juice](crafting.html#recipe:431) 30 × **Apricot Juice** 30 × **Apple Juice** 30 × **Orange Juice** 50 × [Boiled Egg](materials.html#item:10007750) 85 × [Butter](materials.html#item:10008450) |
    | 20 and higher | 30 × [Organic Meat](materials.html#item:10006400) 3 × [Caviar](materials.html#item:10015250) |
@@ -98,7 +98,7 @@ Help shopkeepers in Acropolis open their **armor and shoe** shops.
 
 ### 5. Collect the skill point
 
-- When all four shops are open, go to [Downtown](maps.html#map:10024000) and talk to the [Elegant Lady](maps.html#map:10024000). She gives you **1 skill point**.
+- When all 4 shops are open, go to [Downtown](maps.html#map:10024000) and talk to the [Elegant Lady](maps.html#map:10024000). She gives you **1 skill point**.
    **Elegant Lady**
 
 ## Rewards
@@ -109,7 +109,7 @@ Help shopkeepers in Acropolis open their **armor and shoe** shops.
 | Cloth armor shop | [Sapane](maps.html#map:10023000), [Uptown](maps.html#map:10023000) |
 | Shoe shop | [Solo](maps.html#map:10023000), [Uptown](maps.html#map:10023000) |
 | Magic armor shop | **Kuma Taro**, [Northern Cafe](maps.html#map:10065000), [Northern Promenade](maps.html#map:10065000) |
-| 1 skill point | [Elegant Lady](maps.html#map:10024000), [Downtown](maps.html#map:10024000), after all four shops are open |
+| 1 skill point | [Elegant Lady](maps.html#map:10024000), [Downtown](maps.html#map:10024000), after all 4 shops are open |
 
 ## Related
 

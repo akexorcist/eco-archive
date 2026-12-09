@@ -6,7 +6,7 @@ Bosses are strong monsters with high HP and their own drops.
 
 ## Field bosses
 
-Each boss has one spawn point on its map.
+Each boss has 1 spawn point on its map.
 
 ### [Jumbo ChockKo](monsters.html#monster:10490000)
 
@@ -132,7 +132,7 @@ Other ruins quest bosses come from their normal maps: [Jumbo ChockKo](#jumbo-cho
 
 ## Good to know
 
-- **Party drops go to everyone.** Some boss drops are party drops: each party member gets one.
+- **Party drops go to everyone.** Items marked **Party** go to every party member on the same map. Each one gets 1.
 - **Stay within 20 levels of the boss.** Party drops are lost when your level is 20 or more away from the boss, except for bosses of Lv 130 and higher.
 - **Bosses come back.** A defeated boss appears again after a while.
 

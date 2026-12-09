@@ -28,7 +28,7 @@ Some pieces hold items, like a small warehouse in your garden:
 | [Dresser](crafting.html#recipe:242) | 20 |
 | **Closet** | 20 |
 
-Two storage pieces of the same kind share their contents.
+2 storage pieces of the same kind share their contents.
 
 ## Buying furniture
 
@@ -76,34 +76,7 @@ Furniture Carpenters in other towns sell crafting materials:
 | [Tailoring](job-farmer.md#skill:2054) | [Farmer](job-farmer.md) | 2 |
 | [Machinery Assembly](job-engineer.md#skill:2039) | [Engineer (Machinery)](job-engineer.md) | 2 |
 
-### Horticulture Craft
-
-[Horticulture Craft](job-farmer.md#skill:2089) makes garden furniture. [Farmer](job-farmer.md) learns it at Job Level 23, [Gardener](job-gardener.md) at Job Level 15, and no NPC offers it.
-
-| Item | Materials | Tool | Recipe |
-|---|---|---|---|
-| [Flowerpot](materials.html#item:31100000) | 3 × [Garden Flower Seed](materials.html#item:10005632) 1 × [Culture Soil](materials.html#item:10022311) 5 × [Plant Nutrients](materials.html#item:10030700) | [Shovel](equipment.html#item:60041300) | [Lv 1](crafting.html#recipe:1710) |
-| [Pretty Flowerpot](materials.html#item:31100100) | 2 × [Garden White Flower Seed](materials.html#item:10005630) 1 × [Culture Soil](materials.html#item:10022311) 5 × [Plant Nutrients](materials.html#item:10030700) 1 × [Wooden Mold](materials.html#item:10046700) | [Shovel](equipment.html#item:60041300) | [Lv 1](crafting.html#recipe:1711) |
-| [Brick Flowerpot](crafting.html#recipe:1712) | 2 × [Garden Red Flower Seed](materials.html#item:10005626) 1 × [Culture Soil](materials.html#item:10022311) 5 × [Plant Nutrients](materials.html#item:10030700) | [Shovel](equipment.html#item:60041300) | [Lv 1](crafting.html#recipe:1712) |
-| [White Flower Bed](crafting.html#recipe:1715) | 6 × [Culture Soil](materials.html#item:10022311) 5 × [Plant Nutrients](materials.html#item:10030700) 12 × [Garden White Flower Seed](materials.html#item:10005630) 25 × [Square Stone](materials.html#item:10034200) | [Shovel](equipment.html#item:60041300) | [Lv 1](crafting.html#recipe:1715) |
-| [Grass](crafting.html#recipe:1713) | 20 × [Garden Weed Seed(Large)](materials.html#item:10005625) 30 × [Sand](materials.html#item:10001151) | [Shovel](equipment.html#item:60041300) | [Lv 1](crafting.html#recipe:1713) |
-| [Soil Ground](crafting.html#recipe:1714) | 50 × [Culture Soil](materials.html#item:10022311) | [Shovel](equipment.html#item:60041300) | [Lv 1](crafting.html#recipe:1714) |
-| [Carpet of Brick & Lawn](crafting.html#recipe:1727) | 1 × [Brick Stone](materials.html#item:30010055) 15 × [Garden Weed Seed(Large)](materials.html#item:10005625) 15 × [Sand](materials.html#item:10001151) 10 × [Culture Soil](materials.html#item:10022311) | [Gardening Scissors](materials.html#item:10064600) | [Lv 1](crafting.html#recipe:1727)+ [Garden Meister](job-gardener.md#skill:1004) |
-| [Pot](materials.html#item:31101400) | 3 × [Culture Soil](materials.html#item:10022311) 5 × [Pebble](materials.html#item:10014600) 5 × [Clay](materials.html#item:10015400) | [Gardening Watering Can](materials.html#item:10064700) | [Lv 1](crafting.html#recipe:1724)+ [Garden Meister](job-gardener.md#skill:1004) |
-| [Topiary Tree](crafting.html#recipe:1725) | 1 × [Pot](materials.html#item:31101400) 10 × [Tree Seed](materials.html#item:10005610) 10 × [Plant Nutrients](materials.html#item:10030700) 5 × [Poisonous Lizard Tail](materials.html#item:10035600) | [Gardening Watering Can](materials.html#item:10064700) | [Lv 1](crafting.html#recipe:1725)+ [Garden Meister](job-gardener.md#skill:1004) |
-| [Gorgeous Fountain](crafting.html#recipe:1726) | 5 × [Marble](materials.html#item:10017300) 30 × [Mineral Water](materials.html#item:10001800) 3 × [Aquamarine](materials.html#item:10012200) 5 × [Trap Tool](materials.html#item:10021901) | [Gardening Watering Can](materials.html#item:10064700) | [Lv 1](crafting.html#recipe:1726)+ [Garden Meister](job-gardener.md#skill:1004) |
-| [Gardening Sprinkler](crafting.html#recipe:1728) | 30 × [Mineral Water](materials.html#item:10001800) 1 × [Motor](materials.html#item:10030100) 2 × [Musket](materials.html#item:10025400) | - | [Lv 1](crafting.html#recipe:1728)+ [Garden Meister](job-gardener.md#skill:1004) |
-| [Wood Terrace with Plant](crafting.html#recipe:1729) | 4 × [Pretty Flowerpot](materials.html#item:31100100) 2 × [Board Fence](materials.html#item:31110000) 10 × [Titanium Wire](materials.html#item:10045200) | [Gardening Scissors](materials.html#item:10064600) | [Lv 1](crafting.html#recipe:1729)+ [Garden Meister](job-gardener.md#skill:1004) |
-| [Circle Garden](crafting.html#recipe:1730) | 10 × [Culture Soil](materials.html#item:10022311) 5 × [Flowerpot](materials.html#item:31100000) 5 × [Red Flowerpot](materials.html#item:31100001) 3 × [Foliage Plant](materials.html#item:31100800) | [Gardening Scissors](materials.html#item:10064600) | [Lv 1](crafting.html#recipe:1730)+ [Garden Meister](job-gardener.md#skill:1004) |
-| [Log House](crafting.html#recipe:1731) | 1 × [Big Log](materials.html#item:10028400) 15 × [Nail](materials.html#item:10023900) 10 × [Iron Wire](materials.html#item:10024010) 2 × [Suede Cloth](materials.html#item:10020308) | [Iron Hammer](materials.html#item:10023800) | [Lv 1](crafting.html#recipe:1731)+ [Garden Meister](job-gardener.md#skill:1004) |
-| [Large Icicle](materials.html#item:31166300) | 3 × [Plated Ice](materials.html#item:10131609) | [Iron Hammer](materials.html#item:10023800) | [Lv 1](crafting.html#recipe:1732)+ [Garden Meister](job-gardener.md#skill:1004) |
-| [Medium Icicle](materials.html#item:31166310) | 2 × [Plated Ice](materials.html#item:10131609) | [Iron Hammer](materials.html#item:10023800) | [Lv 1](crafting.html#recipe:1733)+ [Garden Meister](job-gardener.md#skill:1004) |
-| [Small Icicle](materials.html#item:31166320) | 1 × [Plated Ice](materials.html#item:10131609) | [Iron Hammer](materials.html#item:10023800) | [Lv 1](crafting.html#recipe:1734)+ [Garden Meister](job-gardener.md#skill:1004) |
-| [Three Icicles](crafting.html#recipe:1735) | 4 × [Plated Ice](materials.html#item:10131609) | [Iron Hammer](materials.html#item:10023800) | [Lv 1](crafting.html#recipe:1735)+ [Garden Meister](job-gardener.md#skill:1004) |
-| [Plant Column](crafting.html#recipe:1740) | 1 × [Culture Soil](materials.html#item:10022311) 5 × [Plant Nutrients](materials.html#item:10030700) 5 × [Garden Weed Seed(Large)](materials.html#item:10005625) 2 × [Marble](materials.html#item:10017300) | [Shovel](equipment.html#item:60041300) | [Lv 2](crafting.html#recipe:1740) |
-| [Tonka Flower Vase](crafting.html#recipe:1744) | 1 × [Culture Soil](materials.html#item:10022311) 5 × [Plant Nutrients](materials.html#item:10030700) 3 × [Garden Red Flower Seed](materials.html#item:10005626) 1 × [Marble](materials.html#item:10017300) | [Shovel](equipment.html#item:60041300) | [Lv 2](crafting.html#recipe:1744) |
-| [Foliage Plant](materials.html#item:31100800) | 2 × [Culture Soil](materials.html#item:10022311) 5 × [Plant Nutrients](materials.html#item:10030700) 5 × [Garden Weed Seed(Large)](materials.html#item:10005625) 1 × [Marble](materials.html#item:10017300) | [Shovel](equipment.html#item:60041300) | [Lv 2](crafting.html#recipe:1745) |
-| [Big Tiled Flower Bed](crafting.html#recipe:1746) | 6 × [Culture Soil](materials.html#item:10022311) 5 × [Plant Nutrients](materials.html#item:10030700) 12 × [Garden Yellow Flower Seed](materials.html#item:10005628) 60 × [Tonka Tile](materials.html#item:10057700) | [Shovel](equipment.html#item:60041300) | [Lv 2](crafting.html#recipe:1746) |
+[Horticulture Craft](job-farmer.md#skill:2089) recipes are on the [Horticulture Craft](horticulture-craft.md) page.
 
 ## Furniture in boxes
 
@@ -183,3 +156,4 @@ The [Furniture Carpenter](maps.html#map:10023000) in [Uptown](maps.html#map:1002
 - [Boxes](boxes.md)
 - [Cleaning Quests](quest-cleaning.md)
 - [Shops & Merchants](shops.md)
+- [Figure Construction](figure-construction.md)

@@ -26,7 +26,7 @@ Dimension dungeons (their names start with **D-**, for example [D-Continental Ca
 
 ## How to enter
 
-Each player needs one [Dimensional Stone](crafting.html#recipe:16) per entry, so a party needs one for every member.
+Each player needs 1 [Dimensional Stone](crafting.html#recipe:16) per entry, so a party needs 1 for every member.
 
 1. Talk to **Dr. Dim** in [Uptown](maps.html#map:10023000). He explains how to make the stone.
    **Dr. Dim**
@@ -39,13 +39,13 @@ Each player needs one [Dimensional Stone](crafting.html#recipe:16) per entry, so
       - 1 × [Mana Water](materials.html#item:10002202)
       - 1 dimension material, such as [Dimension Coal](materials.html#item:10016701) or [Dimension Ice Stone](materials.html#item:10019309)
 3. Carry the stone and walk into the normal dungeon's entrance. The game asks if you want to use it.
-4. Choose **Use** to spend one stone and go to the dimension version. Choose **Don't use** to enter the normal dungeon and keep the stone.
+4. Choose **Use** to spend 1 stone and go to the dimension version. Choose **Don't use** to enter the normal dungeon and keep the stone.
 
 ## Private dungeons
 
 A **PD-** dungeon (Private Dungeon) is a private copy of a dimension dungeon.
 
-- Use a **Private Dungeon Generator** (cash shop item) before you enter the dungeon. Every party member needs one.
+- Use a **Private Dungeon Generator** (cash shop item) before you enter the dungeon. Every party member needs 1.
 - Only you and your party (up to 8 players) can enter.
 - Monsters are as strong as in the D- dungeon, but give 1.5 × EXP and Job EXP.
 - No bosses or treasure chests appear.

@@ -2,11 +2,11 @@
 
 Source page: [northern-underground.html](northern-underground.html)
 
-An underground of three areas, reached through the [Northern Palace Secret Passage](maps.html#map:20015001).
+An underground of 3 areas, reached through the [Northern Palace Secret Passage](maps.html#map:20015001).
 
 ## How to enter
 
-The way in is through the [Northern Palace Secret Passage](maps.html#map:20015001), and it starts with two NPCs, **Doro** and **Kosso**, on [Northern Promenade](maps.html#map:10065000).
+The way in is through the [Northern Palace Secret Passage](maps.html#map:20015001), and it starts with 2 NPCs, **Doro** and **Kosso**, on [Northern Promenade](maps.html#map:10065000).
 
 1. Talk to **Doro** and **Kosso** in the [Northern Cafe](maps.html#map:10065000) on [Northern Promenade](maps.html#map:10065000) about the **hidden treasure**.
    **Doro**

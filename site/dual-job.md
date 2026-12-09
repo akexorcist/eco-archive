@@ -5,7 +5,7 @@ Source page: [dual-job.html](dual-job.html)
 A **Dual Job** lets you use skills from a second job line while you keep your own job.
 
 - Your Job Level starts again from **1** in the Dual Job, and the cap becomes Job Lv **110**.
-- Each skill unlocks one level at a time as your Dual Job Level goes up. In the game's Dual Job window, skills whose maximum level differs from the original job's are shown in red.
+- Each skill unlocks 1 level at a time as your Dual Job Level goes up. In the game's Dual Job window, skills whose maximum level differs from the original job's are shown in red.
 
 ## Requirements
 
@@ -18,12 +18,12 @@ A **Dual Job** lets you use skills from a second job line while you keep your ow
    **Fraise**
 2. Go with her to the [Endless Corridor (Back Layer)](maps.html#map:10042000). Talk to **Fraise** again next to the **Insmouse Statue** at the entrance and read the statue.
    **Insmouse Statue**
-3. Explore the floor to its exit. The level 110 monsters there drop four colours of jewel. Collect **10 of each colour**. Fraise gives you 1 of each when you meet her at the exit.
+3. Explore the floor to its exit. The level 110 monsters there drop 4 colours of jewel. Collect **10 of each colour**. Fraise gives you 1 of each when you meet her at the exit.
    - **Red Jewel**
    - **Blue Jewel**
    - **Yellow Jewel**
    - **Green Jewel**
-4. Take the warp to the [Endless Corridor (Arcane Art)](maps.html#map:10042000). Talk to the **Mysterious Object** in the middle of the room: it trades 10 Jewels of one colour for 1 Large Jewel.
+4. Take the warp to the [Endless Corridor (Arcane Art)](maps.html#map:10042000). Talk to the **Mysterious Object** in the middle of the room: it trades 10 Jewels of 1 colour for 1 Large Jewel.
    **Mysterious Object**
 5. Set each Large Jewel in the statue of the same colour:
    **Salamander Statue**

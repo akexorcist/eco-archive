@@ -56,14 +56,14 @@ A dragon egg hatches into a dragon you can ride.
 | **Fire Dragon Egg** | [Fire Dragon](partners.html#item:10052301) | [Pefang](monsters.html#monster:10440000) [Fatty Pepen](monsters.html#monster:10440002) [Proon](monsters.html#monster:10440200) [Cool Pepen](monsters.html#monster:10440300) |
 | **Blue Dragon Egg** | [Blue Dragon](partners.html#item:10052303) | [Cyclops](monsters.html#monster:10340000) [Ogre](monsters.html#monster:10340300) |
 
-1. Get an egg from a monster, or trade 3 × **Tiny Medal** for one with [Resting Tiny](maps.html#map:10071000) in [Tiny Island](maps.html#map:10071000). Choose **red** for a **Fire Dragon Egg** or **blue** for a **Blue Dragon Egg**.
+1. Get an egg from a monster, or trade 3 × **Tiny Medal** for 1 with [Resting Tiny](maps.html#map:10071000) in [Tiny Island](maps.html#map:10071000). Choose **red** for a **Fire Dragon Egg** or **blue** for a **Blue Dragon Egg**.
    **Resting Tiny**
 2. Bring the egg to [Senior Merchant](maps.html#map:10035000) in [Battleship Island](maps.html#map:10035000) and ask him to hatch it. He only does this after you finish his quest.
    **Senior Merchant**
 
 ## Archer pets
 
-The first time an Archer-line character talks to [Lady Pamela](maps.html#map:10034000) in [Acronia Eastern Beach](maps.html#map:10034000) after meeting her, she offers one pet. Choose one:
+The first time an Archer-line character talks to [Lady Pamela](maps.html#map:10034000) in [Acronia Eastern Beach](maps.html#map:10034000) after meeting her, she offers 1 pet. Choose one:
 
 **Lady Pamela**
 

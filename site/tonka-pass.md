@@ -6,7 +6,7 @@ The pass for your first airship trip from [Malchut Dock](maps.html#map:20023000)
 
 ## Where to buy it
 
-- The four guild masters in the guild rooms off the [Guild Palace Lobby 2F](maps.html#map:10023000), [Uptown](maps.html#map:10023000), sell it for **500 G**.
+- The 4 guild masters in the guild rooms off the [Guild Palace Lobby 2F](maps.html#map:10023000), [Uptown](maps.html#map:10023000), sell it for **500 G**.
 - **Swordsman Master** in the [Swordsman Guild](maps.html#map:10023000)
    **Swordsman Master**
 - **Fencer Master** in the [Fencer Guild](maps.html#map:10023000)

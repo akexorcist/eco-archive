@@ -31,7 +31,7 @@ Save a princess from a demon in the World of Books.
    **Maid**
 - Talk to the **Queen**.
    **Queen**
-- Open one **Treasure Chest**. Pick the **small chest** for a [Pururu Staff](equipment.html#item:60072500).
+- Open 1 **Treasure Chest**. Pick the **small chest** for a [Pururu Staff](equipment.html#item:60072500).
 - Take the portal to [Acronia Kingdom Territory](maps.html#map:10030002).
 
 ### 4. Cross the kingdom
@@ -43,7 +43,7 @@ Save a princess from a demon in the World of Books.
 ### 5. Climb the Holy Volcano
 
 - Go to the top of [Holy Volcano](maps.html#map:10064002).
-- Talk to one of the two [Shrine Maiden](maps.html#map:10064002)s.
+- Talk to 1 of the 2 [Shrine Maiden](maps.html#map:10064002)s.
    **Shrine Maiden**
    **Shrine Maiden**
 - Leave with her to the [Cursed Castle](maps.html#map:10064002).
@@ -72,7 +72,7 @@ Save a princess from a demon in the World of Books.
 - Talk to the **Rental Bookstore Owner**. Enter the book.
 - Talk to the **Maid**. You receive an Acronia Coat in that Catty's colour.
 - Cross [Acronia Kingdom Territory](maps.html#map:10030002) behind the [Sinister-looking Adventurer](maps.html#map:10030002) and the [Sinister-looking Merchant](maps.html#map:10030002).
-- Talk to one of the [Shrine Maiden](maps.html#map:10064002)s on top of [Holy Volcano](maps.html#map:10064002).
+- Talk to 1 of the [Shrine Maiden](maps.html#map:10064002)s on top of [Holy Volcano](maps.html#map:10064002).
 - Talk to the **Princess**. Defeat the Demon King again.
    **Princess**
 - Talk to the **Princess**. Catty (Sora) appears in human form. Talk to her.
@@ -85,7 +85,7 @@ Save a princess from a demon in the World of Books.
 
 - [Catty (Sora)](partners.html#item:10017910): skills and details on [Catties](catties.md#sora)
 - [Pururu Staff](equipment.html#item:60072500) or 100 G from the Queen's chest
-- One Acronia Coat in the colour of the Catty you wear
+- 1 Acronia Coat in the colour of the Catty you wear
 
 Pink Catty (Momo)
 

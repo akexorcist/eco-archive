@@ -4,7 +4,7 @@ Source page: [hairstyles.html](hairstyles.html)
 
 How to change your hairstyle at the salons in [Uptown](maps.html#map:10023000).
 
-## The two salons
+## The 2 salons
 
 - [Nibelungen Beautician](maps.html#map:10023000) in [Uptown](maps.html#map:10023000) serves women only.
    **Nibelungen Beautician**
@@ -57,7 +57,7 @@ Slicked back
 
 One-length
 
-The first time you talk to a salon, you get one random [Hair Color](hair-dye.md) as a welcome gift.
+The first time you talk to a salon, you get 1 random [Hair Color](hair-dye.md) as a welcome gift.
 
 ## Introduction letters
 
@@ -183,7 +183,7 @@ The letters come from [boxes](boxes.md).
 
 ## Growing your hair longer
 
-[Hair Loss Treatment](crafting.html#recipe:513) makes your hair one step longer. Double-click it to use it. If your hair is already as long as it gets, nothing changes and you keep the item.
+[Hair Loss Treatment](crafting.html#recipe:513) makes your hair 1 step longer. Double-click it to use it. If your hair is already as long as it gets, nothing changes and you keep the item.
 
 Make it with [Chemical Preparation](job-alchemist.md#skill:2022) Lv 1 (99% success):
 

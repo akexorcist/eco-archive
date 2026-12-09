@@ -4,7 +4,7 @@ Source page: [job-sage.html](job-sage.html)
 
 Technical job · Spell User
 
-A job that crafts scrolls of the four elements to cast elemental magic.
+A job that crafts scrolls of the 4 elements to cast elemental magic.
 
 1. [Wizard Base](job-wizard.md)
 2. [Sorcerer Expert](job-sorcerer.md)
@@ -314,8 +314,7 @@ Lv 65
 
 ##### How to get
 
-- All pieces come from the [Lv 65 Armor Quest](quest-lv65-armor.md)
-   - One piece per **Queen Key**
+- All pieces come from the [Lv 65 Armor Quest](quest-lv65-armor.md), 1 piece per **Queen Key**
 
 #### Sage set
 

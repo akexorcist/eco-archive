@@ -2219,6 +2219,10 @@ details.mview-wrap > summary:focus-visible { outline: 3px solid var(--primary); 
 .mview .mv-pin { position: absolute; width: 12px; height: 12px; margin: 0; padding: 0; border: 0; border-radius: 3px; transform: translate(-50%, -50%); background: var(--portal); box-shadow: 0 0 0 1.5px #000; cursor: pointer; z-index: 2; }
 .mview .mv-pin::before { content: ""; position: absolute; inset: -7px; }
 .mview .mv-pin.dead { background: var(--outline); cursor: default; z-index: 1; }
+/* NPC/transport link (map_npc_links.json): a diamond and a dotted line, unlike the square warp pins and dashed lines */
+.mview .mv-pin.npc { width: 11px; height: 11px; border-radius: 1px; background: var(--tertiary); transform: translate(-50%, -50%) rotate(45deg); }
+.mview .mv-lines line.npc { stroke: var(--tertiary); stroke-dasharray: 1 5; stroke-linecap: round; stroke-width: 2.5; }
+.mview .mv-nb.npc { box-shadow: inset 0 0 0 2px var(--tertiary); }
 .mview .mv-nb { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 0; min-height: 0; padding: 3px 2px; margin: 0; border: 0; border-radius: 10px; background: var(--surface-container-low); color: var(--secondary); font: inherit; cursor: pointer; overflow: hidden; }
 .mview .mv-nb .im { flex: none; height: 40px; width: 100%; display: flex; align-items: center; justify-content: center; }
 .mview .mv-nb img { max-width: 100%; max-height: 100%; image-rendering: pixelated; border-radius: 4px; display: block; }
@@ -2305,3 +2309,14 @@ table.cmds th:first-child, table.cmds td:first-child { width: 280px; }
 figure.mm .pin.hl { animation: none; box-shadow: 0 0 0 2px #fff, 0 0 0 6px color-mix(in srgb, var(--pin) 35%, transparent); }
 .lf-mapfigs figure.mm .pin.hl { animation: pin-pulse 1s ease-in-out infinite; box-shadow: 0 0 0 3px var(--primary), 0 0 0 5px rgb(0 0 0 / 0.55); }
 @media (prefers-reduced-motion: reduce) { .lf-mapfigs figure.mm .pin.hl { animation: none; } }
+
+/* icon-only item links (kit table on Item Repair): keep a kit's icons on 1 line */
+a.ent.inicon-only { display: inline-block; margin-right: 6px; }
+a.ent.inicon-only .inicon { margin-right: 0; }
+td:has(a.ent.inicon-only) { white-space: nowrap; }
+
+/* party drop chip (user pick 2026-12-10: filled, no border) */
+.party-chip { display: inline-block; font-size: 13px; font-weight: 700; line-height: 18px; padding: 1px 8px; border-radius: 999px; vertical-align: 1px; margin-left: 4px; background: #ffb454; color: #1a1205; }
+
+/* collapsed section headers sit close together (user 2026-12-10); an opened one keeps the full gap below it */
+.content > details.msec:not([open]) + details.msec { margin-top: 16px; }

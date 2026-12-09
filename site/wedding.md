@@ -2,12 +2,12 @@
 
 Source page: [wedding.html](wedding.html)
 
-How two characters marry during the June Bride season event, and the outfits for it.
+How 2 characters marry during the June Bride season event, and the outfits for it.
 
 ## How it works
 
 - **Weddings are a season event, not a lasting system.** They take place during the June Bride event.
-- **Any two characters can marry**, also two of the same gender.
+- **Any 2 characters can marry**, also 2 of the same gender.
 - **A wedding gives no stats, skills or other bonuses.** The **Couple Certification(Event)** carries both names.
 - **There is no divorce.** The certificate and the rented dresses disappear when the event ends.
 
@@ -77,7 +77,7 @@ The church event quest that gives a skirt or pants and the Sound Pururu Heads.
 - Talk to the **Conductor Frog** and take the party quest **Sound Pururu Dungeon (Party)**. It has a 10-minute limit and gives no quest points.
 - Go up to the heart platform in the middle at the back to enter.
 - Defeat the Sound Pururu inside. Each one drops the egg of its note. Not every room has them.
-- Collect one egg of each note:
+- Collect 1 egg of each note:
    - **Sound Pururu Egg (Do)**
    - **Sound Pururu Egg (Re)**
    - **Sound Pururu Egg (Mi)**
@@ -85,7 +85,7 @@ The church event quest that gives a skirt or pants and the Sound Pururu Heads.
    - **Sound Pururu Egg (Sol)**
    - **Sound Pururu Egg (La)**
    - **Sound Pururu Egg (Si)**
-- In a party, each kill drops one egg, and every member hands in their own quest.
+- In a party, each kill drops 1 egg, and every member hands in their own quest.
 
 ### 3. Get the reward
 
@@ -94,7 +94,7 @@ The church event quest that gives a skirt or pants and the Sound Pururu Heads.
 
 ### 4. Sound Pururu Heads
 
-Bring **10** eggs of one note to the Pururu of that note in the church to get its head. You can repeat this for every note.
+Bring **10** eggs of 1 note to the Pururu of that note in the church to get its head. You can repeat this for every note.
 
 - **Sound Pururu Head (Do)**
 - **Sound Pururu Head (Re)**

@@ -17,7 +17,6 @@ Lift the curse on a zombie blacksmith's **cursed Lv 85 armor**.
 - Follow the path to [Blacksmith Smiff](maps.html#map:20003000) and talk to him.
    **Blacksmith Smiff**
 - Buy the cursed armor for your job and put it on.
-   Names with (M) are for men and (F) for women.
    **Swordsman, Blade Master, Bounty Hunter**
    [**Cursed Vigilante Jacket(M)** 10,000 G](equipment.html#item:60101351) [**Cursed Vigilante Suit(F)** 10,000 G](equipment.html#item:60102451)
    **Fencer, Knight, Dark Stalker**
@@ -67,7 +66,6 @@ Lift the curse on a zombie blacksmith's **cursed Lv 85 armor**.
 ### 6. Arus's new shop
 
 - Go back to [Apprentice Blacksmith Arus](maps.html#map:10023000) in [Uptown](maps.html#map:10023000). He now sells the Lv 85 pants and shoes, but no hats:
-   Names with (M) are for men and (F) for women, but [Outlaw Boots](equipment.html#item:50016650) and [Genius Boots(M)](equipment.html#item:50016550) are for women. The pants are for men only.
    **Swordsman, Blade Master, Bounty Hunter**
    [**Vigilante Pants(M)** 15,000 G](equipment.html#item:50015750) [**Outlaw Boots** 68,000 G](equipment.html#item:50016650) [**Vigilante Shoes(M)** 68,000 G](equipment.html#item:50065650)
    **Fencer, Knight, Dark Stalker**

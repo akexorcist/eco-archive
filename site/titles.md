@@ -7,12 +7,12 @@ Names you earn in the game and show with your character.
 ## The Title window
 
 - Open it from the shortcut menu: **Title**.
-- The window has two parts:
-   - **Battle title**: one title whose **Ability** (stat bonus) you get.
+- The window has 2 parts:
+   - **Battle title**: 1 title whose **Ability** (stat bonus) you get.
    - **Appearance title**: the title on show, built from a **Left Title**, a **Connect** and a **Right Title**. Each part can be removed on its own.
 - Each title shows its **Category**, **Rarity**, **Acquisition Info** (the condition and your progress) and **Ability**.
 - Titles you don't have yet are darkened, and their Ability shows as **? ? ? ? ?**. A new title is marked **\[New\]** until you select it.
-- The list shows one of these:
+- The list shows 1 of these:
    - **All**: Basic and Special titles
    - **Basic**: titles you can earn at any time
    - **Special**: titles from special conditions
@@ -32,9 +32,9 @@ Each title has a rarity that shows how hard it is to earn:
 
 ## How titles are earned
 
-Each title you can earn has one condition, or a few that you must all meet. The Acquisition Info shows your progress as a count.
+Each title you can earn has 1 condition, or a few that you must all meet. The Acquisition Info shows your progress as a count.
 
-- **Defeat monsters**: a set number of one monster, or 100 monsters of one type (Plant, Bird, Undead …). A kill counts only when it gives you EXP or Job EXP.
+- **Defeat monsters**: a set number of 1 monster, or 100 monsters of 1 type (Plant, Bird, Undead …). A kill counts only when it gives you EXP or Job EXP.
 - **Enter a dungeon**: reach a floor of a [Dimension dungeon](dimension-dungeons.md).
 - **Clear EX Captures**: the Another Chronicle captures for Lv 100–110.
 - **[Knight Training](knight-training.md)**: take part, place 1st with your faction, win an award, or reach the top 10 on the [Rank Board](knight-training.md#rank-board). A battle counts only when you receive its reward. World Competition doesn't count.

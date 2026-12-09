@@ -2,7 +2,7 @@
 
 Source page: [fairy-scrolls.html](fairy-scrolls.html)
 
-Four [Sage](job-sage.md) skills seal an element spell into a scroll.
+4 [Sage](job-sage.md) skills seal an element spell into a scroll.
 
 ## How it works
 
@@ -13,7 +13,7 @@ Four [Sage](job-sage.md) skills seal an element spell into a scroll.
    - [Fire Fairys Scroll](job-sage.md#skill:2030): Job Level 12
 - Each try uses 1 × [Scroll](materials.html#item:10020700) and 1 summonstone of the same element. It costs no fee.
 - The skill level decides the spell on the scroll (table below).
-- A try gives one of these:
+- A try gives 1 of these:
    - 80%: the spell scroll
    - 5%: a shrink scroll
    - 5%: an enlarge scroll
@@ -28,7 +28,7 @@ Buy a [Scroll](materials.html#item:10020700) for 1,500 G from the **Sage Master*
 
 **Sage Master**
 
-Any of the four skills can also make one at Lv 1 ([recipe](crafting.html#recipe:1406)):
+Any of the 4 skills can also make one at Lv 1 ([recipe](crafting.html#recipe:1406)):
 
 - 1 × [Pulp Roll](materials.html#item:10020407)
 - 1 × [Feather Pen](materials.html#item:10031900)

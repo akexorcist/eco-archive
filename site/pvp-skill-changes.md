@@ -32,7 +32,7 @@ These changes apply in [Arena PvP](arena-pvp.md), the [Champion Battle](champion
 | [Hate Steal](job-joker.md#skill:2493) | Also cancels the target's cast. |
 | [Reflect Shield](job-guardian.md#skill:1102) | Triggers at most once every 3 seconds. |
 | [Blocking](job-guardian.md#skill:2532) | Can't be used while you are inside a possession. |
-| [Pressure](job-gladiator.md#skill:3391) | All your Pressure fields share one limit of 3. |
+| [Pressure](job-gladiator.md#skill:3391) | All your Pressure fields share 1 limit of 3. |
 | [Increase Human Property Dodge](job-commando.md#skill:402) | Lowers your dodge against players instead (-3 at Lv 1 to -15 at Lv 5). |
 | [Engraving](job-cabalist.md#skill:3166) | The waiting mark doesn't hold players with Stiffness. |
 

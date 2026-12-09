@@ -186,6 +186,7 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 ## Items
 
 - [Boxes](boxes.md): [HTML](boxes.html)
+- [DEM Parts](dem-parts.md): [HTML](dem-parts.html)
 - [Flower Petals](petals.md): [HTML](petals.html)
 - [Food and Healing Items](food-items.md): [HTML](food-items.html)
 - [Upgrade Crystals](upgrade-crystals.md): [HTML](upgrade-crystals.html)
@@ -198,9 +199,15 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 - [Chemical Preparation](chemical-preparation.md): [HTML](chemical-preparation.html)
 - [Cooking](cooking.md): [HTML](cooking.html)
 - [Fairy Scrolls](fairy-scrolls.md): [HTML](fairy-scrolls.html)
+- [Figure Construction](figure-construction.md): [HTML](figure-construction.html)
+- [Horticulture Craft](horticulture-craft.md): [HTML](horticulture-craft.html)
+- [Juice Creation](juice-creation.md): [HTML](juice-creation.html)
 - [Machinery Crafting](machinery-crafting.md): [HTML](machinery-crafting.html)
+- [Marionette Construction](marionette-construction.md): [HTML](marionette-construction.html)
 - [Metal Refining](metal-refining.md): [HTML](metal-refining.html)
 - [Refining](refining.md): [HTML](refining.html)
+- [Repair Kit Crafting](repair-kit-crafting.md): [HTML](repair-kit-crafting.html)
+- [Seed Create](seed-create.md): [HTML](seed-create.html)
 - [Tailoring](tailoring.md): [HTML](tailoring.html)
 - [Weapon Crafting](weapon-crafting.md): [HTML](weapon-crafting.html)
 - [Woodcraft](woodcraft.md): [HTML](woodcraft.html)
@@ -219,10 +226,12 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 - [Airships & Rides](airships-and-rides.md): [HTML](airships-and-rides.html)
 - [Baobab Forest](baobab-forest.md): [HTML](baobab-forest.html)
 - [Between the Worlds](between-the-worlds.md): [HTML](between-the-worlds.html)
+- [Carmine Desert](carmine-desert.md): [HTML](carmine-desert.html)
 - [City Passes](city-passes.md): [HTML](city-passes.html)
 - [Dominion World](dominion-world.md): [HTML](dominion-world.html)
 - [Emil World Cities](emil-world-cities.md): [HTML](emil-world-cities.html)
 - [Enigma Group Fortress](enigma-group-fortress.md): [HTML](enigma-group-fortress.html)
+- [Farm](farm.md): [HTML](farm.html)
 - [Sky Tower Pass](sky-tower-pass.md): [HTML](sky-tower-pass.html)
 - [Titania World](titania-world.md): [HTML](titania-world.html)
 - [Tonka Pass](tonka-pass.md): [HTML](tonka-pass.html)
@@ -264,8 +273,10 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 
 - [Data file guide](data/README.md): fields of every file
 - [data/ability-vectors.json](data/ability-vectors.json): Iris card ability vectors (215 entries)
+- [data/another-pages.json](data/another-pages.json): Another Pages from the Another Chronicle page (13 entries)
 - [data/boxes.json](data/boxes.json): Boxes and their contents (40 entries)
 - [data/crafting-recipes.json](data/crafting-recipes.json): Craftable items and their recipes from Craftable Items (1452 entries)
+- [data/dem-parts.json](data/dem-parts.json): DEM parts from the DEM Parts page (229 entries)
 - [data/demic-chips.json](data/demic-chips.json): DEMIC chips (940 entries)
 - [data/dual-jobs.json](data/dual-jobs.json): Dual job systems (12 entries)
 - [data/equipment.json](data/equipment.json): Weapons and armor from the Weapons & Armor page (1852 entries)
@@ -276,12 +287,12 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 - [data/maps.json](data/maps.json): Every map (206 entries)
 - [data/marionettes.json](data/marionettes.json): Marionettes and golems (56 entries)
 - [data/materials.json](data/materials.json): Crafting materials from Crafting Materials (1027 entries)
-- [data/monsters.json](data/monsters.json): Every monster (1311 entries)
+- [data/monsters.json](data/monsters.json): Every monster (1315 entries)
 - [data/npcs.json](data/npcs.json): Every NPC in the client data (5808 entries)
 - [data/partners.json](data/partners.json): Partners (674 entries)
 - [data/quests.json](data/quests.json): Quest counter quests from the client data (1382 entries)
-- [data/shops.json](data/shops.json): Shops and merchants (143 entries)
-- [data/skills.json](data/skills.json): Every job skill (861 entries)
+- [data/shops.json](data/shops.json): Shops and merchants (202 entries)
+- [data/skills.json](data/skills.json): Every job skill (856 entries)
 - [data/stamps.json](data/stamps.json): Stamps (218 entries)
 
 ## Database (per-entry pages)
@@ -289,8 +300,8 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 One small page per entry for tools that read only the start of a page. People use the list pages above.
 
 - [Database hub](db/index.html): all per-entry indexes
-- [Monsters index](db/monster/index.html): 1311 pages
+- [Monsters index](db/monster/index.html): 1315 pages
 - [Items index](db/item/index.html): 28724 pages
 - [Recipes index](db/recipe/index.html): 1751 pages
-- [NPCs index](db/npc/index.html): 1352 pages
+- [NPCs index](db/npc/index.html): 1377 pages
 - [Maps index](db/map/index.html): 206 pages

@@ -48,7 +48,7 @@ Bring a runaway boy safely home.
 
 ### 5. Defeat the robot
 
-- Defeat **Gigant X7**.
+- Defeat [Gigant X7](monsters.html#monster:10830002).
    - It uses ranged and area attacks.
 - Pick up the **Gigant Transistor(Event)**.
 - Walk to the exit. The barrier breaks.

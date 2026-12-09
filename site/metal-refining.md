@@ -13,7 +13,7 @@ Source page: [metal-refining.html](metal-refining.html)
 
 ## Refine with an NPC
 
-Talk to one of these NPCs with the materials and the tool in your inventory. Each makes every [Advanced Metal Refining](job-miner.md#skill:2051) recipe, and also weapon and armor recipes.
+Talk to 1 of these NPCs with the materials and the tool in your inventory. Each makes every [Advanced Metal Refining](job-miner.md#skill:2051) recipe, and also weapon and armor recipes.
 
 The fee depends on the recipe level:
 
@@ -100,7 +100,7 @@ These parts feed [Weapon Crafting](weapon-crafting.md) and [Armor Crafting](armo
 
 ## Enhanced crystals
 
-At Lv 3, a [Miner Furnace](materials.html#item:10033100) fuses one [Magic Crystal](materials.html#item:90000045) with a summonstone into an enhanced crystal. Each try succeeds 90%; a failed try gives 10 × [Iron Fragment](materials.html#item:10020209). See [Upgrade Crystals](upgrade-crystals.md).
+At Lv 3, a [Miner Furnace](materials.html#item:10033100) fuses 1 [Magic Crystal](materials.html#item:90000045) with a summonstone into an enhanced crystal. Each try succeeds 90%; a failed try gives 10 × [Iron Fragment](materials.html#item:10020209). See [Upgrade Crystals](upgrade-crystals.md).
 
 | Item | Materials | Tool | Recipe |
 |---|---|---|---|

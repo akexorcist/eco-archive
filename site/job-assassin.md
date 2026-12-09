@@ -19,9 +19,9 @@ A poison job that moves unseen and strikes from behind.
 1. Go to the [Guild Palace Lobby 1F](maps.html#map:10023000) in [Uptown](maps.html#map:10023000).
 2. Go inside and take the **elevator** to the [Guild Palace Lobby 2F](maps.html#map:10023000).
 3. Enter the room on the **south side** of the 2nd floor. This is the [Scout Guild](maps.html#map:10023000).
-4. Talk to the **Scout Master** and choose **Assassin**. The master asks you to collect four potions from four people around the continent. The first password hint is **"Sky"**.
+4. Talk to the **Scout Master** and choose **Assassin**. The master asks you to collect 4 potions from 4 people around the continent. The first password hint is **"Sky"**.
    **Scout Master**
-   - Visit the four people in the order below. If you choose a wrong answer, go back to the previous person to hear the hint again.
+   - Visit the 4 people in the order below. If you choose a wrong answer, go back to the previous person to hear the hint again.
 5. Travel to [Battleship Island](maps.html#map:10035000) and talk to the [Thief Guildsman](maps.html#map:10035000). Choose **"I want to fly there"** (2nd option). He gives you an **Assassin Potion1(Quest)**.
    **Thief Guildsman**
 6. Travel to [Acronia Eastern Beach](maps.html#map:10034000) and talk to the [Thief Guildsman](maps.html#map:10034000). Choose **"It's a drink!"** (3rd option). He gives you an **Assassin Potion2(Quest)**.
@@ -30,7 +30,7 @@ A poison job that moves unseen and strikes from behind.
    **Black Marketeer**
 8. Travel to [Iron Volcano](maps.html#map:10064000) through the southeast exit of [Iron South Street](maps.html#map:10063000), and talk to [Cutesy Python](maps.html#map:10064000). Choose **"It depends on what you think about the heat!"** (3rd option). She gives you an **Assassin Potion4(Quest)**.
    **Cutesy Python**
-9. Return to the **Scout Master** in the [Scout Guild](maps.html#map:10023000) ([Guild Palace Lobby 2F](maps.html#map:10023000), south room) and hand over the four potions. Choose to become an **Assassin**.
+9. Return to the **Scout Master** in the [Scout Guild](maps.html#map:10023000) ([Guild Palace Lobby 2F](maps.html#map:10023000), south room) and hand over the 4 potions. Choose to become an **Assassin**.
 10. When asked, **take off your armor**. The master gives you the Assassin mark, and you are now an Assassin.
 
 ## Skills
@@ -396,8 +396,7 @@ Lv 65
 
 ##### How to get
 
-- All pieces come from the [Lv 65 Armor Quest](quest-lv65-armor.md)
-   - One piece per **Queen Key**
+- All pieces come from the [Lv 65 Armor Quest](quest-lv65-armor.md), 1 piece per **Queen Key**
 
 #### Army set
 

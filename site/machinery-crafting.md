@@ -13,11 +13,10 @@ Source page: [machinery-crafting.html](machinery-crafting.html)
    - 5%: the +1 version, such as **Automatic (Silver) +1**
    - 3%: the +2 version
    - 1%: the +3 version
-- Its level also raises the quality of machinery repair kits made with [Machinery Repair Kit Craft](job-engineer.md#skill:2088). See [Item Repair](item-repair.md).
 
 ## Assemble with an NPC
 
-Talk to one of these NPCs with the materials and the tool in your inventory. They assemble every recipe up to Lv 3.
+Talk to 1 of these NPCs with the materials and the tool in your inventory. They assemble every recipe up to Lv 3.
 
 The fee depends on the recipe level:
 
@@ -46,7 +45,7 @@ Most guns and robot parts need a [Screwdriver](materials.html#item:10023600).
 
 ## Marionette parts
 
-These build the [Electell Marionette](materials.html#item:10030001). [Marionette Construction](job-marionettist.md#skill:2038) makes the same parts. See [Marionettes & Golems](marionettes.md).
+These build the [Electell Marionette](materials.html#item:10030001). [Marionette Construction](job-marionettist.md#skill:2038) makes the same parts. See [Marionette Construction](marionette-construction.md#electell-marionette).
 
 | Item | Materials | Tool | Recipe |
 |---|---|---|---|
@@ -58,7 +57,7 @@ These build the [Electell Marionette](materials.html#item:10030001). [Marionette
 
 ## Guns
 
-Most guns are a gun part, a [Gun Barrel](materials.html#item:10025700), a [Butt Plate](materials.html#item:10025600) and [Machine Oil](materials.html#item:10035300). Dual guns join two of the same gun.
+Most guns are a gun part, a [Gun Barrel](materials.html#item:10025700), a [Butt Plate](materials.html#item:10025600) and [Machine Oil](materials.html#item:10035300). Dual guns join 2 of the same gun.
 
 | Item | Materials | Tool | Recipe |
 |---|---|---|---|
@@ -94,6 +93,7 @@ Most guns are a gun part, a [Gun Barrel](materials.html#item:10025700), a [Butt 
 
 - [Crafting](crafting.md)
 - [Marionettes & Golems](marionettes.md)
+- [Marionette Construction](marionette-construction.md)
 - [Flying Garden Parts](flying-garden-parts.md)
 - [Item Repair](item-repair.md)
 - [Engineer (Machinery)](job-engineer.md)

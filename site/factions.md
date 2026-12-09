@@ -2,7 +2,7 @@
 
 Source page: [factions.html](factions.html)
 
-The four armies of Acropolis you can join.
+The 4 armies of Acropolis you can join.
 
 ## Joining a faction
 

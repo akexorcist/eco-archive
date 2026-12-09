@@ -32,8 +32,8 @@ A job that makes potions, supports plant partners and attacks groups with chemic
    - [Stamina Potion](materials.html#item:10000108): [Gikogiko Herb](materials.html#item:10004905) and [Rune Herb](materials.html#item:10004902), from [Herb](monsters.html#monster:30150002) and [Herb](monsters.html#monster:30150003)
    - [Multi Condition Drink](materials.html#item:10000106): [Miti Herb](materials.html#item:10004904), from [Herb](monsters.html#monster:30150003)
    - [Resurrection Potion](materials.html#item:10000604): [Tamtam Herb](materials.html#item:10004908), from [Herb](monsters.html#monster:30150002)
-   - All four kinds of Herb plants grow on [Momo Plains](maps.html#map:10056000) and [Breadbasket](maps.html#map:10068000).
-9. Questions 6 to 10 come from one of **three sets**, chosen at random. Bring **1** of each item for your set:
+   - All 4 kinds of Herb plants grow on [Momo Plains](maps.html#map:10056000) and [Breadbasket](maps.html#map:10068000).
+9. Questions 6 to 10 come from 1 of **3 sets**, chosen at random. Bring **1** of each item for your set:
    - **Set 1**
       - [Leather Conditioner](materials.html#item:10038007): [Ether](materials.html#item:10000304), sold by the [North Vending Shopkeeper](maps.html#map:10024000) in [Downtown](maps.html#map:10024000)
       - [Sleeping Potion](crafting.html#recipe:543): [Wild Rosebush Thorn](materials.html#item:10025205), from elemental flowers such as [Fire Flower](monsters.html#monster:30210100) and [Earth Flower](monsters.html#monster:30210800)
@@ -447,8 +447,7 @@ Lv 65
 
 ##### How to get
 
-- All pieces come from the [Lv 65 Armor Quest](quest-lv65-armor.md)
-   - One piece per **Queen Key**
+- All pieces come from the [Lv 65 Armor Quest](quest-lv65-armor.md), 1 piece per **Queen Key**
 
 #### Puppeteer set
 

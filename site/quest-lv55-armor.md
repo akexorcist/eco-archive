@@ -11,7 +11,7 @@ Errands that unlock each job group's **Lv 55 armor shop**.
 - Go to the [Astrologer's House](maps.html#map:10024000) in [Downtown](maps.html#map:10024000) and talk to **Talented Astrologer Remia**. You need at least **10 [Fame](fame.md)**. She asks for a Crystal filled with the power of a fairy.
    **Talented Astrologer Remia**
 - Get a [Crystal](materials.html#item:10014300).
-- Take the Crystal to any one of the six element fairies. The fairy fills it with its element.
+- Take the Crystal to any 1 of the 6 element fairies. The fairy fills it with its element.
    - **Light**: [Light Fairy](maps.html#map:10034000) in [Acronia Eastern Beach](maps.html#map:10034000)
       **Light Fairy**
    - **Dark**: [Dark Fairy](maps.html#map:10019000) in [Island of the Undead](maps.html#map:10019000)
@@ -58,7 +58,6 @@ Errands that unlock each job group's **Lv 55 armor shop**.
 - Hand the Northern Remedy in at the Quest Counter. You get a **Reward Ticket for Porol**.
 - Go to [Lower Part of Iron City](maps.html#map:10066000) and give the ticket to [Novice Adventurer Porol](maps.html#map:10066000). He gives you a [Metal Urchin Spine](materials.html#item:10025210) and opens his shop of boys' and girls' clothes.
    **Novice Adventurer Porol**
-   Names with (M) are for men and (F) for women, but [Geologist Pants(M)](equipment.html#item:50014350) is for women.
    **Miner (Tatarabe), Blacksmith, Engineer (Machinery)**
    [**Geologist Pants(M)** 5,200 G](equipment.html#item:50014350) [**Miner Pants(M)** 5,200 G](equipment.html#item:50012850) [**Geologist Arm Guard(F)(Drapery)** 58,000 G](equipment.html#item:50007450) [**Geologist Arm Guard(M)** 58,000 G](equipment.html#item:50004250)
    **Farmer, Alchemist, Marionettist**

@@ -53,7 +53,7 @@ Help a merchant recover a stolen bag.
 - Go back to the north room of the [Guild Palace Lobby 5F](maps.html#map:10023000). Walk through the barrier.
 - Talk to the **Suspicious Boy**.
    **Suspicious Boy**
-- Defeat **Mysterious Boy**.
+- Defeat [Mysterious Boy](monsters.html#monster:26160004).
    - It doesn't move.
    - It casts spells on the ground around it.
 - Pick up the **Unknown Parts**. Leave the room.

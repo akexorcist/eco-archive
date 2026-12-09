@@ -26,7 +26,7 @@ A dark magic job that, unlike other Spell Users, fights well up close and can us
    **Dark Fairy**
 6. The **Black Church Vates** sends you to **Mr. Black** in [Downtown](maps.html#map:10024000). Talk to him and choose to hear about dark magic.
    **Mr. Black**
-7. Return to the **Black Church Vates** in the [Black Church](maps.html#map:10023000) ([Uptown](maps.html#map:10023000)). Answer his three questions: **There's nothing like that** → **Light property** → **Dagger**.
+7. Return to the **Black Church Vates** in the [Black Church](maps.html#map:10023000) ([Uptown](maps.html#map:10023000)). Answer his 3 questions: **There's nothing like that** → **Light property** → **Dagger**.
    - If you give a wrong answer, talk to **Mr. Black** again before you retry.
 8. Choose to become a Warlock. When asked, **take off your armor**.
 9. Talk to him again. You are now a Warlock and receive a [Brooch of the Darkness](equipment.html#item:50050600). You also learn [Black Widow](job-warlock.md#skill:3083).

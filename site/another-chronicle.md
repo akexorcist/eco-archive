@@ -40,12 +40,7 @@ A power-up mode for reborn characters: complete **Another Pages** in the **Anoth
 
 ### The Anothers
 
-| Category | Anothers |
-|---|---|
-| FT | Bastet Captain Kid Werewolf Lucifer |
-| SU | Alucard Kiyohime Le Fay Lorelai |
-| BP | Tamamo Paracelsus Mephistopheles Stella |
-| NV/JO | Iris |
+The full list (13 Anothers) is in [data/another-pages.json](data/another-pages.json). The interactive list with filters is on [another-chronicle.html](another-chronicle.html).
 
 ## Another Chronicle mode
 
@@ -61,11 +56,19 @@ A power-up mode for reborn characters: complete **Another Pages** in the **Anoth
    - Map move
    - Possession
 
+## Extension skills
+
+- Some job skills you have learned make an Another skill stronger or add an effect to it.
+- Dual Job skills count too.
+- The effect grows with the job skill's level.
+- Extension skills with the same effect on the same Another skill stack.
+- Each Another's extension skills are in its entry under [The Anothers](#the-anothers).
+
 ## Page EXP
 
 - After you unlock the book, you earn Page EXP equal to the base EXP from monsters and quests.
 - You spend it to level Another skills.
-- Leveling the Another Book skill makes the mode last longer and give more stats.
+- Leveling the **Open Another Book** skill makes the mode last longer and give more stats.
 - You also spend it on [Increase Rebirth Privilege](quest-reincarnation.md#increase-rebirth-privilege).
 
 ## Related

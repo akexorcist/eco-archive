@@ -13,7 +13,7 @@ Source page: [chemical-preparation.html](chemical-preparation.html)
 
 ## Make with an NPC
 
-Talk to one of the NPCs below with the materials in your inventory. Each makes every recipe up to Lv 5.
+Talk to 1 of the NPCs below with the materials in your inventory. Each makes every recipe up to Lv 5.
 
 The fee depends on the recipe level:
 
@@ -101,7 +101,7 @@ Each makes 3 potions. [Chemical Throw](job-alchemist.md#skill:2390) throws them 
 
 ## Powders, paints and hair colours
 
-Each colour of [Jerico](materials.html#item:10032800) gives its own powder and paint. One row per step is shown here, with red as the example.
+Each colour of [Jerico](materials.html#item:10032800) gives its own powder and paint. 1 row per step is shown here, with red as the example.
 
 | Item | Materials | Tool | Recipe |
 |---|---|---|---|
@@ -135,7 +135,7 @@ These feed other crafts.
 | [True Kaleidoscopic Reagents](materials.html#item:10072900) | 1 × [True Rainbow Water](materials.html#item:10072000) | - | [Lv 3](crafting.html#recipe:2012) |
 
 - [Glue](materials.html#item:10024300) and [Abradant](materials.html#item:10045800) are used in [Accessory Crafting](accessory-crafting.md).
-- [Plant Nutrients](materials.html#item:10030700) is used in the garden furniture of [Furniture](furniture.md#horticulture-craft).
+- [Plant Nutrients](materials.html#item:10030700) is used in the garden furniture of [Horticulture Craft](horticulture-craft.md).
 - [Partner Food](crafting.html#recipe:550) and [Plant Nutrients](materials.html#item:10030700) heal pets. See [Pet Raising](pet-raising.md).
 
 ## Related

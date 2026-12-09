@@ -17,7 +17,7 @@ A dark magic job with curses, MP drain and transformations, played as a caster o
 **Requirement:** MAG 30 or higher and Job Level 30 or higher as a Warlock.
 
 1. Go to the [Black Church](maps.html#map:10023000) in [Uptown](maps.html#map:10023000).
-2. Talk to the **Black Church Vates** and choose to change your job. He asks you to bring two offerings to the darkness.
+2. Talk to the **Black Church Vates** and choose to change your job. He asks you to bring 2 offerings to the darkness.
    **Black Church Vates**
 3. Collect **1** of each item.
    - [Canned Cinnamon](materials.html#item:10034000) from [Cinnamon](monsters.html#monster:10111300) on [Iron Volcano](maps.html#map:10064000)
@@ -374,8 +374,7 @@ Lv 65
 
 ##### How to get
 
-- All pieces come from the [Lv 65 Armor Quest](quest-lv65-armor.md)
-   - One piece per **Queen Key**
+- All pieces come from the [Lv 65 Armor Quest](quest-lv65-armor.md), 1 piece per **Queen Key**
 
 #### Spider set
 

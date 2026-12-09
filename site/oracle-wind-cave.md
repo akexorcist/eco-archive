@@ -2,7 +2,9 @@
 
 Source page: [oracle-wind-cave.html](oracle-wind-cave.html)
 
-A cave dungeon of four floors.
+A windy cave entered from [Baobab Forest](maps.html#map:10059100).
+
+## Routes
 
 ## Monsters
 

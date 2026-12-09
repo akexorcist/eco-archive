@@ -51,7 +51,7 @@ Talk to the [Resistance Receptionist](maps.html#map:12058000) in [Sky Tower Isla
 
 ## CP shops
 
-Two NPCs sell items for CP. Prices change with the day of the week:
+2 NPCs sell items for CP. Prices change with the day of the week:
 
 - Sunday: 80% of the prices below
 - Friday and Saturday: 120% of the prices below

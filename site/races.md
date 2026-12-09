@@ -2,7 +2,7 @@
 
 Source page: [races.html](races.html)
 
-The four races you can choose when you create a character. The race mostly changes your starting stats.
+The 4 races you can choose when you create a character. The race mostly changes your starting stats.
 
 ## Starting stats
 
@@ -80,7 +80,7 @@ AGI **5**
 MAG **5**
 
 - DEM has no jobs. It learns skills from all jobs by setting [DEMIC chips](demic-chips.md).
-- All six stats start at **5**.
+- All 6 stats start at **5**.
 
 ## Reincarnation
 

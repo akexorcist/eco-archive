@@ -10808,7 +10808,7 @@ Every EP quest pays EXP, Job EXP, gold and **15–30 EP**. Delivery quests also 
 
 - Hunt and delivery quests that start below level 59 give **15 EP**. Quests that start at level 59 or higher give **30 EP**.
 - Ecosystem research gives **24 EP**.
-- The two party hunts can be done together with a party.
+- The 2 party hunts can be done together with a party.
 - EP boss quests at the gate open a private dungeon straight into the boss room. They have 60 minutes and give **30 EP**.
 
 What each quest pays.

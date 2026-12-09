@@ -28,7 +28,7 @@ Items that restore HP, MP and SP, or revive a fallen character.
 
 | Item | Restores | Where to get |
 |---|---|---|
-| [100% Fruit Juice](crafting.html#recipe:1700) | 250 HP, 100 MP, 100 SP | [Orchard Lady](maps.html#map:10057000) in [Fareast City](maps.html#map:10057000) squeezes it from 10 of one fruit for 150 G:[Apple](materials.html#item:10002800) [Apricot](materials.html#item:10003000) [Orange](materials.html#item:10003300) [Cherry](materials.html#item:10003400) |
+| [100% Fruit Juice](crafting.html#recipe:1700) | 250 HP, 100 MP, 100 SP | Made by the [Orchard Lady](maps.html#map:10057000) in [Fareast City](maps.html#map:10057000). See [Juice Creation](juice-creation.md). |
 | [Mineral Water](materials.html#item:10001800) | 100 SP | Cafes, grocery shops and vending shops in most towns, for example [East Vending Shopkeeper](maps.html#map:10024000) in [Downtown](maps.html#map:10024000) |
 | [Tonic Water](materials.html#item:10001804) | 150 SP | Cafes, grocery shops and vending shops in most towns, for example [East Vending Shopkeeper](maps.html#map:10024000) in [Downtown](maps.html#map:10024000) |
 | [Fruit Juice](crafting.html#recipe:431) | 250 HP, 150 SP | Cafes, for example **Cafe Master** in the [Cafe](maps.html#map:10024000), [Downtown](maps.html#map:10024000) |
@@ -41,8 +41,6 @@ Items that restore HP, MP and SP, or revive a fallen character.
 | [Teriyaki](materials.html#item:10052900) | 100 HP | [East Vending Shopkeeper](maps.html#map:10024000) in [Downtown](maps.html#map:10024000) |
 | [Breadfruit Nut](materials.html#item:10006000) | 15 HP | Cafes, grocery shops and vending shops in most towns |
 | [Apple](materials.html#item:10002800) | 30 HP | [East Cape Grocery Shop](maps.html#map:10018000) in [East Cape](maps.html#map:10018000) [Grocery Shop](maps.html#map:10057000) in [Fareast City](maps.html#map:10057000) |
-
-Fighter and Spell User jobs can give the [Orchard Lady](maps.html#map:10057000) only [Apple](materials.html#item:10002800). Backpacker jobs can also use the other fruits.
 
 ## Cooked food
 
@@ -114,6 +112,7 @@ Many [D-Dungeon](dimension-dungeons.md) monsters of Lv 89 and above also drop it
 ## Related
 
 - [Crafting](crafting.md)
+- [Juice Creation](juice-creation.md)
 - [Crafting Materials](materials.md)
 - [Shops & Merchants](shops.md)
 - [Farmer](job-farmer.md)

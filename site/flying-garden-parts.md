@@ -29,7 +29,8 @@ To make it fly, see [Flying Garden Remodel](flying-garden-remodel.md).
    |---|---|---|---|
    | [Soil Ground](crafting.html#recipe:1714) | 50 × [Culture Soil](materials.html#item:10022311) | [Shovel](equipment.html#item:60041300) | [Lv 1](crafting.html#recipe:1714) |
    | [Grass](crafting.html#recipe:1713) | 20 × [Garden Weed Seed(Large)](materials.html#item:10005625) 30 × [Sand](materials.html#item:10001151) | [Shovel](equipment.html#item:60041300) | [Lv 1](crafting.html#recipe:1713) |
-   | [Carpet of Brick & Lawn](crafting.html#recipe:1727) | 1 × [Brick Stone](materials.html#item:30010055) 15 × [Garden Weed Seed(Large)](materials.html#item:10005625) 15 × [Sand](materials.html#item:10001151) 10 × [Culture Soil](materials.html#item:10022311) | [Gardening Scissors](materials.html#item:10064600) | [Lv 1](crafting.html#recipe:1727)+ [Garden Meister](job-gardener.md#skill:1004) |
+   | [Carpet of Brick & Lawn](crafting.html#recipe:1727) | 1 × [Brick Stone](materials.html#item:30010055) 15 × [Garden Weed Seed(Large)](materials.html#item:10005625) 15 × [Sand](materials.html#item:10001151) 10 × [Culture Soil](materials.html#item:10022311) | [Gardening Scissors](materials.html#item:10064600) | [Lv 1](crafting.html#recipe:1727) |
+   - [Carpet of Brick & Lawn](crafting.html#recipe:1727) also needs [Garden Meister](job-gardener.md#skill:1004).
 - Made with [Advanced Metal Refining](job-miner.md#skill:2051):
    | Item | Materials | Tool | Recipe |
    |---|---|---|---|

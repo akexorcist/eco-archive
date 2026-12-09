@@ -7,7 +7,7 @@ The pass that gets you into the [Enigma Group Fortress](maps.html#map:10054001).
 ## Get the pass
 
 - Go to [Fareast City](maps.html#map:10057000) and enter the [Fareast Hut](maps.html#map:10057000), the house with the hidden portal.
-- Talk to the **Enigma Group Communicator**. When he asks for the password, type one of these. Which one works depends on the server.
+- Talk to the **Enigma Group Communicator**. When he asks for the password, type 1 of these. Which one works depends on the server.
    **Enigma Group Communicator**
    - **Friend**
    - **Friend of Enigma Group**

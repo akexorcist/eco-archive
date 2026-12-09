@@ -35,14 +35,12 @@ Earn a **Jewel of Hope** from the [Emil Dragon](maps.html#map:21193000) and trad
 ### 4. Trade the Jewel of Hope
 
 - Return to [Strong Inspiration Man](maps.html#map:21193000) in [Abyss of the Depth](maps.html#map:21193000).
-- Choose **Male** or **Female**, then **Fighter**, **Spell User** or **Backpacker**. He takes the **Jewel of Hope** and gives you the full set of one random job line from that group.
+- Choose **Male** or **Female**, then **Fighter**, **Spell User** or **Backpacker**. He takes the **Jewel of Hope** and gives you the full set of 1 random job line from that group.
    - Make room in your inventory first.
 
 ## Rewards
 
-The set is one of these.
-
-Names with (M) are for men and (F) for women, but [Sword Emperors Armor: Black Dragon (Bottom)](equipment.html#item:50204100) and [Athenas Crown](equipment.html#item:50109600) are for men, [Sword Emperors Shoes: White Dragon Run](equipment.html#item:50204300) and [White Dragons Overknee](equipment.html#item:50204200) are for women, and [Bow Emperors Quiver](equipment.html#item:50074600), [Blacsmith Emperors Tools](equipment.html#item:50074700), [Farmer Emperors Rucksack](equipment.html#item:50074800) and [Explorer Emperors Helm](equipment.html#item:50110500) are for both.
+The set is 1 of these.
 
 ### Fighters
 

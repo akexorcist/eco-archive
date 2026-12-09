@@ -675,7 +675,11 @@
     var reduced = function () { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; };
     function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
     function img(code) { return PRE + code + '.png'; }
-    function pins(id) { var p = D[id].p, out = []; for (var i = 0; i < p.length; i += 4) out.push({ x: p[i], y: p[i + 1], to: p[i + 2], lab: p[i + 3] }); return out; }
+    function pins(id) {
+      var out = [];
+      [D[id].p, D[id].q || []].forEach(function (p, k) { for (var i = 0; i < p.length; i += 4) out.push({ x: p[i], y: p[i + 1], to: p[i + 2], lab: p[i + 3], npc: k === 1 }); });
+      return out;
+    }
     function groups(id) {
       var g = {}, order = [];
       pins(id).forEach(function (p) {
@@ -756,18 +760,22 @@
       var f = fit(m, box, box);
       mm.style.width = f.w + 'px'; mm.style.height = f.h + 'px';
       var im = el('img'); im.src = img(m.m); im.alt = 'Map of ' + m.n; mm.append(im);
+      var stack = {};
       pins(cur).forEach(function (p, i) {
-        var e, ok = p.to && D[p.to];
+        var e, ok = p.to && D[p.to], k = p.x + ',' + p.y, n = stack[k] = (stack[k] || 0) + 1;
         if (ok) {
           var name = p.lab || D[p.to].n;
-          e = el('button', 'mv-pin mv-f'); e.type = 'button';
+          // q: an NPC/transport link (diamond, dotted line), not a walking warp
+          e = el('button', 'mv-pin mv-f' + (p.npc ? ' npc' : '')); e.type = 'button';
           e.setAttribute('aria-label', 'Go to ' + name); e.title = name;
           e.dataset.to = p.to;
           wire(e, p.to, 'p' + i);
         } else {
-          e = el('span', 'mv-pin dead mv-f'); e.title = p.lab + ' (no map data)';
+          // grey dot: an unknown portal ("Portal"), or a named one with no viewer map (a room, an instance, a guessed "Name?")
+          e = el('span', 'mv-pin dead mv-f'); e.title = p.lab === 'Portal' ? 'Portal (no map data)' : p.lab;
         }
-        e.style.left = p.x + '%'; e.style.top = p.y + '%';
+        // several portals on one spot (a split warp, 2 rides from one NPC): stack them away from the edge
+        e.style.left = p.x + '%'; e.style.top = (p.y + (n - 1) * 4 * (p.y > 50 ? -1 : 1)) + '%';
         mm.append(e);
       });
       center.append(mm); nl.append(center);
@@ -776,7 +784,7 @@
       var gs = assign(cur);
       gs.forEach(function (g) {
         var t = D[g.to], s = SLOTS[g.slot];
-        var b = el('button', 'mv-nb mv-f'); b.type = 'button';
+        var b = el('button', 'mv-nb mv-f' + (g.pins.every(function (p) { return p.npc; }) ? ' npc' : '')); b.type = 'button';
         b.dataset.to = g.to; b.title = t.n + (t.k ? ' · ' + t.k : '');
         b.setAttribute('aria-label', 'Go to ' + t.n);
         if (!narrow()) b.style.gridArea = (s.r + 1) + ' / ' + (s.c + 1);
@@ -799,7 +807,7 @@
         var to = b.dataset.to, t = rel(b, layer), best = null, bd = Infinity, all = [];
         [].forEach.call(layer.querySelectorAll('.mv-pin[data-to="' + to + '"]'), function (p) {
           var q = rel(p, layer), x = q.x + q.w / 2, y = q.y + q.h / 2, d = Math.hypot(x - (t.x + t.w / 2), y - (t.y + t.h / 2));
-          all.push({ x: x, y: y });
+          all.push({ x: x, y: y, npc: p.classList.contains('npc') });
           if (d < bd) { bd = d; best = { x: x, y: y }; }
         });
         if (!best) return;
@@ -809,7 +817,7 @@
           ln.setAttribute('x1', pt.x); ln.setAttribute('y1', pt.y);
           ln.setAttribute('x2', Math.max(t.x, Math.min(pt.x, t.x + t.w)));
           ln.setAttribute('y2', Math.max(t.y, Math.min(pt.y, t.y + t.h)));
-          ln.setAttribute('class', 'mv-f'); ln.dataset.to = to;
+          ln.setAttribute('class', 'mv-f' + (pt.npc ? ' npc' : '')); ln.dataset.to = to;
           lines.append(ln);
         });
       });

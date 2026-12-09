@@ -6,7 +6,7 @@ Help the ghost of the **Princess of the Fallen Kingdom** find her mother's lost 
 
 ## Before you start
 
-- Bring **4** × [Crest Paper](materials.html#item:10024900). Four of the search spots are behind sealed portals, and each portal burns one.
+- Bring **4** × [Crest Paper](materials.html#item:10024900). 4 of the search spots are behind sealed portals, and each portal burns 1.
    - [Crest Paper](materials.html#item:10024900) drops from these monsters, all inside the castle:
       - [Spector](monsters.html#monster:10690000)
       - [Evil Dead](monsters.html#monster:10180100)
@@ -21,13 +21,13 @@ Help the ghost of the **Princess of the Fallen Kingdom** find her mother's lost 
 - Go to [Undead Castle](maps.html#map:10069000).
 - Enter the castle through the **nearest door**. The front entrance puts you on the **2nd floor**.
 - Climb to the **4th floor**, the [Audience Room](maps.html#map:10069000).
-- In the [Audience Room](maps.html#map:10069000), step into the **portal next to the two red chairs**. It takes you to the [King's Bedroom](maps.html#map:10069000).
+- In the [Audience Room](maps.html#map:10069000), step into the **portal next to the 2 red chairs**. It takes you to the [King's Bedroom](maps.html#map:10069000).
 - Talk to the **Princess of the Fallen Kingdom**. She asks you to find her mother's earrings: **Empress Earring(Left)** and **Empress Earring(Right)**.
    **Princess of the Fallen Kingdom**
 
 ### 2. Search for the earrings
 
-There are **6 search spots** in the castle, but only **2 hold an earring**. Which two is random every time you take the quest.
+There are **6 search spots** in the castle, but only **2 hold an earring**. Which 2 is random every time you take the quest.
 
 - A spot shows as a **sparkle on the floor** and a **star on the minimap**. Walk onto it to search.
 - An empty spot gives you a worthless item or nothing at all. Move on to the next spot.
@@ -44,8 +44,8 @@ There are **6 search spots** in the castle, but only **2 hold an earring**. Whic
 
 ### 3. Return to the Princess
 
-- Go back to the **Princess of the Fallen Kingdom** in the [King's Bedroom](maps.html#map:10069000) ([Audience Room](maps.html#map:10069000), 4F → portal next to the two red chairs).
-- Choose **Give her the earrings**. She opens **one of three shops** at random.
+- Go back to the **Princess of the Fallen Kingdom** in the [King's Bedroom](maps.html#map:10069000) ([Audience Room](maps.html#map:10069000), 4F → portal next to the 2 red chairs).
+- Choose **Give her the earrings**. She opens **1 of 3 shops** at random.
 - Buy the weapon you want.
    - Choosing **buy** or **cancel** ends the quest straight away. To shop again, start the quest over.
 

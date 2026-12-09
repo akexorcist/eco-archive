@@ -57,13 +57,13 @@ Only the value you raised yourself counts, not bonuses from your job or equipmen
 - A stat you raise with points stops at **100**.
 - DEM can raise a stat to **120** with [DEMIC Chips](demic-chips.md), not counting Limitation chips and Parts.
 - Job and equipment bonuses add on top. The total in the status window has no fixed cap.
-- With 2,291 points at Lv 110, you can raise at most two stats to 100. About **529** points are left for the rest.
+- With 2,291 points at Lv 110, you can raise at most 2 stats to 100. About **529** points are left for the rest.
 - Your starting values depend on your race. See [Races](races.md).
 - A stat reset returns every point you spent. See [Game Basics](game-basics.md#resetting-status-and-skills).
 
 ## Job bonus
 
-The status window shows each stat as two numbers, for example **80+13**. The first is what you raised with points. The second is the bonus from your job and equipment.
+The status window shows each stat as 2 numbers, for example **80+13**. The first is what you raised with points. The second is the bonus from your job and equipment.
 
 - The job bonus grows with your job level: bonus = ⌊job level × job rate⌋
 - Expert, Technical and Chronicle jobs add **30** to their job level in this formula.

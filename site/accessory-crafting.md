@@ -2,7 +2,7 @@
 
 Source page: [accessory-crafting.html](accessory-crafting.html)
 
-Accessory Construction, the craft that makes hair ornaments, glasses, pendants and cut gems.
+Accessory Craft, the craft that makes hair ornaments, glasses, pendants and cut gems.
 
 ## How it works
 
@@ -10,14 +10,14 @@ Talk to the **Jewelry Shop** in the [Jewelry Shop](maps.html#map:10023000), [Upt
 
 **Jewelry Shop**
 
-- No job learns Accessory Construction.
+- No job learns Accessory Craft.
 - Almost every recipe is free. Only the [Mark of the Familiar](crafting.html#recipe:2540) recipes cost 5,000 G.
 - Most accessories come out as the normal item 91% of the time. The other 9% come out better:
    - 5%: the +1 version, such as **Red Round-Rimmed Glasses +1**
    - 3%: the +2 version
    - 1%: the +3 version
 - Cut gems always succeed.
-- The [Crafting](crafting.md) page lists every Accessory Construction recipe.
+- The [Crafting](crafting.md) page lists every Accessory Craft recipe.
 
 ## Tools and common parts
 
@@ -35,7 +35,7 @@ Talk to the **Jewelry Shop** in the [Jewelry Shop](maps.html#map:10023000), [Upt
 
 ## Cutting gems
 
-At Lv 4, one crystal and 4 × [Abradant](materials.html#item:10045800) make one gem. The crystal's colour and number decide the gem.
+At Lv 4, 1 crystal and 4 × [Abradant](materials.html#item:10045800) make 1 gem. The crystal's colour and number decide the gem.
 
 #### Red crystal
 

@@ -369,7 +369,7 @@ Lv 65
 ##### How to get
 
 - [Grass Dyed Crow Hat](equipment.html#item:50037151), [Grass Dyed Hunter Uniform(M)](equipment.html#item:50009550), [Grass Dyed Straw Sandals(M)](equipment.html#item:50064950), [Robe with Indigo Blue Sash(F)](equipment.html#item:50008150), **Samurai Slim Pants(F)** and [Seductive Straw Sandals(F)](equipment.html#item:50063850)
-   - From the [Lv 65 Armor Quest](quest-lv65-armor.md), one piece per **Queen Key**
+   - From the [Lv 65 Armor Quest](quest-lv65-armor.md), 1 piece per **Queen Key**
 - **Grass Dyed High Crow Hat**
    - From [Container 5](boxes.html#box:10022205)
 

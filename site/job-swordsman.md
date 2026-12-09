@@ -401,7 +401,7 @@ Lv 35
 - [Swordsman Armor(M)](equipment.html#item:60001400) and [Swordsman Armor(F)](equipment.html#item:60002300)
    - From [Apprentice Blacksmith Arus](shops.html#npc:11000510), a reward of the [Lv 35 Armor Quest](quest-lv35-armor.md)
 - [Valkyrie Hair Ornament](equipment.html#item:50035900)
-   - [Crafted](crafting.html#recipe:754) with [Accessory Construction](accessory-crafting.md)
+   - [Crafted](crafting.html#recipe:754) with [Accessory Craft](accessory-crafting.md)
 - **Swordsman Boots(M)**
    - From [Wooden Box 1](boxes.html#box:10022401)
    - From [Wooden Box 2](boxes.html#box:10022402)

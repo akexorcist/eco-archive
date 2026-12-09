@@ -65,7 +65,7 @@ Get Momo, your first Catty. You need her for every other Catty quest.
 
 ## Good to know
 
-- **Make the [Cotton Ribbon](materials.html#item:10043700) before you start.** Once the quest begins, the **Seamstress** won't make one for this character.
+- **Make the [Cotton Ribbon](materials.html#item:10043700) before you start.** Once the quest begins, the **Seamstress** won't make 1 for this character.
 - **If you choose Drive Away, you can't get the Catty.**
 - **1 × **Piece of Mind** takes the whole party to **Titus**.**
 

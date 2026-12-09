@@ -152,7 +152,7 @@ You get the bonus for **every level from 100 up to the level you reincarnate at*
 ### Increase Rebirth Privilege
 
 - Gets the reincarnation bonuses above the level you reincarnated at, after you reincarnate.
-- Each bonus level costs [Page EXP](another-chronicle.md#page-exp), up to the Lv 110 bonus.
+- Each bonus level costs [Page EXP](another-chronicle.html#page-exp), up to the Lv 110 bonus.
 - It needs the [Another Book](another-chronicle.md).
 - It can't be used while an event is in progress.
 

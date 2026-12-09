@@ -12,7 +12,7 @@ The Ancient Ruins are **private quest dungeons**: each party gets its own copy, 
 3. Talk to the **East Faction Member** in the middle of [Ruins Square](maps.html#map:10024000) and choose a quest. Each quest costs **1 quest point**.
    **East Faction Member**
 
-- Everyone in the party takes the quest, then one run clears it for the whole party.
+- Everyone in the party takes the quest, then 1 run clears it for the whole party.
 
 ## Quests
 

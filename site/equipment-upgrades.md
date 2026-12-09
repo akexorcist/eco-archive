@@ -28,7 +28,7 @@ Talk to the **Ironworks Receptionist** in the [Forge Lobby](maps.html#map:100660
 
 ### Total bonus at each step
 
-Each number is the item's whole bonus at that step, not the gain from one crystal.
+Each number is the item's whole bonus at that step, not the gain from 1 crystal.
 
 | Step | MATK Weapon [Magic Crystal](materials.html#item:90000045) | MDEF Armor / Accessory [Magic Crystal](materials.html#item:90000045) | Critical Weapon [Critical Crystal](upgrade-crystals.md#item:90000046) |
 |---|---|---|---|
@@ -49,7 +49,7 @@ See [Upgrade Crystals](upgrade-crystals.md).
 
 ## Appearance fusion
 
-Fusion joins two items into one. One item gives the **look**. The other gives everything else: stats, level, jobs and durability.
+Fusion joins 2 items into one. One item gives the **look**. The other gives everything else: stats, level, jobs and durability.
 
 Talk to **Yoko** in [Yoko's House](maps.html#map:10054001), [Enigma Group Fortress](maps.html#map:10054001). Put in the look item first, then the stats item.
 
@@ -66,15 +66,11 @@ The [Tailor](maps.html#map:12021000) in [West Fort City](maps.html#map:12021000)
 
 **Rules:**
 
-- Both items must be the same type, for example two hats.
+- Both items must be the same type, for example 2 hats.
 - The look item's level must be **lower** than the stats item's level.
 - The look item must suit at least the same races, genders and jobs as the stats item.
 - You can't fuse a one-handed item with a two-handed one.
 - Pet items can't be fused.
-
-## Durability and repair
-
-Equipment loses durability as you use it. At 0 durability you can't wear it until you repair it with a repair kit. See [Item Repair](item-repair.md).
 
 ## Iris card slots
 

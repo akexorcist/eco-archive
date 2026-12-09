@@ -4,6 +4,11 @@ Source page: [carmine-brick-ruins.html](carmine-brick-ruins.html)
 
 Ruins entered from [Carmine Brick City](maps.html#map:10055000).
 
+## Routes
+
+- Gray dashed links are unconfirmed.
+- The Dimension version has the same 5 maps and starts in [Carmine Brick Ruins 1F Center](maps.html#map:20220000). The hidden passages don't work there.
+
 ## Monsters
 
 ### [Carmine Brick Ruins 1F Center](maps.html#map:20220000)
@@ -94,5 +99,6 @@ Ruins entered from [Carmine Brick City](maps.html#map:10055000).
 
 ## Related
 
+- [Carmine Desert](carmine-desert.md)
 - [Dimension Dungeons](dimension-dungeons.md)
 - [All Maps](maps.md)

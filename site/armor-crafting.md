@@ -16,7 +16,7 @@ Source page: [armor-crafting.html](armor-crafting.html)
 
 ## Craft with an NPC
 
-Talk to one of these NPCs with the materials and the tool in your inventory. Each makes every [Armor Construction](job-blacksmith.md#skill:2017) recipe, and also weapon and [Advanced Metal Refining](job-miner.md#skill:2051) recipes.
+Talk to 1 of these NPCs with the materials and the tool in your inventory. Each makes every [Armor Construction](job-blacksmith.md#skill:2017) recipe, and also weapon and [Advanced Metal Refining](job-miner.md#skill:2051) recipes.
 
 The fee depends on the recipe level:
 
@@ -49,7 +49,7 @@ Some recipes need a tool. The tool is listed with each recipe on the [Crafting](
 | [Pliers](materials.html#item:10023700) | The same jewelry shops |
 | [Tailoring Tools](materials.html#item:10043500) | Sewing shops:[Northern Sewing Shop](maps.html#map:10065000), [Northern Promenade](maps.html#map:10065000) [Fareast Sewing Shop](maps.html#map:10057000), [Fareast City](maps.html#map:10057000) [Morg Sewing Shop](maps.html#map:10060000), [Morg City](maps.html#map:10060000) [Tonka Sewing Shop](maps.html#map:10062000), [Tonka Island](maps.html#map:10062000) |
 | [Miner Furnace](materials.html#item:10033100) | Sold by:[West Vending Shopkeeper](maps.html#map:10024000) in [Downtown](maps.html#map:10024000) **Ironworks Receptionist** in the [Forge Lobby](maps.html#map:10066000), [Lower Part of Iron City](maps.html#map:10066000) **Junk Shopkeeper** in the [Iron City Junk Shop](maps.html#map:10066000), [Lower Part of Iron City](maps.html#map:10066000) **Junk Shopkeeper** in the [Morg Junk Shop](maps.html#map:10060000), [Morg City](maps.html#map:10060000) [Black Market Employee](maps.html#map:10054001) in [Enigma Group Fortress](maps.html#map:10054001) [Junk Shop](maps.html#map:12021000) in [West Fort City](maps.html#map:12021000) |
-| [Diamond File](materials.html#item:10038501) | Made with Accessory Construction ([Lv 5](crafting.html#recipe:797)), see [Accessory Crafting](accessory-crafting.md) |
+| [Diamond File](materials.html#item:10038501) | Made with Accessory Craft ([Lv 5](crafting.html#recipe:797)), see [Accessory Crafting](accessory-crafting.md) |
 
 ## Body armor
 
@@ -96,11 +96,11 @@ Some recipes need a tool. The tool is listed with each recipe on the [Crafting](
 
 ## Iron armor trade
 
-The **Weaponsmith** in the [Iron City Weaponsmith](maps.html#map:10066000), [Lower Part of Iron City](maps.html#map:10066000), also trades 10 pieces of a rare iron for one armor piece.
+The **Weaponsmith** in the [Iron City Weaponsmith](maps.html#map:10066000), [Lower Part of Iron City](maps.html#map:10066000), also trades 10 pieces of a rare iron for 1 armor piece.
 
 | Trade | Armor |
 |---|---|
-| 10 × [Flame Iron](materials.html#item:10015701) | One of:**Flame Iron Armor** **Red Flame Iron Helm** **Flame Iron Shoes** **Flame Iron Boots** |
+| 10 × [Flame Iron](materials.html#item:10015701) | 1 of:**Flame Iron Armor** **Red Flame Iron Helm** **Flame Iron Shoes** **Flame Iron Boots** |
 | 10 × [Ghost Iron](materials.html#item:10015702) | **Ogre Armor** |
 | 10 × [Spiegel Iron](materials.html#item:10015800) | **Hunter Iron Armor** |
 

@@ -16,7 +16,7 @@ A golem is made with [Marionette Construction](job-marionettist.md#skill:2038), 
 - [Pocket Computer](materials.html#item:10030200)
 - [Galvanized Iron Body](materials.html#item:10030003)
 
-Every recipe is on the [Crafting](crafting.md) page.
+Every recipe is on the [Marionette Construction](marionette-construction.md) page.
 
 ### Make with an NPC
 
@@ -33,7 +33,7 @@ These NPCs make golems for 1,000 G.
 
 - You must be **Lv 8** or higher.
 - Once per account.
-- You choose one of:
+- You choose 1 of:
    - [Salamander Marionette](materials.html#item:10013850)
    - [Insmouse Marionette](materials.html#item:10019400)
    - [Mandragora Marionette](materials.html#item:10019200)

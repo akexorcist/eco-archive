@@ -33,7 +33,7 @@ Bring back Midori's scattered soul with the Black Holy Grail.
 
 - Use the **Black Holy Grail (Event)** in [Uptown](maps.html#map:10023000).
 - Use it in [Sky Tower Island](maps.html#map:12058000).
-- Use it on the maps below until it is full. Two of them, picked at random, hold a soul.
+- Use it on the maps below until it is full. 2 of them, picked at random, hold a soul.
    - [North Mountain](maps.html#map:10050000)
    - [Cape Northerin](maps.html#map:10001000)
    - [Snov Snowfield](maps.html#map:10002000)

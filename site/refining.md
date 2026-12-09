@@ -69,7 +69,7 @@ These feed [Cooking](cooking.md).
 | [Mayonnaise](materials.html#item:10053100) | 4 × [Egg](materials.html#item:10007700) | [Lv 1](crafting.html#recipe:13) |
 | [Dried Apple](materials.html#item:10003900) | 1 × [Apple](materials.html#item:10002800) | [Lv 2](crafting.html#recipe:21) |
 | [Smoked Meat](crafting.html#recipe:29) | 1 × [Meat](materials.html#item:10006300) | [Lv 2](crafting.html#recipe:29) |
-| [Spice](materials.html#item:10008700) | One of:1 × [Marika Herb](materials.html#item:10004901) 1 × [Rune Herb](materials.html#item:10004902) 1 × [Abori Herb](materials.html#item:10004903) 1 × [Miti Herb](materials.html#item:10004904) 1 × [Gikogiko Herb](materials.html#item:10004905) 1 × [Ril Herb](materials.html#item:10004906) 1 × [Regna Herb](materials.html#item:10004907) 1 × [Tamtam Herb](materials.html#item:10004908) | [Lv 2](crafting.html#recipe:31) |
+| [Spice](materials.html#item:10008700) | 1 of:1 × [Marika Herb](materials.html#item:10004901) 1 × [Rune Herb](materials.html#item:10004902) 1 × [Abori Herb](materials.html#item:10004903) 1 × [Miti Herb](materials.html#item:10004904) 1 × [Gikogiko Herb](materials.html#item:10004905) 1 × [Ril Herb](materials.html#item:10004906) 1 × [Regna Herb](materials.html#item:10004907) 1 × [Tamtam Herb](materials.html#item:10004908) | [Lv 2](crafting.html#recipe:31) |
 | [Organic Smoked Meat](crafting.html#recipe:68) | 1 × [Organic Meat](materials.html#item:10006400) | [Lv 3](crafting.html#recipe:68) |
 
 ## Cloth and thread

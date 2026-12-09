@@ -45,9 +45,9 @@ Remodel your [Flying Garden](flying-garden.md) on [Tonka Island](maps.html#map:1
 - Talk to [Assistant Hallely](maps.html#map:10062000) on [Tonka Island](maps.html#map:10062000) and choose **Help**.
    **Assistant Hallely**
 - She needs you at **Lv 30+** and **10+ Fame**.
-- She gives a hint for one part each week.
+- She gives a hint for 1 part each week.
 - Go to the NPC holding that part. They only give it after the hint.
-- Ask her again every week until you have all three parts.
+- Ask her again every week until you have all 3 parts.
 
 #### Who holds each part
 

@@ -6,7 +6,7 @@ How a partner grows stronger and stays ready to fight.
 
 ## How partners grow
 
-A partner grows in three separate ways:
+A partner grows in 3 separate ways:
 
 | Growth | Raised by | Gives |
 |---|---|---|
@@ -66,7 +66,7 @@ A partner grows in three separate ways:
 | Strengthen Accuracy | S.HIT, L.HIT |
 | Strengthen Speed | S.AVOID, L.AVOID, ASPD |
 
-- Each partner type has one matching guideline. Enough points in it give an extra stat bonus.
+- Each partner type has 1 matching guideline. Enough points in it give an extra stat bonus.
 
 ## Snacks
 
@@ -76,7 +76,7 @@ A partner grows in three separate ways:
    - Trust1.3: 130% trust gain
    - Trust1.5: 150% trust gain
    - Trust1.8: 180% trust gain
-- Put snacks in the snack slots and tick **Automatically use snacks**. Your partner eats one when hungry, lowest rank first.
+- Put snacks in the snack slots and tick **Automatically use snacks**. Your partner eats 1 when hungry, lowest rank first.
 - It doesn't eat during events or while you are logged out.
 
 | Snack | Partner Rank | Rank EXP |
@@ -107,13 +107,13 @@ Cook them with [Cook](job-farmer.md#skill:2040). Higher kinds add a fish from [F
    - 1 × [Heal Potion](materials.html#item:10000103)
 - **[Snack F1~B10 (Trust1.3) 5m](materials.html#item:68500112)** ([Cook Lv 2](crafting.html#recipe:2413))
    - 1 × [Snack H1~D10 (Trust1.3) 5m](materials.html#item:68500100)
-   - 1 fish, one of:
+   - 1 fish, 1 of:
       - [Squid](materials.html#item:10108600)
       - [Kokanee Salmon](materials.html#item:10106400)
       - [Catfish](materials.html#item:10114703)
 - **[Snack E1~A10 (Trust1.3) 10m](materials.html#item:68500124)** ([Cook Lv 3](crafting.html#recipe:2427))
    - 1 × [Snack F1~B10 (Trust1.3) 5m](materials.html#item:68500112)
-   - 1 fish, one of:
+   - 1 fish, 1 of:
       - [Horse Mackerel](materials.html#item:10108700)
       - [Char Fish](materials.html#item:10105800)
 - **[Snack D1~S10 (Trust1.3) 10m](materials.html#item:68500133)** ([Cook Lv 4](crafting.html#recipe:2437))
@@ -121,13 +121,13 @@ Cook them with [Cook](job-farmer.md#skill:2040). Higher kinds add a fish from [F
    - 1 × [Bitterling](materials.html#item:10115900)
 - **[Luxury Snack B1~SS5 (Trust1.3) 20m](materials.html#item:68500142)** ([Cook Lv 5](crafting.html#recipe:2446))
    - 1 × [Snack H1~D10 (Trust1.3) 5m](materials.html#item:68500100)
-   - 1 crop, one of:
+   - 1 crop, 1 of:
       - [Sprouts](materials.html#item:10100100)
       - [Pineapple](materials.html#item:10097200)
       - [Millet](materials.html#item:10099700)
 - **[Luxury Snack A1~SSS10 (Trust1.3) 30m](materials.html#item:68500151)** ([Cook Lv 5](crafting.html#recipe:2457))
    - 1 × [Luxury Snack B1~SS5 (Trust1.3) 20m](materials.html#item:68500142)
-   - 1 crop, one of:
+   - 1 crop, 1 of:
       - [Green Apple](materials.html#item:10096600)
       - [Daikon Sprouts](materials.html#item:10096300)
 - **[Luxury Snack S1~SSS10 (Trust1.3) 50m](materials.html#item:68500160)** ([Cook Lv 5](crafting.html#recipe:2467))
@@ -150,7 +150,7 @@ Cook them with [Cook](job-farmer.md#skill:2040). Higher kinds add a fish from [F
 
 ### Restoring intimacy
 
-- ****Pet Doctor**: +1 per day.** Needs 10 Fame. The first visit also gives a candy worth +15. The doctor stands in three places:
+- ****Pet Doctor**: +1 per day.** Needs 10 Fame. The first visit also gives a candy worth +15. The doctor stands in 3 places:
    - **Pet Doctor** in the [Morg Pet Cafe](maps.html#map:10060000), [Morg City](maps.html#map:10060000)
       **Pet Doctor**
    - [Pet Doctor](maps.html#map:10062000) on [Tonka Island](maps.html#map:10062000)
@@ -165,7 +165,7 @@ Cook them with [Cook](job-farmer.md#skill:2040). Higher kinds add a fish from [F
 
 ## Act cubes
 
-- Act cubes teach your partner conditions, actions and skills for its AI. Use one while the partner is equipped.
+- Act cubes teach your partner conditions, actions and skills for its AI. Use 1 while the partner is equipped.
 - Get them from the [Act Cube Machine <Conditions>](maps.html#map:10031000) and the [Act Cube Machine <Action>](maps.html#map:10031000) in [Acronia Southern Plains](maps.html#map:10031000), or from monsters.
 - A partner learns up to **30 conditions** and **20 actions**.
 - Passive skills work as soon as they are learned.

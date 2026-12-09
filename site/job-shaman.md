@@ -4,7 +4,7 @@ Source page: [job-shaman.html](job-shaman.html)
 
 Base job · Spell User
 
-A job that masters the four elements, hits elemental weaknesses and gives weapons and armor an element.
+A job that masters the 4 elements, hits elemental weaknesses and gives weapons and armor an element.
 
 1. Shaman Base
 2. [Elementalist Expert](job-elementalist.md)
@@ -23,7 +23,7 @@ A job that masters the four elements, hits elemental weaknesses and gives weapon
 5. Talk to the **Spell User Master** and choose **Shaman**.
    **Spell User Master**
 6. When asked, **take off your armor**.
-7. Talk to the master again. You receive a [Fairy Jade](equipment.html#item:50052400) and learn one spell of your choice: [Fire Bolt](job-shaman.md#skill:3006), [Ice Arrow](job-shaman.md#skill:3029), [Earth Tremor](job-shaman.md#skill:3041) or [Thunder Bolt](job-shaman.md#skill:3017).
+7. Talk to the master again. You receive a [Fairy Jade](equipment.html#item:50052400) and learn 1 spell of your choice: [Fire Bolt](job-shaman.md#skill:3006), [Ice Arrow](job-shaman.md#skill:3029), [Earth Tremor](job-shaman.md#skill:3041) or [Thunder Bolt](job-shaman.md#skill:3017).
 
 ## Skills
 

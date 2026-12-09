@@ -7,11 +7,11 @@ Source page: [possession.html](possession.html)
 ## How it works
 
 - You can only possess a player within **30 levels** of you. You don't need to be in the same party.
-- You possess one equipment slot: **right hand** (weapon), **left hand** (shield), **chest** (accessory) or **body** (armor).
+- You possess 1 equipment slot: **right hand** (weapon), **left hand** (shield), **chest** (accessory) or **body** (armor).
 - An item someone possesses **doesn't lose durability**.
 - While possessing, your skills cost **twice the SP**.
 - You can't turn into a marionette while you possess someone.
-- One player can carry at most **3** possessors at a time.
+- 1 player can carry at most **3** possessors at a time.
 - While possessing, you can't pick up items, talk to NPCs or trade. Your HP, MP and SP regenerate.
 - Possession ends when the host's HP reaches 0.
 - The **Possession Catalog** lists the possession items on your map, with the stats they give.
@@ -47,7 +47,7 @@ Many attack and placement skills **can't** be used while you possess someone, fo
 
 ### Spirit skills
 
-- Each expert job, and the Joker, has one Spirit skill. It's a passive with Max Lv 1.
+- Each expert job, and the Joker, has 1 Spirit skill. It's a passive with Max Lv 1.
 - All of them give the **same bonus**. Only the name changes.
 - It doesn't raise the host's cast speed.
 

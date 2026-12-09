@@ -6,12 +6,12 @@ Player-versus-player fighting on some Dominion World maps.
 
 ## How to join
 
-1. Talk to a [Battle Tuner](maps.html#map:12021000) and choose to **join the Champion Battle**. One stands in each of these places:
+1. Talk to a [Battle Tuner](maps.html#map:12021000) and choose to **join the Champion Battle**. 1 stands in each of these places:
    - [Battle Tuner](maps.html#map:12021000) in [West Fort City](maps.html#map:12021000)
       **Battle Tuner**
    - [Battle Tuner](maps.html#map:12058000) in [Sky Tower Island](maps.html#map:12058000)
       **Battle Tuner**
-2. Go to one of the [battle maps](#battle-maps) and fight other participants.
+2. Go to 1 of the [battle maps](#battle-maps) and fight other participants.
 
 ## Battle maps
 
@@ -54,7 +54,7 @@ WRP (War Record Point) is your Champion Battle score, shown in the status window
 
 In a party, the WRP is split between the members on the same map near the fight, at least 1 each. The defeated player loses half the amount.
 
-Check your rank on a **WRP Ranking** board. One stands next to each [Battle Tuner](maps.html#map:12021000):
+Check your rank on a **WRP Ranking** board. 1 stands next to each [Battle Tuner](maps.html#map:12021000):
 
 - **WRP Ranking** in [West Fort City](maps.html#map:12021000)
    **WRP Ranking**

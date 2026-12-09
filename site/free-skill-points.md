@@ -13,7 +13,7 @@ Extra skill points you earn from quests and errands, on top of levelling up.
 
 1 point
 
-Open all four shops of the [Lv 35 Armor Quest](quest-lv35-armor.md), then talk to the [Elegant Lady](maps.html#map:10024000) in [Downtown](maps.html#map:10024000)
+Open all 4 shops of the [Lv 35 Armor Quest](quest-lv35-armor.md), then talk to the [Elegant Lady](maps.html#map:10024000) in [Downtown](maps.html#map:10024000)
 
 1 point
 
@@ -47,7 +47,7 @@ Take [Farmer Sam](maps.html#map:10057000)'s quest (no quest points needed) and d
 
 Find the 7 lost chicks around the village for **Charles** in the top-left barn and try to catch each one, then report back
 
-Six chicks are around [Fareast City](maps.html#map:10057000). **Piyo No. 7** is inside the barn with **Charles**
+6 chicks are around [Fareast City](maps.html#map:10057000). **Piyo No. 7** is inside the barn with **Charles**
 
 [Fareast City](maps.html#map:10057000)
 

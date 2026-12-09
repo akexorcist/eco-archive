@@ -2,11 +2,11 @@
 
 Source page: [knight-training.html](knight-training.html)
 
-The battle between the four factions.
+The battle between the 4 factions.
 
 ## What it is
 
-- Players fight in four teams: the **East Faction**, **West Faction**, **South Faction** and **North Faction**.
+- Players fight in 4 teams: the **East Faction**, **West Faction**, **South Faction** and **North Faction**.
 - Each faction scores points during the battle. The factions are ranked 1st to 4th at the end.
 - There is no death penalty. Your equipment loses no durability.
 - Some Knight Trainings have a maximum level.
@@ -48,7 +48,7 @@ The lobbies lead to these battlefields. The pins show where each faction arrives
 
 ### Rules
 
-Each Knight Training uses one of three rules:
+Each Knight Training uses 1 of 3 rules:
 
 - **Transport:** each faction has its own delivery area. Deliveries earn **Delivery Points**.
 - **Leader Battle:** each faction has a leader. Everyone sees a message when a faction loses its leader.
@@ -68,7 +68,7 @@ Each Knight Training uses one of three rules:
 - Each faction has an **Emblem** on the battlefield. Destroying another faction's Emblem earns points, and your side loses points when its own Emblem is destroyed.
 - In Transport, delivering to your side's delivery area earns points.
 - The General rule's buffs mention **Hero Points**. What earns them is not known.
-- Crystals appear during the battle. Destroying one scores points:
+- Crystals appear during the battle. Destroying 1 scores points:
    **Garnet** 1 point **Aquamarine** 3 points **Emerald** 5 points **Tourmaline** 50 points
 - Whoever destroys the Tourmaline becomes a **Hero** and scores double. If the Hero dies, it passes to whoever defeated them. If the Hero logs out, it passes to players nearby.
 - When the factions have different numbers of players, a handicap applies:
@@ -101,7 +101,7 @@ The best player in each category wins an award:
 | Collector | Items delivered |
 | Shield of Shield | Hide and Seek |
 | Rampage | Players |
-| Superman | Most damage taken in one life |
+| Superman | Most damage taken in 1 life |
 | Transport Expert | Shipments |
 | Bomber | Bombing |
 | Garbage Carrier | Shipments |

@@ -2,7 +2,7 @@
 
 Source page: [petals.html](petals.html)
 
-Six coloured petals, one for each element.
+6 coloured petals, 1 for each element.
 
 ## How to get petals
 

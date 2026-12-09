@@ -19,7 +19,7 @@ A job that casts stronger elemental spells, including large area attacks.
 1. Go to the [Guild Palace Lobby 1F](maps.html#map:10023000) in [Uptown](maps.html#map:10023000).
 2. Go inside and take the **elevator** to the [Guild Palace Lobby 3F](maps.html#map:10023000).
 3. Enter the room on the **east side** of the 3rd floor. This is the [Spell User Guild](maps.html#map:10023000).
-4. Talk to the **Spell User Master** and choose **Elementalist**. The master sends you to visit the four elemental fairies.
+4. Talk to the **Spell User Master** and choose **Elementalist**. The master sends you to visit the 4 elemental fairies.
    **Spell User Master**
 5. Travel to [Staff Desert](maps.html#map:10042000) and talk to the [Fire Fairy](maps.html#map:10042000).
    **Fire Fairy**
@@ -29,10 +29,10 @@ A job that casts stronger elemental spells, including large area attacks.
    **Wind Fairy**
 8. Travel to [East Cape](maps.html#map:10018000) and talk to the [Earth Fairy](maps.html#map:10018000).
    **Earth Fairy**
-   - You can visit the four fairies in any order.
-9. Return to the **Spell User Master** in the [Spell User Guild](maps.html#map:10023000) ([Guild Palace Lobby 3F](maps.html#map:10023000), east room) and answer his three questions. Answers: **Water → Fire → Wind**.
+   - You can visit the 4 fairies in any order.
+9. Return to the **Spell User Master** in the [Spell User Guild](maps.html#map:10023000) ([Guild Palace Lobby 3F](maps.html#map:10023000), east room) and answer his 3 questions. Answers: **Water → Fire → Wind**.
    - The questions ask for the strongest element in [East Cape](maps.html#map:10018000) (Water), [Snov Snowfield](maps.html#map:10002000) (Fire) and [Cape Southerin](maps.html#map:10046000) (Wind).
-   - A wrong answer fails the test. Visit all four fairies again before you retry.
+   - A wrong answer fails the test. Visit all 4 fairies again before you retry.
 10. When asked, **take off all your equipment**. The master gives you the Elementalist mark, and you are now an Elementalist.
 
 ## Skills
@@ -421,7 +421,7 @@ Lv 65
 ##### How to get
 
 - [Grass Dyed Crow Hat](equipment.html#item:50037151), [Grass Dyed Hunter Uniform(M)](equipment.html#item:50009550), [Grass Dyed Straw Sandals(M)](equipment.html#item:50064950), [Robe with Indigo Blue Sash(F)](equipment.html#item:50008150), **Samurai Slim Pants(F)** and [Seductive Straw Sandals(F)](equipment.html#item:50063850)
-   - From the [Lv 65 Armor Quest](quest-lv65-armor.md), one piece per **Queen Key**
+   - From the [Lv 65 Armor Quest](quest-lv65-armor.md), 1 piece per **Queen Key**
 - **Grass Dyed High Crow Hat**
    - From [Container 5](boxes.html#box:10022205)
 

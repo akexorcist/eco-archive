@@ -2,7 +2,7 @@
 
 Source page: [between-the-worlds.html](between-the-worlds.html)
 
-The three worlds meet at [Sky Tower Island](maps.html#map:10058000). Each world has its own [Sky Tower Island](maps.html#map:10058000), and the [Elevator Room](maps.html#map:10058000) in the tower links them.
+The 3 worlds meet at [Sky Tower Island](maps.html#map:10058000). Each world has its own [Sky Tower Island](maps.html#map:10058000), and the [Elevator Room](maps.html#map:10058000) in the tower links them.
 
 1. Go to [Sky Tower Island](maps.html#map:10058000) (Emil World) from [Morg City](maps.html#map:10060000).
 2. Walk into the **Sky Tower Door** in the middle of the island and choose to **go in**. You arrive in the [Elevator Room](maps.html#map:10058000).

@@ -26,7 +26,7 @@ A long-range job that attacks with bows and element arrows, with low defense and
 7. Collect **1** × [Cockko Wing](materials.html#item:10018208) and **1** × [Tree Branch](materials.html#item:10016605).
    - [Cockko Wing](materials.html#item:10018208) drops from [ChockKo](monsters.html#monster:10010000) on [Fareast Main Street](maps.html#map:10017000), [East Cape](maps.html#map:10018000), [Fruit Forest](maps.html#map:10030000) and [Lake Utena](maps.html#map:10032000).
    - [Tree Branch](materials.html#item:10016605) drops from [Small Tree](monsters.html#monster:30040003), a tree that doesn't attack. It grows on fields such as [Fareast Main Street](maps.html#map:10017000), [Acronia Forest](maps.html#map:10015000) and [East Cape](maps.html#map:10018000).
-8. Go to the [Weaponsmith](maps.html#map:10024000) in [Downtown](maps.html#map:10024000). Ask for an arrow to be made, and the **Weaponsmith** turns the two materials into a [Self-Made Arrow](materials.html#item:10026401).
+8. Go to the [Weaponsmith](maps.html#map:10024000) in [Downtown](maps.html#map:10024000). Ask for an arrow to be made, and the **Weaponsmith** turns the 2 materials into a [Self-Made Arrow](materials.html#item:10026401).
    **Weaponsmith**
 9. Return to the **Archer Master** in the [Archer Guild](maps.html#map:10023000) ([Guild Palace Lobby 2F](maps.html#map:10023000), north room) and hand over the arrow.
 10. When asked, **take off your armor**.

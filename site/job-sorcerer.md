@@ -24,9 +24,9 @@ A job with strong support spells and neutral magic stronger than the Wizard's, a
    - You need a **Northern Kingdom Pass** to enter [Northern Promenade](maps.html#map:10065000). The **Spell User Master** sells it.
 5. Travel to [Northern Promenade](maps.html#map:10065000).
 6. Enter the [Spell User Guild Headquarters' Lobby](maps.html#map:10065000), then go to the [Sorcerer Master Room](maps.html#map:10065000).
-7. Talk to the **Sorcerer**. He asks you to bring five items.
+7. Talk to the **Sorcerer**. He asks you to bring 5 items.
    **Sorcerer**
-8. Collect **1** of each item. All five drop from monsters.
+8. Collect **1** of each item. All 5 drop from monsters.
    - [Crystal](materials.html#item:10014300) from [Cyclops](monsters.html#monster:10340000)
    - [Snow Drop](materials.html#item:10009150) from [Pefang](monsters.html#monster:10440000)
    - [Willydoo Ball](materials.html#item:10025300) from [Willydoo](monsters.html#monster:10110000)
@@ -353,8 +353,7 @@ Lv 65
 
 ##### How to get
 
-- All pieces come from the [Lv 65 Armor Quest](quest-lv65-armor.md)
-   - One piece per **Queen Key**
+- All pieces come from the [Lv 65 Armor Quest](quest-lv65-armor.md), 1 piece per **Queen Key**
 
 #### Sage set
 

@@ -6,7 +6,7 @@ Raise a [Petite Crawler](partners.html#item:10007597) into a **Ride Crawler** yo
 
 ## Before you start
 
-- [Pierre](maps.html#map:10057000) in [Fareast City](maps.html#map:10057000) asks for one particular pet. Where to find them:
+- [Pierre](maps.html#map:10057000) in [Fareast City](maps.html#map:10057000) asks for 1 particular pet. Where to find them:
    | Pet | Where |
    |---|---|
    | [Puppy](partners.html#item:10048900) | The pet shop at [East Cape](maps.html#map:10018000) |
@@ -24,7 +24,7 @@ Raise a [Petite Crawler](partners.html#item:10007597) into a **Ride Crawler** yo
 
 ### 2. Trade a pet with Pierre
 
-- Go to [Fareast City](maps.html#map:10057000) and talk to [Pierre](maps.html#map:10057000), who stands with a group of small crawlers. He asks for one pet.
+- Go to [Fareast City](maps.html#map:10057000) and talk to [Pierre](maps.html#map:10057000), who stands with a group of small crawlers. He asks for 1 pet.
    **Pierre**
 - If his pet is hard to find, answer that you **promise to bring it**, then talk to him again. He offers to change his request **once**. This doesn't work if he first asked for the [Puppy](partners.html#item:10048900) or [Momo](partners.html#item:10052100).
 - Give him the pet. He gives you a [Petite Crawler](partners.html#item:10007597).

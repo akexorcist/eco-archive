@@ -15,7 +15,7 @@ Every recipe uses the same pattern, at the item maker's **Drug Create** menu:
 | 3. Make the hair colour | 1 × [Carrier Oil](materials.html#item:10001907) + 1 × coloured powder | 1,000 G | 99% |
 
 - An NPC item maker can do these for you if you don't have the crafting skill.
-- One extraction costs **1,000 G** whether you process 1 item or 100.
+- 1 extraction costs **1,000 G** whether you process 1 item or 100.
 
 ## Colours
 
@@ -52,7 +52,7 @@ Every recipe uses the same pattern, at the item maker's **Drug Create** menu:
 
 ## Good to know
 
-- **Nine colours can be made** from monster drops. The rest come from [boxes](boxes.md).
+- **9 colours can be made** from monster drops. The rest come from [boxes](boxes.md).
 - **There is no white hair dye.** The white-looking colour from [boxes](boxes.md) is **Silver Hair Color**, and it can't be made. [White Jerico](materials.html#item:10032811) is only used for Flying Garden paint.
 - **Race colours come from boxes.** The Titania colours and these drop from treasure boxes:
    - **Light Dominion Hair Color**

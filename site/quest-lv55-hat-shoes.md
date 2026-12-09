@@ -45,12 +45,12 @@ Errands that earn each Backpacker job line its Lv 55 **hat or shoes**.
 - Go to the [Igloo](maps.html#map:10051000) in [Eternal North Boundary](maps.html#map:10051000) and talk to **Ewan**. He wants to see your golems.
    **Ewan**
 - Bring 1 of each golem. He doesn't take them.
-   - [Veril Golem](crafting.html#recipe:1307)
-   - [Mandragora Golem](crafting.html#recipe:1310)
-   - [Ice Golem](crafting.html#recipe:1311)
-   - [Insmouse Golem](crafting.html#recipe:1312)
-   - [Tiny Golem](crafting.html#recipe:1316)
-   - [Electell Golem](crafting.html#recipe:1318)
+   - [Veril Golem](marionettes.html#marionette:10011500)
+   - [Mandragora Golem](marionettes.html#marionette:10019200)
+   - [Ice Golem](marionettes.html#marionette:10019300)
+   - [Insmouse Golem](marionettes.html#marionette:10019400)
+   - [Tiny Golem](marionettes.html#marionette:10022000)
+   - [Electell Golem](marionettes.html#marionette:10030001)
 - He gives you ****Business Shoes(F)**** (female) or ****Business Beret**** (male).
 
 ### 3. Ranger line: Hot-Blooded Red's Jericos
