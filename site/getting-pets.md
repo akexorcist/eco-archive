@@ -63,7 +63,7 @@ A dragon egg hatches into a dragon you can ride.
 
 ## Archer pets
 
-The first time an Archer-line character talks to [Lady Pamela](maps.html#map:10034000) in [Acronia Eastern Beach](maps.html#map:10034000) after meeting her, she offers 1 pet. Choose one:
+The first time a character with an Archer job talks to [Lady Pamela](maps.html#map:10034000) in [Acronia Eastern Beach](maps.html#map:10034000) after meeting her, she offers 1 pet. Choose one:
 
 **Lady Pamela**
 
@@ -72,7 +72,7 @@ The first time an Archer-line character talks to [Lady Pamela](maps.html#map:100
 
 ## Quest pets
 
-- **Crawlers:** finish the crawler quest on [Momo Plains](maps.html#map:10056000), then talk to **Pet Hermit** in the [Pet House](maps.html#map:10056000), [Momo Plains](maps.html#map:10056000). Merchant-line characters get a Crawler Carrier, such as the [Crawler Carrier (Green)](partners.html#item:10007581). Everyone else gets a Mini Carrier, such as the [Mini Carrier (Red)](partners.html#item:10007590). The colour is random.
+- **Crawlers:** finish the crawler quest on [Momo Plains](maps.html#map:10056000), then talk to **Pet Hermit** in the [Pet House](maps.html#map:10056000), [Momo Plains](maps.html#map:10056000). Characters with a Merchant job get a Crawler Carrier, such as the [Crawler Carrier (Green)](partners.html#item:10007581). Everyone else gets a Mini Carrier, such as the [Mini Carrier (Red)](partners.html#item:10007590). The colour is random.
    **Pet Hermit**
 - **Ride Crawler:** see the [Ride Crawler Quest](quest-ride-crawler.md).
 - **Gatling Cannon:** these [Quest Counter](quest-counter.md) quests reward a [Gatling Cannon](partners.html#item:10018900):

@@ -2,7 +2,7 @@
 
 Source page: [quest-lv55-armor.html](quest-lv55-armor.html)
 
-Errands that unlock each job group's **Lv 55 armor shop**.
+Errands that unlock each job group's **Lv 55 armor and hat shops**.
 
 ## Walkthrough
 
@@ -85,14 +85,31 @@ Errands that unlock each job group's **Lv 55 armor shop**.
    **Archer, Striker, Gunner**
    [**Protection Pants(M)** 5,800 G](equipment.html#item:50014050) [**Protection Shoes(M)** 32,200 G](equipment.html#item:50062050) [**Protection Set(Bottom)(F)** 38,000 G](equipment.html#item:50012650) [**Protection Jacket(M)** 55,000 G](equipment.html#item:50006850) [**Protection Suit(Top)(F)** 55,000 G](equipment.html#item:50004150)
 
-## Good to know
+### 4. Spell User and Miner hats: Miriaria
 
-- **Buy a **Space Time Key** (500 G) from the guild merchant before the Fighter delivery.** The 30 minutes are tight on the long road south.
-- **Any element works for Remia.** The element only changes which staff you get.
+- At a cafe [Quest Counter](quest-counter.md), take the delivery quest **Transport Material**. You have **15 minutes**.
+- Go to the [Master Sage's House](maps.html#map:10023000) in [Uptown](maps.html#map:10023000) and talk to the **Sage Master**. He gives you the **Book of 6 Principles** to deliver.
+   **Sage Master**
+- Go to [Northern Promenade](maps.html#map:10065000) and enter the [Spell User Guild Headquarters' Lobby](maps.html#map:10065000).
+- Step into the portal inside. Spell Users choose the [Headquarter Room](maps.html#map:10065000); other jobs go straight in.
+   - If you are asked to jump in, choose **Give up** to get the room list.
+- Talk to **Miriaria**. She takes the book, gives you a **Text Book** and opens her hat shop:
+   **Miriaria**
+   **Wizard, Sorcerer, Sage**
+   [**Moon Hat** 25,000 G](equipment.html#item:50025550) [**Star Hat** 25,000 G](equipment.html#item:50023150)
+   **Shaman, Elementalist, Enchanter**
+   [**Gorgeous Headband** 25,000 G](equipment.html#item:50025452)
+   **Warlock, Cabalist, Necromancer**
+   [**Black Chaos Hat** 30,000 G](equipment.html#item:50023351) [**Black Hat with a White Ribbon** 30,000 G](equipment.html#item:50025651)
+   **Miner (Tatarabe), Blacksmith, Engineer (Machinery)**
+   [**Geologist Bandana** 29,800 G](equipment.html#item:50021051) [**Miner Ribbon Bandana** 29,800 G](equipment.html#item:50025250)
+- Do the quest a second time. Miriaria gives you **1 skill point**.
 
 ## Related
 
 - [Lv 45 Armor Quest](quest-lv45-armor.md)
+- [Lv 55 Backpacker Hat & Shoes Quest](quest-lv55-hat-shoes.md)
+- [Lv 55 Fighter & Spell User Hat & Shoes Quest](quest-lv55-fsu-hat-shoes.md)
 - [Quest Counter](quest-counter.md)
 - [Northern Promenade](maps.html#map:10065000)
 - [Weapons & Armor](equipment.md)

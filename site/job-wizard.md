@@ -354,7 +354,7 @@ Lv 55
 - [Magic Robe(M)](equipment.html#item:50007050), [Magic Pants(M)](equipment.html#item:50014150) and [Magic Robe(F)](equipment.html#item:50003950)
    - From [Talented Astrologer Remia](shops.html#npc:11000383), a reward of the [Lv 55 Armor Quest](quest-lv55-armor.md)
 - [Moon Hat](equipment.html#item:50025550) and [Star Hat](equipment.html#item:50023150)
-   - From [Miriaria](shops.html#npc:11000385) after finishing her quest
+   - From [Miriaria](shops.html#npc:11000385), a reward of the [Lv 55 Armor Quest](quest-lv55-armor.md)
 - **Rolled Up Shoes(M)** and **Magic Shoes(F)**
    - From [Container 2](boxes.html#box:10022202)
    - From [Container 3](boxes.html#box:10022203)

@@ -35,7 +35,7 @@ Earn a **Jewel of Hope** from the [Emil Dragon](maps.html#map:21193000) and trad
 ### 4. Trade the Jewel of Hope
 
 - Return to [Strong Inspiration Man](maps.html#map:21193000) in [Abyss of the Depth](maps.html#map:21193000).
-- Choose **Male** or **Female**, then **Fighter**, **Spell User** or **Backpacker**. He takes the **Jewel of Hope** and gives you the full set of 1 random job line from that group.
+- Choose **Male** or **Female**, then **Fighter**, **Spell User** or **Backpacker**. He takes the **Jewel of Hope** and gives you the full set of 1 random job from that group.
    - Make room in your inventory first.
 
 ## Rewards

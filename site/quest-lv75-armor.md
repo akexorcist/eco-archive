@@ -30,7 +30,7 @@ Pass [Princess Chunsoon](maps.html#map:10023000)'s tests to buy the **Lv 75 armo
 
 ### 4. Buy your armor
 
-- Talk to [Princess Chunsoon](maps.html#map:10023000) again. She sells the armor for your job line:
+- Talk to [Princess Chunsoon](maps.html#map:10023000) again. She sells the armor for your job:
    **Swordsman, Blade Master, Bounty Hunter**
    [**Hunter Pants(M)** 13,000 G](equipment.html#item:50015700) [**Fluffy Headband** 42,000 G](equipment.html#item:50038500) [**Bounty Hunter Shoes(M)** 62,000 G](equipment.html#item:50065600) [**Hunter Boots(F)** 62,000 G](equipment.html#item:50016600) [**Hunter Jacket(M)** 84,000 G](equipment.html#item:60101300) [**Hunter Suit(F)** 97,000 G](equipment.html#item:60102400)
    **Fencer, Knight, Dark Stalker**
@@ -63,5 +63,6 @@ Pass [Princess Chunsoon](maps.html#map:10023000)'s tests to buy the **Lv 75 armo
 ## Related
 
 - [Lv 65 Armor Quest](quest-lv65-armor.md)
+- [Lv 70 Armor Shop](lv70-armor-shop.md)
 - [Quest Counter](quest-counter.md)
 - [Uptown](maps.html#map:10023000)

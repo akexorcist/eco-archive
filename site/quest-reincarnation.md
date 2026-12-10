@@ -45,8 +45,8 @@ Be reborn into the higher form of your race and get your **Chronicle job**.
    - **50** [Pearl Soul](materials.html#item:10048015) or **1** [Great Pearl Soul](materials.html#item:10048016) make **1** [Talisman of 100 Battles Practice](crafting.html#recipe:77).
    - **250** [Pearl Soul](materials.html#item:10048015) or **5** [Great Pearl Soul](materials.html#item:10048016) make **1** [Proof of Soul Business Talent (Event)](crafting.html#recipe:2272).
 - Look inside the **White Book** again.
-- Fight the opponent of your job line.
-   | Job line | Opponent | Chronicle job |
+- Fight the opponent for your job.
+   | Jobs | Opponent | Chronicle job |
    |---|---|---|
    | [Swordsman](job-swordsman.md) | **Kamui** | [Gladiator](job-gladiator.md) |
    | [Fencer](job-fencer.md) | **Risel** | [Guardian](job-guardian.md) |

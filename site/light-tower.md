@@ -367,7 +367,7 @@ A tower of many floors, reached by airship from [Morg City](maps.html#map:100600
 
 ## NPCs
 
-- [Immobile Merchant](maps.html#map:20163000) on the [Light Tower Upper Floor](maps.html#map:20163000) runs a [shop](shops.html#npc:11000875).
+- [Immobile Merchant](maps.html#map:20163000) on the [Light Tower Upper Floor](maps.html#map:20163000) sells [Lv 70 armor](lv70-armor-shop.md).
    **Immobile Merchant**
 - [Suspicious Man](maps.html#map:20146000) on the [Light Tower Bottom Floor](maps.html#map:20146000) has the [Turbo Engine](crafting.html#recipe:355) for the [Flying Garden Parts](flying-garden-parts.md) quest.
    **Suspicious Man**

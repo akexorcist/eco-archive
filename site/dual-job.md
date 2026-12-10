@@ -2,7 +2,7 @@
 
 Source page: [dual-job.html](dual-job.html)
 
-A **Dual Job** lets you use skills from a second job line while you keep your own job.
+A **Dual Job** lets you use skills from a second job while you keep your own job.
 
 - Your Job Level starts again from **1** in the Dual Job, and the cap becomes Job Lv **110**.
 - Each skill unlocks 1 level at a time as your Dual Job Level goes up. In the game's Dual Job window, skills whose maximum level differs from the original job's are shown in red.
@@ -49,7 +49,7 @@ A **Dual Job** lets you use skills from a second job line while you keep your ow
 **Orthos**
 
 - You can only have **one** system at a time. Each system keeps its own Dual Job EXP, so changing systems doesn't lose progress.
-- The Joker line can't be taken as a Dual Job. A [Joker](job-joker.md) can still take another system.
+- The Joker jobs can't be taken as a Dual Job. A [Joker](job-joker.md) can still take another system.
 - You can take your own job's system, for example [Swordsman](job-swordsman.md) as a [Gladiator](job-gladiator.md).
 - A [Merchant](job-merchant.md) Dual Job doesn't let you open a stall without a golem.
 

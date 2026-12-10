@@ -22,7 +22,7 @@ Help shopkeepers in Acropolis open their **armor and shoe** shops.
    | Below 20 | 170 × [Tree Branch](materials.html#item:10016605) 10 × [Timber](materials.html#item:10016300) 40 × [Pebble](materials.html#item:10014600) 10 × [Solid Pebble](materials.html#item:10014650) 10 × [Iron Lump](materials.html#item:10015600) 40 × [Bone](materials.html#item:10006600) |
    | 20 and higher | 1 of each:[Flame Summonstone](materials.html#item:10011201) [Water Summonstone](materials.html#item:10011203) [Earth Summonstone](materials.html#item:10011205) [Wind Summonstone](materials.html#item:10011207) or 1 of each:[Light Summonstone](materials.html#item:10011210) [Dark Summonstone](materials.html#item:10011209) |
 - Bring the items back. He opens his shop of **metal armor** for Swordsman, Fencer, Scout, Archer ([Archer Mail](equipment.html#item:60001300)) and Ranger ([Camouflage Armor](equipment.html#item:60000050)):
-   **Swordsman, Fencer and Scout lines**
+   **Swordsman, Fencer and Scout jobs**
    [**Warrior Armor** 33,750 G](equipment.html#item:60001600)
    **Swordsman, Blade Master, Bounty Hunter**
    [**Swordsman Armor(F)** 45,000 G](equipment.html#item:60002300) [**Swordsman Armor(M)** 45,000 G](equipment.html#item:60001400)

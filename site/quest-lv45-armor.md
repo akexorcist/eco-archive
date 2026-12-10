@@ -2,11 +2,11 @@
 
 Source page: [quest-lv45-armor.html](quest-lv45-armor.html)
 
-Short quests that unlock the **Lv 45 armor** shops for each job line.
+Short quests that unlock the **Lv 45 armor** shops for each job.
 
 ## Before you start
 
-- Each shopkeeper only sells the armor of **your current job line**. A Druid, for example, sees the Vates line armor. Change line later and the shop changes.
+- Each shopkeeper only sells the armor of **your current job**. A Druid, for example, sees the Vates jobs armor. Change job later and the shop changes.
 - Do the quest for your job group: Fighter, Spell User or Backpacker.
 
 ## Walkthrough
@@ -17,7 +17,7 @@ Short quests that unlock the **Lv 45 armor** shops for each job line.
    **Arus's Mother**
 - She asks you to find her son. Go to [Uptown](maps.html#map:10023000) and talk to [Apprentice Blacksmith Arus](maps.html#map:10023000).
    **Apprentice Blacksmith Arus**
-- Return to **Arus's Mother**. She opens the shop for your job line:
+- Return to **Arus's Mother**. She opens the shop for your job:
    **All Fighter jobs**
    Expert jobs and later only.
    [**Old Brooch** 10,000 G](equipment.html#item:50052900)
@@ -39,7 +39,7 @@ Short quests that unlock the **Lv 45 armor** shops for each job line.
 - Enter the portal again and choose the [Sorcerer Master Room](maps.html#map:10065000). Talk to the **Sorcerer**. He tells you she would feel better with a flower.
    **Sorcerer**
 - Go back to the [Secret Headquarter Room](maps.html#map:10065000) and talk to the **Fallen Titania**. She takes the [Flower](materials.html#item:10005300).
-- Talk to the **Sorcerer** once more, then return to the **Fallen Titania**. She opens the shop for your job line:
+- Talk to the **Sorcerer** once more, then return to the **Fallen Titania**. She opens the shop for your job:
    **All Spell User jobs**
    Expert jobs and later only.
    [**Spell Brooch** 10,000 G](equipment.html#item:50052700)
@@ -58,7 +58,7 @@ Short quests that unlock the **Lv 45 armor** shops for each job line.
    **Ryu**
 - Go to [Uptown](maps.html#map:10023000) and talk to [Sapane](maps.html#map:10023000) on the east side.
    **Sapane**
-- Return to Ryu. He opens the shop for your job line:
+- Return to Ryu. He opens the shop for your job:
    **All Backpacker jobs**
    Expert jobs and later only.
    [**Key Brooch** 10,000 G](equipment.html#item:50052800)

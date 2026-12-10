@@ -2,16 +2,16 @@
 
 Source page: [quest-lv55-hat-shoes.html](quest-lv55-hat-shoes.html)
 
-Errands that earn each Backpacker job line its Lv 55 **hat or shoes**.
+Errands that earn each of the 4 Backpacker jobs its Lv 55 **hat or shoes**.
 
 ## Before you start
 
-- Each quest is only for its own job line, including the Expert and Technical jobs of that line.
-- The Farmer and Ranger NPCs take **1** of each item.
+- Each quest is only for its own jobs, including their Expert and Technical jobs.
+- The Farmer, Ranger and Miner NPCs take **1** of each item.
 
 ## Walkthrough
 
-### 1. Farmer line: the Iron City cafe
+### 1. Farmer jobs: the Iron City cafe
 
 - Go to the [Iron City Cafe](maps.html#map:10063100) in [Upper Iron City](maps.html#map:10063100) and talk to the **Cafe Employee**. She needs ingredients for her menu.
    **Cafe Employee**
@@ -40,7 +40,7 @@ Errands that earn each Backpacker job line its Lv 55 **hat or shoes**.
    - [Marshmallow](crafting.html#recipe:401)
 - She gives you ****Farm Lady Rubber Band Hat**** (female) or ****Lumberjack Boots(M)**** (male).
 
-### 2. Merchant line: Ewan's golems
+### 2. Merchant jobs: Ewan's golems
 
 - Go to the [Igloo](maps.html#map:10051000) in [Eternal North Boundary](maps.html#map:10051000) and talk to **Ewan**. He wants to see your golems.
    **Ewan**
@@ -53,7 +53,7 @@ Errands that earn each Backpacker job line its Lv 55 **hat or shoes**.
    - [Electell Golem](marionettes.html#marionette:10030001)
 - He gives you ****Business Shoes(F)**** (female) or ****Business Beret**** (male).
 
-### 3. Ranger line: Hot-Blooded Red's Jericos
+### 3. Ranger jobs: Hot-Blooded Red's Jericos
 
 - Go to [Battleship Island](maps.html#map:10035000) and talk to [Hot-Blooded Red](maps.html#map:10035000). He collects Jericos.
    **Hot-Blooded Red**
@@ -72,8 +72,35 @@ Errands that earn each Backpacker job line its Lv 55 **hat or shoes**.
    - [White Jerico](materials.html#item:10032811)
 - He gives you ****Safari Boots(F)**** (female) or ****Safari Boots(M)**** (male).
 
+### 4. Miner jobs: the Ore Doctor's samples
+
+- Go to [Malchut Dock](maps.html#map:20023000) and talk to the [Ore Doctor](maps.html#map:20023000).
+   **Ore Doctor**
+- Agree to help. He gives you an **Ore Sample List(Event)**.
+- Bring 1 of each:
+   - [Pebble](materials.html#item:10014600)
+   - [Solid Pebble](materials.html#item:10014650)
+   - [Rock Salt](materials.html#item:10008400)
+   - [Clay](materials.html#item:10015400)
+   - [Flint](materials.html#item:10014750)
+   - [Iron Lump](materials.html#item:10015600)
+   - [Copper Lump](materials.html#item:10015700)
+   - [Silver Lump](materials.html#item:10015710)
+   - [Gold Lump](materials.html#item:10015300)
+   - [Flame Iron](materials.html#item:10015701)
+   - [Ice Iron](materials.html#item:10015703)
+   - [Glass Material](materials.html#item:10019304)
+   - [Flame Summonstone](materials.html#item:10011201)
+   - [Water Summonstone](materials.html#item:10011203)
+   - [Earth Summonstone](materials.html#item:10011205)
+   - [Wind Summonstone](materials.html#item:10011207)
+   - [Dark Summonstone](materials.html#item:10011209)
+   - [Light Summonstone](materials.html#item:10011210)
+- He gives you ****Geologist Sandals(F)**** or ****Geologist Sandals(M)****.
+
 ## Related
 
 - [Lv 55 Armor Quest](quest-lv55-armor.md)
+- [Lv 55 Fighter & Spell User Hat & Shoes Quest](quest-lv55-fsu-hat-shoes.md)
 - [Marionettes & Golems](marionettes.md)
 - [Weapons & Armor](equipment.md)

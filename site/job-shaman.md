@@ -436,7 +436,7 @@ Lv 55
 - [Festive Robe(M)](equipment.html#item:50007150), [Festive Capri Pants(M)](equipment.html#item:50014250) and [Festive Robe(F)](equipment.html#item:50004050)
    - From [Talented Astrologer Remia](shops.html#npc:11000383), a reward of the [Lv 55 Armor Quest](quest-lv55-armor.md)
 - [Gorgeous Headband](equipment.html#item:50025452)
-   - From [Miriaria](shops.html#npc:11000385) after finishing her quest
+   - From [Miriaria](shops.html#npc:11000385), a reward of the [Lv 55 Armor Quest](quest-lv55-armor.md)
 - **Fairy Headband**
    - From [Wooden Box 7](boxes.html#box:10022407)
    - From [Treasure Chest 8](boxes.html#box:10022108)

@@ -2,7 +2,7 @@
 
 Source page: [jobs.html](jobs.html)
 
-Each row is one job line: base job, Expert job, Technical job, then Chronicle job.
+Each row is one set of jobs: base job, Expert job, Technical job, then Chronicle job.
 
 [**Scout** Base](job-scout.md) [**Assassin** Expert](job-assassin.md) [**Commando** Technical](job-commando.md) [**Eraser** Chronicle](job-eraser.md)
 

@@ -418,7 +418,7 @@ Lv 55
 - [Black Chaos Robe(M)](equipment.html#item:50004551) and [Black Chaos Robe(F)](equipment.html#item:50007351)
    - From [Talented Astrologer Remia](shops.html#npc:11000383), a reward of the [Lv 55 Armor Quest](quest-lv55-armor.md)
 - [Black Chaos Hat](equipment.html#item:50023351) and [Black Hat with a White Ribbon](equipment.html#item:50025651)
-   - From [Miriaria](shops.html#npc:11000385) after finishing her quest
+   - From [Miriaria](shops.html#npc:11000385), a reward of the [Lv 55 Armor Quest](quest-lv55-armor.md)
 - **Black Chaos Shoes(M)**, **Black Chaos Shoes(F)**, **Light Purple Chaos Shoes(M)**, **Light Purple Chaos Robe(F)**, **Lettuce Chaos Shoes(F)** and **Light Purple Hat with a White**
    - From [Container 2](boxes.html#box:10022202)
    - From [Container 3](boxes.html#box:10022203)

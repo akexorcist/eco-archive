@@ -433,7 +433,7 @@ Lv 55
 - [Geologist Arm Guard(M)](equipment.html#item:50004250), [Miner Pants(M)](equipment.html#item:50012850), [Geologist Arm Guard(F)(Drapery)](equipment.html#item:50007450) and [Geologist Pants(M)](equipment.html#item:50014350)
    - From [Novice Adventurer Porol](shops.html#npc:11000384), a reward of the [Lv 55 Armor Quest](quest-lv55-armor.md) twice
 - [Geologist Bandana](equipment.html#item:50021051) and [Miner Ribbon Bandana](equipment.html#item:50025250)
-   - Sold by [Miriaria](shops.html#npc:11000385)
+   - From [Miriaria](shops.html#npc:11000385), a reward of the [Lv 55 Armor Quest](quest-lv55-armor.md)
 - **Geologist Sandals(M)**, **Geologist Sandals(F)** and **Geologist Arm Guard(F)(Bear Top)**
    - From [Container 2](boxes.html#box:10022202)
    - From [Container 3](boxes.html#box:10022203)
