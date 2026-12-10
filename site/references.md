@@ -4,7 +4,9 @@ Source page: [references.html](references.html)
 
 Emil Chronicle Online and its game assets belong to their respective owners. This is a fan site and is not affiliated with them.
 
+- [Nekogame ECO](https://eco.nekogame.com/)
 - [Nekogame ECO Wiki](https://eco.nekogame.com/wiki)
+- [Nekogame ECO game features](https://eco.nekogame.com/features)
 - [ECO SAKURA guide](https://eco-sakura.com/guide)
 - [Atomix ECO Wiki](https://atomix-eco.fandom.com/wiki/Atomix_Emil_Chronicle_Online_Wiki)
 - [PineappleChan's blog](https://pineapplechan.blogspot.com)
@@ -17,6 +19,7 @@ Emil Chronicle Online and its game assets belong to their respective owners. Thi
 - [ECO 本スレwiki (archived)](https://web.archive.org/web/2025/https://w.atwiki.jp/nejitsu2_eco/)
 - [moefeather blog](https://moefeather.net/)
 - [Emil Chronicle Online official site (Wayback Machine)](https://web.archive.org/web/2008/http://www.econline.jp/saga/)
+- [ECO Net Store lottery pages (Wayback Machine)](https://web.archive.org/web/2012/http://econline.gungho.jp/econetstore/)
 - [Emil Chronicle Online official blog (archived)](http://manchi.extrem.ne.jp/ecohp/eco-blog/eco-blog.livedoor.biz/)
 - [4Gamer.net](https://www.4gamer.net/games/020/G002086/)
 - [GAME Watch](https://game.watch.impress.co.jp/)

@@ -6,8 +6,13 @@ Ruins on [Mai Mai Island](maps.html#map:10059000).
 
 ## How to enter
 
-- Enter the [Mai Mai Ruins 1st Deck](maps.html#map:20164000) from [Mai Mai Island](maps.html#map:10059000). To reach the island, see [Airships & Rides](airships-and-rides.md).
+- Go to [Mai Mai Island](maps.html#map:10059000) and climb the rope next to the [Expeditionary Gunner](maps.html#map:10059000) up to the ruins.
+   **Expeditionary Gunner**
+- Enter the [Mai Mai Ruins 1st Deck](maps.html#map:20164000).
    [Mai Mai Island](maps.html#map:10059000)
+
+## Lv 90 Weapon Quest
+
 - [Machinery Representative](maps.html#map:20164000) on the [Mai Mai Ruins 1st Deck](maps.html#map:20164000) gives the [Lv 90 Weapon Quest](quest-lv90-weapon.md).
    **Machinery Representative**
 
@@ -43,6 +48,5 @@ Ruins on [Mai Mai Island](maps.html#map:10059000).
 
 - [Lv 90 Weapon Quest](quest-lv90-weapon.md)
 - [Bosses](bosses.md)
-- [Airships & Rides](airships-and-rides.md)
 - [Baobab Forest](baobab-forest.md)
 - [All Maps](maps.md)

@@ -2,116 +2,218 @@
 
 Source page: [city-defense-battle.html](city-defense-battle.html)
 
-The battle to defend [West Fort City](maps.html#map:12021000) from the DEM, and the CP it pays.
-
-## What it is
-
-- Every player in the Dominion World can join. Everyone who joins defends the city together.
-- A win pays **CP**, the points you spend at the [CP shops](#cp-shops).
+The weekly war against the DEM in the Dominion World, also called **OD War**, and the CP it pays.
 
 ## How to join
 
-1. Go to [Silk Gate Passage](maps.html#map:12021000) from [West Fort City](maps.html#map:12021000).
-2. During registration, talk to **Receptionist - Badera** and choose to **join the battle**.
+- You need 30 Fame.
+
+### Battles at West Fort City
+
+- During registration, go to [Silk Gate Passage](maps.html#map:12021000) from [West Fort City](maps.html#map:12021000) and talk to 1 of the receptionists:
    **Receptionist - Badera**
-3. Talk to the **Silk Gate Gate Keeper** and choose **Ready**. You enter the battlefield at once.
-   **Silk Gate Gate Keeper**
+   - **Receptionist - Guru**
+   - **Receptionist - Eckert**
+   - **Receptionist - Bauri**
+   - **Receptionist - Badera**
+- Choose to **join the battle**.
+
+### Other battles
+
+- During registration, go to [Battleship Island Underground](maps.html#map:22197000) from [Battleship Island](maps.html#map:12035000) and register with a **Battle Reception** NPC.
+
+### Good to know
+
+- Logging out before the start cancels your entry. So does going anywhere other than the battle map, [Silk Gate Passage](maps.html#map:12021000) or [Battleship Island Underground](maps.html#map:22197000).
+- If you return to your save point, you come back where you entered the battle after about 60 seconds.
+
+## Battle types
+
+### Defense Battle
+
+- Keep the [battle gauge](#battle-gauge) above 0% for 30 minutes to win. At 0% the battle is lost.
+- The map is picked at random from [West Fort City](maps.html#map:12021000), [Underground Water Facility](maps.html#map:22198000) and the maps the Dominion reached in the last Strategy Battle.
+- [West Fort City](maps.html#map:12021000) and [Underground Water Facility](maps.html#map:22198000) start at 100%. The other maps keep their gauge from the last Strategy Battle, at least 50%.
+- A win:
+   - Starts the Strategy Battle the same day
+   - Gives players who fought well a priority entry to it, 5 minutes before normal registration
+   - Starts a [CP shop](#cp-shops) discount from the next day
+- A loss:
+   - Pays less EXP and CP
+   - Cancels that day's Strategy Battle
+   - Resets the battle gauge of every map
+   - Starts a Recapture Battle at [West Fort City](maps.html#map:12021000) or [Underground Water Facility](maps.html#map:22198000)
+
+### Recapture Battle
+
+- Bring back all 7 [Symbols](#symbols) to win. There is no time limit and no way to lose.
+- It has no player limit, commands or battle gauge, and pays no CP.
+- Until it is won:
+   - At [West Fort City](maps.html#map:12021000), the NPCs and shops can't be used
+   - At [Underground Water Facility](maps.html#map:22198000), the way to [Underground Waterway](maps.html#map:22199000) is closed, and some Dominion World quests and events stop
+- Join it at a receptionist, or go into [Underground Water Facility](maps.html#map:22198000) from [Battleship Island Underground](maps.html#map:22197000).
+
+### Strategy Battle
+
+- It is fought on 4 maps at once. [Underground Water Facility](maps.html#map:22198000) is always the 1st. [Toraji Dikoya](maps.html#map:12101000), [Iron Volcano Energy Plant](maps.html#map:12064000) and [Iron South Ruins](maps.html#map:12063000) follow in random order.
+- Complete the map's commands to open the warp portal to the next map. You can go back to earlier maps.
+- Each map's battle gauge starts at half its value at the end of the Defense Battle.
+- A map you reach can be picked for the next Defense Battle.
+- [Toraji Dikoya](maps.html#map:12101000), [Iron Volcano Energy Plant](maps.html#map:12064000) or [Iron South Ruins](maps.html#map:12063000) at 100% opens as a normal map until the next Defense Battle.
+- The battle ends with 1 of these results. A better result gives better rewards:
+   | Result | Condition |
+   |---|---|
+   | Failure | You stay on the 1st map, [Underground Water Facility](maps.html#map:22198000) |
+   | Success | You reach the 2nd map or further |
+   | Great Success | The 4th map at 100% |
+   | Complete Success | All 4 maps at 100% |
+
+## Commands
+
+- Commands are missions that pop up in the **Command** window during Defense and Strategy Battles. Everyone on the map shares them, and new ones appear as the battle goes on.
+- Success raises the battle gauge, and can start a helpful effect or raise rewards. Failure lowers the gauge or helps the DEM.
+- **Light blue** commands are the important ones.
+- The missions you can get:
+   | Command | What to do |
+   |---|---|
+   | Don't let the battle gauge reach 0% | Keep the gauge above 0% until the Defense Battle ends |
+   | Make the battle gauge 100% | Hold the map's gauge at 100% |
+   | Destroy Enemy Symbol No. 1–7 | Destroy any of the enemy Symbols |
+   | Defeat the commander DEM | Defeat the leader it names:[DEM-Ainspada](monsters.html#monster:19010141) [DEM-Zweiun Gear](monsters.html#monster:19010142) [DEM-Dry Launcher](monsters.html#monster:19010143) |
+   | Defend Symbol No. 1–7 | Keep the Symbol standing until the battle ends |
+   | Re-activate Symbol No. 1–7 | Clear the Symbol Remains and use its activation device |
+   | Defeat | Defeat set monsters, often within a time limit |
+   | Escort | Keep an NPC alive until it arrives or for a set time |
+   | Go to a place | Reach a marked place within a time limit |
+   | Keep enemies away | Keep set monsters away from a Symbol or a place for a set time |
+   | Destroy devices | Destroy door or barrier devices |
+
+## Battle gauge
+
+- The battle gauge shows the Dominion side in blue and the DEM side in red. Each battle map has its own.
+- It shows in the **War Condition** window, with the time left.
+- A high gauge at the end of a battle:
+   - Carries over in part to the next battle
+   - Raises the rewards
+   - Opens some maps as normal maps
+- Between battles, check each map's gauge on the **WRP Ranking** board in [West Fort City](maps.html#map:12021000). [West Fort City](maps.html#map:12021000) and [Underground Water Facility](maps.html#map:22198000) aren't shown.
+
+## Symbols
+
+- 7 Symbols stand on the Defense Battle map.
+   [West Fort City](maps.html#map:12021000)
+- Heal a Symbol with any healing skill.
+- A destroyed Symbol leaves **Symbol Remains**. Destroy the remains, then use the Symbol's activation device, such as **Symbol No. 1 - Activation Device**.
+- A Symbol comes back with about half its HP.
 
 ## Rules
 
-- **Defend the 7 Symbols** in the city for 45 minutes. If all 7 are destroyed, the battle is lost.
-- **The DEM come in waves.** A new wave appears around every Symbol each minute. Some waves are stronger and bring a **Champ DEM**.
-- **Champ DEM take only 1/10 damage** from players who aren't Field Champions.
-- **[Field Champions](champion-battle.md#field-champions)** are the top 10 players of the [WRP](champion-battle.md#wrp) (War Record Point) ranking. You earn WRP by winning PvP fights in the [Champion Battle](champion-battle.md) on the Dominion World maps.
-- **Every player gets a Symbol repair skill** during the battle. Backpacker jobs repair more with it.
-- **Use the traps** that lie around the battlefield against the DEM.
-- Up to 600 players can join.
+- **Champ monsters take 1/10 damage** from players without **Champion Monster Killer**. [Field Champions](champion-battle.md#field-champions) give it to the players around them.
+- **Field Champions** are the top 10 of the [WRP](champion-battle.md#wrp) ranking.
+- Enemies arrive every minute, up to 30 times in a Defense Battle.
+- **Drummed Explosives** and **Time Trap: Bomb** work on the battle maps.
+- Allied NPCs fight beside you. Heal and buff them like Symbols.
 
-## Earning CP
+## Rewards
 
-- A win pays up to **3,000 CP**. Field Champions get 1.5 × as much, up to **4,500 CP**.
-- A loss pays 0.75 × your share. A win always pays at least 200 CP.
-- Your share depends on:
-   - How many Symbols survive
-   - The DEM you hit and the damage you deal
-   - The Symbols you repair, 12 CP per repair
-   - Your deaths: each one lowers your CP
-- The main story in the Dominion World, [World in Motion](story-the-world-begins-to-move.md), gives a one-time 50 CP.
+- Defense and Strategy Battles pay EXP and CP for your contribution. Raise it by:
+   - Damaging and defeating enemies
+   - Healing, supporting and reviving allies and Symbols
+   - Using the Field Champion skill
+   - Completing commands
+- Joining without fighting, or contributing too little, cuts the reward a lot.
+- The battle result and gauge also change the reward.
+- Being revived where you fall keeps your contribution. Returning to your save point lowers it.
+- See [CP](cp.md) for CP caps, other ways to get CP and the CP shops.
 
-### CP quests
+## Maps and monsters
 
-Talk to the [Resistance Receptionist](maps.html#map:12058000) in [Sky Tower Island](maps.html#map:12058000) and choose the **CP quest**. Both quests can be done as a party and have a 120-minute time limit.
+- Each battle map and the bosses its commands send you after.
 
-**Resistance Receptionist**
+### [West Fort City](maps.html#map:12021000)
 
-| Quest | Hunt | Where | Reward |
-|---|---|---|---|
-| **Night patrol (Party)** | 20 × [Magi](monsters.html#monster:14270100) 20 × [Red Necro Bat](monsters.html#monster:10020100) 20 × [Sky Blue Mini Demon](monsters.html#monster:10240300) | [Hell Desert (Night)](maps.html#map:12020001) [Golden Bridge (Night)](maps.html#map:12019001) | 400 G 150 CP |
-| **Destroy the Scout Plane! (Party)** | 30 × [Maoa](monsters.html#monster:14310000) | [Step Canyon](maps.html#map:12028000) [Hell Desert](maps.html#map:12020000) [Golden Bridge](maps.html#map:12019000) | 300 G 100 CP |
+- Used in:
+   - [Defense Battle](#defense-battle)
+   - [Recapture Battle](#recapture-battle)
 
-## CP shops
+### [Anti WF Weapon - Armada](monsters.html#monster:14630000)
 
-2 NPCs sell items for CP. Prices change with the day of the week:
+### [DEM-Mammoth](monsters.html#monster:14710006)
 
-- Sunday: 80% of the prices below
-- Friday and Saturday: 120% of the prices below
+### [Mother bit](monsters.html#monster:10971707)
 
-### Resistance Sentinel
+### [DEM - Imitate type F1](monsters.html#monster:90010028)
 
-Talk to the [Resistance Sentinel](maps.html#map:12021000) in [West Fort City](maps.html#map:12021000) and choose the reward items.
+### [Underground Water Facility](maps.html#map:22198000)
 
-**Resistance Sentinel**
+- Used in:
+   - [Defense Battle](#defense-battle)
+   - [Recapture Battle](#recapture-battle)
+   - [Strategy Battle](#strategy-battle)
 
-| Item | Price |
-|---|---|
-| **Military Energy Drink** | 50 CP |
-| **Military Magic Drink** | 50 CP |
-| **Military Power Drink** | 50 CP |
-| **Military Mobile Heal Potion** | 100 CP |
-| **Military Mobile Magic Potion** | 100 CP |
-| **Military Mobile Stamina Potion** | 100 CP |
-| [Black Eyeball](materials.html#item:10063809) | 1,000 CP |
-| [Gold Eyeball](materials.html#item:10063800) | 1,000 CP |
-| [Green Eyeball](materials.html#item:10063804) | 1,000 CP |
-| [Big Hairband (Blue)](equipment.html#item:50105603) | 1,000 CP |
-| [Big Hairband (Green)](equipment.html#item:50105605) | 1,000 CP |
-| [Big Hairband (White)](equipment.html#item:50105614) | 1,000 CP |
-| [Blade Ornaments](equipment.html#item:50076100) | 1,500 CP |
-| [Blade Ornaments (Dual)](equipment.html#item:50076101) | 2,000 CP |
-| [Simple Tank Top (F): Black](equipment.html#item:50001462) | 2,000 CP |
-| [Simple Tank Top (M): Black](equipment.html#item:50002762) | 2,000 CP |
-| [Damaged Jeans (Black)](equipment.html#item:50068601) | 3,000 CP |
-| [Dominion Steel](materials.html#item:10011309) | 5,000 CP |
-| [Dragons Skull](materials.html#item:10063600) | 5,000 CP |
-| [Full Face Helmet (Blue)](equipment.html#item:50105300) | 5,000 CP |
-| [Full Face Helmet (Green)](equipment.html#item:50105305) | 5,000 CP |
-| [Full Face Helmet (Pink)](equipment.html#item:50105315) | 5,000 CP |
-| [Full Face Helmet (White)](equipment.html#item:50105314) | 5,000 CP |
-| [Gaudy Wing Helm](equipment.html#item:50027900) | 5,000 CP |
-| [Centurion Armor (HG)](equipment.html#item:60112101) | 10,000 CP |
-| [Griel Cap](equipment.html#item:50103600) | 10,000 CP |
-| [Battlefield Coat](equipment.html#item:60111900) | 15,000 CP |
-| [Mini Maid Uniform (F)](equipment.html#item:60113400) | 20,000 CP |
-| [Griel Suits (F)](equipment.html#item:60110300) | 20,000 CP |
-| [Bike (Blue)](partners.html#item:10063050) | 30,000 CP |
-| [Bike (Green)](partners.html#item:10063054) | 30,000 CP |
-| [Vagrant Manteau](equipment.html#item:50057650) | 50,000 CP |
-| [Off Road Buggy](partners.html#item:10074600) | 60,000 CP |
+### [DEM-Titan](monsters.html#monster:14700004)
 
-### Supplier Doga
+### [DEM-Tobrends](monsters.html#monster:17580001)
 
-Talk to **Supplier Doga** in [Silk Gate Passage](maps.html#map:12021000) and choose the CP reward items or the bargains.
+### [Mother bit](monsters.html#monster:10971707)
 
-**Supplier Doga**
+### [DEM - Imitate type F1](monsters.html#monster:90010028)
 
-| Item | Price |
-|---|---|
-| **Drummed Explosives** | 30 CP |
-| **Time Trap: Bomb** | 80 CP |
-| [Dragon Scale](quest-lv99-weapon.md#item:10067000) | 3,000 CP |
-| [Ancient Spear](quest-lv99-weapon.md#item:10067700) | 15,000 CP |
-| [Ancient Two Handed Spear](quest-lv99-weapon.md#item:10067800) | 15,000 CP |
-| [Ancient Two Handed Sword](quest-lv99-weapon.md#item:10067600) | 15,000 CP |
+### [Toraji Dikoya](maps.html#map:12101000)
+
+- Used in:
+   - [Defense Battle](#defense-battle)
+   - [Strategy Battle](#strategy-battle)
+
+### [DEM-Titan](monsters.html#monster:14700004)
+
+### [DEM-Mammoth](monsters.html#monster:14710006)
+
+### [DEM-Reigen Sturm](monsters.html#monster:17570000)
+
+### [DEMRIAL](monsters.html#monster:90010027)
+
+### [Iron South Ruins](maps.html#map:12063000)
+
+- Used in:
+   - [Defense Battle](#defense-battle)
+   - [Strategy Battle](#strategy-battle)
+
+### [DEM-Agrios](monsters.html#monster:14700106)
+
+### [Transmission type DEM-Nauman](monsters.html#monster:14710009)
+
+### [Anti-South strategic weapon Armada](monsters.html#monster:14630003)
+
+### [DEMIL](monsters.html#monster:90010024)
+
+### [Iron Volcano Energy Plant](maps.html#map:12064000)
+
+- Used in:
+   - [Defense Battle](#defense-battle)
+   - [Strategy Battle](#strategy-battle)
+
+### [DEM-Ainspada](monsters.html#monster:19010141)
+
+### [DEM-Dry Launcher](monsters.html#monster:19010143)
+
+### [DEM-Zweiun Gear](monsters.html#monster:19010142)
+
+### [DEM - IE](monsters.html#monster:90010026)
+
+### [DEM - SHA](monsters.html#monster:90010025)
+
+### [DEMIL](monsters.html#monster:90010024)
+
+### [DEMRIAL](monsters.html#monster:90010027)
+
+### Seasonal bosses
+
+- Seasonal events add [Diablo](monsters.html#monster:16010001) and [Shutendoji](monsters.html#monster:19010024) commands to the Strategy Battle maps.
+
+### [Shutendoji](monsters.html#monster:19010024)
+
+### [Diablo](monsters.html#monster:16010001)
 
 ## Related
 

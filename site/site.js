@@ -340,10 +340,12 @@
       var wc = (el.getAttribute('data-cell') || '').split(',');
       tipWorldCell.style.left = wc[0] + '%'; tipWorldCell.style.top = wc[1] + '%';
     }
-    tipImg.src = el.getAttribute('data-pic');
+    // [data-sk]: text tip whose caption is in the page's script.sk-tips map (Partners skills); blank picture, hidden by site.css
+    var sk = el.getAttribute('data-sk');
+    tipImg.src = sk ? 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7' : el.getAttribute('data-pic');
     tipImg.alt = el.textContent;
     sizeRoomImg();
-    var pin = el.getAttribute('data-pin'), cap = el.getAttribute('data-cap');
+    var pin = el.getAttribute('data-pin'), cap = sk ? skTip(sk) : el.getAttribute('data-cap');
     tipPin.hidden = !pin;
     if (pin) { pin = pin.split(','); tipPin.style.left = pin[0]; tipPin.style.top = pin[1]; }
     tipCap.hidden = !cap; tipCap.textContent = cap || '';
@@ -353,12 +355,17 @@
     tip.hidden = false; placeTip();
   }
   function hideTip() { tipFor = null; tip.hidden = true; }
+  var skTips = null;
+  function skTip(id) {
+    if (!skTips) { var s = document.querySelector('script.sk-tips'); try { skTips = s ? JSON.parse(s.textContent) : {}; } catch (e) { skTips = {}; } }
+    return skTips[id] || '';
+  }
   document.addEventListener('mouseover', function (e) {
-    var el = e.target.closest && e.target.closest('[data-pic]');
+    var el = e.target.closest && e.target.closest('[data-pic], [data-sk]');
     if (el && el !== tipFor) showTip(el); else if (!el && tipFor) hideTip();
   });
   document.addEventListener('focusin', function (e) {
-    var el = e.target.closest && e.target.closest('[data-pic]');
+    var el = e.target.closest && e.target.closest('[data-pic], [data-sk]');
     if (el) showTip(el); else if (tipFor) hideTip();
   });
   document.addEventListener('focusout', function (e) { if (e.target === tipFor) hideTip(); });

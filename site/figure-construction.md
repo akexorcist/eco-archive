@@ -22,13 +22,16 @@ Talk to 1 of these NPCs with the materials in your inventory. They make the figu
 
 | Item | Materials | Recipe |
 |---|---|---|
-| [Monster Figure](crafting.html#recipe:1491) | 1 × [Sketch Board(Finished)](materials.html#item:10020758) 5 × [Clay](materials.html#item:10015400) | [Lv 1](crafting.html#recipe:1491) |
-| [Monster Figure](crafting.html#recipe:1491) | 1 × [Sketch Board(Finished)](materials.html#item:10020758) 1 × [High Grade Clay](materials.html#item:10015401) | [Lv 1](crafting.html#recipe:1492) |
+| [Monster Figure](crafting.html#recipe:1491) | 1 × **Sketch Board(Finished)** 5 × [Clay](materials.html#item:10015400) | [Lv 1](crafting.html#recipe:1491) |
+| [Monster Figure](crafting.html#recipe:1491) | 1 × **Sketch Board(Finished)** 1 × [High Grade Clay](materials.html#item:10015401) | [Lv 1](crafting.html#recipe:1492) |
 
 - Each recipe succeeds 90% of the time. A failed one gives 1 × **Failure Compound**.
-- The figure takes the shape of the monster drawn on the [Sketch Board(Finished)](materials.html#item:10020758).
-- [Monster Sketch](job-sage.md#skill:2294), a [Sage](job-sage.md) skill learned at Job Level 30, draws the monster on a [Sketch Board](crafting.html#recipe:69).
-- The **Sage Master** in the [Master Sage's House](maps.html#map:10023000), [Uptown](maps.html#map:10023000), sells the [Sketch Board](crafting.html#recipe:69).
+- The figure takes the shape of the monster a [Sage](job-sage.md) drew on the **Sketch Board(Finished)** with [Monster Sketch](job-sage.md#skill:2294).
+- [Sketch Board](crafting.html#recipe:69) costs 3,000 G from:
+   - [Grocery Merchant](maps.html#map:22197000) in [Battleship Island Underground](maps.html#map:22197000).
+      **Grocery Merchant**
+   - **Sage Master** in the [Master Sage's House](maps.html#map:10023000), [Uptown](maps.html#map:10023000).
+      **Sage Master**
 
 ## Related
 

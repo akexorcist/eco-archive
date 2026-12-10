@@ -14,7 +14,7 @@ A long-range job with bows and guns that supports the party and hits enemies wit
 
 ## Job change
 
-Change jobs through the [Reincarnation Quest](quest-reincarnation.md).
+Change jobs through the [Rebirth Quest](quest-reincarnation.md).
 
 ## Skills
 
@@ -294,7 +294,7 @@ Lv 65
 
 ##### How to get
 
-- All pieces come from a quest in the Ancient Ark dungeon
+- All pieces come from a capture in the [Ancient Ark](ancient-ark.md)
    - You need a Chronicle job at Lv 60 or higher and high [Fame](fame.md)
 
 #### Rodeo set

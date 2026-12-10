@@ -1814,6 +1814,10 @@ details.sagacard .sagajp > summary:hover { background: color-mix(in srgb, var(--
 .lf-row > summary::after { content: ""; width: 10px; height: 10px; justify-self: center; border-right: 2px solid var(--on-surface-variant); border-bottom: 2px solid var(--on-surface-variant); transform: rotate(45deg) translate(-2px, -2px); transition: transform .2s; }
 .lf-row[open] > summary::after { transform: rotate(-135deg) translate(-2px, -2px); }
 .lf-row[open] { background: var(--surface-container); }
+/* a row with nothing to open (Item Recycle points list): no chevron, no hover, clicks only reach its link */
+.lf-row.lf-leaf > summary { cursor: default; pointer-events: none; }
+.lf-row.lf-leaf > summary a { pointer-events: auto; }
+.lf-row.lf-leaf > summary::after { content: none; }
 .lf-name { display: flex; align-items: center; gap: 12px; min-width: 0; }
 .lf-name img, .lf-name .lf-noimg { width: 32px; height: 32px; flex: none; object-fit: contain; }
 .lf-name > span { display: flex; flex-direction: column; min-width: 0; line-height: 1.3; }
@@ -2063,6 +2067,15 @@ details.sagacard .sagajp > summary:hover { background: color-mix(in srgb, var(--
 .lf-skill > .lf-skicon { flex: none; width: 32px; height: 32px; image-rendering: pixelated; }
 .lf-skill > span { align-self: baseline; padding-top: 4px; }
 .lf-dl dd .cellist li:has(> .lf-skill) + li { margin-top: 8px; }
+/* Partner skills (.lf-sks): 1 skill per line, icon + name; the description is a text tip (site.js .pictip, [data-sk] + script.sk-tips)
+   on hover, focus or tap, marked by a dotted underline; the 2 act cube icons are backgrounds to keep the 674-row page small */
+.lf-sks { list-style: none; margin: 0; padding: 0; display: grid; justify-items: start; gap: 2px; }
+.lf-sks :is(img, i) { display: inline-block; width: 32px; height: 32px; margin-right: 8px; vertical-align: middle; image-rendering: pixelated; background-size: 100% 100%; }
+.lf-sks .cu0 { background-image: url(assets/item_icon/68300000.png); }
+.lf-sks .cu1 { background-image: url(assets/item_icon/68300010.png); }
+.lf-sks li[data-sk] { cursor: default; text-decoration: none; }
+.lf-sks li[data-sk]:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; border-radius: 4px; }
+.lf-sks .lf-sub { display: inline-block; }
 
 /* titles: Title | Rarity | How to get | Bonus (Titles page): Bonus gets the width so stat lines don't wrap word-by-word.
    Phone: normal auto layout, scrolls in its box */
@@ -2320,3 +2333,30 @@ td:has(a.ent.inicon-only) { white-space: nowrap; }
 
 /* collapsed section headers sit close together (user 2026-12-10); an opened one keeps the full gap below it */
 .content > details.msec:not([open]) + details.msec { margin-top: 16px; }
+/* Endless Corridor trap maps ([[traps:MAP]]): many small red dots, the trap kind on hover (2026-12-10) */
+.trapmaps { display: flex; flex-wrap: wrap; gap: 16px; margin: 16px 0; }
+.trapmap .pin { width: 6px; height: 6px; box-shadow: 0 0 0 1px #fff; cursor: default; }
+.trapmap .pin:hover { width: 11px; height: 11px; z-index: 3; box-shadow: 0 0 0 2px #fff; }
+.trapmap .pin:hover::after {
+  content: attr(data-name); position: absolute; left: 50%; bottom: calc(100% + 10px); transform: translateX(-50%);
+  white-space: nowrap; padding: 4px 8px; border-radius: 4px; background: var(--inverse-surface); color: var(--inverse-on-surface);
+  font-size: 16px; line-height: 1.2; pointer-events: none;
+}
+.trapmap .pin.below:hover::after { bottom: auto; top: calc(100% + 10px); }
+.trapmap .pin.edge-l:hover::after { left: -8px; transform: none; }
+.trapmap .pin.edge-r:hover::after { left: auto; right: -8px; transform: none; }
+/* table:tight — wide one-line rows (e.g. a horizontal value table): narrow columns, scroll sideways */
+.tablewrap.tight { width: fit-content; max-width: 100%; }
+.tablewrap.tight table { width: max-content; }
+.tablewrap.tight th, .tablewrap.tight td { white-space: nowrap; padding-inline: 10px; }
+.tablewrap.tight th:first-child, .tablewrap.tight td:first-child { padding-left: 20px; padding-right: 14px; }
+.tablewrap.tight th:last-child, .tablewrap.tight td:last-child { padding-right: 20px; }
+/* world map + minimap side by side under one bullet */
+.maprow { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start; margin: 12px 0; }
+.maprow > figure { margin: 0; }
+.maprow > figure.map.world { width: 300px; max-width: 100%; }
+.maprow > figure.map.world img { width: 100%; height: auto; }
+/* long map names under an NPC block minimap: let the caption wrap instead of being cut off */
+.npc:not(.noscene) .mm { height: auto; min-height: var(--map-h); }
+.npc:not(.noscene) .mm figcaption { height: auto; min-height: 24px; line-height: 1.4; }
+.lf-sks > li { margin: 0; }

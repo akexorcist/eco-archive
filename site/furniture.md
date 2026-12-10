@@ -152,6 +152,7 @@ The [Furniture Carpenter](maps.html#map:10023000) in [Uptown](maps.html#map:1002
 ## Related
 
 - [Flying Garden](flying-garden.md)
+- [Item Recycle](item-recycle.md)
 - [Crafting](crafting.md)
 - [Boxes](boxes.md)
 - [Cleaning Quests](quest-cleaning.md)

@@ -219,7 +219,7 @@ Weapons
 
 ## Related
 
-- [Reincarnation Quest](quest-reincarnation.md)
+- [Rebirth Quest](quest-reincarnation.md)
 - [Lv 60 Weapon Quest](quest-lv60-weapon.md)
 - [Lv 99 Armor Quest](quest-lv99-armor.md)
 - [Weapons & Armor](equipment.md)

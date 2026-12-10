@@ -82,14 +82,14 @@ MAG **5**
 - DEM has no jobs. It learns skills from all jobs by setting [DEMIC chips](demic-chips.md).
 - All 6 stats start at **5**.
 
-## Reincarnation
+## Rebirth
 
-Emil, Titania and Dominion characters can reincarnate into a high race and get a Chronicle job.
+Emil, Titania and Dominion characters can be reborn as a high race and get a Chronicle job.
 
 - **Requirements:**
    - Level 100 or higher
    - Job Level 50
-   - Finish the [Reincarnation Quest](quest-reincarnation.md) in [Northern Promenade](maps.html#map:10065000)
+   - Finish the [Rebirth Quest](quest-reincarnation.md) in [Northern Promenade](maps.html#map:10065000)
 - **Bonus:** your choices depend on your highest level, Lv 100–110. Switch effects, wings, halos and tails in the **Rebirth window**, opened from the equipment window.
 
 ### High Emil
@@ -227,4 +227,4 @@ White · Ex 3 Feathers
 
 ## Related
 
-- [Reincarnation Quest](quest-reincarnation.md)
+- [Rebirth Quest](quest-reincarnation.md)

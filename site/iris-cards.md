@@ -14,4 +14,4 @@ Source page: [iris-cards.html](iris-cards.html)
 
 ## All cards
 
-The full list (1039 cards) is in [data/iris-cards.json](data/iris-cards.json). The interactive list with filters is on [iris-cards.html](iris-cards.html).
+The full list (1040 cards) is in [data/iris-cards.json](data/iris-cards.json). The interactive list with filters is on [iris-cards.html](iris-cards.html).

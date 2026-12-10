@@ -7,7 +7,7 @@ Turning food ingredients into dishes.
 ## How it works
 
 - [Cook](job-farmer.md#skill:2040) is a [Farmer](job-farmer.md) skill, learned at Job Level 12, with 5 levels.
-- Each skill level opens the recipes of that level. The [Crafting](crafting.md) page lists every [Cook](job-farmer.md#skill:2040) recipe.
+- Each skill level opens the recipes of that level.
 - Most recipes succeed 99% of the time. A failed try gives a **Failure Compound**.
 - Cooked food is lighter than its ingredients. An [Apple](materials.html#item:10002800) weighs 10, and a [Dried Apple](materials.html#item:10003900) made from it weighs 2 and heals more.
 - Many base ingredients come from [Refining](refining.md): [Sugar](materials.html#item:10045300), [Salt](materials.html#item:10045400), [Butter](materials.html#item:10008450), [Giant Barley Flour](materials.html#item:10001100), [Mineral Water](materials.html#item:10001800) and [Spice](materials.html#item:10008700).

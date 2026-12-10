@@ -7,7 +7,7 @@ Source page: [horticulture-craft.html](horticulture-craft.html)
 ## How it works
 
 - [Horticulture Craft](job-farmer.md#skill:2089) is a [Farmer](job-farmer.md) skill, learned at Job Level 23, and a [Gardener](job-gardener.md) skill, learned at Job Level 15. It has 3 levels.
-- Each skill level opens the recipes of that level. The [Crafting](crafting.md) page lists every [Horticulture Craft](job-farmer.md#skill:2089) recipe.
+- Each skill level opens the recipes of that level.
 - Some recipes also need [Garden Meister](job-gardener.md#skill:1004), a [Gardener](job-gardener.md) skill learned at Job Level 20.
 - Every recipe succeeds.
 

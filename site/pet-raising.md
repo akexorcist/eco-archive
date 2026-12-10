@@ -173,7 +173,7 @@ Cook them with [Cook](job-farmer.md#skill:2040). Higher kinds add a fish from [F
 
 ## Partner Chronicle Rebirth
 
-**Requirement:** partner at **Base Lv 110**, and your character has reincarnated (see [Reincarnation Quest](quest-reincarnation.md)). DEM characters need the "Lv100 Parts" quest instead.
+**Requirement:** partner at **Base Lv 110**, and your character is reborn (see [Rebirth Quest](quest-reincarnation.md)). DEM characters need the "Lv100 Parts" quest instead.
 
 - Talk to [Partner Old Master](maps.html#map:10031000) in [Acronia Southern Plains](maps.html#map:10031000).
    **Partner Old Master**

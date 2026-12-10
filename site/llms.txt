@@ -43,6 +43,7 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 - [Arena PvP](arena-pvp.md): [HTML](arena-pvp.html)
 - [Automata](automata.md): [HTML](automata.html)
 - [Bosses](bosses.md): [HTML](bosses.html)
+- [CP](cp.md): [HTML](cp.html)
 - [Catties](catties.md): [HTML](catties.html)
 - [Champion Battle](champion-battle.md): [HTML](champion-battle.html)
 - [City Defense Battle](city-defense-battle.md): [HTML](city-defense-battle.html)
@@ -61,18 +62,22 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 - [How to Get Pets](getting-pets.md): [HTML](getting-pets.html)
 - [Iris Cards](iris-cards.md): [HTML](iris-cards.html)
 - [Iris Cards – Ability Vectors](ability-vectors.md): [HTML](ability-vectors.html)
+- [Item Recycle](item-recycle.md): [HTML](item-recycle.html)
 - [Item Repair](item-repair.md): [HTML](item-repair.html)
 - [Job Switching](job-switching.md): [HTML](job-switching.html)
 - [Knight Training](knight-training.md): [HTML](knight-training.html)
 - [Marionettes & Golems](marionettes.md): [HTML](marionettes.html)
 - [Medal Machines](medal-machines.md): [HTML](medal-machines.html)
+- [Mentorship](mentorship.md): [HTML](mentorship.html)
 - [Partners](partners.md): [HTML](partners.html)
 - [Pet Raising](pet-raising.md): [HTML](pet-raising.html)
 - [Possession](possession.md): [HTML](possession.html)
 - [PvP Skill Changes](pvp-skill-changes.md): [HTML](pvp-skill-changes.html)
 - [Ring](ring.md): [HTML](ring.html)
 - [Shops & Merchants](shops.md): [HTML](shops.html)
+- [Soul System](soul-system.md): [HTML](soul-system.html)
 - [Stamps](stamps.md): [HTML](stamps.html)
+- [Story Field](story-field.md): [HTML](story-field.html)
 - [Tiny Island](tiny-island.md): [HTML](tiny-island.html)
 - [Titles](titles.md): [HTML](titles.html)
 - [Wedding](wedding.md): [HTML](wedding.html)
@@ -179,7 +184,7 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 - [Lv 99 Armor Quest](quest-lv99-armor.md): [HTML](quest-lv99-armor.html)
 - [Lv 99 Weapon Quest](quest-lv99-weapon.md): [HTML](quest-lv99-weapon.html)
 - [Quest Counter](quest-counter.md): [HTML](quest-counter.html)
-- [Reincarnation Quest](quest-reincarnation.md): [HTML](quest-reincarnation.html)
+- [Rebirth Quest](quest-reincarnation.md): [HTML](quest-reincarnation.html)
 - [Ride Crawler Quest](quest-ride-crawler.md): [HTML](quest-ride-crawler.html)
 - [Tutorial Quests](quest-tutorial.md): [HTML](quest-tutorial.html)
 
@@ -238,8 +243,10 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 
 ### Dungeons
 
+- [Ancient Ark](ancient-ark.md): [HTML](ancient-ark.html)
 - [Ancient Ruins](ancient-ruins.md): [HTML](ancient-ruins.html)
 - [Carmine Brick Ruins](carmine-brick-ruins.md): [HTML](carmine-brick-ruins.html)
+- [Daily Dungeon](daily-dungeon.md): [HTML](daily-dungeon.html)
 - [Dimension Dungeons](dimension-dungeons.md): [HTML](dimension-dungeons.html)
 - [Eastern Dungeon](eastern-dungeon.md): [HTML](eastern-dungeon.html)
 - [Endless Corridor](endless-corridor.md): [HTML](endless-corridor.html)
@@ -281,13 +288,13 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 - [data/dual-jobs.json](data/dual-jobs.json): Dual job systems (12 entries)
 - [data/equipment.json](data/equipment.json): Weapons and armor from the Weapons & Armor page (1852 entries)
 - [data/fishing.json](data/fishing.json): Fishing catches (192 entries)
-- [data/iris-cards.json](data/iris-cards.json): Iris cards (1039 entries)
+- [data/iris-cards.json](data/iris-cards.json): Iris cards (1040 entries)
 - [data/items.json](data/items.json): Every item in the game data (28725 entries)
 - [data/jobs.json](data/jobs.json): Every job (52 entries)
 - [data/maps.json](data/maps.json): Every map (206 entries)
 - [data/marionettes.json](data/marionettes.json): Marionettes and golems (56 entries)
-- [data/materials.json](data/materials.json): Crafting materials from Crafting Materials (1027 entries)
-- [data/monsters.json](data/monsters.json): Every monster (1315 entries)
+- [data/materials.json](data/materials.json): Crafting materials from Crafting Materials (1026 entries)
+- [data/monsters.json](data/monsters.json): Every monster (1461 entries)
 - [data/npcs.json](data/npcs.json): Every NPC in the client data (5808 entries)
 - [data/partners.json](data/partners.json): Partners (674 entries)
 - [data/quests.json](data/quests.json): Quest counter quests from the client data (1382 entries)
@@ -300,7 +307,7 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 One small page per entry for tools that read only the start of a page. People use the list pages above.
 
 - [Database hub](db/index.html): all per-entry indexes
-- [Monsters index](db/monster/index.html): 1315 pages
+- [Monsters index](db/monster/index.html): 1461 pages
 - [Items index](db/item/index.html): 28724 pages
 - [Recipes index](db/recipe/index.html): 1751 pages
 - [NPCs index](db/npc/index.html): 1377 pages

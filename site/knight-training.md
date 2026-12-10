@@ -87,7 +87,7 @@ Each Knight Training uses 1 of 3 rules:
    - How many players your side has
    - Your own score
    - Any awards you won
-- CP is the same CP you spend at the [CP shops](city-defense-battle.md#cp-shops).
+- CP is the same CP you spend at the [CP shops](cp.md#cp-shops).
 - Taking part, placing 1st and winning the Nightingale award also earn [titles](titles.md#content).
 
 ### Awards

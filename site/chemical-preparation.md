@@ -7,7 +7,7 @@ Source page: [chemical-preparation.html](chemical-preparation.html)
 ## How it works
 
 - [Chemical Preparation](job-alchemist.md#skill:2022) is an [Alchemist](job-alchemist.md) skill, learned at Job Level 15, with 5 levels.
-- Each skill level opens the recipes of that level. The [Crafting](crafting.md) page lists every [Chemical Preparation](job-alchemist.md#skill:2022) recipe.
+- Each skill level opens the recipes of that level.
 - Almost every recipe succeeds 99% of the time. A failed try gives a **Failure Compound** or [Muddy Water](materials.html#item:10000210).
 - [Rotten Blood](crafting.html#recipe:595), [PopPop Powder](materials.html#item:10001400) and [Snow Drop](materials.html#item:10009150) succeed 90% of the time.
 

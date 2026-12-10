@@ -294,7 +294,7 @@ It lies even further beyond the water village of Waterlayer, a land where all ot
 
 Meanwhile, in the far northern reaches of the Emil world, the three races of Emil, Titania, and Dominion encounter guidance leading toward even greater power. The path to "Superior Reincarnation," which transforms one's very being into a higher existence. When they reach this new horizon, what will the adventurers come to know?
 
-And then, a repository of knowledge opened within the rift between dimensions. The colossal archive, "Ancient Ark," is about to reveal itself.
+And then, a repository of knowledge opened within the rift between dimensions. The colossal archive, "[Ancient Ark](ancient-ark.md)," is about to reveal itself.
 
 The three worlds have opened before the adventurers, and countless new paths stretch out ahead. Now, the hour of awakening is drawing near.
 

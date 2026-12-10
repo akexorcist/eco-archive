@@ -6,7 +6,7 @@ A power-up mode for reborn characters: complete **Another Pages** in the **Anoth
 
 ## How it works
 
-- **Collect Another Pieces.** They come from the EX Capture in the Ancient Ark. Each Another has its own 8 pieces.
+- **Collect Another Pieces.** They come from the [EX Captures](ancient-ark.md#ex-captures) in the [Ancient Ark](ancient-ark.md). Each Another has its own 8 pieces.
 - **Complete an Another Page.** Put all 8 pieces of one Another into the **Another Book**.
 - **Equip the page.** It raises your stats while equipped and adds an **Another** tab to your skills.
 - **Use the skill in that tab.** You enter **Another Chronicle** for a short time: much higher stats, and that page's **Another skills**.
@@ -34,7 +34,7 @@ A power-up mode for reborn characters: complete **Another Pages** in the **Anoth
    - **Fountain Pen of Feelings (Silver)** (3rd)
    - **Fountain Pen of Feelings (Gold)** (4th)
    - **Fountain Pen of Feelings (Rainbow)** (5th)
-- Pens come from the EX Capture, or from trading pieces with an NPC in the Ancient Ark lobby.
+- Pens come from the [EX Captures](ancient-ark.md#ex-captures), or from trading pieces with an NPC in the [Ancient Ark](ancient-ark.md) lobby.
 - A pen traded for pieces only works on that Another's page.
 - You can change pages once a minute.
 
@@ -73,6 +73,6 @@ The full list (13 Anothers) is in [data/another-pages.json](data/another-pages.j
 
 ## Related
 
-- [Reincarnation](quest-reincarnation.md)
+- [Rebirth Quest](quest-reincarnation.md)
 - [Game Basics](game-basics.md#levels-and-exp)
 - [Possession](possession.md)

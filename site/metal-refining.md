@@ -7,7 +7,7 @@ Source page: [metal-refining.html](metal-refining.html)
 ## How it works
 
 - [Advanced Metal Refining](job-miner.md#skill:2051) is a [Miner (Tatarabe)](job-miner.md) skill, learned at Job Level 13, with 3 levels.
-- Each skill level opens the recipes of that level. The [Crafting](crafting.md) page lists every [Advanced Metal Refining](job-miner.md#skill:2051) recipe.
+- Each skill level opens the recipes of that level.
 - Most metal recipes succeed 99% of the time. A failed try gives an [Iron Fragment](materials.html#item:10020209).
 - Most recipes past the ore stage need a [Miner Furnace](materials.html#item:10033100).
 

@@ -4,6 +4,7 @@
   <url><loc>https://eco.akexorcist.dev/ability-vectors.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/accessory-crafting.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/airships-and-rides.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/ancient-ark.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/ancient-ruins.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/another-chronicle.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/arena-pvp.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -27,7 +28,9 @@
   <url><loc>https://eco.akexorcist.dev/city-defense-battle.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/city-passes.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/cooking.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/cp.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/crafting.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/daily-dungeon.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/dem-parts.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/demic-chips.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/dimension-dungeons.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -61,6 +64,7 @@
   <url><loc>https://eco.akexorcist.dev/hairstyles.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/horticulture-craft.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/iris-cards.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/item-recycle.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/item-repair.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/job-alchemist.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/job-archer.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -126,6 +130,7 @@
   <url><loc>https://eco.akexorcist.dev/marionettes.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/materials.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/medal-machines.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/mentorship.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/metal-refining.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/misc-catty-art.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/misc-logo.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -179,10 +184,12 @@
   <url><loc>https://eco.akexorcist.dev/shops.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/sky-tower.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/sky-tower-pass.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/soul-system.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/stamps.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/stat-points.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/story.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/story-beyond-the-truth.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/story-field.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/story-final-battle.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/story-saga14.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/story-saga15.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -29449,6 +29456,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/10000007.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10000008.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10000009.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10000018.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10000100.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10000101.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10000102.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -29491,6 +29499,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/10010004.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10010100.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10010102.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10010103.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10015000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10015001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10020000.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -29535,6 +29544,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/10040101.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10040200.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10040201.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10040202.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10040300.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10040301.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10040900.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -29560,7 +29570,9 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/10060004.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10060005.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10060007.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10060009.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10060010.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10060011.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10060200.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10060201.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10060202.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -29575,6 +29587,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/10062000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10062002.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10070000.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10070003.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10070100.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10070200.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10070201.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -29605,6 +29618,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/10080101.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10080102.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10080103.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10080104.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10082000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10082001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10100000.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -29624,6 +29638,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/10110001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10110200.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10110201.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10110203.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10110400.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10111000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10111300.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -29638,6 +29653,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/10130000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10130001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10130003.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10130006.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10130100.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10130101.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10130103.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -29652,6 +29668,8 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/10136902.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10136903.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10136905.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10136907.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10136908.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10140000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10140001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10140300.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -29706,11 +29724,15 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/10210003.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10210004.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10210007.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10210009.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10210100.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10210101.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10210102.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10210103.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10210200.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10210201.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10210903.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10210905.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10211000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10211001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10211400.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -29720,6 +29742,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/10220000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10220001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10220003.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10220006.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10220100.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10220101.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10220102.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -29738,6 +29761,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/10240300.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10240400.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10240401.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10240403.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10240600.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10241001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10250000.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -29748,6 +29772,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/10250010.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10250012.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10250014.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10250020.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10250500.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10250501.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10250503.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -29758,9 +29783,11 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/10270000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10270001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10270002.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10270003.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10271000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10271001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10271003.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10271006.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10275000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10276000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10276001.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -29831,6 +29858,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/10400101.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10400300.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10400500.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10400502.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10400700.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10400701.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10401000.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -29917,6 +29945,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/10540509.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10580500.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10620000.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10620002.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10620100.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10620200.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10620202.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -29936,8 +29965,10 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/10640200.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10640201.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10640203.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10640204.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10640300.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10650000.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10650001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10650100.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10650700.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10650900.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -29950,10 +29981,26 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/10670003.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10670800.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10680000.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10680002.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10680003.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10680004.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10680005.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10680101.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10680102.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10680103.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10680301.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10680302.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10680303.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10680800.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10680901.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10680902.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10680903.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10681500.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10681501.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10681503.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10690000.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10690003.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10690004.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10690200.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10690202.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10690203.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -29966,6 +30013,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/10800001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10800002.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10800003.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10800005.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10810000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10810002.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10810100.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -29997,6 +30045,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/10830500.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10830501.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10831200.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10832010.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10850000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10850001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10850002.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30006,6 +30055,8 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/10860000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10860010.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10860017.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10860050.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10860051.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10860500.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10861000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10861400.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30039,11 +30090,13 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/10971703.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10971704.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10971706.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10971707.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10980000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10980001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10990000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10990001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/10990002.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/10990004.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/11004410.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14110000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14110001.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30058,6 +30111,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/14120502.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14130000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14130001.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/14130003.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14130100.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14130400.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14130401.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30088,6 +30142,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/14170000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14170001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14170100.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/14170101.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14170400.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14170500.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14170501.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30102,6 +30157,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/14270100.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14271500.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14280000.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/14280003.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14280401.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14290000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14290002.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30116,13 +30172,19 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/14301100.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14310000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14310003.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/14310005.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/14310006.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14310102.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14310105.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/14310106.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14310107.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14310108.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14310109.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14310114.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/14310203.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14310503.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/14310505.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/14311603.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14320003.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14320203.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14320303.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30159,6 +30221,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/14550904.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14550905.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14551400.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/14551401.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14551402.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14560000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14560001.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30172,6 +30235,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/14560501.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14560502.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14560901.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/14560902.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14560903.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14570000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14570002.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30189,7 +30253,12 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/14580103.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14580200.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14580201.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/14630000.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/14630002.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/14630003.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/14630004.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14630100.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/14630101.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14630200.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14630300.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14640000.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30228,9 +30297,13 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/14690300.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14700000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14700003.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/14700004.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14700100.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14700101.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/14700106.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14710000.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/14710006.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/14710009.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14710100.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14710101.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/14710300.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30245,6 +30318,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/15140001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15140002.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15140003.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/15140004.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15140100.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15140200.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15140300.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30299,7 +30373,11 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/15195001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15195100.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15195200.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/15230000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15300000.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/15300005.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/15370000.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/15380000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15380100.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15380200.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15380201.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30330,6 +30408,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/15470000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15470001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15470002.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/15470007.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15470300.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15470400.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15470401.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30351,16 +30430,19 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/15510100.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15510101.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15520000.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/15520001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15520100.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15530000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15530100.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15530101.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15530300.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/15530301.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15535000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15535001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15535006.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15540000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15540001.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/15540002.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15540003.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15540004.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15540100.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30404,6 +30486,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/15630100.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15630300.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15630400.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/15630401.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15630500.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15640000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/15640001.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30449,13 +30532,17 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/16000900.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/16000901.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/16000902.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/16000903.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/16010000.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/16010001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/16020000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/16030000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/16030001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/16040000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/16250000.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/16250001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/16260000.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/16260001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/16270000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/16280000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/16280001.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30463,6 +30550,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/16280003.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/16280004.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/16280900.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/16280901.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/16760000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/16770000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/16770100.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30486,7 +30574,9 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/16820001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/16820006.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/16830000.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/16830003.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/16830300.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/16830301.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/16846000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/16846001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/16846006.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30503,7 +30593,40 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/17150000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/17150003.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/17160000.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/17570000.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/17580001.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010024.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/19010064.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010067.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010068.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010069.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010070.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010072.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010073.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010074.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010075.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010076.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010077.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010082.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010083.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010084.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010117.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010118.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010119.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010120.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010121.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010122.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010123.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010124.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010125.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010126.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010127.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010128.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010129.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010130.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010141.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010142.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19010143.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/19060000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/19060001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/19060002.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30516,11 +30639,14 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/19080000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/19080001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/19080002.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/19080003.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/19080100.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/19080900.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/19080901.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/19080902.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/19080903.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/20390051.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/20390052.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/20480100.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/20480101.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/20490200.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30544,6 +30670,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/26000012.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26000013.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26000015.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/26000017.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26010200.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26010202.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26010400.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30554,6 +30681,8 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/26010905.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26040000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26040003.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/26040051.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/26040052.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26040400.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26040700.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26040900.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30564,8 +30693,11 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/26050002.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26050005.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26050006.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/26050008.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/26050009.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26050010.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26050012.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/26050017.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26060000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26060001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26060002.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30580,6 +30712,8 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/26070000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26070002.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26070500.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/26070502.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/26070503.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26070900.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26070901.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26070902.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30632,6 +30766,16 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/26180008.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26180013.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26180016.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/26180020.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/26180021.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/26180022.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/26180024.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/26180025.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/26180027.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/26180028.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/26180029.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/26180037.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/26180038.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26340000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26390002.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/26390003.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30690,6 +30834,7 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/30040009.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/30050000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/30050004.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/30050006.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/30060000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/30060001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/30060002.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -30752,11 +30897,19 @@
   <url><loc>https://eco.akexorcist.dev/db/monster/30360000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/30360001.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/30480001.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/30480002.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/30540000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/30550000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/30680000.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/30690000.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/30690011.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/30690012.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/30760000.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/90010024.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/90010025.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/90010026.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/90010027.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://eco.akexorcist.dev/db/monster/90010028.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/90010038.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/90010039.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://eco.akexorcist.dev/db/monster/index-level-1-9.html</loc><lastmod>2026-12-10</lastmod></url>

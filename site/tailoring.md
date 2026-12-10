@@ -7,7 +7,7 @@ Source page: [tailoring.html](tailoring.html)
 ## How it works
 
 - [Tailoring](job-farmer.md#skill:2054) is a [Farmer](job-farmer.md) skill, learned at Job Level 25, with 5 levels.
-- Each skill level opens the recipes of that level. The [Crafting](crafting.md) page lists every [Tailoring](job-farmer.md#skill:2054) recipe.
+- Each skill level opens the recipes of that level.
 - Most clothes, hats and bags succeed 100% of the time. Materials such as thread and fabric succeed 99%.
 
 ## Sew with an NPC

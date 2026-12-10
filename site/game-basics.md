@@ -39,7 +39,7 @@ Some values get an extra bonus each time a status reaches a multiple of a number
    - Each job keeps its own Job Level.
    - The cap is Job Lv **50** for Base, Expert and Technical jobs.
    - A [Dual Job](dual-job.md) has a Job Level cap of **110**.
-- **Page EXP** comes after [Reincarnation](quest-reincarnation.md), once the [Another Book](another-chronicle.md) is unlocked.
+- **Page EXP** comes after [Rebirth](quest-reincarnation.md), once the [Another Book](another-chronicle.md) is unlocked.
    - You earn the same amount as your Base EXP.
    - You spend it on [Another skills](another-chronicle.html#page-exp) or [Increase Rebirth Privilege](quest-reincarnation.md#increase-rebirth-privilege).
 

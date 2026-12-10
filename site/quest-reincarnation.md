@@ -1,8 +1,8 @@
-# Reincarnation Quest
+# Rebirth Quest
 
 Source page: [quest-reincarnation.html](quest-reincarnation.html)
 
-Reincarnate into the higher form of your race and get your **Chronicle job**.
+Be reborn into the higher form of your race and get your **Chronicle job**.
 
 ## Before you start
 
@@ -10,9 +10,9 @@ Reincarnate into the higher form of your race and get your **Chronicle job**.
    - **Level 100** or higher.
    - **Job Level 50** in your Expert job, your Technical job, or both.
    - Finish the fight with the [Emil Dragon](monsters.html#monster:14520000), which follows the **Lv 99 weapon event**.
-- **Novice:** you need Lv 100 and Job Level 50 as a Novice. You become a [Joker](job-joker.md), and the end of the quest is different (see [step 7](#6-reincarnate)).
-- After you reincarnate, you **can't switch back** to your Expert or Technical job, so you can't raise their Job Level anymore. Make sure both are at the **Job Level** you want before you reincarnate.
-- Your reward depends on **your level when you reincarnate**.
+- **Novice:** you need Lv 100 and Job Level 50 as a Novice. You become a [Joker](job-joker.md), and the end of the quest is different (see [step 6](#6-go-through-rebirth)).
+- After rebirth, you **can't switch back** to your Expert or Technical job, so you can't raise their Job Level anymore. Make sure both are at the **Job Level** you want before you go through rebirth.
+- Your reward depends on **your level at rebirth**.
 
 ## Walkthrough
 
@@ -61,7 +61,7 @@ Reincarnate into the higher form of your race and get your **Chronicle job**.
    | [Merchant](job-merchant.md) | **Canon** | [Royal Dealer](job-royal-dealer.md) |
    | [Ranger](job-ranger.md) | **Prish** | [Strider](job-strider.md) |
 
-### 6. Reincarnate
+### 6. Go through rebirth
 
 **Expert or Technical job**
 
@@ -76,13 +76,13 @@ Reincarnate into the higher form of your race and get your **Chronicle job**.
 - Look inside the **White Book** again.
 - You become a [Joker](job-joker.md) and get the higher form of your race.
 
-## After you reincarnate
+## After rebirth
 
 ### What changes
 
 - Your **level** and **Job Level** go back to **1**.
 - Your race becomes its higher form.
-   | Race | Reincarnates into |
+   | Race | Reborn as |
    |---|---|
    | Emil | **High Emil** |
    | Titania | **High Titania** |
@@ -92,7 +92,7 @@ Reincarnate into the higher form of your race and get your **Chronicle job**.
 ### Skills
 
 - You can learn every Expert and Technical skill, with **no 5-skill limit** and no [Reserve](job-switching.md). The Reserve tab is gone.
-- Each skill opens by that job's Job Level from before you reincarnated.
+- Each skill opens by that job's Job Level from before your rebirth.
 - You can have **at most 40 skills** across your 1st, 2nd and 3rd jobs.
 
 ### Chronicle job skills
@@ -124,7 +124,7 @@ Each Chronicle job has **13 skills**, starting from Job Lv 3 up to Job Lv 50.
 
 ### Bonuses
 
-You get the bonus for **every level from 100 up to the level you reincarnate at**. If you reincarnate at Lv 109, you get the bonuses for Lv 100 to 109.
+You get the bonus for **every level from 100 up to your level at rebirth**. If you go through rebirth at Lv 109, you get the bonuses for Lv 100 to 109.
 
 | Level | High Emil | High Titania | High Dominion |
 |---|---|---|---|
@@ -141,7 +141,7 @@ You get the bonus for **every level from 100 up to the level you reincarnate at*
 | 110 | **[Cat Sith](partners.html#item:10084500)** | **Ex 3 Feathers** | **Ex 3 Feathers** |
 
 - Switch **effects, wings, halos and tails** in the **Rebirth window**, opened from the equipment window. Default is your old look.
-- Bonuses above the level you reincarnated at can be added later in **Increase Rebirth Privilege**.
+- Bonuses above your level at rebirth can be added later in **Increase Rebirth Privilege**.
    - The High Emil marionettes and partners can't be received a second time.
 
 ### Another Book
@@ -151,7 +151,7 @@ You get the bonus for **every level from 100 up to the level you reincarnate at*
 
 ### Increase Rebirth Privilege
 
-- Gets the reincarnation bonuses above the level you reincarnated at, after you reincarnate.
+- Gets the bonuses above your level at rebirth, after you are reborn.
 - Each bonus level costs [Page EXP](another-chronicle.html#page-exp), up to the Lv 110 bonus.
 - It needs the [Another Book](another-chronicle.md).
 - It can't be used while an event is in progress.
@@ -161,7 +161,7 @@ You get the bonus for **every level from 100 up to the level you reincarnate at*
 - [Dual Job](dual-job.md)
 - [Partner Chronicle Rebirth](pet-raising.md#partner-chronicle-rebirth)
 - The rebirth layers of [Another Chronicle](another-chronicle.md)
-- Story Field quests for reborn characters:
+- [Story Field](story-field.md) quests for reborn characters:
    - **Stop Hastur's ambitions!** (Lv 65+)
    - **Train with the Titania Dragon!** (Lv 85+)
    - **Purify the miasma of Moog!** (Lv 110+)

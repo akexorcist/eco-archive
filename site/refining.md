@@ -10,7 +10,7 @@ Source page: [refining.html](refining.html)
    - [Farmer](job-farmer.md): Job Level 18
    - [Miner (Tatarabe)](job-miner.md): Job Level 20
    - [Ranger](job-ranger.md): Job Level 20
-- Each skill level opens the recipes of that level. The [Crafting](crafting.md) page lists every [Item Refining](job-miner.md#skill:2009) recipe.
+- Each skill level opens the recipes of that level.
 
 ## Refine with an NPC
 

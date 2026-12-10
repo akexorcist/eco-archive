@@ -64,7 +64,7 @@ Fields: id, name, subtitle, filters, images, sections, refs, page.
 
 Iris cards.
 
-Fields: id, name, subtitle, filters, images, sections, refs, page. filters hold slot, rarity (rar), vector (vec), series and card number (no); sections hold card info and ability vector points per rank.
+Fields: id, name, subtitle, filters, images, sections, refs, page. filters hold slot, rarity (rar), vector (vec), card pack (pack), series and card number (no); sections hold card info (card pack included) and ability vector points per rank.
 
 ## items.json
 

@@ -7,7 +7,7 @@ Source page: [seed-create.html](seed-create.html)
 ## How it works
 
 - [Seed Create](job-gardener.md#skill:2448) is a [Gardener](job-gardener.md) skill, learned at Job Level 10. It has 5 levels.
-- Every recipe opens at skill Lv 1. The [Crafting](crafting.md) page lists every [Seed Create](job-gardener.md#skill:2448) recipe.
+- Every recipe opens at skill Lv 1.
 - A recipe gives its seed 85% of the time and each of its other seeds 5% of the time.
 
 ## Superior seeds

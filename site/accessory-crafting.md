@@ -17,7 +17,6 @@ Talk to the **Jewelry Shop** in the [Jewelry Shop](maps.html#map:10023000), [Upt
    - 3%: the +2 version
    - 1%: the +3 version
 - Cut gems always succeed.
-- The [Crafting](crafting.md) page lists every Accessory Craft recipe.
 
 ## Tools and common parts
 

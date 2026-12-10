@@ -7,7 +7,7 @@ Source page: [woodcraft.html](woodcraft.html)
 ## How it works
 
 - [Woodcraft](job-farmer.md#skill:2020) is a [Farmer](job-farmer.md) skill, learned at Job Level 15, with 3 levels.
-- Each skill level opens the recipes of that level. The [Crafting](crafting.md) page lists every [Woodcraft](job-farmer.md#skill:2020) recipe.
+- Each skill level opens the recipes of that level.
 - Its level also raises the quality of woodwork repair kits made with [Woodwork Repair Kit Craft](job-farmer.md#skill:2086). See [Repair Kit Crafting](repair-kit-crafting.md#woodwork-repair-kits).
 
 ## Make with an NPC

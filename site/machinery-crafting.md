@@ -7,7 +7,7 @@ Source page: [machinery-crafting.html](machinery-crafting.html)
 ## How it works
 
 - [Machinery Assembly](job-engineer.md#skill:2039) is an [Engineer (Machinery)](job-engineer.md) skill, learned at Job Level 2, with 3 levels.
-- Each skill level opens the recipes of that level. The [Crafting](crafting.md) page lists every [Machinery Assembly](job-engineer.md#skill:2039) recipe.
+- Each skill level opens the recipes of that level.
 - Every recipe succeeds. Only the [Foot-operated Sewing Machine](crafting.html#recipe:377) and the [Weaving Machine](crafting.html#recipe:378) fail 1% of the time.
 - Many guns can also come out better:
    - 5%: the +1 version, such as **Automatic (Silver) +1**

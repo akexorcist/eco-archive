@@ -37,7 +37,7 @@ At 300 reputation your Ring can show an emblem next to members' names.
 
 A flying castle shared by the whole Ring. Each Ring can own 1.
 
-- The ring master gets the castle from the **Get Flying Castle** event in Event Navigation. It starts with the **Frustrated Man** in **Ancient Ark: Lobby 1**.
+- The ring master gets the castle from the **Get Flying Castle** event in Event Navigation. It starts with the **Frustrated Man** in the [Ancient Ark](ancient-ark.md) lobby.
    **Frustrated Man**
 - Later in the event, talk to [Dan](maps.html#map:10057000) in [Fareast City](maps.html#map:10057000). Then get the Buoyancy Device and the Engine for the castle.
    **Dan**
