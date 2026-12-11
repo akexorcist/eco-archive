@@ -7,6 +7,7 @@ Emil Chronicle Online and its game assets belong to their respective owners. Thi
 - [Nekogame ECO](https://eco.nekogame.com/)
 - [Nekogame ECO Wiki](https://eco.nekogame.com/wiki)
 - [Nekogame ECO game features](https://eco.nekogame.com/features)
+- [Nekogame ECO patch notes](https://eco.nekogame.com/news)
 - [ECO SAKURA guide](https://eco-sakura.com/guide)
 - [Atomix ECO Wiki](https://atomix-eco.fandom.com/wiki/Atomix_Emil_Chronicle_Online_Wiki)
 - [PineappleChan's blog](https://pineapplechan.blogspot.com)

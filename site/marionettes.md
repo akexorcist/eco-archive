@@ -33,7 +33,7 @@ These NPCs make golems for 1,000 G.
 
 - You must be **Lv 8** or higher.
 - Once per account.
-- You choose 1 of:
+- You choose one of:
    - [Salamander Marionette](materials.html#item:10013850)
    - [Insmouse Marionette](materials.html#item:10019400)
    - [Mandragora Marionette](materials.html#item:10019200)

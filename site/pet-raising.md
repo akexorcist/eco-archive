@@ -11,7 +11,7 @@ A partner grows in 3 separate ways:
 | Growth | Raised by | Gives |
 |---|---|---|
 | Base Lv | EXP you earn | Higher base stats |
-| Partner Rank | Feeding snacks | Growth points to spend Partner weapons and armor |
+| Partner Rank | Feeding snacks | Growth points to spend [Partner weapons and armor](partner-equipment.md) |
 | Trust | Fighting together | Stat bonus Special lines |
 
 - Trust shows as a colour, e.g. **Requires Trust** in the Act Cube Information window. Lowest first:
@@ -188,6 +188,7 @@ Cook them with [Cook](job-farmer.md#skill:2040). Higher kinds add a fish from [F
 ## Related
 
 - [Partners](partners.md)
+- [Partner Equipment](partner-equipment.md)
 - [How to Get Pets](getting-pets.md)
 - [Catties](catties.md)
 - [Automata](automata.md)

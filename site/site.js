@@ -681,7 +681,8 @@
     var cur = +root.dataset.start, busy = false, touch = false, tapped = null;
     var reduced = function () { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; };
     function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
-    function img(code) { return PRE + code + '.png'; }
+    var EXT = src.slice(src.lastIndexOf('.'));  // .png in the preview, .webp once published
+    function img(code) { return PRE + code + EXT; }
     function pins(id) {
       var out = [];
       [D[id].p, D[id].q || []].forEach(function (p, k) { for (var i = 0; i < p.length; i += 4) out.push({ x: p[i], y: p[i + 1], to: p[i + 2], lab: p[i + 3], npc: k === 1 }); });
@@ -937,4 +938,53 @@
       b._t = setTimeout(function () { b.classList.remove('done'); u.setAttribute('href', '#i-copy'); b.title = 'Copy'; }, 1500);
     });
   });
+})();
+
+// Lazy list rows (publish_site.lazy_rows / split_rows): when a row opens (also from a #link at load and "open all"),
+// build its details from its <template class="lf-lazy">, or on the big pages from its file assets/rows/<data-rc>.json,
+// fetched once and shared by the rows in it.
+(function () {
+  var files = {};
+  function load(name) {
+    if (!files[name]) {
+      files[name] = fetch('assets/rows/' + name + '.json').then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        return r.json();
+      });
+      files[name].catch(function () { delete files[name]; });
+    }
+    return files[name];
+  }
+  function msg(d, text, retry) {
+    var m = d.querySelector(':scope > .lf-rowmsg');
+    if (!m) { m = document.createElement('div'); m.className = 'lf-body lf-rowmsg'; d.appendChild(m); }
+    m.innerHTML = '<p class="lf-sub">' + text + '</p>' + (retry ? '<button type="button" class="lf-reset" data-retry>Try again</button>' : '');
+  }
+  function fill(d) {
+    var t = d && d.querySelector(':scope > template.lf-lazy');
+    if (t) { d.appendChild(t.content.cloneNode(true)); t.remove(); return; }
+    var name = d.dataset.rc;
+    if (!name || d.dataset.rcBusy) return;
+    d.dataset.rcBusy = '1';
+    msg(d, 'Loading details…');
+    load(name).then(function (rows) {
+      if (typeof rows[d.id] !== 'string') throw new Error('missing');
+      d.querySelector(':scope > .lf-rowmsg').remove();
+      d.insertAdjacentHTML('beforeend', rows[d.id]);
+      d.removeAttribute('data-rc');
+      // the toggle listeners (pin label fit) ran before the details were there
+      d.dispatchEvent(new Event('toggle'));
+    }).catch(function () {
+      msg(d, 'Couldn\u2019t load details.', true);
+    }).then(function () { delete d.dataset.rcBusy; });
+  }
+  document.addEventListener('toggle', function (e) {
+    var d = e.target;
+    if (d.classList && d.classList.contains('lf-row') && d.open) fill(d);
+  }, true);
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.lf-rowmsg [data-retry]');
+    if (b) fill(b.closest('.lf-row'));
+  });
+  document.querySelectorAll('details.lf-row[open]').forEach(fill);
 })();

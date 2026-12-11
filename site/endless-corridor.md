@@ -2,12 +2,16 @@
 
 Source page: [endless-corridor.html](endless-corridor.html)
 
-The **Endless Corridor** is a deep dungeon from Endless Corridor B1F down to Endless Corridor B101F.
+The **Endless Corridor** is a deep dungeon from Endless Corridor B1F down to Endless Corridor B101F, with the [Abyss Floor](#abyss-floor) below it.
 
 - Talk to the [D Master](maps.html#map:10042000) in [Staff Desert](maps.html#map:10042000), at the entrance.
    **D Master**
 
-## Rings by floor
+## Upper floors (B1F–B40F)
+
+- The [Endless Corridor Quests](quest-endless-corridor.md) for free skill points are on these floors.
+
+### Rings by floor
 
 On B1F to B39F, each floor has 1 ring monster. Its ring opens the portal to the next floor. You need 1 ring, plus 1 for each player possessing you.
 
@@ -24,20 +28,16 @@ On B1F to B39F, each floor has 1 ring monster. Its ring opens the portal to the 
 
 Endless Corridor B40F has no ring: its portal to Endless Corridor B41F is free.
 
-## Below B40F
+## Middle floors (B42F–B71F)
 
 - Once you have reached **B41F**, the [D Master](maps.html#map:10042000) can send you straight there.
-- The B41F lobby leads to the **Middle floors** (B42F to B71F) and the **Lower floors** (B72F and below).
-- Only Chronicle jobs, and DEM characters who cleared the Lv 100 parts event, can enter the Lower floors.
+- The B41F lobby leads to these floors and the [Lower floors](#lower-floors-b72f-b101f).
 
-## Missions
+### Missions
 
 - Each mission costs **Mission Ticket** (amount in the tables below) and has a 120-minute time limit.
 - The party leader takes the mission for the whole party.
 - Defeat the boss while you are on the boss floor to clear the mission.
-
-### Middle floors
-
 - Talk to the **Lower Class Warrior** on **Endless Corridor B45F**.
    **Lower Class Warrior**
 
@@ -140,8 +140,35 @@ Endless Corridor B40F has no ring: its portal to Endless Corridor B41F is free.
    **Lower Class Warrior**
 5. Defeat [Succubus Queen Shadow](monsters.html#monster:16000903) on **Endless Corridor B71F**.
 
-### Lower floors
+### Traps
 
+- B42F to B99F have hidden traps, except the floors ending in 0, 1, 5 and 6.
+- A trap goes off when you step on it:
+   - Warp sends you to another spot or into a jail. Use a **Rusty Prison Key** in the jail to get out.
+   - Aqua Wave knocks you far back.
+   - Damage takes 10% of your max HP.
+   - The others give the status effect in their name.
+
+**B42F–B44F**
+
+**B47F–B49F**
+
+**B52F–B54F**
+
+**B57F–B59F**
+
+**B62F–B64F**
+
+**B67F–B69F**
+
+## Lower floors (B72F–B101F)
+
+- Only Chronicle jobs can enter the Lower floors.
+- A DEM needs the **Lv. 100 Parts** event cleared instead.
+
+### Missions
+
+- Missions work the same as on the [Middle floors](#missions).
 - Talk to the **Senior Warrior** on **Endless Corridor B41F**.
    **Senior Warrior**
 
@@ -262,26 +289,9 @@ Endless Corridor B40F has no ring: its portal to Endless Corridor B41F is free.
    **Senior Warrior**
 5. Defeat [Wicca Aradia Shadow](monsters.html#monster:16250001) on **Endless Corridor B101F**.
 
-## Traps
+### Traps
 
-- B42F to B99F have hidden traps, except the floors ending in 0, 1, 5 and 6.
-- A trap goes off when you step on it:
-   - Warp sends you to another spot or into a jail. Use a **Rusty Prison Key** in the jail to get out.
-   - Aqua Wave knocks you far back.
-   - Damage takes 10% of your max HP.
-   - The others give the status effect in their name.
-
-**B42F–B44F**
-
-**B47F–B49F**
-
-**B52F–B54F**
-
-**B57F–B59F**
-
-**B62F–B64F**
-
-**B67F–B69F**
+- Traps work the same as on the [Middle floors](#traps).
 
 **B72F–B74F**
 
@@ -294,6 +304,300 @@ Endless Corridor B40F has no ring: its portal to Endless Corridor B41F is free.
 **B92F–B94F**
 
 **B97F–B99F**
+
+## Abyss Floor
+
+The **Abyss Floor** lies below Endless Corridor B101F and starts at **B102F**.
+
+### How to enter
+
+- You need all of these:
+   - The **Endless Corridor Lower 6** mission cleared (see [Lower floors](#lower-floors)).
+   - Base Lv 90+ and a Chronicle job, or a DEM that cleared the [Lv. 100 Parts](#lower-floors-b72f-b101f) event.
+   - A team.
+- Talk to the **Abyss Investigator Rohmer** on **Endless Corridor B41F** to go to the **Abyss Floor Lobby 1**.
+   **Abyss Investigator Rohmer**
+- Talk to the **Abyss Floor Receptionist** to create a team or join one.
+   **Abyss Floor Receptionist**
+   - A team holds up to 30 players. Team members share the same Abyss Floor.
+   - Form a party as well to share EXP.
+
+### How the floors work
+
+- Each floor has a mission to defeat monsters within a time limit, shown in the **Information Window**.
+- Clear the mission to open the blue warp portal to the next floor.
+- When the time runs out, you are sent back to the lobby.
+- A team keeps only 2 floors open. Members left 2 floors behind are moved down to the deepest floor.
+- Monster stats rise every 10 floors.
+- Every 10th floor from B110F is a reward room with a boss or treasure chests.
+   - Clear at least 5 floors in a row to get the boss or chest rewards.
+   - Defeat the boss to go on to the next floor.
+- A **Whimsical Merchant** sometimes appears and sells items for Gold.
+   **Whimsical Merchant**
+- From B125F, every floor ending in 5 has a **Log Point**.
+   - Only the team leader can set it. Each character holds 1 Log Point.
+   - When you create a team, choose **Restart from Log Point** to start there, or start at B102F.
+- The **Abyss Investigator Dustin** stands on B135F, B205F, B305F, B405F and B505F.
+   **Abyss Investigator Dustin**
+   - Clear 30 floors in a row to get a keepsake from him:
+      - B205F: [Copper Sign](equipment.html#item:50097200)
+      - B305F: **Summon Stand**
+      - B405F: [Silver Sign](equipment.html#item:50097201)
+      - B505F: [Gold Sign](equipment.html#item:50097202)
+   - Each character gets each keepsake once.
+
+### Lobby NPCs
+
+- Talk to the **Abyss Appraiser** to **Unlock Performance** on equipment with hidden stats, such as the \[True\] equipment Abyss bosses drop.
+   **Abyss Appraiser**
+- Talk to **Ranking Hallelujah** to see the ranking of the teams that went deepest.
+   **Ranking Hallelujah**
+
+### Abyss Matter
+
+- Defeating monsters on the Abyss Floor sometimes gives **Abyss Matter**. Deeper floors give more, more often.
+- You also get it when a monster near you is defeated, unless you are knocked out.
+- Use an Abyss Jewel to get more Abyss Matter for 1 hour:
+   - **Abyss Jewel (Small)**: +20%
+   - **Abyss Jewel (Medium)**: +50%
+   - **Abyss Jewel (Large)**: +100%
+- Talk to the **Abyss Matter Collector** to exchange Abyss Matter for items.
+   **Abyss Matter Collector**
+   - An **Abyss Box** costs 5,000 Abyss Matter.
+   - An Abyss Matter Crystal holds Abyss Matter you can trade to other players:
+      - **Abyss Matter Crystal (100)**
+      - **Abyss Matter Crystal (300)**
+      - **Abyss Matter Crystal (500)**
+      - **Abyss Matter Crystal (1000)**
+- An **Abyss Box** usually gives 1 of these:
+   - **Abyss Floor Souvenir “Abyss Manju”**
+   - **Abyss Multi-Heal Potion**
+   - **Abyss Heal Potion**
+   - **Abyss Resurrection Potion**
+   - **Abyss Magic Potion**
+   - **Abyss Stamina Potion**
+   - **Fickle Merchant Priority Ticket**
+   - **Abyss Jewel (Small)**
+   - **Abyss Jewel (Medium)**
+   - **Abyss Jewel (Large)**
+   - **Abyss Matter Crystal (1000)**
+- Rarely, it gives 1 of these instead:
+   - [\[True\] Demon Dog Collar](equipment.html#item:50055402)
+   - [【True】Wise Talisman](equipment.html#item:61060007)
+   - [\[True\] Fairy Cloak](equipment.html#item:50055102)
+   - [Dagon’s Water](materials.html#item:10150500)
+   - [Nyarlathotep Fragment](materials.html#item:10150600)
+   - [Cthugha’s Fire Stone](materials.html#item:10150400)
+
+### Bosses
+
+- A reward room boss is 1 of these.
+
+### [Abyss Mask](monsters.html#monster:15630500)
+
+### [Alraune](monsters.html#monster:14560903)
+
+### [Avadon Scorpio](monsters.html#monster:15540102)
+
+### [Avalanche](monsters.html#monster:14551402)
+
+### [Killing Tiger](monsters.html#monster:14630300)
+
+### [Momo Emperor](monsters.html#monster:15520100)
+
+### [Sandberg](monsters.html#monster:15985000)
+
+### [Cthugha](monsters.html#monster:17140000)
+
+### [Dagon](monsters.html#monster:17160000)
+
+### [Nyarlathotep](monsters.html#monster:17150000)
+
+### Monsters
+
+**Animal**
+
+### [Abyss Assault Mino](monsters.html#monster:15160201)
+
+### [Abyss Smash Panda](monsters.html#monster:15530101)
+
+### [Abyss Tonfa Panda](monsters.html#monster:15535001)
+
+### [Abyss Catoblepas](monsters.html#monster:16820001)
+
+### [Abyss Taurus Lord](monsters.html#monster:15160301)
+
+### [Abyss Clock Rabbit](monsters.html#monster:15510101)
+
+### [Abyss Baku Baku](monsters.html#monster:14580002)
+
+### [Abyss Devil Baku Baku](monsters.html#monster:14580103)
+
+### [Abyss Aged Baku Baku](monsters.html#monster:14580201)
+
+**Bird**
+
+### [Abyss Brutal Gigo](monsters.html#monster:10141201)
+
+### [Abyss Crimson Egg](monsters.html#monster:15460101)
+
+### [Abyss Giant Chimera](monsters.html#monster:10431003)
+
+### [Abyss Elder Phoenix](monsters.html#monster:26050012)
+
+**Element**
+
+### [Abyss Dark Crystal](monsters.html#monster:26090902)
+
+### [Abyss Nereid](monsters.html#monster:26390003)
+
+### [Abyss Rage Fury](monsters.html#monster:26010905)
+
+### [Abyss Outer Morri](monsters.html#monster:26070902)
+
+### [Abyss Deep Phantom](monsters.html#monster:14550905)
+
+### [Abyss Shadow](monsters.html#monster:14550004)
+
+### [Abyss Apparition](monsters.html#monster:14550203)
+
+### [Abyss Phantom](monsters.html#monster:14550904)
+
+**Human**
+
+### [Abyss Greater Demice](monsters.html#monster:19080902)
+
+### [Abyss Incubus Lord](monsters.html#monster:10410202)
+
+### [Abyss Rageokikuru](monsters.html#monster:15620301)
+
+### [Abyss Executor](monsters.html#monster:10470010)
+
+### [Abyss Red Devastator](monsters.html#monster:10400101)
+
+### [Abyss Demice](monsters.html#monster:19080903)
+
+**Insect**
+
+### [Abyss Dungeon Fly](monsters.html#monster:15640101)
+
+### [Abyss Alto Scalarven](monsters.html#monster:16785001)
+
+### [Abyss Early Ace](monsters.html#monster:14680201)
+
+### [Abyss Death Scorpio](monsters.html#monster:15540201)
+
+### [Abyss Deep Fly](monsters.html#monster:15640202)
+
+### [Abyss Terrier Butterfly](monsters.html#monster:14540103)
+
+**Machine**
+
+### [Abyss Dragoon](monsters.html#monster:14700101)
+
+### [Abyss Paohm](monsters.html#monster:14710101)
+
+### [Abyss Hurricane](monsters.html#monster:14530402)
+
+### [Abyss Muhandis](monsters.html#monster:14310109)
+
+### [Abyss Briking Prototype](monsters.html#monster:10390009)
+
+### [Abyss Cyclone](monsters.html#monster:14530001)
+
+### [Abyss Machinary Asleha](monsters.html#monster:16846001)
+
+### [Abyss Machinary Firth](monsters.html#monster:16847001)
+
+### [Abyss Machinary Hirawa](monsters.html#monster:16848001)
+
+### [Abyss Altraid](monsters.html#monster:14690201)
+
+### [Abyss Strong Droider](monsters.html#monster:15550301)
+
+### [Abyss Death Scythe](monsters.html#monster:14530101)
+
+**Magic Creature**
+
+### [Abyss Deep Nipopo](monsters.html#monster:15670101)
+
+### [Abyss Deep Desk Cook](monsters.html#monster:15430302)
+
+### [Abyss Nanigrass](monsters.html#monster:15380201)
+
+### [Abyss Nipopo Hero](monsters.html#monster:15670201)
+
+### [Abyss Blue Gel Smoothie](monsters.html#monster:20490201)
+
+### [Goldria Golem](monsters.html#monster:15135200)
+
+### [Silveria Golem](monsters.html#monster:15135100)
+
+**Plant**
+
+### [Abyss Hecaton Chabot](monsters.html#monster:15470002)
+
+### [Abyss Kabeef Roper](monsters.html#monster:10080004)
+
+### [Abyss Matange](monsters.html#monster:15190004)
+
+### [Abyss Moyun](monsters.html#monster:15140301)
+
+### [Abyss Pururu](monsters.html#monster:10000009)
+
+### [Desert Mazutake](monsters.html#monster:15195200)
+
+### [Desert Poison Mushroom](monsters.html#monster:15195100)
+
+### [Abyss Dryad](monsters.html#monster:14560002)
+
+### [Abyss Feeler Plant](monsters.html#monster:14560302)
+
+### [Abyss Alcid](monsters.html#monster:14560502)
+
+**Rock**
+
+### [Abyss Haniwa Fighter](monsters.html#monster:16280004)
+
+### [Abyss Rousley](monsters.html#monster:10871102)
+
+### [Abyss Fortude Gochin](monsters.html#monster:14301002)
+
+### [Abyss Sand Arm](monsters.html#monster:15995001)
+
+### [Abyss Haniwa Soldier](monsters.html#monster:16280003)
+
+**Undead**
+
+### [Abyss Enforcer Knight](monsters.html#monster:14570005)
+
+### [Abyss Corvenant](monsters.html#monster:10690203)
+
+### [Abyss Life Eater](monsters.html#monster:10251202)
+
+### [Abyss Destiny Knight](monsters.html#monster:14570105)
+
+### [Abyss Skeleton Sniper](monsters.html#monster:10350005)
+
+### [Abyss Cyclops Ghoul](monsters.html#monster:10345001)
+
+### [Abyss Kubbaran Ghoul](monsters.html#monster:16805001)
+
+### [Abyss Dragon Ghoul](monsters.html#monster:10960008)
+
+### [Abyss Robe Knight](monsters.html#monster:14570006)
+
+### [Abyss Doom Knight](monsters.html#monster:14570106)
+
+**Water Animal**
+
+### [Abyss Evil Insmouse](monsters.html#monster:15180201)
+
+### [Abyss Deep Fish](monsters.html#monster:10061002)
+
+### [Abyss Angeloins](monsters.html#monster:15181301)
+
+### [Abyss Deep Serpent](monsters.html#monster:14170701)
 
 ## Related
 

@@ -15,7 +15,7 @@ Talk to the [Ring Manager](maps.html#map:10023000) in [Uptown](maps.html#map:100
 - **Ring Recruitment Board 1** and **Ring Recruitment Board 2**, next to the [Ring Manager](maps.html#map:10023000) in [Uptown](maps.html#map:10023000), list Rings that are looking for members.
    **Ring Recruitment Board 1**
    **Ring Recruitment Board 2**
-- The leader is the **ring master**. They pick 1 **submaster** and set member rights: invite, kick, manage the Ring Castle and use the Ring warehouse.
+- The leader is the **ring master**. They pick one **submaster** and set member rights: invite, kick, manage the Ring Castle and use the Ring warehouse.
 - The ring master and submaster can't be kicked.
 - To change the ring master, hand it over at the [Ring Manager](maps.html#map:10023000), or a member wins a **3-day** vote.
 - If the ring master leaves, the longest-serving member takes over.

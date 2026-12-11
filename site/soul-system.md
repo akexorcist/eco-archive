@@ -19,14 +19,14 @@ Lend your Soul to other players for daily EXP, or borrow another player's Soul t
 - Register your Soul in the **Soul Registration List** at 1 of the NPCs above. It's free.
 - Each day another player borrows your Soul, you get **Base EXP** and **Job EXP** at your next login.
 - Your registration lasts **7 days**. Register again to renew it, or to show your new level in the list.
-- You lend to 1 player at a time. The **Increased contract certificate** raises it to **4** for 1 character.
+- You lend to one player at a time. The **Increased contract certificate** raises it to **4** for 1 character.
 - Payouts you miss while logged off are kept, up to **5**.
 
 ## Borrowing a Soul
 
 - Pick a character in the **Soul Registration List** at 1 of the NPCs above and pay **100 G**. Your stats rise at once.
 - A borrowed Soul lasts **48 hours**.
-- You hold 1 Soul at a time. Borrowing another one releases the old one.
+- You hold one Soul at a time. Borrowing another one releases the old one.
 - Double-click the Soul icon to see its boosts or release it. **Soul Release** in the shortcut menu also releases it.
 
 ## Rewards

@@ -8,7 +8,7 @@ A **mentorship** pairs an experienced player, the master, with a new player, the
 
 - A master must be Lv 55 or higher, or have a Chronicle job (third job).
 - A disciple must be a Novice or a first job, below Lv 50.
-- A disciple has only 1 master.
+- A disciple has only one master.
 - A master starts with room for 1 disciple and can have up to 3. Achievement Points unlock the 2nd and 3rd.
 - You can't start a mentorship in the Dominion world, and its bonuses don't work there.
 
@@ -21,7 +21,7 @@ A **mentorship** pairs an experienced player, the master, with a new player, the
 
 - The first time you have a master or a disciple, talk to [Tenkai](maps.html#map:10023000) in [Uptown](maps.html#map:10023000).
    **Tenkai**
-- The master gets 1 × **EXP Stock 5,000**.
+- The master gets 1 × **EXP Stock 5000**.
 - The disciple gets:
    - 1 × **Experience 50 (Beginner)**
    - 1 × **Job Experience 50 (Beginner)**

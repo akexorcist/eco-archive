@@ -12,6 +12,8 @@ A dungeon reached through the [Underground Water Facility](maps.html#map:2219800
 3. In the [Underground Waterway](maps.html#map:22199000), walk into the passage at (213, 211). You arrive in [Old Acropolis B1F](maps.html#map:22200000).
 4. For [Old Acropolis B2F](maps.html#map:22201000), walk into the passage on [Old Acropolis B1F](maps.html#map:22200000).
    [Old Acropolis B1F](maps.html#map:22200000)
+5. For the [Old Acropolis Command Room](maps.html#map:22201000), walk into the passage on [Old Acropolis B2F](maps.html#map:22201000).
+   [Old Acropolis B2F](maps.html#map:22201000)
 
 ## Monsters
 
@@ -40,4 +42,5 @@ A dungeon reached through the [Underground Water Facility](maps.html#map:2219800
 ## Related
 
 - [Underground Water Facility](underground-water-facility.md)
+- [Lv 110 Weapon Quest](quest-lv110-weapon.md)
 - [All Maps](maps.md)

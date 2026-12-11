@@ -11,7 +11,7 @@ Errands that unlock each job group's **Lv 55 armor and hat shops**.
 - Go to the [Astrologer's House](maps.html#map:10024000) in [Downtown](maps.html#map:10024000) and talk to **Talented Astrologer Remia**. You need at least **10 [Fame](fame.md)**. She asks for a Crystal filled with the power of a fairy.
    **Talented Astrologer Remia**
 - Get a [Crystal](materials.html#item:10014300).
-- Take the Crystal to any 1 of the 6 element fairies. The fairy fills it with its element.
+- Take the Crystal to any one of the 6 element fairies. The fairy fills it with its element.
    - **Light**: [Light Fairy](maps.html#map:10034000) in [Acronia Eastern Beach](maps.html#map:10034000)
       **Light Fairy**
    - **Dark**: [Dark Fairy](maps.html#map:10019000) in [Island of the Undead](maps.html#map:10019000)
@@ -93,7 +93,7 @@ Errands that unlock each job group's **Lv 55 armor and hat shops**.
 - Go to [Northern Promenade](maps.html#map:10065000) and enter the [Spell User Guild Headquarters' Lobby](maps.html#map:10065000).
 - Step into the portal inside. Spell Users choose the [Headquarter Room](maps.html#map:10065000); other jobs go straight in.
    - If you are asked to jump in, choose **Give up** to get the room list.
-- Talk to **Miriaria**. She takes the book, gives you a **Text Book** and opens her hat shop:
+- Talk to **Miriaria**. She takes the book, gives you a [Text Book](equipment.html#item:60080900) and opens her hat shop:
    **Miriaria**
    **Wizard, Sorcerer, Sage**
    [**Moon Hat** 25,000 G](equipment.html#item:50025550) [**Star Hat** 25,000 G](equipment.html#item:50023150)

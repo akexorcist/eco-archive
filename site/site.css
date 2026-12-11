@@ -1949,6 +1949,9 @@ details.sagacard .sagajp > summary:hover { background: color-mix(in srgb, var(--
   background: linear-gradient(var(--secondary), var(--secondary)) center / 12px 2px no-repeat, linear-gradient(var(--secondary), var(--secondary)) center / 2px 12px no-repeat; }
 .lf-showall[aria-expanded=true]::before { background: linear-gradient(var(--secondary), var(--secondary)) center / 12px 2px no-repeat; }
 .lf-showall:hover { background: color-mix(in srgb, var(--secondary) 12%, transparent); }
+/* a big page's row details loading from assets/rows/ (site.js), or failed with a retry */
+.lf-rowmsg { align-items: center; }
+.lf-rowmsg p { margin: 0; }
 /* a .lf page with no "On this page" column: the list takes that width too, like .cgal (wide screens only); a .lf page with a TOC keeps the normal 3 columns */
 @media (min-width: 1200px) { .frame:has(.lf):not(:has(> .toc)) { grid-template-columns: 300px minmax(0, 1fr); } }
 /* Maps (trial, 2026-11-21): the list fills the content column instead of the 1100px cap */
@@ -2071,8 +2074,8 @@ details.sagacard .sagajp > summary:hover { background: color-mix(in srgb, var(--
    on hover, focus or tap, marked by a dotted underline; the 2 act cube icons are backgrounds to keep the 674-row page small */
 .lf-sks { list-style: none; margin: 0; padding: 0; display: grid; justify-items: start; gap: 2px; }
 .lf-sks :is(img, i) { display: inline-block; width: 32px; height: 32px; margin-right: 8px; vertical-align: middle; image-rendering: pixelated; background-size: 100% 100%; }
-.lf-sks .cu0 { background-image: url(assets/item_icon/68300000.png); }
-.lf-sks .cu1 { background-image: url(assets/item_icon/68300010.png); }
+.lf-sks .cu0 { background-image: url(assets/item_icon/68300000.webp); }
+.lf-sks .cu1 { background-image: url(assets/item_icon/68300010.webp); }
 .lf-sks li[data-sk] { cursor: default; text-decoration: none; }
 .lf-sks li[data-sk]:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; border-radius: 4px; }
 .lf-sks .lf-sub { display: inline-block; }
@@ -2360,3 +2363,12 @@ td:has(a.ent.inicon-only) { white-space: nowrap; }
 .npc:not(.noscene) .mm { height: auto; min-height: var(--map-h); }
 .npc:not(.noscene) .mm figcaption { height: auto; min-height: 24px; line-height: 1.4; }
 .lf-sks > li { margin: 0; }
+/* footer links: underline so they don't rely on colour alone (accessibility) */
+.foot a { text-decoration: underline; text-underline-offset: 3px; }
+/* cookie consent: underline its Privacy policy link so it doesn't rely on colour alone */
+.consent p a { text-decoration: underline; text-underline-offset: 3px; }
+/* table:tight with item names (Partner Equipment grade tables): the names may wrap so the grade columns fit before the table scrolls sideways */
+.tablewrap.tight:has(.nm, a.ent) table { width: auto; }
+.tablewrap.tight:has(.nm, a.ent) td:first-child, .tablewrap.tight td:first-child :is(.nm, a.ent) { white-space: normal; }
+.tablewrap.tight:has(.nm, a.ent) td:first-child { min-width: 9em; }
+.tablewrap.tight:has(.nm, a.ent) :is(th, td):not(:first-child) { padding-inline: 13px; }

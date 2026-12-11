@@ -72,7 +72,7 @@ Save your lost body from a cave of souls.
 - Go to the right room of [Cave of Wandering Souls](maps.html#map:20012004). Your body stands next to 2 strange girls.
 
 - Look at the 2 girls. Talk to your body.
-- In the big room, talk to the girl who looks exactly like 1 of them. She is marked on the map.
+- In the big room, talk to the girl who looks exactly like one of them. She is marked on the map.
 - You get the **Piece of Mercy**.
 - A wrong pick sends you to a room full of monsters.
 
