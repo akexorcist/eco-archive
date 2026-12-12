@@ -21,39 +21,80 @@ A job that makes potions, supports plant partners and attacks groups with chemic
 3. Enter the room on the **north side** of the 3rd floor. This is the [Farmer Guild](maps.html#map:10023000).
 4. Talk to the **Farmer Master** and choose to change jobs. He sends you to the **Alchemist Master**.
    **Farmer Master**
-5. Take the **elevator** to the [Guild Palace Lobby 4F](maps.html#map:10023000). Enter the room on the **east side**. This is the [Alchemist Guild](maps.html#map:10023000).
-6. Talk to the **Alchemist Master** and choose **Take me as your apprentice** (the 3rd choice). Then choose to **take the test**.
+5. Take the **elevator** to the [Guild Palace Lobby 4F](maps.html#map:10023000).
+6. Enter the room on the **east side** of the 4th floor. This is the [Alchemist Guild](maps.html#map:10023000).
+7. Talk to the **Alchemist Master** and choose **Take me as your apprentice** (the 3rd choice). Then choose to **take the test**.
    **Alchemist Master**
-7. Talk to him again with the same choice to start the **Chemical Synthesis Skill Test**. He asks **10** questions. You answer each one by bringing him the item it asks for. There is no time limit.
-   - If you don't have the right item, he repeats the question.
-8. Questions 1 to 5 are always the same. Bring **1** of each item:
-   - [Heal Potion](materials.html#item:10000103): [Marika Herb](materials.html#item:10004901) and [Abori Herb](materials.html#item:10004903), from [Herb](monsters.html#monster:30150000)
-   - [Magic Potion](materials.html#item:10000102): [Ril Herb](materials.html#item:10004906) and [Regna Herb](materials.html#item:10004907), from [Herb](monsters.html#monster:30150001)
-   - [Stamina Potion](materials.html#item:10000108): [Gikogiko Herb](materials.html#item:10004905) and [Rune Herb](materials.html#item:10004902), from [Herb](monsters.html#monster:30150002) and [Herb](monsters.html#monster:30150003)
-   - [Multi Condition Drink](materials.html#item:10000106): [Miti Herb](materials.html#item:10004904), from [Herb](monsters.html#monster:30150003)
-   - [Resurrection Potion](materials.html#item:10000604): [Tamtam Herb](materials.html#item:10004908), from [Herb](monsters.html#monster:30150002)
-   - All 4 kinds of Herb plants grow on [Momo Plains](maps.html#map:10056000) and [Breadbasket](maps.html#map:10068000).
-9. Questions 6 to 10 come from 1 of **3 sets**, chosen at random. Bring **1** of each item for your set:
-   - **Set 1**
-      - [Leather Conditioner](materials.html#item:10038007): [Ether](materials.html#item:10000304), sold by the [North Vending Shopkeeper](maps.html#map:10024000) in [Downtown](maps.html#map:10024000)
-      - [Sleeping Potion](crafting.html#recipe:543): [Wild Rosebush Thorn](materials.html#item:10025205), from elemental flowers such as [Fire Flower](monsters.html#monster:30210100) and [Earth Flower](monsters.html#monster:30210800)
-      - Hair Color: [Carrier Oil](materials.html#item:10001907), from [Crash Ice](monsters.html#monster:10070300) on [Cape Northerin](maps.html#map:10001000) and [Snov Fork](maps.html#map:10004000)
-      - [Light Perfume](crafting.html#recipe:512): [White Petal](materials.html#item:10043204), from [Light Flower](monsters.html#monster:30211000)
-      - [Molten Gold](materials.html#item:10000207): [Poison Potion](materials.html#item:10000302), made from [Spider Wine](materials.html#item:10045500) and [Distilled Water](materials.html#item:10000204)
-   - **Set 2**
-      - [Paint Remover](crafting.html#recipe:552): [Colorless Powder](materials.html#item:10001112), made from **4** × [Jerico](materials.html#item:10032800) and **1** × [Dry Powder](materials.html#item:10001110)
-      - [Mute Potion](materials.html#item:10000303): [Snow Drop](materials.html#item:10009150), from [Pefang](monsters.html#monster:10440000) and [Proon](monsters.html#monster:10440200)
-      - [Jerico Potion](materials.html#item:10000104): [Jerico](materials.html#item:10032800), from [Pururu](monsters.html#monster:10000000) and other Pururus
-      - [Water Perfume](crafting.html#recipe:509): [Blue Petal](materials.html#item:10043203), from [Ice Flower](monsters.html#monster:30210300)
-      - [Poison Potion](materials.html#item:10000302): [Spider Wine](materials.html#item:10045500), from [Earth Spider](monsters.html#monster:10210000) on [Lake Utena](maps.html#map:10032000) and [Acronia Eastern Beach](maps.html#map:10034000)
-   - **Set 3**
-      - [Abradant](materials.html#item:10045800): [Pebble](materials.html#item:10014600), from [Rock](monsters.html#monster:30000000)
-      - [Stone Curse Potion](materials.html#item:10000310): [Cockatrice Eye](materials.html#item:10012550), from [Cockatrice](monsters.html#monster:10010100) on [Acronia Eastern Beach](maps.html#map:10034000)
-      - [Hair Loss Treatment](crafting.html#recipe:513): [Cuticle Extract](materials.html#item:10001905), from [Fallen Tree](monsters.html#monster:30060000) and [Paper Tree](monsters.html#monster:30040001)
-      - [Flame Perfume](crafting.html#recipe:508): [Red Petal](materials.html#item:10043201), from [Fire Flower](monsters.html#monster:30210100) in [Staff Desert](maps.html#map:10042000)
-      - [Glue](materials.html#item:10024300): [Snakehead Fish Sweat](materials.html#item:10008600), from [Snakehead Fish](monsters.html#monster:26100000) in [Continental Cave B5F](maps.html#map:20004000)
-10. After the last right answer, the master offers the job change. Choose to **become an Alchemist**.
-11. **Take off all your equipment** first. The master gives you the Alchemist mark, and you are now an Alchemist.
+8. Talk to him again with the same choice to start the **Chemical Synthesis Skill Test**. He asks **10** questions, one at a time, with no time limit.
+   - To answer, carry the items in your inventory, talk to him and choose **Take me as your apprentice** again. He takes them and asks the next question.
+   - If you don't have the right items, he repeats the question.
+9. Answer Q1 to Q5. They are always the same:
+   - Q1 asks for the herbs in a [Heal Potion](materials.html#item:10000103):
+      - **1** × [Marika Herb](materials.html#item:10004901)
+      - **1** × [Abori Herb](materials.html#item:10004903)
+   - Q2 asks for the herbs in a [Magic Potion](materials.html#item:10000102):
+      - **1** × [Ril Herb](materials.html#item:10004906)
+      - **1** × [Regna Herb](materials.html#item:10004907)
+   - Q3 asks for the herbs in a [Stamina Potion](materials.html#item:10000108):
+      - **1** × [Gikogiko Herb](materials.html#item:10004905)
+      - **1** × [Rune Herb](materials.html#item:10004902)
+   - Q4 asks for the herb in a [Multi Condition Drink](materials.html#item:10000106):
+      - **1** × [Miti Herb](materials.html#item:10004904)
+   - Q5 asks for the herb in a [Resurrection Potion](materials.html#item:10000604):
+      - **1** × [Tamtam Herb](materials.html#item:10004908)
+   - All 8 herbs drop from the 4 kinds of [Herb](monsters.html#monster:30150000) plant, which all grow on [Momo Plains](maps.html#map:10056000) and [Breadbasket](maps.html#map:10068000).
+10. Answer Q6 to Q10. They come from 1 of **3** sets, picked at random when the test starts.
+   Set 1: Q6 asks about Leather Conditioner
+   Set 2: Q6 asks about Paint Remover
+   Set 3: Q6 asks about Abradant
+   - Q6 shows which set you have. Bring only the 5 items of that set.
+   - Q6 asks for the liquid in [Leather Conditioner](materials.html#item:10038007):
+      - **1** × [Ether](materials.html#item:10000304)
+      - Buy it from the [North Vending Shopkeeper](maps.html#map:10024000) in [Downtown](maps.html#map:10024000).
+   - Q7 asks for the ingredient of a [Sleeping Potion](crafting.html#recipe:543) besides [Distilled Water](materials.html#item:10000204):
+      - **1** × [Wild Rosebush Thorn](materials.html#item:10025205)
+      - It drops from [Earth Flower](monsters.html#monster:30210800) on [Momo Plains](maps.html#map:10056000).
+   - Q8 asks for the liquid in [Hair Color](hair-dye.md):
+      - **1** × [Carrier Oil](materials.html#item:10001907)
+      - It drops from [Crash Ice](monsters.html#monster:10070300) on [Cape Northerin](maps.html#map:10001000) and [Snov Fork](maps.html#map:10004000).
+   - Q9 asks for the plant in [Light Perfume](crafting.html#recipe:512):
+      - **1** × [White Petal](materials.html#item:10043204)
+      - It drops from [Light Flower](monsters.html#monster:30211000) on [Momo Plains](maps.html#map:10056000).
+   - Q10 asks for the liquid in [Molten Gold](materials.html#item:10000207):
+      - **1** × [Poison Potion](materials.html#item:10000302)
+      - The **Alchemist Master** makes it from 1 × [Spider Wine](materials.html#item:10045500) and 1 × [Distilled Water](materials.html#item:10000204) ([recipe](crafting.html#recipe:541)).
+   - Q6 asks for the powder in [Paint Remover](crafting.html#recipe:552):
+      - **1** × [Colorless Powder](materials.html#item:10001112)
+      - The **Alchemist Master** makes it from 4 × [Jerico](materials.html#item:10032800) and 1 × [Dry Powder](materials.html#item:10001110) ([recipe](crafting.html#recipe:524)).
+   - Q7 asks for the ingredient of a [Mute Potion](materials.html#item:10000303) besides [Distilled Water](materials.html#item:10000204):
+      - **1** × [Snow Drop](materials.html#item:10009150)
+      - It drops from [Crystal](monsters.html#monster:26090000) on [Snov Snowfield](maps.html#map:10002000).
+   - Q8 asks for the ingredient of a [Jerico Potion](materials.html#item:10000104):
+      - **1** × [Jerico](materials.html#item:10032800)
+      - It drops from [Pururu](monsters.html#monster:10000000).
+   - Q9 asks for the plant in [Water Perfume](crafting.html#recipe:509):
+      - **1** × [Blue Petal](materials.html#item:10043203)
+      - It drops from [Ice Flower](monsters.html#monster:30210300) on [Snov Snowfield](maps.html#map:10002000).
+   - Q10 asks for the ingredient of a [Poison Potion](materials.html#item:10000302) besides [Distilled Water](materials.html#item:10000204):
+      - **1** × [Spider Wine](materials.html#item:10045500)
+      - It drops from [Earth Spider](monsters.html#monster:10210000) on [Lake Utena](maps.html#map:10032000) and [Acronia Eastern Beach](maps.html#map:10034000).
+   - Q6 asks for the ingredient of [Abradant](materials.html#item:10045800):
+      - **1** × [Pebble](materials.html#item:10014600)
+      - It drops from [Rock](monsters.html#monster:30000000).
+   - Q7 asks for the ingredient of a [Stone Curse Potion](materials.html#item:10000310) besides [Distilled Water](materials.html#item:10000204):
+      - **1** × [Cockatrice Eye](materials.html#item:10012550)
+      - It drops from [Cockatrice](monsters.html#monster:10010100) on [Acronia Eastern Beach](maps.html#map:10034000).
+   - Q8 asks for the liquid in [Hair Loss Treatment](crafting.html#recipe:513):
+      - **1** × [Cuticle Extract](materials.html#item:10001905)
+      - It drops from [Fallen Tree](monsters.html#monster:30060000) and [Paper Tree](monsters.html#monster:30040001).
+   - Q9 asks for the plant in [Flame Perfume](crafting.html#recipe:508):
+      - **1** × [Red Petal](materials.html#item:10043201)
+      - It drops from [Fire Flower](monsters.html#monster:30210100) on [Staff Desert](maps.html#map:10042000).
+   - Q10 asks for the liquid in [Glue](materials.html#item:10024300):
+      - **1** × [Snakehead Fish Sweat](materials.html#item:10008600)
+      - It drops from [Snakehead Fish](monsters.html#monster:26100000) in [Continental Cave B5F](maps.html#map:20004000).
+11. **Take off all your equipment** before you hand in the last item.
+12. After the last right answer, choose to become an **Alchemist**. The master gives you the Alchemist mark, and you are now an Alchemist.
 
 ## Skills
 
@@ -387,11 +428,11 @@ Increases the success rate of equipment reinforcement when using Magic Crystal m
 
 ### Weapons
 
-**Hammer** 33 items **Axe** 30 items **Spear** 4 items
+**Other Weapon** 213 items **Hammer** 173 items **Axe** 122 items **Spear** 45 items
 
 ### Armor
 
-**All armor for Alchemist** 939 items
+**All armor for Alchemist** 7,616 items
 
 ### Job outfits
 

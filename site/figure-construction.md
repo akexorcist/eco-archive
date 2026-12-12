@@ -37,6 +37,6 @@ Talk to 1 of these NPCs with the materials in your inventory. They make the figu
 
 - [Flying Garden](flying-garden.md)
 - [Furniture](furniture.md)
-- [Marionette Construction](marionette-construction.md)
+- [Marionette Crafting](marionette-construction.md)
 - [Crafting](crafting.md)
 - [Marionettist](job-marionettist.md)

@@ -120,6 +120,7 @@ Fuse a **Lv 99 weapon** with a dragon jewel to make its **Lv 110 weapon**.
 ## Related
 
 - [Lv 99 Weapon Quest](quest-lv99-weapon.md)
+- [Lv 120 Weapon Quest](quest-lv120-weapon.md)
 - [World in Motion](story-the-world-begins-to-move.md)
 - [Old Acropolis](old-acropolis.md)
 - [Weapons & Armor](equipment.md)

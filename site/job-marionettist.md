@@ -263,11 +263,11 @@ Changes monster aggro.
 
 ### Weapons
 
-**Hammer** 33 items **Axe** 30 items **Spear** 4 items
+**Other Weapon** 213 items **Hammer** 173 items **Axe** 122 items **Spear** 45 items
 
 ### Armor
 
-**All armor for Marionettist** 939 items
+**All armor for Marionettist** 7,616 items
 
 ### Job outfits
 
@@ -370,3 +370,8 @@ Lv 85
    - From the [Lv 85 Armor Quest](quest-lv85-armor.md)
 - [Noble Pants(M)](equipment.html#item:50016350) and [Noble Shoes(F)](equipment.html#item:50066250)
    - From [Apprentice Blacksmith Arus](shops.html#npc:11000510), a reward of the [Lv 85 Armor Quest](quest-lv85-armor.md)
+
+## Related
+
+- [Marionettes & Golems](marionettes.md)
+- [Marionette Crafting](marionette-construction.md)

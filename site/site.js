@@ -140,7 +140,22 @@
     drawer.classList.toggle('open', open); scrim.hidden = !open; menuBtn.setAttribute('aria-expanded', String(open));
     if (open) drawer.querySelector('.head button').focus(); else menuBtn.focus();
   }
-  menuBtn.addEventListener('click', function () { setDrawer(true); });
+  // wide screens: the ☰ button hides/shows the sidebar (remembered); small screens: it opens the modal drawer
+  var wide = window.matchMedia('(min-width: 840px)');
+  function setCollapsed(c) {
+    document.documentElement.classList.toggle('nav-collapsed', c);
+    var label = wide.matches ? (c ? 'Show menu' : 'Hide menu') : 'Open navigation';
+    menuBtn.setAttribute('aria-label', label); menuBtn.title = label;
+    menuBtn.setAttribute('aria-expanded', String(wide.matches ? !c : drawer.classList.contains('open')));
+  }
+  setCollapsed(document.documentElement.classList.contains('nav-collapsed'));
+  wide.addEventListener('change', function () { setCollapsed(document.documentElement.classList.contains('nav-collapsed')); });
+  menuBtn.addEventListener('click', function () {
+    if (!wide.matches) { setDrawer(true); return; }
+    var c = !document.documentElement.classList.contains('nav-collapsed');
+    setCollapsed(c);
+    try { localStorage.setItem('navCollapsed', c ? '1' : '0'); } catch (e) {}
+  });
   drawer.querySelector('.head button').addEventListener('click', function () { setDrawer(false); });
   scrim.addEventListener('click', function () { setDrawer(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && drawer.classList.contains('open')) setDrawer(false); });

@@ -8,7 +8,7 @@ Source page: [index.html](index.html)
 
 ## Browse
 
-[**Story** 9 pages](story.md) [**Getting started** 5 pages](game-basics.md) [**Game systems** 47 pages](marionettes.md) [**Quests** 31 pages](quest-tutorial.md) [**Items** 6 pages](equipment.md) [**Crafting** 19 pages](cooking.md) [**Monsters**](monsters.md) [**Maps** 29 pages](maps.md)
+[**Story** 9 pages](story.md) [**Getting started** 5 pages](game-basics.md) [**Game systems** 47 pages](marionettes.md) [**Quests** 32 pages](quest-tutorial.md) [**Items** 6 pages](equipment.md) [**Crafting** 19 pages](cooking.md) [**Monsters**](monsters.md) [**Maps** 29 pages](maps.md)
 
 ## Jobs
 

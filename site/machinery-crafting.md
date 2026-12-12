@@ -10,7 +10,7 @@ Source page: [machinery-crafting.html](machinery-crafting.html)
 - Each skill level opens the recipes of that level.
 - Every recipe succeeds. Only the [Foot-operated Sewing Machine](crafting.html#recipe:377) and the [Weaving Machine](crafting.html#recipe:378) fail 1% of the time.
 - Many guns can also come out better:
-   - 5%: the +1 version, such as **Automatic (Silver) +1**
+   - 5%: the +1 version, such as [Automatic (Silver) +1](equipment.html#item:60091501)
    - 3%: the +2 version
    - 1%: the +3 version
 
@@ -45,7 +45,7 @@ Most guns and robot parts need a [Screwdriver](materials.html#item:10023600).
 
 ## Marionette parts
 
-These build the [Electell Marionette](materials.html#item:10030001). [Marionette Construction](job-marionettist.md#skill:2038) makes the same parts. See [Marionette Construction](marionette-construction.md#electell-marionette).
+These build the [Electell Marionette](materials.html#item:10030001). [Marionette Construction](job-marionettist.md#skill:2038) makes the same parts. See [Marionette Crafting](marionette-construction.md#electell-marionette).
 
 | Item | Materials | Tool | Recipe |
 |---|---|---|---|
@@ -67,7 +67,7 @@ Most guns are a gun part, a [Gun Barrel](materials.html#item:10025700), a [Butt 
 | [Psycho Gun](equipment.html#item:60092400) | 1 × [Psycho Gun Barrel](materials.html#item:10025454) 1 × [Gun Barrel](materials.html#item:10025700) 1 × [Butt Plate](materials.html#item:10025600) 2 × [Machine Oil](materials.html#item:10035300) | [Screwdriver](materials.html#item:10023600) | [Lv 2](crafting.html#recipe:335) |
 | [Dual Pumpkin Gun](equipment.html#item:60094000) | 10 × [Alchemy Fruit (Ranged)](materials.html#item:10094700) 30 × [Pumpkin](materials.html#item:10096200) | [Screwdriver](materials.html#item:10023600) | [Lv 2](crafting.html#recipe:370) |
 | [Dual Pistol](equipment.html#item:60091151) | 2 × [Pistol](equipment.html#item:60091100) 1 × [Machine Oil](materials.html#item:10035300) | [Screwdriver](materials.html#item:10023600) | [Lv 3](crafting.html#recipe:350) |
-| [Dual Revolver](equipment.html#item:60091750) | 2 × **Revolver** 1 × [Machine Oil](materials.html#item:10035300) | [Screwdriver](materials.html#item:10023600) | [Lv 3](crafting.html#recipe:345) |
+| [Dual Revolver](equipment.html#item:60091750) | 2 × [Revolver](equipment.html#item:60091700) 1 × [Machine Oil](materials.html#item:10035300) | [Screwdriver](materials.html#item:10023600) | [Lv 3](crafting.html#recipe:345) |
 | [Automatic (2 Guns, MIX)](equipment.html#item:60091553) | 1 × [Automatic (Silver)](equipment.html#item:60091500) 1 × [Automatic (Black)](equipment.html#item:60091550) 1 × [Machine Oil](materials.html#item:10035300) | [Screwdriver](materials.html#item:10023600) | [Lv 3](crafting.html#recipe:348) |
 | [Psycho Gun (Dual)](equipment.html#item:60092500) | 2 × [Psycho Gun](equipment.html#item:60092400) 2 × [Machine Oil](materials.html#item:10035300) | [Screwdriver](materials.html#item:10023600) | [Lv 3](crafting.html#recipe:356) |
 | [Dual Ferrion's Guns (White x Black)](equipment.html#item:60096112) | 1 × [Ferrion's White Gun](equipment.html#item:60096100) 1 × [Ferrion's Black Gun](equipment.html#item:60096104) | - | [Lv 3](crafting.html#recipe:383) |
@@ -93,7 +93,7 @@ Most guns are a gun part, a [Gun Barrel](materials.html#item:10025700), a [Butt 
 
 - [Crafting](crafting.md)
 - [Marionettes & Golems](marionettes.md)
-- [Marionette Construction](marionette-construction.md)
+- [Marionette Crafting](marionette-construction.md)
 - [Flying Garden Parts](flying-garden-parts.md)
 - [Item Repair](item-repair.md)
 - [Engineer (Machinery)](job-engineer.md)

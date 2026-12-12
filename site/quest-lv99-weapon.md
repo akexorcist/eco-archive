@@ -223,5 +223,6 @@ Weapons
 - [Lv 60 Weapon Quest](quest-lv60-weapon.md)
 - [Lv 99 Armor Quest](quest-lv99-armor.md)
 - [Lv 110 Weapon Quest](quest-lv110-weapon.md)
+- [Lv 120 Weapon Quest](quest-lv120-weapon.md)
 - [Weapons & Armor](equipment.md)
 - [Abyss of the Depth](maps.html#map:21193000)

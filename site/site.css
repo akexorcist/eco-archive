@@ -2372,3 +2372,14 @@ td:has(a.ent.inicon-only) { white-space: nowrap; }
 .tablewrap.tight:has(.nm, a.ent) td:first-child, .tablewrap.tight td:first-child :is(.nm, a.ent) { white-space: normal; }
 .tablewrap.tight:has(.nm, a.ent) td:first-child { min-width: 9em; }
 .tablewrap.tight:has(.nm, a.ent) :is(th, td):not(:first-child) { padding-inline: 13px; }
+
+/* sidebar collapse: the top-bar ☰ button hides/shows the sidebar on wide screens (below 840px it opens the modal drawer) */
+@media (min-width: 840px) {
+  #menubtn { display: inline-grid; margin-right: 4px; }
+  html.nav-collapsed .frame { grid-template-columns: minmax(0, 1fr) 260px; padding-left: clamp(16px, 3vw, 48px); }
+  html.nav-collapsed .home .frame { grid-template-columns: minmax(0, 1fr); }
+  html.nav-collapsed .drawer { display: none; }
+}
+@media (min-width: 840px) and (max-width: 1199px) {
+  html.nav-collapsed .frame { grid-template-columns: minmax(0, 1fr); }
+}

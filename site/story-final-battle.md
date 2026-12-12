@@ -103,3 +103,4 @@ You talk to him on the way to [Morg City](maps.html#map:10060000).
 
 - [Beyond the Truth](story-beyond-the-truth.md): the previous chapter.
 - [Story Overview](story.md): every chapter and the SAGA timeline.
+- [Lv 120 Weapon Quest](quest-lv120-weapon.md): opens after Yellow Ruin Wind.
