@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://eco.akexorcist.dev/sitemap.xml
+Sitemap: https://eco.akexorcist.dev/sitemap-db.xml

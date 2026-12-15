@@ -266,6 +266,18 @@ Change day and night by resting with the **Camper** in the [Homestay Tent](maps.
 12. By day, talk to [Blufsky](maps.html#map:22004002) and pay him. You get the [Marionette Blufsky](materials.html#item:10063300).
    - He asks 100,000 G. Refuse to drop the price to 50,000 G, then to 10,000 G.
 
+### Salamander Marionette
+
+| Requirement | 1 × [Salamander Necklace](crafting.html#recipe:1306) |
+|---|---|
+| Reward | [Salamander Marionette](materials.html#item:10013850) |
+| Repeatable | Yes, 1 marionette for each [Salamander Necklace](crafting.html#recipe:1306) |
+
+1. Talk to the [Fire Fairy](maps.html#map:10042000) in [Staff Desert](maps.html#map:10042000) with a [Salamander Necklace](crafting.html#recipe:1306) in your bag. Choose **Make a contract**.
+   **Fire Fairy**
+   - [Salamander Necklace](crafting.html#recipe:1306) is [crafted](#other-recipes).
+2. You get the [Salamander Marionette](materials.html#item:10013850).
+
 ## Related
 
 - [Marionettes & Golems](marionettes.md)
