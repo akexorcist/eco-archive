@@ -47,6 +47,7 @@ Search the ruins under Acropolis for the past of the **DEM Girl** at [Emil's Hou
 
 ## Related
 
+- [Lv. 100 Parts](quest-lv100-parts.md)
 - [Automata](automata.md)
 - [Races](races.md)
 - [DEMIC Chips](demic-chips.md)

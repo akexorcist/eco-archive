@@ -15,7 +15,7 @@ A power-up mode for reborn characters: complete **Another Pages** in the **Anoth
 ## Who can use it
 
 - Chronicle jobs at Base Lv 100+.
-- A DEM that cleared the Lv 100 parts event.
+- A DEM that cleared the [Lv. 100 Parts](quest-lv100-parts.md) event.
 - It's unlocked through the Another Chronicle event navigation after the EX Capture **Inquisitive Girl**.
 
 ## Another Pages

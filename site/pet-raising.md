@@ -173,16 +173,33 @@ Cook them with [Cook](job-farmer.md#skill:2040). Higher kinds add a fish from [F
 
 ## Partner Chronicle Rebirth
 
-**Requirement:** partner at **Base Lv 110**, and your character is reborn (see [Rebirth Quest](quest-reincarnation.md)). DEM characters need the "Lv100 Parts" quest instead.
+**Requirement:** partner at **Base Lv 110**, and your character is reborn (see [Rebirth Quest](quest-reincarnation.md)). DEM characters need the [Lv. 100 Parts](quest-lv100-parts.md) event instead.
 
 - Talk to [Partner Old Master](maps.html#map:10031000) in [Acronia Southern Plains](maps.html#map:10031000).
    **Partner Old Master**
 - The partner goes back to **Base Lv 1**. Its base stats rise a lot, and it can learn skills only reborn partners get.
 
+## Trading or dropping a partner
+
+- Trading a partner (also through a Golem shop) or dropping it on the ground resets most of its growth.
+   - Kept:
+      - Base Lv
+      - Rebirth
+      - Changed look
+      - Intimacy
+      - Name
+      - Riding speed (riding partners)
+   - Lost:
+      - EXP toward the next level (Lv 12 34.5% becomes Lv 12 0.0%)
+      - [Partner Rank](#partner-rank): back to H1 with 0 points
+      - Trust: back to 0
+      - Conditions, actions and skills from [act cubes](#act-cubes): only the starting skills stay
+      - AI settings, including unlocked AI slots
+      - Equipped [partner equipment](partner-equipment.md)
+
 ## Good to know
 
-- **Trading or dropping a partner resets it.** It keeps only its Base Lv (not the EXP toward the next level), rebirth, changed look, intimacy and name.
-- **Possessing partners still grow.** They earn EXP and trust when you defeat monsters. See [Possession](possession.md).
+- **Possessing partners still grow.** They earn EXP and trust when you defeat monsters.
 - **Robots don't grow.** The [2 Legged Walking Robot](partners.html#item:10018750) has no Base Lv, Partner Rank or trust.
 
 ## Related

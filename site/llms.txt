@@ -188,6 +188,7 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 - [Lv 99 Weapon Quest](quest-lv99-weapon.md): [HTML](quest-lv99-weapon.html)
 - [Lv 110 Weapon Quest](quest-lv110-weapon.md): [HTML](quest-lv110-weapon.html)
 - [Lv 120 Weapon Quest](quest-lv120-weapon.md): [HTML](quest-lv120-weapon.html)
+- [Lv. 100 Parts](quest-lv100-parts.md): [HTML](quest-lv100-parts.html)
 - [Quest Counter](quest-counter.md): [HTML](quest-counter.html)
 - [Rebirth Quest](quest-reincarnation.md): [HTML](quest-reincarnation.html)
 - [Ride Crawler Quest](quest-ride-crawler.md): [HTML](quest-ride-crawler.html)

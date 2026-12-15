@@ -2412,3 +2412,34 @@ td:has(a.ent.inicon-only) { white-space: nowrap; }
 @media (min-width: 840px) and (max-width: 1199px) {
   html.nav-collapsed .frame { grid-template-columns: minmax(0, 1fr); }
 }
+/* pin list in a narrow space (e.g. inside a Free Skill Points card): the rows drop below the map instead of being squeezed beside it,
+   and a narrow rows column puts the hint under the name (container query, not the viewport) */
+.pinlist { flex-wrap: wrap; }
+.pinlist .lrows { flex: 1 1 280px; container-type: inline-size; }
+@container (max-width: 380px) {
+  .pinlist summary { grid-template-columns: 24px 1fr 24px; row-gap: 0; padding-block: 8px; }
+  .pinlist .lhint { grid-column: 2; grid-row: 2; }
+  .pinlist summary .i { grid-column: 3; grid-row: 1; }
+}
+/* Free Skill Points: which jobs can take the point (user 2026-12-16: chips named like the game's job tiers) */
+.fspcard .fsppts { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+.jobchips { display: inline-flex; flex-wrap: wrap; gap: 4px; }
+.jobchip { padding: 2px 10px; border-radius: 999px; background: color-mix(in srgb, var(--primary) 16%, transparent); color: var(--primary); font-size: 16px; font-weight: 600; line-height: 1.5; }
+/* 1 colour per job tier */
+.jobchip.base { background: color-mix(in srgb, #2dd4bf 22%, transparent); color: #7ee8d8; }
+.jobchip.expert { background: color-mix(in srgb, #6ea8fe 22%, transparent); color: #9cc3ff; }
+.jobchip.technical { background: color-mix(in srgb, #b48cff 22%, transparent); color: #cdb3ff; }
+.jobchip.chronicle { background: color-mix(in srgb, #ffb454 22%, transparent); color: #ffcb85; }
+:root[data-theme="light"] .jobchip.base { color: #0f766e; }
+:root[data-theme="light"] .jobchip.expert { color: #1f5fbf; }
+:root[data-theme="light"] .jobchip.technical { color: #6a3fc0; }
+:root[data-theme="light"] .jobchip.chronicle { color: #8a5200; }
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) .jobchip.base { color: #0f766e; }
+  :root:not([data-theme="dark"]) .jobchip.expert { color: #1f5fbf; }
+  :root:not([data-theme="dark"]) .jobchip.technical { color: #6a3fc0; }
+  :root:not([data-theme="dark"]) .jobchip.chronicle { color: #8a5200; }
+}
+.fspcard .fspmany { margin: 0; }
+.fspcard .fsppts { margin-bottom: 8px; }
+.fspcard .fspmany { margin: -2px 0 8px; }

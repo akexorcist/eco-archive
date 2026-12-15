@@ -164,7 +164,7 @@ Endless Corridor B40F has no ring: its portal to Endless Corridor B41F is free.
 ## Lower floors (B72F–B101F)
 
 - Only Chronicle jobs can enter the Lower floors.
-- A DEM needs the **Lv. 100 Parts** event cleared instead.
+- A DEM needs the [Lv. 100 Parts](quest-lv100-parts.md) event cleared instead.
 
 ### Missions
 
@@ -313,7 +313,7 @@ The **Abyss Floor** lies below Endless Corridor B101F and starts at **B102F**.
 
 - You need all of these:
    - The **Endless Corridor Lower 6** mission cleared (see [Lower floors](#lower-floors)).
-   - Base Lv 90+ and a Chronicle job, or a DEM that cleared the [Lv. 100 Parts](#lower-floors-b72f-b101f) event.
+   - Base Lv 90+ and a Chronicle job, or a DEM that cleared the [Lv. 100 Parts](quest-lv100-parts.md) event.
    - A team.
 - Talk to the **Abyss Investigator Rohmer** on **Endless Corridor B41F** to go to the **Abyss Floor Lobby 1**.
    **Abyss Investigator Rohmer**
