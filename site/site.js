@@ -400,13 +400,24 @@
 // Sorting: .lf-head buttons data-sort="<attr>" [data-num] [data-then="<attr>"]; root data-sort = default.
 //   An optional <select data-sortsel> with the same values stays in sync with the header buttons. No group headings.
 // Design preview pages (body.pv) carry their own inline copy, so this one stays off there.
+// Big lists (publish_site.split_rows, 1,000+ rows): the root has data-rows (row index files, or "inline") and data-total;
+//   the HTML holds only the first rows. The model is built from the index, filtering and sorting run on it, and only a
+//   window of the shown rows is in the page: 100 more are added near the bottom (and the top, after a #link jump).
+//   "Open all" opens the rows in the page. A #row link builds the rows around its target.
 (function () {
   if (document.body.classList.contains('pv')) return;
+  var PAGE = 100;
+  var coll = window.Intl && Intl.Collator ? new Intl.Collator() : null;
+  function strCmp(x, y) { return coll ? coll.compare(x, y) : x.localeCompare(y); }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function unesc(s) { return s.indexOf('&') < 0 ? s : s.replace(/&quot;/g, '"').replace(/&#39;/g, '\'').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'); }
   document.querySelectorAll('.lf').forEach(function (root) {
     if (root.dataset.lfReady) return;
     root.dataset.lfReady = '1';
     var list = root.querySelector('.lf-list');
-    var rows = [].slice.call(list.querySelectorAll('.lf-row'));
+    var big = root.hasAttribute('data-rows');
+    var domRows = [].slice.call(list.querySelectorAll('.lf-row'));
+    var rows = big ? [] : domRows;
     var controls = [].slice.call(root.querySelectorAll('[data-f]'));
     var more = root.querySelector('.lf-more'), toggle = root.querySelector('.lf-moretoggle');
     var sortBtns = [].slice.call(root.querySelectorAll('.lf-head [data-sort]'));
@@ -415,59 +426,179 @@
     var sortSel = root.querySelector('[data-sortsel]');
     var xBtns = [].slice.call(root.querySelectorAll('.lf-summary [data-lfx]'));
     var noun = (root.dataset.noun || 'item|items').split('|');
+    // big lists: cols = attribute names of the index, each row {v: values + row html, el: its <details> once built}
+    var ready = !big, cols = [], col = {}, shown = rows, start = 0, end = 0, rendered = domRows, byId = null, hashWait = false;
+    rows.forEach(function (d, i) { d._i = i; });
 
+    function attr(d, k) {
+      if (!big) return d.getAttribute('data-' + k);
+      var i = col['data-' + k];
+      return i === undefined ? null : d.v[i];
+    }
     function parts(v) { return (v || '').split(/[| ]/).filter(Boolean); }
-    function test(el, d) {
+    var partCache = {};
+    function partsOf(d, a) {
+      var c = partCache[a] || (partCache[a] = []);
+      return c[d._i] || (c[d._i] = parts(attr(d, a)));
+    }
+    function matcher(el) {
       var v = el.value.trim();
-      if (!v) return true;
-      if (el.dataset.f === 'q') return d.dataset.n.indexOf(v.toLowerCase().replace(/^■\s*/, '')) >= 0;
-      if (el.dataset.op) {
-        var n = +d.getAttribute('data-' + el.dataset.f);
-        return el.dataset.op === 'max' ? n <= +v : n >= +v;
+      if (!v) return null;
+      if (el.dataset.f === 'q') {
+        var q = v.toLowerCase().replace(/^■\s*/, '');
+        return function (d) { return (attr(d, 'n') || '').indexOf(q) >= 0; };
       }
-      var opt = el.options[el.selectedIndex];
-      var vals = parts(d.getAttribute('data-' + (opt.dataset.attr || el.dataset.attr || el.dataset.f)));
-      return vals.indexOf(v) >= 0 || (!!el.dataset.any && vals.indexOf(el.dataset.any) >= 0);
+      if (el.dataset.op) {
+        var lim = +v, k = el.dataset.f, max = el.dataset.op === 'max';
+        return function (d) { var n = +attr(d, k); return max ? n <= lim : n >= lim; };
+      }
+      var opt = el.options[el.selectedIndex], a = opt.dataset.attr || el.dataset.attr || el.dataset.f, any = el.dataset.any;
+      return function (d) { var vals = partsOf(d, a); return vals.indexOf(v) >= 0 || (!!any && vals.indexOf(any) >= 0); };
     }
     function isOn(el) { return el.dataset.f !== 'q' && el.value.trim() !== ''; }
-    function cmp(a, b) {
+    function sortKeys() {
       var btn = sortBtns.filter(function (x) { return x.dataset.sort === sort; })[0] || {};
-      var keys = [[sort, btn.hasAttribute && btn.hasAttribute('data-num')]];
+      var keys = [[sort, !!(btn.hasAttribute && btn.hasAttribute('data-num'))]];
       if (btn.dataset && btn.dataset.then) keys.push([btn.dataset.then, true]);
       keys.push(['name', false]);
-      for (var i = 0; i < keys.length; i++) {
-        var x = a.getAttribute('data-' + keys[i][0]) || '', y = b.getAttribute('data-' + keys[i][0]) || '';
-        var c = keys[i][1] ? (+x) - (+y) : x.localeCompare(y);
-        if (c) return c;
-      }
-      return 0;
+      return keys;
     }
-    function update() {
-      var shown = [];
-      rows.forEach(function (d) { var hit = controls.every(function (el) { return test(el, d); }); if (d.hidden === hit) d.hidden = !hit; if (hit) shown.push(d); });
-      // all rows stay in sort order (hidden ones too), so filtering only flips hidden; rows move only when the sort changes
-      if (sorted !== sort) {
-        sorted = sort;
-        var next = rows.slice().sort(cmp);
-        if (next.some(function (d, i) { return d !== rows[i]; })) {
-          var frag = document.createDocumentFragment();
-          next.forEach(function (d) { frag.appendChild(d); });
-          list.appendChild(frag);
+    function direct(keys) {
+      return function (a, b) {
+        for (var i = 0; i < keys.length; i++) {
+          var x = attr(a, keys[i][0]) || '', y = attr(b, keys[i][0]) || '';
+          var c = keys[i][1] ? (+x) - (+y) : strCmp(x, y);
+          if (c) return c;
         }
-        rows = next;
+        return 0;
+      };
+    }
+    // sort keys per row, made once per key: the number, or the rank of the text in collation order
+    var ranks = {};
+    function rankOf(k, num) {
+      var id = k + (num ? '#' : ''), r = ranks[id];
+      if (r) return r;
+      r = ranks[id] = [];
+      if (num) { rows.forEach(function (d) { r[d._i] = +(attr(d, k) || ''); }); return r; }
+      var vals = rows.map(function (d) { return attr(d, k) || ''; });
+      var uniq = Object.keys(vals.reduce(function (o, v) { o['\u0001' + v] = 1; return o; }, {})).map(function (s) { return s.slice(1); }).sort(strCmp);
+      var rank = {}, n = 0;
+      uniq.forEach(function (v, i) { if (i && strCmp(uniq[i - 1], v)) n++; rank['\u0001' + v] = n; });
+      rows.forEach(function (d, i) { r[d._i] = rank['\u0001' + vals[i]]; });
+      return r;
+    }
+    function sortRows() {
+      var keys = sortKeys(), cmp = direct(keys), i;
+      for (i = 1; i < rows.length; i++) if (cmp(rows[i - 1], rows[i]) > 0) break;
+      if (i >= rows.length) return rows;
+      var rk = keys.map(function (k) { return rankOf(k[0], k[1]); });
+      return rows.slice().sort(function (a, b) {
+        for (var j = 0; j < rk.length; j++) { var c = rk[j][a._i] - rk[j][b._i]; if (c) return c; }
+        return 0;
+      });
+    }
+
+    // big lists: build <details> for rows that have none yet, from the index (same markup as the HTML rows)
+    function build(want) {
+      var need = want.filter(function (r) { return !r.el; });
+      if (!need.length) return;
+      var h = need.map(function (r) {
+        var s = '<details';
+        for (var i = 0; i < cols.length; i++) if (r.v[i] !== null && r.v[i] !== undefined) s += ' ' + cols[i] + '="' + esc(r.v[i]) + '"';
+        return s + '><summary>' + r.v[cols.length] + '</details>';
+      }).join('');
+      var t = document.createElement('template');
+      t.innerHTML = h;
+      var els = t.content.children;
+      need.forEach(function (r, i) { r.el = els[i]; });
+    }
+    function els(want) { build(want); return want.map(function (r) { return r.el; }); }
+    function frag(list) { var f = document.createDocumentFragment(); list.forEach(function (e) { f.appendChild(e); }); return f; }
+    // put shown[start, end) in the list, moving only the rows that are not in place
+    function paint() {
+      var want = els(shown.slice(start, end));
+      var keep = new Set(want);
+      rendered.forEach(function (e) { if (!keep.has(e) && e.parentNode) e.remove(); });
+      var cur = list.querySelector('.lf-row');
+      want.forEach(function (e) { if (cur === e) cur = e.nextElementSibling; else list.insertBefore(e, cur); });
+      rendered = want;
+      watch();
+    }
+    function addEnd() {
+      if (end >= shown.length) return;
+      var add = els(shown.slice(end, Math.min(shown.length, end + PAGE)));
+      list.appendChild(frag(add));
+      end += add.length;
+      rendered = rendered.concat(add);
+      watch();
+    }
+    function addStart() {
+      if (start <= 0) return;
+      var add = els(shown.slice(Math.max(0, start - PAGE), start)), anchor = rendered[0];
+      var top = anchor ? anchor.getBoundingClientRect().top : 0;
+      list.insertBefore(frag(add), anchor || null);
+      // keep the rows on screen where they were (browsers without scroll anchoring)
+      if (anchor) { var d = anchor.getBoundingClientRect().top - top; if (d) window.scrollBy(0, d); }
+      start -= add.length;
+      rendered = add.concat(rendered);
+      watch();
+    }
+    var io = null, topMark, endMark;
+    function watch() {
+      if (!io) return;
+      // observing again reports the marks' current place, so a short page keeps filling until they are off screen
+      [topMark, endMark].forEach(function (m) { io.unobserve(m); io.observe(m); });
+    }
+    if (big) {
+      topMark = document.createElement('div'); endMark = document.createElement('div');
+      [topMark, endMark].forEach(function (m) { m.className = 'lf-mark'; m.setAttribute('aria-hidden', 'true'); });
+      list.parentNode.insertBefore(topMark, list);
+      list.parentNode.insertBefore(endMark, list.nextSibling);
+      if ('IntersectionObserver' in window) {
+        io = new IntersectionObserver(function (es) {
+          es.forEach(function (e) {
+            if (!e.isIntersecting || !ready) return;
+            if (e.target === endMark) addEnd(); else addStart();
+          });
+        }, { rootMargin: '1500px 0px' });
+      }
+    }
+
+    function update() {
+      var n = big && !ready ? +root.dataset.total || 0 : rows.length, nShown = n;
+      if (ready) {
+        if (sorted !== sort) {
+          sorted = sort;
+          var next = sortRows();
+          // all rows stay in sort order (hidden ones too), so filtering only flips hidden; rows move only when the sort changes
+          if (!big && next !== rows && next.some(function (d, i) { return d !== rows[i]; })) list.appendChild(frag(next));
+          rows = next;
+        }
+        var tests = controls.map(matcher).filter(Boolean);
+        var hit = function (d) { for (var i = 0; i < tests.length; i++) if (!tests[i](d)) return false; return true; };
+        if (big) {
+          shown = tests.length ? rows.filter(hit) : rows;
+          start = 0; end = Math.min(shown.length, PAGE);
+          paint();
+        } else {
+          shown = [];
+          rows.forEach(function (d) { var h = hit(d); if (d.hidden === h) d.hidden = !h; if (h) shown.push(d); });
+        }
+        nShown = shown.length;
       }
       var on = controls.filter(isOn).length;
       var moreOn = more ? [].filter.call(more.querySelectorAll('[data-f]'), isOn).length : 0;
       var q = controls.filter(function (el) { return el.dataset.f === 'q' && el.value.trim(); }).length;
-      var total = rows.length.toLocaleString('en-US') + ' ' + (rows.length === 1 ? noun[0] : noun[1]);
-      count.textContent = (shown.length === rows.length ? total : shown.length.toLocaleString('en-US') + ' of ' + total) +
+      var total = n.toLocaleString('en-US') + ' ' + (n === 1 ? noun[0] : noun[1]);
+      var text = (nShown === n ? total : nShown.toLocaleString('en-US') + ' of ' + total) +
         (on ? ' · ' + on + (on > 1 ? ' filters on' : ' filter on') : '');
+      if (count.textContent !== text) count.textContent = text;
       if (toggle) toggle.querySelector('.lf-morecount').textContent = moreOn ? '(' + moreOn + ' on)' : '';
       root.querySelectorAll('.lf-summary [data-reset]').forEach(function (b) { b.hidden = !(on || q); });
       controls.forEach(function (el) { var f = el.closest('.lf-field'); if (f) f.classList.toggle('on', isOn(el)); });
-      empty.hidden = shown.length > 0;
-      list.classList.toggle('none', !shown.length);
-      xBtns.forEach(function (b) { b.disabled = !shown.length; });
+      if (empty) empty.hidden = nShown > 0;
+      list.classList.toggle('none', !nShown);
+      xBtns.forEach(function (b) { b.disabled = !nShown; });
       sortBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.sort === sort)); });
       if (sortSel) sortSel.value = sort;
     }
@@ -485,7 +616,10 @@
       var b = e.target.closest('button'); if (!b || !root.contains(b)) return;
       if (b === toggle) setMore(more.hidden);
       else if (b.dataset.sort) { sort = b.dataset.sort; update(); }
-      else if (b.dataset.lfx) { var o = b.dataset.lfx === 'open'; rows.forEach(function (d) { if (!d.hidden && d.open !== o) d.open = o; }); }
+      else if (b.dataset.lfx) {
+        var o = b.dataset.lfx === 'open';
+        (big ? rendered : rows).forEach(function (d) { if (!d.hidden && d.open !== o) d.open = o; });
+      }
       else if (b.hasAttribute('data-reset')) {
         controls.forEach(function (el) { el.value = ''; });
         sort = defSort;
@@ -501,17 +635,84 @@
     });
     if (more && [].some.call(more.querySelectorAll('[data-f]'), isOn)) setMore(true);
     update();
+
+    // big lists: a row id, or an anchor id inside a row's summary (a merged duplicate's old id, .lpalias)
+    function rowFor(id) {
+      if (!byId) {
+        byId = {};
+        var ic = col.id, re = /\sid="([^"]+)"/g, m;
+        rows.forEach(function (r) {
+          if (ic !== undefined && r.v[ic]) byId[r.v[ic]] = r;
+          var h = r.v[cols.length];
+          if (h.indexOf(' id="') >= 0) { re.lastIndex = 0; while ((m = re.exec(h))) if (!byId[unesc(m[1])]) byId[unesc(m[1])] = r; }
+        });
+      }
+      return byId[id];
+    }
+    function openRow(target) { target.open = true; target.scrollIntoView(); }
     function openHash() {
       var id = decodeURIComponent(location.hash.slice(1)), target = id && document.getElementById(id);
       // an anchor inside a row (a merged duplicate's old id, .lpalias) opens that row
       if (target && !target.classList.contains('lf-row')) target = target.closest('.lf-row');
+      if (big && id) {
+        if (!ready) { if (target && root.contains(target)) openRow(target); else hashWait = true; return; }
+        var r = rowFor(id);
+        if (!r) return;
+        var p = shown.indexOf(r);
+        if (p < 0) { controls.forEach(function (el) { el.value = ''; }); update(); p = shown.indexOf(r); }
+        if (p < start || p >= end) {
+          start = Math.max(0, Math.min(p - PAGE / 2, shown.length - PAGE));
+          end = Math.min(shown.length, start + PAGE);
+          paint();
+        }
+        openRow(r.el);
+        return;
+      }
       if (target && root.contains(target)) {
         if (target.hidden) { controls.forEach(function (el) { el.value = ''; }); update(); }
-        target.open = true; target.scrollIntoView();
+        openRow(target);
       }
     }
     window.addEventListener('hashchange', openHash);
     openHash();
+
+    if (!big) return;
+    function loadIndex() {
+      if (root.dataset.rows === 'inline') {
+        var ss = [].slice.call(root.querySelectorAll('script.lf-rows'));
+        return new Promise(function (ok, fail) {
+          var out = [];
+          (function step() {
+            if (!ss.length) return ok(out);
+            var s = ss.shift();
+            try { out.push(JSON.parse(s.textContent)); } catch (e) { return fail(e); }
+            s.remove();
+            setTimeout(step, 0);
+          })();
+        });
+      }
+      return Promise.all(root.dataset.rows.split(/\s+/).map(function (u) {
+        return fetch(u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+      }));
+    }
+    loadIndex().then(function (chunks) {
+      cols = chunks[0].c;
+      cols.forEach(function (c, i) { col[c] = i; });
+      var all = [];
+      chunks.forEach(function (ch) { ch.r.forEach(function (v) { all.push({ v: v, el: null, _i: all.length }); }); });
+      // the rows already in the HTML are the first rows of the index
+      var ic = col.id;
+      domRows.forEach(function (e, i) { if (all[i] && (all[i].v[ic] || '') === e.id) all[i].el = e; });
+      rows = shown = all;
+      ready = true;
+      update();
+      if (hashWait) { hashWait = false; openHash(); }
+    }).catch(function () {
+      // the index didn't load: keep working on the rows in the HTML
+      big = false; rows = shown = domRows; rows.forEach(function (d, i) { d._i = i; }); ready = true;
+      update();
+      count.textContent += ' · reload to see the full list';
+    });
   });
   // .lf-cut: "Show all" / "Show fewer" for a long list in the opened detail
   document.addEventListener('click', function (e) {

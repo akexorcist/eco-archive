@@ -45,9 +45,9 @@ Each fish lives in one kind of water: 64 in fresh water, 64 in sea water, 64 in 
 | [Strawberry Fishing Rod](equipment.html#item:60088600) | [Crafted](crafting.html#recipe:253) with [Woodcraft](job-farmer.md#skill:2020) |
 | [Pink Fishing Rod](equipment.html#item:60088900) | [Crafted](crafting.html#recipe:254) with [Woodcraft](job-farmer.md#skill:2020) |
 | [Blue Fishing Rod](equipment.html#item:60089000) | [Crafted](crafting.html#recipe:255) with [Woodcraft](job-farmer.md#skill:2020) |
-| **Enchanting Luxury Fishing Rod** | Random 5-stamp reward of the Hospitality Tiny daily login stamp book (Fisherman book) |
-| **Sharp Luxury Fishing Rod** | Random 5-stamp reward of the Hospitality Tiny daily login stamp book (Fisherman book) |
-| **Ebisu Luxury Fishing Rod** | Random 5-stamp reward of the Hospitality Tiny daily login stamp book (Fisherman book) |
+| [Enchanting Luxury Fishing Rod](equipment.html#item:16016500) | Random 5-stamp reward of the Hospitality Tiny daily login stamp book (Fisherman book) |
+| [Sharp Luxury Fishing Rod](equipment.html#item:16016600) | Random 5-stamp reward of the Hospitality Tiny daily login stamp book (Fisherman book) |
+| [Ebisu Luxury Fishing Rod](equipment.html#item:16016700) | Random 5-stamp reward of the Hospitality Tiny daily login stamp book (Fisherman book) |
 
 ## Bait
 
