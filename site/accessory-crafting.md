@@ -13,58 +13,58 @@ Talk to the **Jewelry Shop** in the [Jewelry Shop](maps.html#map:10023000), [Upt
 - No job learns Accessory Craft.
 - Almost every recipe is free. Only the [Mark of the Familiar](crafting.html#recipe:2540) recipes cost 5,000 G.
 - Most accessories come out as the normal item 91% of the time. The other 9% come out better:
-   - 5%: the +1 version, such as **Red Round-Rimmed Glasses +1**
+   - 5%: the +1 version, such as [Red Round-Rimmed Glasses +1](equipment.html#item:50040801)
    - 3%: the +2 version
    - 1%: the +3 version
 - Cut gems always succeed.
 
 ## Tools and common parts
 
-#### [Jewelry Tools](materials.html#item:10043501)
+### [Jewelry Tools](materials.html#item:10043501)
 
-#### [Pliers](materials.html#item:10023700)
+### [Pliers](materials.html#item:10023700)
 
-#### [Diamond File](materials.html#item:10038501)
+### [Diamond File](materials.html#item:10038501)
 
-#### [Pin](materials.html#item:10038101)
+### [Pin](materials.html#item:10038101)
 
-#### [Glue](materials.html#item:10024300)
+### [Glue](materials.html#item:10024300)
 
-#### [Abradant](materials.html#item:10045800)
+### [Abradant](materials.html#item:10045800)
 
 ## Cutting gems
 
 At Lv 4, 1 crystal and 4 × [Abradant](materials.html#item:10045800) make 1 gem. The crystal's colour and number decide the gem.
 
-#### Red crystal
+### Red crystal
 
 - [Red Crystal 1](materials.html#item:10046100)[Heart Ruby](materials.html#item:10012100)
 - [Red Crystal 2](materials.html#item:10046101)[Garnet](materials.html#item:10013100)
 - [Red Crystal 3](materials.html#item:10046102)[Melody Stone](materials.html#item:10011302)
 - [Red Crystal 4](materials.html#item:10046103)[Flame Summonstone](materials.html#item:10011201)
 
-#### Yellow crystal
+### Yellow crystal
 
 - [Yellow Crystal 1](materials.html#item:10046200)[Imperial Topaz](materials.html#item:10012000)
 - [Yellow Crystal 2](materials.html#item:10046201)[Rutile](materials.html#item:10012800)
 - [Yellow Crystal 3](materials.html#item:10046202)[Electric Stone](materials.html#item:10011208)
 - [Yellow Crystal 4](materials.html#item:10046203)[Wind Summonstone](materials.html#item:10011207)
 
-#### Blue crystal
+### Blue crystal
 
 - [Blue Crystal 1](materials.html#item:10046300)[Aquamarine](materials.html#item:10012200)
 - [Blue Crystal 2](materials.html#item:10046301)[Lapis Lazuli](materials.html#item:10012500)
 - [Blue Crystal 3](materials.html#item:10046302)[Cheater Rock](crafting.html#recipe:771)
 - [Blue Crystal 4](materials.html#item:10046303)[Water Summonstone](materials.html#item:10011203)
 
-#### Green crystal
+### Green crystal
 
 - [Green Crystal 1](materials.html#item:10046400)[Emerald](materials.html#item:10012400)
 - [Green Crystal 2](materials.html#item:10046401)[Peridot](materials.html#item:10012300)
 - [Green Crystal 3](materials.html#item:10046402)[Jade](crafting.html#recipe:775)
 - [Green Crystal 4](materials.html#item:10046403)[Earth Summonstone](materials.html#item:10011205)
 
-#### Milky crystal
+### Milky crystal
 
 - [Milky Crystal 1](materials.html#item:10046500)[Diamond](materials.html#item:10011800)
 - [Milky Crystal 2](materials.html#item:10046501)[Cubic Zirconia](materials.html#item:10011850)

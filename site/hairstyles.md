@@ -63,7 +63,7 @@ The first time you talk to a salon, you get 1 random [Hair Color](hair-dye.md) a
 
 A letter gives you a style you can't get by paying. Show it to the salon and pick a style; the salon keeps the letter, and there is no fee.
 
-#### **Beautician PR Brochure**
+### **Beautician PR Brochure**
 
 Women only.
 
@@ -91,7 +91,7 @@ Bun
 
 Bun, worn up
 
-#### **Celebrity Written Recommendation**
+### **Celebrity Written Recommendation**
 
 Women only.
 
@@ -145,7 +145,7 @@ Left braided bun
 
 Right braided bun
 
-#### **Special Beautician Recommendation**
+### **Special Beautician Recommendation**
 
 Women only.
 
@@ -155,7 +155,7 @@ Ponytail
 
 Twintail
 
-#### **Dominion Shaggy cut Recommendation**
+### **Dominion Shaggy cut Recommendation**
 
 Women
 

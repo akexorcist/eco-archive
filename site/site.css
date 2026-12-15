@@ -111,6 +111,8 @@ body {
   font: 18px/1.6 Roboto, "Google Sans Text", system-ui, -apple-system, "Segoe UI", "Noto Sans Thai", sans-serif;
 }
 img { max-width: 100%; }
+/* figure pictures carry width/height (design_preview.py) so their box is reserved before they load; the height follows the shown width */
+:where(figure.art, figure.scene, figure.map) > img { height: auto; }
 a { color: var(--primary); text-underline-offset: 3px; text-decoration-thickness: 1px; }
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; border-radius: 4px; }
@@ -1116,6 +1118,10 @@ h2 + .cattycard, p + .cattycard, ul + .cattycard { margin-top: 32px; }
 :where(.content) a:where(:not([class]), .ent, .questlink):not(:where(.wpop, .lpindex, .results, .toc, .toc-inline, .drawer, .crumbs, .foot, .jobpath, .spotcard .mm figcaption) a),
 :where(.content) a:where(:not([class]), .ent, .questlink):not(:where(.wpop, .lpindex, .results, .toc, .toc-inline, .drawer, .crumbs, .foot, .jobpath, .spotcard .mm figcaption) a):visited { color: var(--secondary); }
 :where(.content .toc-inline) a { color: var(--primary); }
+/* links inside running text (paragraphs, list items, table cells, dd) carry a thin underline so they are not told apart by colour alone
+   (WCAG 1.4.1, Lighthouse link-in-text-block, 2026-12-15); 70% of the link colour keeps the line light but at 3:1+ on the page; hover = full colour */
+:where(.content) :where(p, li, td, dd) a:is(:not([class]), .ent, .questlink):not(:where(.wpop, .lpindex, .results, .toc, .toc-inline, .drawer, .crumbs, .foot, .jobpath, .spotcard .mm figcaption, .lf) a) { text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: color-mix(in srgb, currentColor 70%, transparent); }
+:where(.content) :where(p, li, td, dd) a:is(:not([class]), .ent, .questlink):not(:where(.wpop, .lpindex, .results, .toc, .toc-inline, .drawer, .crumbs, .foot, .jobpath, .spotcard .mm figcaption, .lf) a):hover { text-decoration-color: currentColor; }
 :where(.content) a:where(:not([class]), .ent, .questlink):not(:where(.wpop, .lpindex, .results, .toc, .toc-inline, .drawer, .crumbs, .foot, .jobpath, .spotcard .mm figcaption) a):hover,
 :where(.content) a:where(:not([class]), .ent, .questlink):not(:where(.wpop, .lpindex, .results, .toc, .toc-inline, .drawer, .crumbs, .foot, .jobpath, .spotcard .mm figcaption) a):focus-visible { text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 /* quest header facts: one fact per row, label on top, value below, full width (user, 2026-11-16) */
@@ -1215,7 +1221,7 @@ td .formula { margin: 0 0 4px; padding: 8px 12px; border-radius: 8px; font-size:
 /* Hairstyles page: one card per introduction letter, boxes as a wrapping list (names never break) */
 .lettergrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr)); gap: 16px; margin: 16px 0 24px; }
 .lettercard { padding: 16px; border-radius: 16px; background: var(--surface-container-low); }
-.lettercard h4 { margin: 0 0 8px; font-size: 18px; }
+.lettercard h4, .content .lettercard h3 { margin: 0 0 8px; font-size: 18px; color: var(--on-surface); }
 .lettercard dl { margin: 0; }
 .lettercard dl > div { display: grid; grid-template-columns: 136px minmax(0, 1fr); gap: 12px; padding: 8px 0; border-top: 1px solid var(--outline-variant); }
 .lettercard dl > div:last-child { padding-bottom: 0; }
@@ -1576,6 +1582,8 @@ td .wdot { display: inline-block; width: 10px; height: 10px; border-radius: 50%;
 /* trim the line box to cap height + baseline so grid centring centres the digit itself, not the font's ascent/descent */
 .pinlist .lpin span { display: block; line-height: 1; text-box: trim-both cap alphabetic; }
 .pinlist .lpin.warp { background: var(--portal); color: #00303f; border-radius: 4px; }
+/* 24px tap box (Lighthouse target-size, 2026-12-15): the 1px white border + 1px shadow draw the same 22px disc with a 2px white ring */
+.pinlist .lpin { width: 24px; height: 24px; border: 1px solid #fff; box-shadow: 0 0 0 1px #fff; }
 .pinlist .lrows { flex: 1; min-width: 0; max-width: 560px; }
 .pinlist .lrow { border-bottom: 1px solid var(--outline-variant); transition: opacity .15s; }
 .pinlist .lrow:last-child { border-bottom: 0; }
@@ -2164,6 +2172,20 @@ details.sagacard .sagajp > summary:hover { background: color-mix(in srgb, var(--
   font-size: 16px; line-height: 1.2; pointer-events: none;
 }
 .dmap a.pin.go { cursor: pointer; text-decoration: none; border: 0; }
+/* pin links: a 24px see-through tap box (WCAG 2.5.8, Lighthouse target-size, 2026-12-15); the same small dot/square is drawn in ::before,
+   so labels, edge shifts and the focus ring are measured from the marker, not the bigger box */
+.where a.pin.go { --pd: 10px; width: 24px; height: 24px; background: none; box-shadow: none; border-radius: 0; }
+.dmap .where a.pin.go.warp { --pd: 9px; }
+.where a.pin.go::before { content: ""; position: absolute; left: 50%; top: 50%; width: var(--pd); height: var(--pd); transform: translate(-50%, -50%); border-radius: 50%;
+  background: var(--pin); box-shadow: 0 0 0 2px #fff, 0 0 0 6px color-mix(in srgb, var(--pin) 35%, transparent); }
+.where a.pin.go.warp::before { background: var(--portal); border-radius: 3px; }
+.where a.pin.go.hl { box-shadow: none; }
+.where a.pin.go:hover::after, .where a.pin.go.hl::after { bottom: calc(50% + var(--pd) / 2 + 10px); }
+.where a.pin.go.hl.below::after { bottom: auto; top: calc(50% + var(--pd) / 2 + 10px); }
+.where a.pin.go.hl.edge-l:not(.fit)::after { left: calc((24px - var(--pd)) / 2 - 8px); }
+.where a.pin.go.hl.edge-r:not(.fit)::after { right: calc((24px - var(--pd)) / 2 - 8px); }
+.where a.pin.go:focus-visible { outline: none; }
+.where a.pin.go:focus-visible::before { outline: 3px solid var(--primary); outline-offset: 2px; }
 .bosscard h3 .btag { color: var(--on-surface-variant); font-weight: 400; }
 /* ride block with an NPC render: minimap and render side by side on top, the From/How lines below at full width (2026-11-24) */
 .ride:has(figure.scene) { flex-wrap: wrap; row-gap: 16px; }
@@ -2234,6 +2256,13 @@ details.mview-wrap > summary:focus-visible { outline: 3px solid var(--primary); 
 .mview .mv-lines line { stroke: var(--portal); stroke-width: 2; stroke-dasharray: 5 4; opacity: .7; }
 .mview .mv-pin { position: absolute; width: 12px; height: 12px; margin: 0; padding: 0; border: 0; border-radius: 3px; transform: translate(-50%, -50%); background: var(--portal); box-shadow: 0 0 0 1.5px #000; cursor: pointer; z-index: 2; }
 .mview .mv-pin::before { content: ""; position: absolute; inset: -7px; }
+/* live pins: a 24px see-through button (Lighthouse target-size, 2026-12-15) with the same square/diamond marker drawn in ::before */
+.mview button.mv-pin { width: 24px; height: 24px; border-radius: 0; background: none; box-shadow: none; }
+.mview button.mv-pin::before { inset: auto; left: 50%; top: 50%; width: 12px; height: 12px; transform: translate(-50%, -50%); border-radius: 3px; background: var(--portal); box-shadow: 0 0 0 1.5px #000; }
+.mview button.mv-pin.npc { width: 24px; height: 24px; border-radius: 0; background: none; transform: translate(-50%, -50%); }
+.mview button.mv-pin.npc::before { width: 11px; height: 11px; border-radius: 1px; background: var(--tertiary); transform: translate(-50%, -50%) rotate(45deg); }
+.mview button.mv-pin:focus-visible { outline: none; }
+.mview button.mv-pin:focus-visible::before { outline: 3px solid var(--tertiary); outline-offset: 2px; }
 .mview .mv-pin.dead { background: var(--outline); cursor: default; z-index: 1; }
 /* NPC/transport link (map_npc_links.json): a diamond and a dotted line, unlike the square warp pins and dashed lines */
 .mview .mv-pin.npc { width: 11px; height: 11px; border-radius: 1px; background: var(--tertiary); transform: translate(-50%, -50%) rotate(45deg); }
