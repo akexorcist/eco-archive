@@ -339,11 +339,11 @@ Increases the success rate of equipment reinforcement when using Critical Crysta
 
 ### Weapons
 
-**Hammer** 32 items **Axe** 30 items **Other Weapon** 17 items **Book** 2 items
+**Other Weapon** 216 items **Hammer** 169 items **Axe** 122 items **Book** 36 items
 
 ### Armor
 
-**All armor for Trader** 940 items
+**All armor for Trader** 7,677 items
 
 ### Job outfits
 

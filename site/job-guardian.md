@@ -198,11 +198,11 @@ Improves ATK, S.HIT, and critical hit while using a sword, spear, or rapier.
 
 ### Weapons
 
-**Shield** 35 items **Hammer** 32 items **Spear** 23 items **Short Sword** 16 items **Sword** 13 items **Rapier** 9 items
+**Hammer** 171 items **Shield** 140 items **Sword** 136 items **Spear** 113 items **Short Sword** 90 items **Rapier** 33 items
 
 ### Armor
 
-**All armor for Guardian** 931 items
+**All armor for Guardian** 7,610 items
 
 ### Job outfits
 
@@ -212,20 +212,20 @@ Lv 30
 
 ##### Male
 
-- **Guardian Wing**
-- **Guardian / Guardian(M)**
-- **Guardian Armor Grand Fort(M)**
+- [Guardian Wing](equipment.html#item:50046500)
+- [Guardian / Guardian(M)](equipment.html#item:60128200)
+- [Guardian Armor Grand Fort(M)](equipment.html#item:50214700)
 
 ##### Female
 
-- **Guardian Wing**
-- **Guardian / Guardian(F)**
-- **Guardian / Fortress(F)**
+- [Guardian Wing](equipment.html#item:50046500)
+- [Guardian / Guardian(F)](equipment.html#item:60128300)
+- [Guardian / Fortress(F)](equipment.html#item:50214800)
 
 ##### Other options
 
 - Alt head accessory
-   - **Guardian Head**
+   - [Guardian Head](equipment.html#item:50046600)
 
 #### Knight set
 
@@ -269,20 +269,20 @@ Lv 65
 
 ##### Male
 
-- **Guardian / Morros**
-- **Guardian / Guardian(M)**
-- **Guardian / Arche (M)**
+- [Guardian / Morros](equipment.html#item:50123400)
+- [Guardian / Guardian(M)](equipment.html#item:60146700)
+- [Guardian / Arche (M)](equipment.html#item:50230300)
 
 ##### Female
 
-- **Guardian / Morros**
-- **Guardian / Guardian(F)**
-- **Guardian / Arche (F)**
+- [Guardian / Morros](equipment.html#item:50123400)
+- [Guardian / Guardian(F)](equipment.html#item:60146800)
+- [Guardian / Arche (F)](equipment.html#item:50230400)
 
 ##### Other options
 
 - Alt head accessory
-   - **Guardian / Fault**
+   - [Guardian / Fault](equipment.html#item:50123500)
 
 ##### How to get
 
@@ -314,20 +314,20 @@ Lv 75
 
 ##### Male
 
-- **\[True\] Guardian Wing**
-- **\[True\] Guardian Armor / Guardian (M)**
-- **\[True\] Guardian Armor Grand Fort (M)**
+- [\[True\] Guardian Wing](equipment.html#item:50046501)
+- [\[True\] Guardian Armor / Guardian (M)](equipment.html#item:60128201)
+- [\[True\] Guardian Armor Grand Fort (M)](equipment.html#item:50214701)
 
 ##### Female
 
-- **\[True\] Guardian Wing**
-- **\[True\] Guardian Armor / Guardian (F)**
-- **\[True\] Guardian Fortress (F)**
+- [\[True\] Guardian Wing](equipment.html#item:50046501)
+- [\[True\] Guardian Armor / Guardian (F)](equipment.html#item:60128301)
+- [\[True\] Guardian Fortress (F)](equipment.html#item:50214801)
 
 ##### Other options
 
 - Alt head accessory
-   - **\[True\] Guardian Head**
+   - [\[True\] Guardian Head](equipment.html#item:50046601)
 
 #### Bloody / Princess set
 

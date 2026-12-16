@@ -48,7 +48,6 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 - [Champion Battle](champion-battle.md): [HTML](champion-battle.html)
 - [City Defense Battle](city-defense-battle.md): [HTML](city-defense-battle.html)
 - [DEMIC Chips](demic-chips.md): [HTML](demic-chips.html)
-- [Dragon Mount](dragon-mount.md): [HTML](dragon-mount.html)
 - [Dual Job](dual-job.md): [HTML](dual-job.html)
 - [Element Fairies](element-fairies.md): [HTML](element-fairies.html)
 - [Equipment Upgrades](equipment-upgrades.md): [HTML](equipment-upgrades.html)
@@ -160,6 +159,7 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 
 ## Quests
 
+- [Another Chronicle Prologue](quest-another-chronicle-prologue.md): [HTML](quest-another-chronicle-prologue.html)
 - [Catty (Ai) Quest](quest-catty-ai.md): [HTML](quest-catty-ai.html)
 - [Catty (Akane) Quest](quest-catty-akane.md): [HTML](quest-catty-akane.html)
 - [Catty (Anzu) Quest](quest-catty-anzu.md): [HTML](quest-catty-anzu.html)
@@ -191,7 +191,6 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 - [Lv. 100 Parts](quest-lv100-parts.md): [HTML](quest-lv100-parts.html)
 - [Quest Counter](quest-counter.md): [HTML](quest-counter.html)
 - [Rebirth Quest](quest-reincarnation.md): [HTML](quest-reincarnation.html)
-- [Ride Crawler Quest](quest-ride-crawler.md): [HTML](quest-ride-crawler.html)
 - [Tutorial Quests](quest-tutorial.md): [HTML](quest-tutorial.html)
 
 ## Items

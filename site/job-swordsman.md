@@ -372,11 +372,11 @@ Removes existing delay cancel effects, then applies Sword Delay Cancel.
 
 ### Weapons
 
-**Shield** 35 items **Hammer** 32 items **Axe** 30 items **Sword** 26 items **Short Sword** 14 items
+**Other Weapon** 213 items **Sword** 189 items **Hammer** 169 items **Shield** 132 items **Axe** 122 items **Short Sword** 81 items
 
 ### Armor
 
-**All armor for Swordsman** 910 items
+**All armor for Swordsman** 7,565 items
 
 ### Job outfits
 
@@ -388,13 +388,13 @@ Lv 35
 
 - [Valkyrie Hair Ornament](equipment.html#item:50035900)
 - [Swordsman Armor(M)](equipment.html#item:60001400)
-- **Swordsman Boots(M)**
+- [Swordsman Boots(M)](equipment.html#item:50013000)
 
 ##### Female
 
 - [Valkyrie Hair Ornament](equipment.html#item:50035900)
 - [Swordsman Armor(F)](equipment.html#item:60002300)
-- **Swordsman Boots(F)**
+- [Swordsman Boots(F)](equipment.html#item:50061800)
 
 ##### How to get
 
@@ -402,7 +402,7 @@ Lv 35
    - From [Apprentice Blacksmith Arus](shops.html#npc:11000510), a reward of the [Lv 35 Armor Quest](quest-lv35-armor.md)
 - [Valkyrie Hair Ornament](equipment.html#item:50035900)
    - [Crafted](crafting.html#recipe:754) with [Accessory Craft](accessory-crafting.md)
-- **Swordsman Boots(M)**
+- [Swordsman Boots(M)](equipment.html#item:50013000)
    - From [Wooden Box 1](boxes.html#box:10022401)
    - From [Wooden Box 2](boxes.html#box:10022402)
    - From [Wooden Box 3](boxes.html#box:10022403)
@@ -417,7 +417,7 @@ Lv 35
    - From [Treasure Chest 9](boxes.html#box:10022109)
    - From [Treasure Chest 11](boxes.html#box:10022111)
    - From [Container 4](boxes.html#box:10022204)
-- **Swordsman Boots(F)**
+- [Swordsman Boots(F)](equipment.html#item:50061800)
    - From [Wooden Box 6](boxes.html#box:10022406)
    - From [Treasure Chest 7](boxes.html#box:10022107)
    - From [Treasure Chest 10](boxes.html#box:10022110)
@@ -431,18 +431,18 @@ Lv 55
 ##### Male
 
 - [Metal Armor(M)](equipment.html#item:60001450)
-- **Metal Boots(M)**
+- [Metal Boots(M)](equipment.html#item:50013050)
 
 ##### Female
 
 - [Metal Armor(F)](equipment.html#item:60002350)
-- **Metal Boots(F)**
+- [Metal Boots(F)](equipment.html#item:50061850)
 
 ##### How to get
 
 - [Metal Armor(M)](equipment.html#item:60001450) and [Metal Armor(F)](equipment.html#item:60002350)
    - From [Ghost Buster Gadoo](shops.html#npc:11000382), a reward of the [Lv 55 Armor Quest](quest-lv55-armor.md) twice
-- **Metal Boots(M)** and **Metal Boots(F)**
+- [Metal Boots(M)](equipment.html#item:50013050) and [Metal Boots(F)](equipment.html#item:50061850)
    - From [Container 2](boxes.html#box:10022202)
    - From [Container 3](boxes.html#box:10022203)
 

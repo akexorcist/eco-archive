@@ -341,11 +341,11 @@ Removes Frozen from the target if that status is currently active.
 
 ### Weapons
 
-**Staff** 26 items
+**Other Weapon** 213 items **Staff** 147 items
 
 ### Armor
 
-**All armor for Vates** 924 items
+**All armor for Vates** 7,578 items
 
 ### Job outfits
 
@@ -356,25 +356,25 @@ Lv 35
 ##### Male
 
 - [Gospel Robe(M)](equipment.html#item:50007200)
-- **Leg Cloth(M)**
+- [Leg Cloth(M)](equipment.html#item:50062400)
 
 ##### Female
 
 - [Gospel Robe(F)](equipment.html#item:50004400)
-- **Gospel Shoes(F)**
+- [Gospel Shoes(F)](equipment.html#item:50013400)
 
 ##### How to get
 
 - [Gospel Robe(M)](equipment.html#item:50007200) and [Gospel Robe(F)](equipment.html#item:50004400)
    - From [Kuma Taro](shops.html#npc:11000269), a reward of the [Lv 35 Armor Quest](quest-lv35-armor.md)
-- **Leg Cloth(M)**
+- [Leg Cloth(M)](equipment.html#item:50062400)
    - From [Wooden Box 12](boxes.html#box:10022412)
    - From [Wooden Box 13](boxes.html#box:10022413)
    - From [Treasure Chest 7](boxes.html#box:10022107)
    - From [Treasure Chest 10](boxes.html#box:10022110)
    - From [Treasure Chest 17](boxes.html#box:10022117)
    - From [Container 4](boxes.html#box:10022204)
-- **Gospel Shoes(F)**
+- [Gospel Shoes(F)](equipment.html#item:50013400)
    - From [Wooden Box 1](boxes.html#box:10022401)
    - From [Wooden Box 2](boxes.html#box:10022402)
    - From [Wooden Box 3](boxes.html#box:10022403)
@@ -395,18 +395,18 @@ Lv 55
 ##### Male
 
 - [Fortune Robe(M)](equipment.html#item:50007250)
-- **Fortune Leg Cloth(M)**
+- [Fortune Leg Cloth(M)](equipment.html#item:50062450)
 
 ##### Female
 
 - [Fortune Robe(F)](equipment.html#item:50004450)
-- **Fortune Shoes(F)**
+- [Fortune Shoes(F)](equipment.html#item:50013450)
 
 ##### How to get
 
 - [Fortune Robe(M)](equipment.html#item:50007250) and [Fortune Robe(F)](equipment.html#item:50004450)
    - From [Talented Astrologer Remia](shops.html#npc:11000383), a reward of the [Lv 55 Armor Quest](quest-lv55-armor.md)
-- **Fortune Leg Cloth(M)** and **Fortune Shoes(F)**
+- [Fortune Leg Cloth(M)](equipment.html#item:50062450) and [Fortune Shoes(F)](equipment.html#item:50013450)
    - From [Container 2](boxes.html#box:10022202)
    - From [Container 3](boxes.html#box:10022203)
 

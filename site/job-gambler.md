@@ -277,11 +277,11 @@ Triggers an unpredictable effect.
 
 ### Weapons
 
-**Hammer** 32 items **Axe** 30 items **Other Weapon** 17 items **Throwing** 8 items **Book** 2 items
+**Other Weapon** 216 items **Hammer** 169 items **Axe** 122 items **Book** 36 items **Throwing** 21 items
 
 ### Armor
 
-**All armor for Gambler** 940 items
+**All armor for Gambler** 7,677 items
 
 ### Job outfits
 

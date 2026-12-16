@@ -191,11 +191,11 @@ Reduces monster aggro generated from the character's damage.
 
 ### Weapons
 
-**Dual Guns** 49 items **Shield** 35 items **Hammer** 32 items **Bow** 22 items **Gun** 15 items **Short Sword** 14 items **Rifle** 8 items
+**Hammer** 171 items **Shield** 132 items **Bow** 90 items **Short Sword** 82 items **Gun** 80 items **Dual Guns** 70 items **Rifle** 37 items
 
 ### Armor
 
-**All armor for Hawkeye** 945 items
+**All armor for Hawkeye** 7,612 items
 
 ### Job outfits
 
@@ -205,17 +205,17 @@ Lv 30
 
 ##### Male
 
-- **Hawk Cap**
-- **Hawk Feather**
-- **Hawkeye / Hawkeye(M)**
-- **Hawk / Heath(M)**
+- [Hawk Cap](equipment.html#item:50114300)
+- [Hawk Feather](equipment.html#item:50047900)
+- [Hawkeye / Hawkeye(M)](equipment.html#item:60128600)
+- [Hawk / Heath(M)](equipment.html#item:50215100)
 
 ##### Female
 
-- **Hawk Cap**
-- **Hawk Feather**
-- **Hawkeye / Hawkeye(F)**
-- **Hawk / Horizon(F)**
+- [Hawk Cap](equipment.html#item:50114300)
+- [Hawk Feather](equipment.html#item:50047900)
+- [Hawkeye / Hawkeye(F)](equipment.html#item:60128700)
+- [Hawk / Horizon(F)](equipment.html#item:50215200)
 
 #### Striker set
 
@@ -275,22 +275,22 @@ Lv 65
 
 ##### Male
 
-- **Hunting / Deligiere**
-- **Hunting / Hawkeye(M)**
-- **Hunting / Tigiris (M)**
-- **Hunting Backpack**
+- [Hunting / Deligiere](equipment.html#item:50123800)
+- [Hunting / Hawkeye(M)](equipment.html#item:60147100)
+- [Hunting / Tigiris (M)](equipment.html#item:50230600)
+- [Hunting Backpack](equipment.html#item:50081900)
 
 ##### Female
 
-- **Hunting / Deligiere**
-- **Hunting / Hawkeye(F)**
-- **Hunting / Tigiris (F)**
-- **Hunting Backpack**
+- [Hunting / Deligiere](equipment.html#item:50123800)
+- [Hunting / Hawkeye(F)](equipment.html#item:60147200)
+- [Hunting / Tigiris (F)](equipment.html#item:50230700)
+- [Hunting Backpack](equipment.html#item:50081900)
 
 ##### Other options
 
 - Alt hat
-   - **Hunting / Yarche**
+   - [Hunting / Yarche](equipment.html#item:50123900)
 
 ##### How to get
 
@@ -329,17 +329,17 @@ Lv 75
 
 ##### Male
 
-- **\[True\] Hawk Cap**
-- **\[True\] Hawk Feather**
-- **\[True\] Hawk Eye (M)**
-- **\[True\] Hawk Costume / Heath (M)**
+- [\[True\] Hawk Cap](equipment.html#item:50114301)
+- [\[True\] Hawk Feather](equipment.html#item:50047901)
+- [\[True\] Hawk Eye (M)](equipment.html#item:60128601)
+- [\[True\] Hawk Costume / Heath (M)](equipment.html#item:50215101)
 
 ##### Female
 
-- **\[True\] Hawk Cap**
-- **\[True\] Hawk Feather**
-- **\[True\] Hawk Eye (F)**
-- **\[True\] Hawk Costume / Horizon (F)**
+- [\[True\] Hawk Cap](equipment.html#item:50114301)
+- [\[True\] Hawk Feather](equipment.html#item:50047901)
+- [\[True\] Hawk Eye (F)](equipment.html#item:60128701)
+- [\[True\] Hawk Costume / Horizon (F)](equipment.html#item:50215201)
 
 #### Sheriff set
 

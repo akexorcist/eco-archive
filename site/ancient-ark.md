@@ -88,7 +88,7 @@ A library drifting in a dimension of its own, entered from [Northern Promenade](
 
 - Talk to the **Opened Nakoto Manuscript** in the lobby.
    **Opened Nakoto Manuscript**
-- It appears after you start the Another Chronicle prologue.
+- It appears after the Opening of the [Another Chronicle Prologue](quest-another-chronicle-prologue.md#opening).
 - You need Base Lv 100+, a Chronicle job and **50** [Fame](fame.md). A DEM needs the [Lv. 100 Parts](quest-lv100-parts.md) event cleared instead of the job.
 - You can go alone. Joining or leaving a party after taking it cancels it.
 - Clear **Inquisitive Girl** first. It unlocks [Another Chronicle](another-chronicle.md) and the other EX Captures.
@@ -435,6 +435,7 @@ A library drifting in a dimension of its own, entered from [Northern Promenade](
 ## Related
 
 - [Another Chronicle](another-chronicle.md)
+- [Another Chronicle Prologue](quest-another-chronicle-prologue.md)
 - [Fame](fame.md)
 - [Ring](ring.md)
 - [Endless Corridor](endless-corridor.md)

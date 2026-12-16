@@ -334,11 +334,11 @@ Opens synthesis for bow construction recipes.
 
 ### Weapons
 
-**Hammer** 33 items **Axe** 30 items **Spear** 4 items
+**Other Weapon** 213 items **Hammer** 173 items **Axe** 122 items **Spear** 45 items
 
 ### Armor
 
-**All armor for Farmer** 903 items
+**All armor for Farmer** 7,558 items
 
 ### Job outfits
 
@@ -348,26 +348,26 @@ Lv 35
 
 ##### Male
 
-- **Farm Lady Hat**
+- [Farm Lady Hat](equipment.html#item:50023400)
 - [Sweatshirt(M)](equipment.html#item:50007500)
-- **Farmer Pants(M)**
-- **Farmer Boots(M)**
+- [Farmer Pants(M)](equipment.html#item:50014400)
+- [Farmer Boots(M)](equipment.html#item:50062700)
 
 ##### Female
 
-- **Farm Lady Hat**
+- [Farm Lady Hat](equipment.html#item:50023400)
 - [Farm Lady Clothes(F)](equipment.html#item:50004600)
 
 ##### Other options
 
 - Alt hat
-   - **Farm Lady Rubber Band Hat**
+   - [Farm Lady Rubber Band Hat](equipment.html#item:50023500)
 
 ##### How to get
 
 - [Sweatshirt(M)](equipment.html#item:50007500) and [Farm Lady Clothes(F)](equipment.html#item:50004600)
    - From [Sapane](shops.html#npc:11000508), a reward of the [Lv 35 Armor Quest](quest-lv35-armor.md)
-- **Farm Lady Hat**
+- [Farm Lady Hat](equipment.html#item:50023400)
    - From [Wooden Box 1](boxes.html#box:10022401)
    - From [Wooden Box 2](boxes.html#box:10022402)
    - From [Wooden Box 3](boxes.html#box:10022403)
@@ -381,16 +381,16 @@ Lv 35
    - From [Treasure Chest 5](boxes.html#box:10022105)
    - From [Container 1](boxes.html#box:10022201)
    - From [Container 4](boxes.html#box:10022204)
-- **Farmer Pants(M)**
+- [Farmer Pants(M)](equipment.html#item:50014400)
    - From [Treasure Chest 7](boxes.html#box:10022107)
    - From [Treasure Chest 10](boxes.html#box:10022110)
    - From [Treasure Chest 12](boxes.html#box:10022112)
-- **Farmer Boots(M)**
+- [Farmer Boots(M)](equipment.html#item:50062700)
    - From [Treasure Chest 7](boxes.html#box:10022107)
    - From [Treasure Chest 10](boxes.html#box:10022110)
    - From [Treasure Chest 12](boxes.html#box:10022112)
    - From [Container 4](boxes.html#box:10022204)
-- **Farm Lady Rubber Band Hat**
+- [Farm Lady Rubber Band Hat](equipment.html#item:50023500)
    - From [Container 2](boxes.html#box:10022202)
    - From [Container 3](boxes.html#box:10022203)
    - From [Container 4](boxes.html#box:10022204)
@@ -403,7 +403,7 @@ Lv 55
 
 - [Lumberjack T-Shirt(M)](equipment.html#item:50007550)
 - [Lumberjack Pants(M)](equipment.html#item:50014450)
-- **Lumberjack Boots(M)**
+- [Lumberjack Boots(M)](equipment.html#item:50062750)
 
 ##### Female
 
@@ -413,7 +413,7 @@ Lv 55
 
 - [Lumberjack T-Shirt(M)](equipment.html#item:50007550), [Lumberjack Pants(M)](equipment.html#item:50014450) and [Garden Dress(F)](equipment.html#item:50004650)
    - From [Novice Adventurer Porol](shops.html#npc:11000384), a reward of the [Lv 55 Armor Quest](quest-lv55-armor.md)
-- **Lumberjack Boots(M)**
+- [Lumberjack Boots(M)](equipment.html#item:50062750)
    - From [Container 2](boxes.html#box:10022202)
    - From [Container 3](boxes.html#box:10022203)
 

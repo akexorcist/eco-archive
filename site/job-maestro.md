@@ -183,11 +183,11 @@ Deals physical damage; applies Actor Skill, Activator, Stiffness, Slow, Confusio
 
 ### Weapons
 
-**Hammer** 36 items **Axe** 30 items
+**Hammer** 183 items **Axe** 124 items
 
 ### Armor
 
-**All armor for Maestro** 940 items
+**All armor for Maestro** 7,629 items
 
 ### Job outfits
 
@@ -197,20 +197,20 @@ Lv 30
 
 ##### Male
 
-- **Figment Bandana**
-- **Soi / Maestro(M)**
-- **Soi / Arcadia(M)**
+- [Figment Bandana](equipment.html#item:50047400)
+- [Soi / Maestro(M)](equipment.html#item:60129800)
+- [Soi / Arcadia(M)](equipment.html#item:50216300)
 
 ##### Female
 
-- **Figment Bandana**
-- **Soi / Maestro(F)**
-- **Soi / Utopia(F)**
+- [Figment Bandana](equipment.html#item:50047400)
+- [Soi / Maestro(F)](equipment.html#item:60129900)
+- [Soi / Utopia(F)](equipment.html#item:50216400)
 
 ##### Other options
 
 - Alt head accessory
-   - **Figment Ribbon**
+   - [Figment Ribbon](equipment.html#item:50047500)
 
 #### Heatproof set
 
@@ -262,22 +262,22 @@ Lv 65
 
 ##### Male
 
-- **Rengi / Liquatio**
-- **Rengi / Maestro(M)**
-- **Rengi / Berkude (M)**
-- **Rengi Backpack**
+- [Rengi / Liquatio](equipment.html#item:50124600)
+- [Rengi / Maestro(M)](equipment.html#item:60148100)
+- [Rengi / Berkude (M)](equipment.html#item:50231600)
+- [Rengi Backpack](equipment.html#item:50081500)
 
 ##### Female
 
-- **Rengi / Liquatio**
-- **Rengi / Maestro(F)**
-- **Rengi / Berkude (F)**
-- **Rengi Backpack**
+- [Rengi / Liquatio](equipment.html#item:50124600)
+- [Rengi / Maestro(F)](equipment.html#item:60148200)
+- [Rengi / Berkude (F)](equipment.html#item:50231700)
+- [Rengi Backpack](equipment.html#item:50081500)
 
 ##### Other options
 
 - Alt head piece
-   - **Rengi / Ais**
+   - [Rengi / Ais](equipment.html#item:50124700)
 
 ##### How to get
 
@@ -314,20 +314,20 @@ Lv 75
 
 ##### Male
 
-- **\[True\] Figment Bandana**
-- **\[True\] Soi / Maestro (M)**
-- **\[True\] Soi / Arcadia (M)**
+- [\[True\] Figment Bandana](equipment.html#item:50047401)
+- [\[True\] Soi / Maestro (M)](equipment.html#item:60129801)
+- [\[True\] Soi / Arcadia (M)](equipment.html#item:50216301)
 
 ##### Female
 
-- **\[True\] Figment Bandana**
-- **\[True\] Soi / Maestro (F)**
-- **\[True\] Soi / Utopia (F)**
+- [\[True\] Figment Bandana](equipment.html#item:50047401)
+- [\[True\] Soi / Maestro (F)](equipment.html#item:60129901)
+- [\[True\] Soi / Utopia (F)](equipment.html#item:50216401)
 
 ##### Other options
 
 - Alt head accessory
-   - **\[True\] Figment Ribbon**
+   - [\[True\] Figment Ribbon](equipment.html#item:50047501)
 
 #### Engineer set
 

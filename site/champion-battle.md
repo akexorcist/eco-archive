@@ -64,8 +64,8 @@ Check your rank on a **WRP Ranking** board. 1 stands next to each [Battle Tuner]
 ## Field Champions
 
 - The top 10 of the WRP ranking are **Field Champions**.
-- A Field Champion gets a **Champion Mark** from either [Battle Tuner](maps.html#map:12021000). If you lose it, talk to a [Battle Tuner](maps.html#map:12021000) again.
-- Wear the **Champion Mark** to use its champion skill. It gives every player around you **Champion Monster Killer** for 3 minutes: full damage against Champ DEM.
+- A Field Champion gets a [Champion Mark](equipment.html#item:50106100) from either [Battle Tuner](maps.html#map:12021000). If you lose it, talk to a [Battle Tuner](maps.html#map:12021000) again.
+- Wear the [Champion Mark](equipment.html#item:50106100) to use its champion skill. It gives every player around you **Champion Monster Killer** for 3 minutes: full damage against Champ DEM.
 - In the [City Defense Battle](city-defense-battle.md), Field Champions earn 1.5 × the CP.
 
 ## Field Champion shops

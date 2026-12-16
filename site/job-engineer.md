@@ -297,11 +297,11 @@ Changes monster aggro; applies Confusion; area: 5x5.
 
 ### Weapons
 
-**Hammer** 36 items **Axe** 30 items
+**Other Weapon** 212 items **Hammer** 181 items **Axe** 122 items
 
 ### Armor
 
-**All armor for Engineer (Machinery)** 940 items
+**All armor for Engineer (Machinery)** 7,622 items
 
 ### Job outfits
 

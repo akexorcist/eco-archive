@@ -369,11 +369,11 @@ Reduces incoming stab-type attack damage for a short duration.
 
 ### Weapons
 
-**Shield** 35 items **Hammer** 32 items **Spear** 23 items **Short Sword** 16 items **Sword** 13 items **Rapier** 9 items
+**Other Weapon** 213 items **Hammer** 169 items **Shield** 140 items **Sword** 135 items **Spear** 111 items **Short Sword** 89 items **Rapier** 32 items
 
 ### Armor
 
-**All armor for Fencer** 908 items
+**All armor for Fencer** 7,564 items
 
 ### Job outfits
 
@@ -384,18 +384,18 @@ Lv 35
 ##### Male
 
 - [Fencer Armor(M)](equipment.html#item:60001500)
-- **Fencer Boots(M)**
+- [Fencer Boots(M)](equipment.html#item:50013100)
 
 ##### Female
 
 - [Fencer Armor(F)](equipment.html#item:60002400)
-- **Fencer Boots(F)**
+- [Fencer Boots(F)](equipment.html#item:50061900)
 
 ##### How to get
 
 - [Fencer Armor(M)](equipment.html#item:60001500) and [Fencer Armor(F)](equipment.html#item:60002400)
    - From [Apprentice Blacksmith Arus](shops.html#npc:11000510), a reward of the [Lv 35 Armor Quest](quest-lv35-armor.md)
-- **Fencer Boots(M)**
+- [Fencer Boots(M)](equipment.html#item:50013100)
    - From [Wooden Box 1](boxes.html#box:10022401)
    - From [Wooden Box 2](boxes.html#box:10022402)
    - From [Wooden Box 3](boxes.html#box:10022403)
@@ -410,7 +410,7 @@ Lv 35
    - From [Treasure Chest 9](boxes.html#box:10022109)
    - From [Treasure Chest 11](boxes.html#box:10022111)
    - From [Container 4](boxes.html#box:10022204)
-- **Fencer Boots(F)**
+- [Fencer Boots(F)](equipment.html#item:50061900)
    - From [Treasure Chest 7](boxes.html#box:10022107)
    - From [Treasure Chest 10](boxes.html#box:10022110)
    - From [Treasure Chest 12](boxes.html#box:10022112)
@@ -423,26 +423,26 @@ Lv 55
 ##### Male
 
 - [Black Guardian Armor(M)](equipment.html#item:60001550)
-- **Black Guardian Boots(M)**
+- [Black Guardian Boots(M)](equipment.html#item:50013150)
 
 ##### Female
 
 - [Black Guardian Armor(F)](equipment.html#item:60002450)
-- **Black Guardian Boots(F)**
+- [Black Guardian Boots(F)](equipment.html#item:50061950)
 
 ##### Other options
 
 - White version
-   - **White Guardian Armor(M)**
-   - **White Guardian Boots(M)** (male)
-   - **White Guardian Armor(F)**
-   - **White Guardian Boots(F)** (female)
+   - [White Guardian Armor(M)](equipment.html#item:60001551)
+   - [White Guardian Boots(M)](equipment.html#item:50013151) (male)
+   - [White Guardian Armor(F)](equipment.html#item:60002451)
+   - [White Guardian Boots(F)](equipment.html#item:50061951) (female)
 
 ##### How to get
 
 - [Black Guardian Armor(M)](equipment.html#item:60001550) and [Black Guardian Armor(F)](equipment.html#item:60002450)
    - From [Ghost Buster Gadoo](shops.html#npc:11000382), a reward of the [Lv 55 Armor Quest](quest-lv55-armor.md) twice
-- **Black Guardian Boots(M)**, **Black Guardian Boots(F)**, **White Guardian Armor(M)**, **White Guardian Boots(M)**, **White Guardian Armor(F)** and **White Guardian Boots(F)**
+- [Black Guardian Boots(M)](equipment.html#item:50013150), [Black Guardian Boots(F)](equipment.html#item:50061950), [White Guardian Armor(M)](equipment.html#item:60001551), [White Guardian Boots(M)](equipment.html#item:50013151), [White Guardian Armor(F)](equipment.html#item:60002451) and [White Guardian Boots(F)](equipment.html#item:50061951)
    - From [Container 2](boxes.html#box:10022202)
    - From [Container 3](boxes.html#box:10022203)
 

@@ -352,11 +352,11 @@ Deals physical damage; can knock the target back; applies Stun.
 
 ### Weapons
 
-**Shield** 35 items **Hammer** 32 items **Claw** 17 items **Short Sword** 17 items **Throwing** 9 items
+**Other Weapon** 212 items **Hammer** 169 items **Shield** 133 items **Short Sword** 94 items **Claw** 59 items **Throwing** 23 items
 
 ### Armor
 
-**All armor for Assassin** 933 items
+**All armor for Assassin** 7,599 items
 
 ### Job outfits
 

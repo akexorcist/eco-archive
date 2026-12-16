@@ -18,7 +18,7 @@ A Joint Job that grows plants in pots, builds decorations and changes the weathe
 4. Leave the cafe and talk to the [Commoner](maps.html#map:10057000) in front of it. He saw the Flying Garden fly toward [Mai Mai Island](maps.html#map:10059000).
    **Commoner**
 5. Travel to [Mai Mai Island](maps.html#map:10059000). Climb the [Airship Rope](maps.html#map:10059000) on the beach to board the [Gardener Guild's Garden](maps.html#map:10059000).
-   - If the rope isn't there, you still have the Breeder Dark Dragon quest open. Finish it first.
+   - If the rope isn't there, you still have the Breeder [Dark Dragon](getting-pets.md#dark-dragon) quest open. Finish it first.
 6. Talk to the **Gardener Master** next to the fountain behind the [Gardener Guild](maps.html#map:10059000). Answer the master's questions.
    **Gardener Master**
    - First set: **Help bring Juliet back** → **It may be a plant** → **Tell me** → **One** → **Two** → **None**.
@@ -174,11 +174,11 @@ The cast is accepted, but the skill handler action is empty, so it does not curr
 
 ### Weapons
 
-**Hammer** 34 items **Axe** 30 items **Spear** 5 items
+**Other Weapon** 212 items **Hammer** 176 items **Axe** 124 items **Spear** 46 items
 
 ### Armor
 
-**All armor for Gardener** 853 items
+**All armor for Gardener** 7,084 items
 
 ### Job outfits
 

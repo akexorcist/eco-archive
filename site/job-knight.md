@@ -348,11 +348,11 @@ Performs three delayed physical hits against enemies in a straight line up to 4 
 
 ### Weapons
 
-**Shield** 35 items **Hammer** 32 items **Spear** 23 items **Short Sword** 16 items **Sword** 13 items **Rapier** 9 items
+**Other Weapon** 212 items **Hammer** 169 items **Shield** 140 items **Sword** 135 items **Spear** 111 items **Short Sword** 89 items **Rapier** 32 items
 
 ### Armor
 
-**All armor for Knight** 931 items
+**All armor for Knight** 7,601 items
 
 ### Job outfits
 

@@ -198,11 +198,11 @@ Change jobs through the [Rebirth Quest](quest-reincarnation.md).
 
 ### Weapons
 
-**Axe** 30 items **Hammer** 26 items **Staff** 26 items **Shield** 23 items **Short Sword** 16 items
+**Hammer** 150 items **Staff** 148 items **Axe** 124 items **Shield** 114 items **Short Sword** 90 items
 
 ### Armor
 
-**All armor for Soul Taker** 951 items
+**All armor for Soul Taker** 7,647 items
 
 ### Job outfits
 
@@ -212,20 +212,20 @@ Lv 30
 
 ##### Male
 
-- **Spirit Hat**
-- **Soul Costume / Soul Taker(M)**
-- **Soul Costume / Pluto(M)**
+- [Spirit Hat](equipment.html#item:50114700)
+- [Soul Costume / Soul Taker(M)](equipment.html#item:60129600)
+- [Soul Costume / Pluto(M)](equipment.html#item:50216100)
 
 ##### Female
 
-- **Spirit Hat**
-- **Soul Costume / Soul Taker(F)**
-- **Soul Costume / Requiem(F)**
+- [Spirit Hat](equipment.html#item:50114700)
+- [Soul Costume / Soul Taker(F)](equipment.html#item:60129700)
+- [Soul Costume / Requiem(F)](equipment.html#item:50216200)
 
 ##### Other options
 
 - Alt head accessory
-   - **Pledge Tiara**
+   - [Pledge Tiara](equipment.html#item:50047300)
 
 #### Cabalist set
 
@@ -271,23 +271,23 @@ Lv 65
 
 ##### Male
 
-- **Mei / Stannum**
-- **Mei / Soul Taker(M)**
-- **Grave / Grave (M)**
+- [Mei / Stannum](equipment.html#item:50124400)
+- [Mei / Soul Taker(M)](equipment.html#item:60147900)
+- [Grave / Grave (M)](equipment.html#item:50231400)
 
 ##### Female
 
-- **Mei / Stannum**
-- **Mei / Soul Taker(F)**
-- **Grave / Grave (F)**
+- [Mei / Stannum](equipment.html#item:50124400)
+- [Mei / Soul Taker(F)](equipment.html#item:60148000)
+- [Grave / Grave (F)](equipment.html#item:50231500)
 
 ##### Other options
 
 - Alt head accessory
-   - **Mei / Aura Tio**
+   - [Mei / Aura Tio](equipment.html#item:50124500)
 - Versions without decorations
-   - **Mei / Soul Taker(M) (No Decorations)** (male)
-   - **Mei / Soul Taker(F) (No Decorations)** (female)
+   - [Mei / Soul Taker(M) (No Decorations)](equipment.html#item:60147901) (male)
+   - [Mei / Soul Taker(F) (No Decorations)](equipment.html#item:60148001) (female)
 
 ##### How to get
 
@@ -319,20 +319,20 @@ Lv 75
 
 ##### Male
 
-- **\[True\] Spirit Hat**
-- **\[True\] Soul Costume / Soul Taker (M)**
-- **\[True\] Soul Costume / Pluto (M)**
+- [\[True\] Spirit Hat](equipment.html#item:50114701)
+- [\[True\] Soul Costume / Soul Taker (M)](equipment.html#item:60129601)
+- [\[True\] Soul Costume / Pluto (M)](equipment.html#item:50216101)
 
 ##### Female
 
-- **\[True\] Spirit Hat**
-- **\[True\] Soul Costume / Soul Taker (F)**
-- **\[True\] Soul Costume / Requiem (F)**
+- [\[True\] Spirit Hat](equipment.html#item:50114701)
+- [\[True\] Soul Costume / Soul Taker (F)](equipment.html#item:60129701)
+- [\[True\] Soul Costume / Requiem (F)](equipment.html#item:50216201)
 
 ##### Other options
 
 - Alt head accessory
-   - **\[True\] Pledge Tiara**
+   - [\[True\] Pledge Tiara](equipment.html#item:50047301)
 
 #### Teller set
 

@@ -33,6 +33,8 @@ A Joint Job for raising and commanding pets, which any character can take on and
 11. The master takes the dragon back and gives you the **Breeder Brooch**. Wear it to become a Breeder.
    - The receptionist sells a new brooch if you lose yours.
 
+At Job Level 13 you learn **Reins** and can get your own dragon: [Dark Dragon](getting-pets.md#dark-dragon).
+
 ## Skills
 
 Breeder skills cost no skill points. You learn each one automatically when you reach its Job Level.
@@ -141,11 +143,11 @@ Applies Delay Cancel to the active partner for 20 seconds, increasing partner at
 
 ### Weapons
 
-**Hammer** 33 items **Axe** 30 items **Shield** 17 items **Short Sword** 16 items **Rope** 9 items **Throwing** 9 items
+**Other Weapon** 213 items **Hammer** 172 items **Axe** 124 items **Shield** 99 items **Short Sword** 90 items **Rope** 37 items **Throwing** 23 items
 
 ### Armor
 
-**All armor for Breeder** 854 items
+**All armor for Breeder** 7,092 items
 
 ### Job outfits
 

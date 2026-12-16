@@ -189,11 +189,11 @@ Deals physical damage; area: 5x5; PvP: effect is reduced to 50%.
 
 ### Weapons
 
-**Hammer** 32 items **Axe** 30 items **Other Weapon** 17 items **Throwing** 8 items **Book** 2 items
+**Other Weapon** 214 items **Hammer** 171 items **Axe** 124 items **Book** 36 items **Throwing** 21 items
 
 ### Armor
 
-**All armor for Royal Dealer** 940 items
+**All armor for Royal Dealer** 7,698 items
 
 ### Job outfits
 
@@ -203,21 +203,21 @@ Lv 30
 
 ##### Male
 
-- **Royal Hat**
-- **Royal Clothes / Royal Dealer(M)**
-- **Royal Cloth / Monarc(M)**
-- **Royal Cloth / Regalia(M)**
+- [Royal Hat](equipment.html#item:50115000)
+- [Royal Clothes / Royal Dealer(M)](equipment.html#item:60130400)
+- [Royal Cloth / Monarc(M)](equipment.html#item:50216800)
+- [Royal Cloth / Regalia(M)](equipment.html#item:50216900)
 
 ##### Female
 
-- **Royal Hat**
-- **Royal Clothes / Royal Dealer(F)**
-- **Royal Cloth / Regalia(F)**
+- [Royal Hat](equipment.html#item:50115000)
+- [Royal Clothes / Royal Dealer(F)](equipment.html#item:60130500)
+- [Royal Cloth / Regalia(F)](equipment.html#item:50217000)
 
 ##### Other options
 
 - Alt head accessory
-   - **Royal Crown**
+   - [Royal Crown](equipment.html#item:50047800)
 
 #### Trader set
 
@@ -266,21 +266,21 @@ Lv 65
 
 ##### Male
 
-- **Glitter / Frangier**
-- **Glitter / Royal Dealer(M)**
-- **Glitter / Bendere (M)**
-- **Glitter / Aurum (M)**
+- [Glitter / Frangier](equipment.html#item:50125500)
+- [Glitter / Royal Dealer(M)](equipment.html#item:60148700)
+- [Glitter / Bendere (M)](equipment.html#item:50232400)
+- [Glitter / Aurum (M)](equipment.html#item:50232300)
 
 ##### Female
 
-- **Glitter / Frangier**
-- **Glitter / Royal Dealer(F)**
-- **Glitter / Pingus (F)**
+- [Glitter / Frangier](equipment.html#item:50125500)
+- [Glitter / Royal Dealer(F)](equipment.html#item:60148800)
+- [Glitter / Pingus (F)](equipment.html#item:50232500)
 
 ##### Other options
 
 - Alt head accessory
-   - **Glitter / Kukurus**
+   - [Glitter / Kukurus](equipment.html#item:50125400)
 
 ##### How to get
 
@@ -314,21 +314,21 @@ Lv 75
 
 ##### Male
 
-- **\[True\] Royal Hat**
-- **\[True\] Royal Clothes / Royal Dealer (M)**
-- **\[True\] King Cloth / Monarch (M)**
-- **\[True\] Royal Cloth / Regalia (M)**
+- [\[True\] Royal Hat](equipment.html#item:50115001)
+- [\[True\] Royal Clothes / Royal Dealer (M)](equipment.html#item:60130401)
+- [\[True\] King Cloth / Monarch (M)](equipment.html#item:50216801)
+- [\[True\] Royal Cloth / Regalia (M)](equipment.html#item:50216901)
 
 ##### Female
 
-- **\[True\] Royal Hat**
-- **\[True\] Royal Clothes / Royal Dealer (F)**
-- **\[True\] Royal Cloth / Regalia (F)**
+- [\[True\] Royal Hat](equipment.html#item:50115001)
+- [\[True\] Royal Clothes / Royal Dealer (F)](equipment.html#item:60130501)
+- [\[True\] Royal Cloth / Regalia (F)](equipment.html#item:50217001)
 
 ##### Other options
 
 - Alt head accessory
-   - **\[True\] Royal Crown**
+   - [\[True\] Royal Crown](equipment.html#item:50047801)
 
 #### Seraphs set
 

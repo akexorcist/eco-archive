@@ -41,7 +41,7 @@ A trading job that carries more weight, gets better shop prices and can open a s
 10. Give the dentures to the [Forgetful Old Man](maps.html#map:10024000). He gives you the **Merchant Master Stamp**.
 11. Return to the **Merchant Master** in the [Merchant Guild](maps.html#map:10023000) ([Guild Palace Lobby 4F](maps.html#map:10023000), north room), hand over the stamp and choose to become a **Merchant**.
 12. When asked, **take off all your equipment**.
-13. Talk to the master again. You are now a Merchant and receive a **Left-Hand Tote Bag**. You also learn [Packing](job-merchant.md#skill:702).
+13. Talk to the master again. You are now a Merchant and receive a [Left-Hand Tote Bag](equipment.html#item:50071300). You also learn [Packing](job-merchant.md#skill:702).
 
 ## Skills
 
@@ -282,11 +282,11 @@ Increases maximum weight by a percentage.
 
 ### Weapons
 
-**Hammer** 32 items **Other Weapon** 17 items **Book** 2 items
+**Other Weapon** 217 items **Hammer** 169 items **Book** 36 items
 
 ### Armor
 
-**All armor for Merchant** 908 items
+**All armor for Merchant** 7,623 items
 
 ### Job outfits
 
@@ -298,22 +298,22 @@ Lv 35
 
 - [Merchant Hat](equipment.html#item:50025700)
 - [Merchant Jacket(M)](equipment.html#item:50007700)
-- **Abacus Pants(M)**
+- [Abacus Pants(M)](equipment.html#item:50014600)
 
 ##### Female
 
 - [Merchant Hat](equipment.html#item:50025700)
 - [Light Pink Abacus Dress(F)](equipment.html#item:50004700)
-- **Pink Shoes(F)**
+- [Pink Shoes(F)](equipment.html#item:50013600)
 
 ##### Other options
 
 - Alt colors
-   - **Merchant Hat (Yellow)**
-   - **Merchant Hat (Green)**
-   - **Merchant Hat (Navy)**
-   - **Sky Blue Abacus Dress(F)**
-   - **Blue Shoes(F)**
+   - [Merchant Hat (Yellow)](equipment.html#item:50025701)
+   - [Merchant Hat (Green)](equipment.html#item:50025702)
+   - [Merchant Hat (Navy)](equipment.html#item:50025703)
+   - [Sky Blue Abacus Dress(F)](equipment.html#item:50004704)
+   - [Blue Shoes(F)](equipment.html#item:50013604)
 
 ##### How to get
 
@@ -321,24 +321,24 @@ Lv 35
    - From [Sapane](shops.html#npc:11000508), a reward of the [Lv 35 Armor Quest](quest-lv35-armor.md)
 - [Merchant Hat](equipment.html#item:50025700)
    - [Crafted](crafting.html#recipe:1297) with [Tailoring](job-farmer.md#skill:2054)
-- **Merchant Hat (Yellow)**, **Merchant Hat (Green)** and **Merchant Hat (Navy)**
+- [Merchant Hat (Yellow)](equipment.html#item:50025701), [Merchant Hat (Green)](equipment.html#item:50025702) and [Merchant Hat (Navy)](equipment.html#item:50025703)
    - [Crafted](crafting.html#recipe:1297) with [Tailoring](job-farmer.md#skill:2054) as a rare result
-- **Sky Blue Abacus Dress(F)**
+- [Sky Blue Abacus Dress(F)](equipment.html#item:50004704)
    - From [Wooden Box 6](boxes.html#box:10022406)
    - From [Wooden Box 14](boxes.html#box:10022414)
    - From [Treasure Chest 4](boxes.html#box:10022104)
    - From [Treasure Chest 7](boxes.html#box:10022107)
    - From [Treasure Chest 10](boxes.html#box:10022110)
    - From [Container 4](boxes.html#box:10022204)
-- **Blue Shoes(F)**
+- [Blue Shoes(F)](equipment.html#item:50013604)
    - From [Treasure Chest 4](boxes.html#box:10022104)
    - From [Treasure Chest 7](boxes.html#box:10022107)
    - From [Treasure Chest 9](boxes.html#box:10022109)
-- **Abacus Pants(M)**
+- [Abacus Pants(M)](equipment.html#item:50014600)
    - From [Treasure Chest 7](boxes.html#box:10022107)
    - From [Treasure Chest 10](boxes.html#box:10022110)
    - From [Container 4](boxes.html#box:10022204)
-- **Pink Shoes(F)**
+- [Pink Shoes(F)](equipment.html#item:50013600)
    - From [Wooden Box 1](boxes.html#box:10022401)
    - From [Wooden Box 2](boxes.html#box:10022402)
    - From [Wooden Box 3](boxes.html#box:10022403)
@@ -357,21 +357,21 @@ Lv 55
 
 ##### Male
 
-- **Business Beret**
+- [Business Beret](equipment.html#item:50025750)
 - [Business Jacket(M)](equipment.html#item:50007750)
 - [Business Pants(M)](equipment.html#item:50014650)
 
 ##### Female
 
-- **Business Beret**
+- [Business Beret](equipment.html#item:50025750)
 - [Work Dress(F)](equipment.html#item:50004750)
-- **Business Shoes(F)**
+- [Business Shoes(F)](equipment.html#item:50013650)
 
 ##### How to get
 
 - [Business Jacket(M)](equipment.html#item:50007750), [Business Pants(M)](equipment.html#item:50014650) and [Work Dress(F)](equipment.html#item:50004750)
    - From [Novice Adventurer Porol](shops.html#npc:11000384), a reward of the [Lv 55 Armor Quest](quest-lv55-armor.md)
-- **Business Beret** and **Business Shoes(F)**
+- [Business Beret](equipment.html#item:50025750) and [Business Shoes(F)](equipment.html#item:50013650)
    - From [Container 2](boxes.html#box:10022202)
    - From [Container 3](boxes.html#box:10022203)
 

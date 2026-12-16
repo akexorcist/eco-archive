@@ -12,11 +12,11 @@ Wear out an old man's weapon to earn the Lv 55 **shoes or hat** for your job.
    **Old Storyteller**
 - He asks if the old days were better. Answer **No**.
 - He gives you a weapon for your job:
-   - Swordsman jobs: **Strong Sword**
-   - Fencer jobs: **Strong Spear**
-   - Scout jobs: **Strong Knife**
-   - Archer jobs: **Robust Bow**
-   - Spell User jobs: **Strong Staff**
+   - Swordsman jobs: [Strong Sword](equipment.html#item:60010411)
+   - Fencer jobs: [Strong Spear](equipment.html#item:60060250)
+   - Scout jobs: [Strong Knife](equipment.html#item:60010050)
+   - Archer jobs: [Robust Bow](equipment.html#item:60090150)
+   - Spell User jobs: [Strong Staff](equipment.html#item:60070164)
 
 ### 2. Wear the weapon out
 
@@ -28,14 +28,14 @@ Wear out an old man's weapon to earn the Lv 55 **shoes or hat** for your job.
 
 ## Rewards
 
-- Swordsman, Blade Master, Bounty Hunter: **Metal Boots(F)** or **Metal Boots(M)**
-- Fencer, Knight, Dark Stalker: **Black Guardian Boots(F)** or **Black Guardian Boots(M)**
-- Scout, Assassin, Commando: **Indigo Blue Headband**
-- Archer, Striker, Gunner: **Mint Protection Hat** (female) or **Cobalt Protection Hat** (male)
-- Wizard, Sorcerer, Sage: **Magic Shoes(F)** or **Rolled Up Shoes(M)**
-- Shaman, Elementalist, Enchanter: **Iron Clogs(F)** or **Iron Clogs(M)**
-- Vates, Druid, Bard: **Fortune Shoes(F)** or **Fortune Leg Cloth(M)**
-- Warlock, Cabalist, Necromancer: **Black Chaos Shoes(F)** or **Black Chaos Shoes(M)**
+- Swordsman, Blade Master, Bounty Hunter: [Metal Boots(F)](equipment.html#item:50061850) or [Metal Boots(M)](equipment.html#item:50013050)
+- Fencer, Knight, Dark Stalker: [Black Guardian Boots(F)](equipment.html#item:50061950) or [Black Guardian Boots(M)](equipment.html#item:50013150)
+- Scout, Assassin, Commando: [Indigo Blue Headband](equipment.html#item:50025350)
+- Archer, Striker, Gunner: [Mint Protection Hat](equipment.html#item:50023252) (female) or [Cobalt Protection Hat](equipment.html#item:50023251) (male)
+- Wizard, Sorcerer, Sage: [Magic Shoes(F)](equipment.html#item:50012550) or [Rolled Up Shoes(M)](equipment.html#item:50062250)
+- Shaman, Elementalist, Enchanter: [Iron Clogs(F)](equipment.html#item:50012750) or [Iron Clogs(M)](equipment.html#item:50062350)
+- Vates, Druid, Bard: [Fortune Shoes(F)](equipment.html#item:50013450) or [Fortune Leg Cloth(M)](equipment.html#item:50062450)
+- Warlock, Cabalist, Necromancer: [Black Chaos Shoes(F)](equipment.html#item:50062551) or [Black Chaos Shoes(M)](equipment.html#item:50013551)
 
 ## Good to know
 

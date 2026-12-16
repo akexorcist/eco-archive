@@ -311,11 +311,11 @@ Opens treasure boxes and timber boxes in the character's inventory, then rolls t
 
 ### Weapons
 
-**Hammer** 32 items **Shield** 17 items **Short Sword** 16 items **Throwing** 9 items
+**Hammer** 169 items **Shield** 99 items **Short Sword** 89 items **Throwing** 23 items
 
 ### Armor
 
-**All armor for Ranger** 909 items
+**All armor for Ranger** 7,571 items
 
 ### Job outfits
 
@@ -325,24 +325,24 @@ Lv 35
 
 ##### Male
 
-- **Dog Ears Goggles**
+- [Dog Ears Goggles](equipment.html#item:50036100)
 - [True Explorer Clothes](equipment.html#item:50004301)
-- **True Explorer Pants(M)**
+- [True Explorer Pants(M)](equipment.html#item:50013201)
 - [True Explorer Shoes(M)](equipment.html#item:50013301)
 
 ##### Female
 
-- **Dog Ears Goggles**
+- [Dog Ears Goggles](equipment.html#item:50036100)
 - [True Explorer Clothes(F)](equipment.html#item:50007601)
 - [True Explorer Skirt(F)](equipment.html#item:50014501)
-- **True Explorer Shoes(F)**
+- [True Explorer Shoes(F)](equipment.html#item:50062801)
 
 ##### Other options
 
 - Alt skirts
-   - **True Explorer's Skirt (F) (Yellow)**
-   - **True Explorer's Skirt (F) (Gray)**
-   - **True Explorer's Skirt (F) (Pink)**
+   - [True Explorer's Skirt (F) (Yellow)](equipment.html#item:50014502)
+   - [True Explorer's Skirt (F) (Gray)](equipment.html#item:50014503)
+   - [True Explorer's Skirt (F) (Pink)](equipment.html#item:50014504)
 - Alt top
    - [Camouflage Armor](equipment.html#item:60000050)
 
@@ -356,9 +356,9 @@ Lv 35
    - From [Apprentice Blacksmith Arus](shops.html#npc:11000510), a reward of the [Lv 35 Armor Quest](quest-lv35-armor.md)
 - [True Explorer Skirt(F)](equipment.html#item:50014501)
    - [Crafted](crafting.html#recipe:1296) with [Tailoring](job-farmer.md#skill:2054)
-- **True Explorer's Skirt (F) (Yellow)**, **True Explorer's Skirt (F) (Gray)** and **True Explorer's Skirt (F) (Pink)**
+- [True Explorer's Skirt (F) (Yellow)](equipment.html#item:50014502), [True Explorer's Skirt (F) (Gray)](equipment.html#item:50014503) and [True Explorer's Skirt (F) (Pink)](equipment.html#item:50014504)
    - [Crafted](crafting.html#recipe:1296) with [Tailoring](job-farmer.md#skill:2054) as a rare result
-- **Dog Ears Goggles**
+- [Dog Ears Goggles](equipment.html#item:50036100)
    - From [Wooden Box 7](boxes.html#box:10022407)
    - From [Wooden Box 12](boxes.html#box:10022412)
    - From [Wooden Box 14](boxes.html#box:10022414)
@@ -369,7 +369,7 @@ Lv 35
    - From [Treasure Chest 17](boxes.html#box:10022117)
    - From [Container 4](boxes.html#box:10022204)
    - From [Container 5](boxes.html#box:10022205)
-- **True Explorer Pants(M)**
+- [True Explorer Pants(M)](equipment.html#item:50013201)
    - From [Wooden Box 1](boxes.html#box:10022401)
    - From [Wooden Box 2](boxes.html#box:10022402)
    - From [Wooden Box 3](boxes.html#box:10022403)
@@ -380,7 +380,7 @@ Lv 35
    - From [Treasure Chest 3](boxes.html#box:10022103)
    - From [Treasure Chest 4](boxes.html#box:10022104)
    - From [Treasure Chest 5](boxes.html#box:10022105)
-- **True Explorer Shoes(F)**
+- [True Explorer Shoes(F)](equipment.html#item:50062801)
    - From [Treasure Chest 7](boxes.html#box:10022107)
    - From [Treasure Chest 10](boxes.html#box:10022110)
    - From [Treasure Chest 12](boxes.html#box:10022112)
@@ -393,19 +393,19 @@ Lv 55
 
 - [Safari Jacket(M)](equipment.html#item:50004350)
 - [Safari Pants(M)](equipment.html#item:50013250)
-- **Safari Boots(M)**
+- [Safari Boots(M)](equipment.html#item:50013350)
 
 ##### Female
 
 - [Safari Jacket(F)](equipment.html#item:50007650)
 - [Safari Skirt(F)](equipment.html#item:50014550)
-- **Safari Boots(F)**
+- [Safari Boots(F)](equipment.html#item:50062850)
 
 ##### How to get
 
 - [Safari Jacket(M)](equipment.html#item:50004350), [Safari Pants(M)](equipment.html#item:50013250), [Safari Jacket(F)](equipment.html#item:50007650) and [Safari Skirt(F)](equipment.html#item:50014550)
    - From [Novice Adventurer Porol](shops.html#npc:11000384), a reward of the [Lv 55 Armor Quest](quest-lv55-armor.md) twice
-- **Safari Boots(M)** and **Safari Boots(F)**
+- [Safari Boots(M)](equipment.html#item:50013350) and [Safari Boots(F)](equipment.html#item:50062850)
    - From [Container 2](boxes.html#box:10022202)
    - From [Container 3](boxes.html#box:10022203)
 

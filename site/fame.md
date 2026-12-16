@@ -26,7 +26,7 @@ Source page: [fame.html](fame.html)
 | 10 | The Spell User part of the [Lv 55 Armor Quest](quest-lv55-armor.md) |
 | 10 | [Catty (Yamabuki) Quest](quest-catty-yamabuki.md) |
 | 20 | [Catty (Ai)](quest-catty-ai.md), [Catty (Sumire)](quest-catty-sumire.md), [Catty (Akane)](quest-catty-akane.md) and [Catty (Anzu)](quest-catty-anzu.md) |
-| 20 | [Ride Crawler Quest](quest-ride-crawler.md) |
+| 20 | [Ride Crawler](getting-pets.md#ride-crawler) |
 | 100 | The Backpacker part of the [Lv 45 Armor Quest](quest-lv45-armor.md) |
 
 ## Good to know

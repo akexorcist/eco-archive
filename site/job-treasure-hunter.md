@@ -252,11 +252,11 @@ Escapes from inside a dungeon to the outside.
 
 ### Weapons
 
-**Hammer** 32 items **Axe** 30 items **Shield** 17 items **Short Sword** 16 items **Rope** 9 items **Throwing** 9 items
+**Hammer** 169 items **Axe** 122 items **Shield** 99 items **Short Sword** 89 items **Rope** 36 items **Throwing** 23 items
 
 ### Armor
 
-**All armor for Treasure Hunter** 944 items
+**All armor for Treasure Hunter** 7,629 items
 
 ### Job outfits
 

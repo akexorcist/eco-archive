@@ -372,11 +372,11 @@ Increases critical chance for a short duration.
 
 ### Weapons
 
-**Shield** 35 items **Hammer** 32 items **Claw** 17 items **Short Sword** 17 items **Throwing** 9 items
+**Other Weapon** 213 items **Hammer** 169 items **Shield** 133 items **Short Sword** 94 items **Claw** 59 items **Throwing** 23 items
 
 ### Armor
 
-**All armor for Scout** 911 items
+**All armor for Scout** 7,563 items
 
 ### Job outfits
 
@@ -395,12 +395,12 @@ Lv 35
 - [Headband](equipment.html#item:50025300)
 - [Thief Headband](equipment.html#item:50035700)
 - [Scout Suit(F)](equipment.html#item:50003800)
-- **Scout Boots(F)**
+- [Scout Boots(F)](equipment.html#item:50012400)
 
 ##### Other options
 
 - Alt headband
-   - **Indigo Blue Headband**
+   - [Indigo Blue Headband](equipment.html#item:50025350)
 - One-piece female suit
    - [Scout Cover-Up Suit(F)](equipment.html#item:50003850)
 
@@ -416,7 +416,7 @@ Lv 35
 - [Scout Suit(F)](equipment.html#item:50003800)
    - From [Wooden Box 6](boxes.html#box:10022406)
    - From [Treasure Chest 19](boxes.html#box:10022119)
-- **Indigo Blue Headband**
+- [Indigo Blue Headband](equipment.html#item:50025350)
    - From [Container 2](boxes.html#box:10022202)
    - From [Container 3](boxes.html#box:10022203)
 

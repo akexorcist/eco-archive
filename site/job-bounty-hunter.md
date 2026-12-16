@@ -284,11 +284,11 @@ Always critically hits and deals Neutral physical damage while ignoring the targ
 
 ### Weapons
 
-**Shield** 35 items **Hammer** 32 items **Axe** 30 items **Sword** 26 items **Short Sword** 14 items
+**Other Weapon** 212 items **Sword** 189 items **Hammer** 169 items **Shield** 132 items **Axe** 122 items **Short Sword** 81 items
 
 ### Armor
 
-**All armor for Bounty Hunter** 936 items
+**All armor for Bounty Hunter** 7,605 items
 
 ### Job outfits
 

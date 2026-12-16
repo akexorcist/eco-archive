@@ -38,7 +38,7 @@ Errands that earn each of the 4 Backpacker jobs its Lv 55 **hat or shoes**.
    - [Calcium Biscuit](crafting.html#recipe:421)
    - [Sweet Coffee](crafting.html#recipe:472)
    - [Marshmallow](crafting.html#recipe:401)
-- She gives you ****Farm Lady Rubber Band Hat**** (female) or ****Lumberjack Boots(M)**** (male).
+- She gives you **[Farm Lady Rubber Band Hat](equipment.html#item:50023500)** (female) or **[Lumberjack Boots(M)](equipment.html#item:50062750)** (male).
 
 ### 2. Merchant jobs: Ewan's golems
 
@@ -51,7 +51,7 @@ Errands that earn each of the 4 Backpacker jobs its Lv 55 **hat or shoes**.
    - [Insmouse Golem](marionettes.html#marionette:10019400)
    - [Tiny Golem](marionettes.html#marionette:10022000)
    - [Electell Golem](marionettes.html#marionette:10030001)
-- He gives you ****Business Shoes(F)**** (female) or ****Business Beret**** (male).
+- He gives you **[Business Shoes(F)](equipment.html#item:50013650)** (female) or **[Business Beret](equipment.html#item:50025750)** (male).
 
 ### 3. Ranger jobs: Hot-Blooded Red's Jericos
 
@@ -70,7 +70,7 @@ Errands that earn each of the 4 Backpacker jobs its Lv 55 **hat or shoes**.
    - [Black Jerico](materials.html#item:10032809)
    - [Heavy Jerico](crafting.html#recipe:58)
    - [White Jerico](materials.html#item:10032811)
-- He gives you ****Safari Boots(F)**** (female) or ****Safari Boots(M)**** (male).
+- He gives you **[Safari Boots(F)](equipment.html#item:50062850)** (female) or **[Safari Boots(M)](equipment.html#item:50013350)** (male).
 
 ### 4. Miner jobs: the Ore Doctor's samples
 
@@ -96,7 +96,7 @@ Errands that earn each of the 4 Backpacker jobs its Lv 55 **hat or shoes**.
    - [Wind Summonstone](materials.html#item:10011207)
    - [Dark Summonstone](materials.html#item:10011209)
    - [Light Summonstone](materials.html#item:10011210)
-- He gives you ****Geologist Sandals(F)**** or ****Geologist Sandals(M)****.
+- He gives you **[Geologist Sandals(F)](equipment.html#item:50062650)** or **[Geologist Sandals(M)](equipment.html#item:50012950)**.
 
 ## Related
 

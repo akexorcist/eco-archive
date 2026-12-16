@@ -41,8 +41,8 @@ A Novice who never changes jobs can become a [Joker](job-joker.md) at Lv 100 and
 
 ### Weapons
 
-**Hammer** 27 items **Shield** 18 items **Short Sword** 3 items **Sword** 2 items **Throwing** 1 item
+**Other Weapon** 216 items **Hammer** 148 items **Shield** 103 items **Sword** 98 items **Short Sword** 43 items **Throwing** 13 items
 
 ### Armor
 
-**All armor for Novice** 889 items
+**All armor for Novice** 7,553 items

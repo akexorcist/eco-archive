@@ -253,11 +253,11 @@ Deals Dark physical damage and may trigger an additional Dark magical follow-up 
 
 ### Weapons
 
-**Shield** 35 items **Hammer** 32 items **Spear** 23 items **Short Sword** 16 items **Sword** 13 items **Rapier** 9 items
+**Other Weapon** 212 items **Hammer** 169 items **Shield** 140 items **Sword** 135 items **Spear** 111 items **Short Sword** 89 items **Rapier** 32 items
 
 ### Armor
 
-**All armor for Dark Stalker** 931 items
+**All armor for Dark Stalker** 7,601 items
 
 ### Job outfits
 

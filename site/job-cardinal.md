@@ -180,11 +180,11 @@ Applies Actor Skill, Max HPUp, Max MPUp, Max SPUp, Min Atk Up; area: 5x5.
 
 ### Weapons
 
-**Staff** 26 items **Strings** 9 items
+**Staff** 148 items **Strings** 50 items
 
 ### Armor
 
-**All armor for Cardinal** 953 items
+**All armor for Cardinal** 7,640 items
 
 ### Job outfits
 
@@ -194,20 +194,20 @@ Lv 30
 
 ##### Male
 
-- **Feather Cap**
-- **God Clothes / Cardinal(M)**
-- **God Cloth / Horoscope(M)**
+- [Feather Cap](equipment.html#item:50114500)
+- [God Clothes / Cardinal(M)](equipment.html#item:60129400)
+- [God Cloth / Horoscope(M)](equipment.html#item:50215900)
 
 ##### Female
 
-- **Feather Cap**
-- **God Clothes / Cardinal(F)**
-- **God Cloth / Meetia(F)**
+- [Feather Cap](equipment.html#item:50114500)
+- [God Clothes / Cardinal(F)](equipment.html#item:60129500)
+- [God Cloth / Meetia(F)](equipment.html#item:50216000)
 
 ##### Other options
 
 - Alt hat
-   - **Feather Beret**
+   - [Feather Beret](equipment.html#item:50114600)
 
 #### Oracle set
 
@@ -256,21 +256,21 @@ Lv 65
 
 ##### Male
 
-- **Hoi / Sealinks**
-- **Hoi / Cardinal(M)**
-- **Hoi / Kalix (M)**
+- [Hoi / Sealinks](equipment.html#item:50124200)
+- [Hoi / Cardinal(M)](equipment.html#item:60147700)
+- [Hoi / Kalix (M)](equipment.html#item:50231200)
 
 ##### Female
 
-- **Hoi / Sealinks**
-- **Hoi / Cardinal(F)**
-- **Hoi / Esse (F)**
-- **Hoi's Overknee(F)**
+- [Hoi / Sealinks](equipment.html#item:50124200)
+- [Hoi / Cardinal(F)](equipment.html#item:60147800)
+- [Hoi / Esse (F)](equipment.html#item:50231300)
+- [Hoi's Overknee(F)](equipment.html#item:50011569)
 
 ##### Other options
 
 - Alt head accessory
-   - **Hoi / Sana**
+   - [Hoi / Sana](equipment.html#item:50124300)
 
 ##### How to get
 
@@ -304,20 +304,20 @@ Lv 75
 
 ##### Male
 
-- **\[True\] Feather Cap**
-- **\[True\] Shini / Cardinal (M)**
-- **\[True\] Shini / Horoscope (M)**
+- [\[True\] Feather Cap](equipment.html#item:50114501)
+- [\[True\] Shini / Cardinal (M)](equipment.html#item:60129401)
+- [\[True\] Shini / Horoscope (M)](equipment.html#item:50215901)
 
 ##### Female
 
-- **\[True\] Feather Cap**
-- **\[True\] Shini / Cardinal (F)**
-- **\[True\] Shini / Meetia (F)**
+- [\[True\] Feather Cap](equipment.html#item:50114501)
+- [\[True\] Shini / Cardinal (F)](equipment.html#item:60129501)
+- [\[True\] Shini / Meetia (F)](equipment.html#item:50216001)
 
 ##### Other options
 
 - Alt hat
-   - **\[True\] Feather Beret**
+   - [\[True\] Feather Beret](equipment.html#item:50114601)
 
 #### Minstrel set
 

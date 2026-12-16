@@ -335,11 +335,11 @@ Grants resistance flags against Confusion, Frozen, Stun, Poison, Silence, Sleep,
 
 ### Weapons
 
-**Staff** 26 items **Strings** 9 items
+**Other Weapon** 212 items **Staff** 147 items **Strings** 49 items
 
 ### Armor
 
-**All armor for Druid** 953 items
+**All armor for Druid** 7,631 items
 
 ### Job outfits
 

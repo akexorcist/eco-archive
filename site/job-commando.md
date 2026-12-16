@@ -289,11 +289,11 @@ Consumes [Trap Tool](materials.html#item:10021901) durability and starts a four-
 
 ### Weapons
 
-**Shield** 35 items **Hammer** 32 items **Claw** 17 items **Short Sword** 17 items **Gun** 15 items **Throwing** 9 items
+**Other Weapon** 212 items **Hammer** 169 items **Shield** 133 items **Short Sword** 94 items **Gun** 79 items **Claw** 59 items **Throwing** 23 items
 
 ### Armor
 
-**All armor for Commando** 933 items
+**All armor for Commando** 7,599 items
 
 ### Job outfits
 

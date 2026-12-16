@@ -276,11 +276,11 @@ Raises percentage M.DEF and additive M.DEF for 15 minutes.
 
 ### Weapons
 
-**Staff** 26 items **Book** 9 items
+**Other Weapon** 213 items **Staff** 147 items **Book** 60 items
 
 ### Armor
 
-**All armor for Wizard** 930 items
+**All armor for Wizard** 7,587 items
 
 ### Job outfits
 
@@ -292,14 +292,14 @@ Lv 35
 
 - [Crescent Moon Hat](equipment.html#item:50025500)
 - [Wizard Robe(M)](equipment.html#item:50007000)
-- **Wizard Pants(M)**
+- [Wizard Pants(M)](equipment.html#item:50014100)
 - [Wizard Shoes(M)](equipment.html#item:50062200)
 
 ##### Female
 
 - [Crescent Moon Hat](equipment.html#item:50025500)
 - [Wizard Robe(F)](equipment.html#item:50003900)
-- **Wizard Shoes(F)**
+- [Wizard Shoes(F)](equipment.html#item:50012500)
 
 ##### How to get
 
@@ -309,11 +309,11 @@ Lv 35
    - [Crafted](crafting.html#recipe:1294) with [Tailoring](job-farmer.md#skill:2054)
 - [Wizard Shoes(M)](equipment.html#item:50062200)
    - [Crafted](crafting.html#recipe:1046) with [Armor Construction](job-blacksmith.md#skill:2017)
-- **Wizard Pants(M)**
+- [Wizard Pants(M)](equipment.html#item:50014100)
    - From [Treasure Chest 7](boxes.html#box:10022107)
    - From [Treasure Chest 10](boxes.html#box:10022110)
    - From [Container 4](boxes.html#box:10022204)
-- **Wizard Shoes(F)**
+- [Wizard Shoes(F)](equipment.html#item:50012500)
    - From [Wooden Box 1](boxes.html#box:10022401)
    - From [Wooden Box 2](boxes.html#box:10022402)
    - From [Wooden Box 3](boxes.html#box:10022403)
@@ -336,13 +336,13 @@ Lv 55
 - [Moon Hat](equipment.html#item:50025550)
 - [Magic Robe(M)](equipment.html#item:50007050)
 - [Magic Pants(M)](equipment.html#item:50014150)
-- **Rolled Up Shoes(M)**
+- [Rolled Up Shoes(M)](equipment.html#item:50062250)
 
 ##### Female
 
 - [Moon Hat](equipment.html#item:50025550)
 - [Magic Robe(F)](equipment.html#item:50003950)
-- **Magic Shoes(F)**
+- [Magic Shoes(F)](equipment.html#item:50012550)
 
 ##### Other options
 
@@ -355,7 +355,7 @@ Lv 55
    - From [Talented Astrologer Remia](shops.html#npc:11000383), a reward of the [Lv 55 Armor Quest](quest-lv55-armor.md)
 - [Moon Hat](equipment.html#item:50025550) and [Star Hat](equipment.html#item:50023150)
    - From [Miriaria](shops.html#npc:11000385), a reward of the [Lv 55 Armor Quest](quest-lv55-armor.md)
-- **Rolled Up Shoes(M)** and **Magic Shoes(F)**
+- [Rolled Up Shoes(M)](equipment.html#item:50062250) and [Magic Shoes(F)](equipment.html#item:50012550)
    - From [Container 2](boxes.html#box:10022202)
    - From [Container 3](boxes.html#box:10022203)
 

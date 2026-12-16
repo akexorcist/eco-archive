@@ -8,7 +8,7 @@ Source page: [weapon-crafting.html](weapon-crafting.html)
 
 - Each skill level opens the recipes of that level.
 - Finished weapons succeed 100% of the time. Many come out better some of the time:
-   - 5%: the +1 version, such as **Club +1**
+   - 5%: the +1 version, such as [Club +1](equipment.html#item:60040001)
    - 3%: the +2 version
    - 1%: the +3 version
 

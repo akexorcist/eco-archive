@@ -330,11 +330,11 @@ Deals Dark magical damage to enemies around the caster.
 
 ### Weapons
 
-**Hammer** 26 items **Staff** 26 items **Shield** 23 items **Short Sword** 16 items
+**Other Weapon** 212 items **Hammer** 149 items **Staff** 147 items **Shield** 114 items **Short Sword** 89 items
 
 ### Armor
 
-**All armor for Cabalist** 951 items
+**All armor for Cabalist** 7,632 items
 
 ### Job outfits
 

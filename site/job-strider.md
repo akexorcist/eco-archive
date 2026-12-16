@@ -195,11 +195,11 @@ Applies AGIUp, DEXUp; area: 3x3.
 
 ### Weapons
 
-**Hammer** 32 items **Axe** 30 items **Shield** 17 items **Short Sword** 16 items **Rope** 9 items **Throwing** 9 items
+**Hammer** 171 items **Axe** 124 items **Shield** 99 items **Short Sword** 90 items **Rope** 37 items **Throwing** 23 items
 
 ### Armor
 
-**All armor for Strider** 944 items
+**All armor for Strider** 7,636 items
 
 ### Job outfits
 
@@ -209,19 +209,19 @@ Lv 30
 
 ##### Male
 
-- **Gale Goggles Cap**
-- **Gale / Strider(M)**
+- [Gale Goggles Cap](equipment.html#item:50114900)
+- [Gale / Strider(M)](equipment.html#item:60130200)
 
 ##### Female
 
-- **Gale Goggles Cap**
-- **Gale / Strider(F)**
-- **Gale / Buster(F)**
+- [Gale Goggles Cap](equipment.html#item:50114900)
+- [Gale / Strider(F)](equipment.html#item:60130300)
+- [Gale / Buster(F)](equipment.html#item:50216700)
 
 ##### Other options
 
 - Alt head accessory
-   - **Gale Hairband**
+   - [Gale Hairband](equipment.html#item:50047700)
 
 #### Seeker set
 
@@ -271,24 +271,24 @@ Lv 65
 
 ##### Male
 
-- **Clothes / Scandile**
-- **Strider / Strider(M)**
-- **Clothes / Kudrele (M)**
-- **Clothes / Salile (M)**
+- [Clothes / Scandile](equipment.html#item:50125200)
+- [Strider / Strider(M)](equipment.html#item:60148500)
+- [Clothes / Kudrele (M)](equipment.html#item:50232000)
+- [Clothes / Salile (M)](equipment.html#item:50232100)
 
 ##### Female
 
-- **Clothes / Scandile**
-- **Strider / Strider(F)**
-- **Clothes / Kudrele (F)**
+- [Clothes / Scandile](equipment.html#item:50125200)
+- [Strider / Strider(F)](equipment.html#item:60148600)
+- [Clothes / Kudrele (F)](equipment.html#item:50232200)
 
 ##### Other options
 
 - Alt hat
-   - **Clothes / Tisaulm**
+   - [Clothes / Tisaulm](equipment.html#item:50125300)
 - Backpacks
-   - **Garment Backpack**
-   - **Back Holder**
+   - [Garment Backpack](equipment.html#item:50081700)
+   - [Back Holder](equipment.html#item:50081800)
 
 ##### How to get
 
@@ -322,19 +322,19 @@ Lv 75
 
 ##### Male
 
-- **\[True\] Gale Goggles Cap**
-- **\[True\] Strider (M)**
+- [\[True\] Gale Goggles Cap](equipment.html#item:50114901)
+- [\[True\] Strider (M)](equipment.html#item:60130201)
 
 ##### Female
 
-- **\[True\] Gale Goggles Cap**
-- **\[True\] Strider (F)**
-- **\[True\] Sprint / Blaster (F)**
+- [\[True\] Gale Goggles Cap](equipment.html#item:50114901)
+- [\[True\] Strider (F)](equipment.html#item:60130301)
+- [\[True\] Sprint / Blaster (F)](equipment.html#item:50216701)
 
 ##### Other options
 
 - Alt head accessory
-   - **\[True\] Gale Hair Band**
+   - [\[True\] Gale Hair Band](equipment.html#item:50047701)
 
 #### Travelers set
 

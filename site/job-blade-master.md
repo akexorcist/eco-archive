@@ -334,11 +334,11 @@ Increases physical damage while the character is in a party.
 
 ### Weapons
 
-**Shield** 35 items **Hammer** 32 items **Axe** 30 items **Sword** 26 items **Short Sword** 14 items
+**Other Weapon** 212 items **Sword** 189 items **Hammer** 169 items **Shield** 132 items **Axe** 122 items **Short Sword** 81 items
 
 ### Armor
 
-**All armor for Blade Master** 936 items
+**All armor for Blade Master** 7,605 items
 
 ### Job outfits
 

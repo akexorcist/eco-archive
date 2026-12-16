@@ -339,11 +339,11 @@ Deals Dark magical damage to one target.
 
 ### Weapons
 
-**Hammer** 26 items **Staff** 26 items **Shield** 23 items **Short Sword** 16 items
+**Other Weapon** 213 items **Hammer** 149 items **Staff** 147 items **Shield** 114 items **Short Sword** 89 items
 
 ### Armor
 
-**All armor for Warlock** 926 items
+**All armor for Warlock** 7,583 items
 
 ### Job outfits
 
@@ -353,15 +353,15 @@ Lv 35
 
 ##### Male
 
-- **Dark Hat**
+- [Dark Hat](equipment.html#item:50023300)
 - [Dark Robe(M)](equipment.html#item:50004500)
 - [Dark Shoes(M)](equipment.html#item:50013500)
 
 ##### Female
 
-- **Dark Hat**
+- [Dark Hat](equipment.html#item:50023300)
 - [Dark Robe(F)](equipment.html#item:50007300)
-- **Dark Shoes(F)**
+- [Dark Shoes(F)](equipment.html#item:50062500)
 
 ##### How to get
 
@@ -369,7 +369,7 @@ Lv 35
    - From [Kuma Taro](shops.html#npc:11000269), a reward of the [Lv 35 Armor Quest](quest-lv35-armor.md)
 - [Dark Shoes(M)](equipment.html#item:50013500)
    - From [Solo](shops.html#npc:11000509), a reward of the [Lv 35 Armor Quest](quest-lv35-armor.md)
-- **Dark Hat**
+- [Dark Hat](equipment.html#item:50023300)
    - From [Wooden Box 1](boxes.html#box:10022401)
    - From [Wooden Box 2](boxes.html#box:10022402)
    - From [Wooden Box 3](boxes.html#box:10022403)
@@ -380,7 +380,7 @@ Lv 35
    - From [Treasure Chest 3](boxes.html#box:10022103)
    - From [Treasure Chest 4](boxes.html#box:10022104)
    - From [Treasure Chest 5](boxes.html#box:10022105)
-- **Dark Shoes(F)**
+- [Dark Shoes(F)](equipment.html#item:50062500)
    - From [Treasure Chest 7](boxes.html#box:10022107)
    - From [Treasure Chest 10](boxes.html#box:10022110)
    - From [Container 4](boxes.html#box:10022204)
@@ -393,25 +393,25 @@ Lv 55
 
 - [Black Chaos Hat](equipment.html#item:50023351)
 - [Black Chaos Robe(M)](equipment.html#item:50004551)
-- **Black Chaos Shoes(M)**
+- [Black Chaos Shoes(M)](equipment.html#item:50013551)
 
 ##### Female
 
 - [Black Chaos Hat](equipment.html#item:50023351)
 - [Black Chaos Robe(F)](equipment.html#item:50007351)
-- **Black Chaos Shoes(F)**
+- [Black Chaos Shoes(F)](equipment.html#item:50062551)
 
 ##### Other options
 
 - Alt hat
    - [Black Hat with a White Ribbon](equipment.html#item:50025651)
 - Light purple version
-   - **Light Purple Chaos Hat**
-   - **Light Purple Chaos Robe(M)**
-   - **Light Purple Chaos Shoes(M)** (male)
-   - **Light Purple Chaos Robe(F)**
-   - **Lettuce Chaos Shoes(F)** (female)
-   - **Light Purple Hat with a White**
+   - [Light Purple Chaos Hat](equipment.html#item:50023350)
+   - [Light Purple Chaos Robe(M)](equipment.html#item:50004550)
+   - [Light Purple Chaos Shoes(M)](equipment.html#item:50013550) (male)
+   - [Light Purple Chaos Robe(F)](equipment.html#item:50007350)
+   - [Lettuce Chaos Shoes(F)](equipment.html#item:50062550) (female)
+   - [Light Purple Hat with a White](equipment.html#item:50025650)
 
 ##### How to get
 
@@ -419,12 +419,12 @@ Lv 55
    - From [Talented Astrologer Remia](shops.html#npc:11000383), a reward of the [Lv 55 Armor Quest](quest-lv55-armor.md)
 - [Black Chaos Hat](equipment.html#item:50023351) and [Black Hat with a White Ribbon](equipment.html#item:50025651)
    - From [Miriaria](shops.html#npc:11000385), a reward of the [Lv 55 Armor Quest](quest-lv55-armor.md)
-- **Black Chaos Shoes(M)**, **Black Chaos Shoes(F)**, **Light Purple Chaos Shoes(M)**, **Light Purple Chaos Robe(F)**, **Lettuce Chaos Shoes(F)** and **Light Purple Hat with a White**
+- [Black Chaos Shoes(M)](equipment.html#item:50013551), [Black Chaos Shoes(F)](equipment.html#item:50062551), [Light Purple Chaos Shoes(M)](equipment.html#item:50013550), [Light Purple Chaos Robe(F)](equipment.html#item:50007350), [Lettuce Chaos Shoes(F)](equipment.html#item:50062550) and [Light Purple Hat with a White](equipment.html#item:50025650)
    - From [Container 2](boxes.html#box:10022202)
    - From [Container 3](boxes.html#box:10022203)
-- **Light Purple Chaos Hat**
+- [Light Purple Chaos Hat](equipment.html#item:50023350)
    - From [Container 3](boxes.html#box:10022203)
-- **Light Purple Chaos Robe(M)**
+- [Light Purple Chaos Robe(M)](equipment.html#item:50004550)
    - From [Treasure Chest 5](boxes.html#box:10022105)
    - From [Container 2](boxes.html#box:10022202)
    - From [Container 3](boxes.html#box:10022203)

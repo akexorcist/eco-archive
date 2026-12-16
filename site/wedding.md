@@ -96,13 +96,13 @@ The church event quest that gives a skirt or pants and the Sound Pururu Heads.
 
 Bring **10** eggs of 1 note to the Pururu of that note in the church to get its head. You can repeat this for every note.
 
-- **Sound Pururu Head (Do)**
-- **Sound Pururu Head (Re)**
-- **Sound Pururu Head (Mi)**
-- **Sound Pururu Head (Fa)**
-- **Sound Pururu Head (So)**
-- **Sound Pururu Head (La)**
-- **Sound Pururu Head (Si)**
+- [Sound Pururu Head (Do)](equipment.html#item:50104300)
+- [Sound Pururu Head (Re)](equipment.html#item:50104301)
+- [Sound Pururu Head (Mi)](equipment.html#item:50104302)
+- [Sound Pururu Head (Fa)](equipment.html#item:50104303)
+- [Sound Pururu Head (So)](equipment.html#item:50104304)
+- [Sound Pururu Head (La)](equipment.html#item:50104305)
+- [Sound Pururu Head (Si)](equipment.html#item:50104306)
 
 ## Related
 

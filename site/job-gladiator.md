@@ -199,11 +199,11 @@ Improves ATK, S.HIT, and critical hit while using a sword or axe.
 
 ### Weapons
 
-**Shield** 35 items **Hammer** 32 items **Axe** 30 items **Sword** 26 items **Short Sword** 14 items
+**Sword** 191 items **Hammer** 171 items **Shield** 132 items **Axe** 124 items **Short Sword** 82 items
 
 ### Armor
 
-**All armor for Gladiator** 936 items
+**All armor for Gladiator** 7,607 items
 
 ### Job outfits
 
@@ -213,19 +213,19 @@ Lv 30
 
 ##### Male
 
-- **Spada Beret**
-- **Fighting / Gladiator(M)**
+- [Spada Beret](equipment.html#item:50046300)
+- [Fighting / Gladiator(M)](equipment.html#item:60128000)
 
 ##### Female
 
-- **Spada Beret**
-- **Fighting / Gladiator(F)**
-- **Fighting / Spada(F)**
+- [Spada Beret](equipment.html#item:50046300)
+- [Fighting / Gladiator(F)](equipment.html#item:60128100)
+- [Fighting / Spada(F)](equipment.html#item:50214600)
 
 ##### Other options
 
 - Alt head accessory
-   - **Spada Tiara**
+   - [Spada Tiara](equipment.html#item:50046400)
 
 #### War God set
 
@@ -279,20 +279,20 @@ Lv 65
 
 ##### Male
 
-- **Todoroki / Repze**
-- **Todoroki / Gladiator(M)**
-- **Todoroki / Gradius (M)**
+- [Todoroki / Repze](equipment.html#item:50123300)
+- [Todoroki / Gladiator(M)](equipment.html#item:60146500)
+- [Todoroki / Gradius (M)](equipment.html#item:50230100)
 
 ##### Female
 
-- **Todoroki / Repze**
-- **Todoroki / Gladiator(F)**
-- **Todoroki / Gradius (F)**
+- [Todoroki / Repze](equipment.html#item:50123300)
+- [Todoroki / Gladiator(F)](equipment.html#item:60146600)
+- [Todoroki / Gradius (F)](equipment.html#item:50230200)
 
 ##### Other options
 
 - Alt head piece
-   - **Todoroki / Scutum**
+   - [Todoroki / Scutum](equipment.html#item:50123200)
 
 ##### How to get
 
@@ -327,19 +327,19 @@ Lv 75
 
 ##### Male
 
-- **\[True\] Spada Valletta**
-- **\[True\] Fighting Cloth / Gladiator (M)**
+- [\[True\] Spada Valletta](equipment.html#item:50046301)
+- [\[True\] Fighting Cloth / Gladiator (M)](equipment.html#item:60128001)
 
 ##### Female
 
-- **\[True\] Spada Valletta**
-- **\[True\] Fighting Cloth / Gladiator (F)**
-- **\[True\] Fighting / Spada (F)**
+- [\[True\] Spada Valletta](equipment.html#item:50046301)
+- [\[True\] Fighting Cloth / Gladiator (F)](equipment.html#item:60128101)
+- [\[True\] Fighting / Spada (F)](equipment.html#item:50214601)
 
 ##### Other options
 
 - Alt head accessory
-   - **\[True\] Spada Tiara**
+   - [\[True\] Spada Tiara](equipment.html#item:50046401)
 
 #### Vigilante set
 

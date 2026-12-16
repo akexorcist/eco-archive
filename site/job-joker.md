@@ -182,11 +182,11 @@ Change jobs through the [Rebirth Quest](quest-reincarnation.md).
 
 ### Weapons
 
-**Hammer** 27 items **Shield** 18 items **Short Sword** 3 items **Sword** 2 items **Throwing** 1 item
+**Other Weapon** 214 items **Hammer** 150 items **Shield** 103 items **Sword** 97 items **Short Sword** 43 items **Throwing** 13 items
 
 ### Armor
 
-**All armor for Joker** 889 items
+**All armor for Joker** 7,575 items
 
 ### Job outfits
 
@@ -196,20 +196,20 @@ Lv 30
 
 ##### Male
 
-- **Return / Joker(M)**
-- **Return / Frontier(M)**
-- **Proof Horn**
+- [Return / Joker(M)](equipment.html#item:60128800)
+- [Return / Frontier(M)](equipment.html#item:50215300)
+- [Proof Horn](equipment.html#item:50046800)
 
 ##### Female
 
-- **Return / Joker(F)**
-- **Return / Eden(F)**
-- **Proof Horn**
+- [Return / Joker(F)](equipment.html#item:60128900)
+- [Return / Eden(F)](equipment.html#item:50215400)
+- [Proof Horn](equipment.html#item:50046800)
 
 ##### Other options
 
 - Alt head accessory
-   - **Proof Little Horn**
+   - [Proof Little Horn](equipment.html#item:50046900)
 
 #### Travel Clothes set
 
@@ -217,24 +217,24 @@ Lv 65
 
 ##### Male
 
-- **Travel Clothes / Joker(M)**
-- **Travel Clothes / Libertas (M)**
-- **Travel Clothes / Rudele**
-- **Travel Clothes / Elasticus**
+- [Travel Clothes / Joker(M)](equipment.html#item:60146300)
+- [Travel Clothes / Libertas (M)](equipment.html#item:50229900)
+- [Travel Clothes / Rudele](equipment.html#item:50123100)
+- [Travel Clothes / Elasticus](equipment.html#item:50095200)
 
 ##### Female
 
-- **Travel Clothes / Joker(F)**
-- **Travel Clothes / Libertas (F)**
-- **Travel Clothes / Rudele**
-- **Travel Clothes / Elasticus**
+- [Travel Clothes / Joker(F)](equipment.html#item:60146400)
+- [Travel Clothes / Libertas (F)](equipment.html#item:50230000)
+- [Travel Clothes / Rudele](equipment.html#item:50123100)
+- [Travel Clothes / Elasticus](equipment.html#item:50095200)
 
 ##### Other options
 
 - Alt necklace
-   - **Travel Clothes / Dimite**
+   - [Travel Clothes / Dimite](equipment.html#item:50095300)
 - Alt female one-piece
-   - **Travel Clothes / Joker(F) (No Decorations)**
+   - [Travel Clothes / Joker(F) (No Decorations)](equipment.html#item:60146401)
 
 ##### How to get
 
@@ -247,17 +247,17 @@ Lv 75
 
 ##### Male
 
-- **\[True\] Return / Joker (M)**
-- **\[True\] Return / Frontier (M)**
-- **\[True\] Proof Horn**
+- [\[True\] Return / Joker (M)](equipment.html#item:60128801)
+- [\[True\] Return / Frontier (M)](equipment.html#item:50215301)
+- [\[True\] Proof Horn](equipment.html#item:50046801)
 
 ##### Female
 
-- **\[True\] Return / Joker (F)**
-- **\[True\] Return / Eden (F)**
-- **\[True\] Proof Horn**
+- [\[True\] Return / Joker (F)](equipment.html#item:60128901)
+- [\[True\] Return / Eden (F)](equipment.html#item:50215401)
+- [\[True\] Proof Horn](equipment.html#item:50046801)
 
 ##### Other options
 
 - Alt head accessory
-   - **\[True\] Proof Little Horn**
+   - [\[True\] Proof Little Horn](equipment.html#item:50046901)

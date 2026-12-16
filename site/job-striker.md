@@ -389,11 +389,11 @@ Increases physical damage while the character is in a party.
 
 ### Weapons
 
-**Shield** 35 items **Hammer** 32 items **Bow** 22 items **Short Sword** 14 items
+**Other Weapon** 212 items **Hammer** 169 items **Shield** 132 items **Bow** 88 items **Short Sword** 81 items
 
 ### Armor
 
-**All armor for Striker** 945 items
+**All armor for Striker** 7,597 items
 
 ### Job outfits
 

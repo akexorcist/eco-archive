@@ -297,11 +297,11 @@ Deals Neutral magical damage to one target, but calculates the target's defense 
 
 ### Weapons
 
-**Staff** 26 items **Book** 9 items
+**Other Weapon** 212 items **Staff** 147 items **Book** 60 items
 
 ### Armor
 
-**All armor for Sorcerer** 962 items
+**All armor for Sorcerer** 7,643 items
 
 ### Job outfits
 

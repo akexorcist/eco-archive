@@ -196,11 +196,11 @@ When damaging a player character, also deals Neutral fixed damage to that target
 
 ### Weapons
 
-**Shield** 35 items **Hammer** 32 items **Claw** 17 items **Short Sword** 17 items **Gun** 15 items **Throwing** 9 items
+**Hammer** 171 items **Shield** 133 items **Short Sword** 95 items **Gun** 80 items **Claw** 60 items **Throwing** 23 items
 
 ### Armor
 
-**All armor for Eraser** 933 items
+**All armor for Eraser** 7,598 items
 
 ### Job outfits
 
@@ -210,13 +210,13 @@ Lv 30
 
 ##### Male
 
-- **Dark Clothes / Eraser(M)**
-- **Dark Clothes / Rakhsasa(M)**
+- [Dark Clothes / Eraser(M)](equipment.html#item:60128400)
+- [Dark Clothes / Rakhsasa(M)](equipment.html#item:50214900)
 
 ##### Female
 
-- **Dark Clothes / Eraser(F)**
-- **Dark Clothes / Shinai(F)**
+- [Dark Clothes / Eraser(F)](equipment.html#item:60128500)
+- [Dark Clothes / Shinai(F)](equipment.html#item:50215000)
 
 #### Assassin set
 
@@ -262,14 +262,14 @@ Lv 65
 
 ##### Male
 
-- **Hidden / Abs**
-- **Hidden / Eraser(M)**
-- **Hidden / Arcs (M)**
+- [Hidden / Abs](equipment.html#item:50123600)
+- [Hidden / Eraser(M)](equipment.html#item:60146900)
+- [Hidden / Arcs (M)](equipment.html#item:50230500)
 
 ##### Female
 
-- **Hidden / Quanti**
-- **Hidden / Eraser(F)**
+- [Hidden / Quanti](equipment.html#item:50123700)
+- [Hidden / Eraser(F)](equipment.html#item:60147000)
 
 ##### How to get
 
@@ -301,13 +301,13 @@ Lv 75
 
 ##### Male
 
-- **\[True\] Dark Cloth / Eraser (M)**
-- **\[True\] Dark Cloth / Rakshasa (M)**
+- [\[True\] Dark Cloth / Eraser (M)](equipment.html#item:60128401)
+- [\[True\] Dark Cloth / Rakshasa (M)](equipment.html#item:50214901)
 
 ##### Female
 
-- **\[True\] Dark Cloth / Eraser (F)**
-- **\[True\] Dark Cloth / Setsuna (F)**
+- [\[True\] Dark Cloth / Eraser (F)](equipment.html#item:60128501)
+- [\[True\] Dark Cloth / Setsuna (F)](equipment.html#item:50215001)
 
 #### Guerilla set
 

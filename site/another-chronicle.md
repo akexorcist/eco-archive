@@ -16,7 +16,7 @@ A power-up mode for reborn characters: complete **Another Pages** in the **Anoth
 
 - Chronicle jobs at Base Lv 100+.
 - A DEM that cleared the [Lv. 100 Parts](quest-lv100-parts.md) event.
-- It's unlocked through the Another Chronicle event navigation after the EX Capture **Inquisitive Girl**.
+- You unlock the Another Book in the [Another Chronicle Prologue](quest-another-chronicle-prologue.md#get-another-chronicle).
 
 ## Another Pages
 
@@ -73,6 +73,7 @@ The full list (13 Anothers) is in [data/another-pages.json](data/another-pages.j
 
 ## Related
 
+- [Another Chronicle Prologue](quest-another-chronicle-prologue.md)
 - [Rebirth Quest](quest-reincarnation.md)
 - [Game Basics](game-basics.md#levels-and-exp)
 - [Possession](possession.md)

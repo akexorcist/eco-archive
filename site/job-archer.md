@@ -339,11 +339,11 @@ A long-range attack with fixed 150% damage.
 
 ### Weapons
 
-**Shield** 35 items **Hammer** 32 items **Bow** 22 items **Short Sword** 14 items
+**Other Weapon** 213 items **Hammer** 169 items **Shield** 132 items **Bow** 88 items **Short Sword** 81 items
 
 ### Armor
 
-**All armor for Archer** 910 items
+**All armor for Archer** 7,548 items
 
 ### Job outfits
 
@@ -353,21 +353,21 @@ Lv 35
 
 ##### Male
 
-- **Lime Green Hunter Hat**
+- [Lime Green Hunter Hat](equipment.html#item:50023200)
 - [Hunter Suit(Upper)(M)](equipment.html#item:50006800)
-- **Hunter Pants(M)**
+- [Hunter Pants(M)](equipment.html#item:50014000)
 - [Hunter Shoes(M)](equipment.html#item:50062000)
 
 ##### Female
 
-- **Lime Green Hunter Hat**
+- [Lime Green Hunter Hat](equipment.html#item:50023200)
 - [Hunter Suit(Top)(F)](equipment.html#item:50004100)
 - [Hunter Suit(Bottom)(F)](equipment.html#item:50012600)
 
 ##### Other options
 
 - Alt hat
-   - **Green Hunter Hat**
+   - [Green Hunter Hat](equipment.html#item:50023250)
 
 ##### How to get
 
@@ -375,7 +375,7 @@ Lv 35
    - From [Sapane](shops.html#npc:11000508), a reward of the [Lv 35 Armor Quest](quest-lv35-armor.md)
 - [Hunter Shoes(M)](equipment.html#item:50062000)
    - [Crafted](crafting.html#recipe:1045) with [Armor Construction](job-blacksmith.md#skill:2017)
-- **Lime Green Hunter Hat**
+- [Lime Green Hunter Hat](equipment.html#item:50023200)
    - From [Wooden Box 1](boxes.html#box:10022401)
    - From [Wooden Box 2](boxes.html#box:10022402)
    - From [Wooden Box 3](boxes.html#box:10022403)
@@ -386,12 +386,12 @@ Lv 35
    - From [Treasure Chest 3](boxes.html#box:10022103)
    - From [Treasure Chest 4](boxes.html#box:10022104)
    - From [Treasure Chest 5](boxes.html#box:10022105)
-- **Hunter Pants(M)**
+- [Hunter Pants(M)](equipment.html#item:50014000)
    - From [Treasure Chest 7](boxes.html#box:10022107)
    - From [Treasure Chest 10](boxes.html#box:10022110)
    - From [Treasure Chest 12](boxes.html#box:10022112)
    - From [Container 4](boxes.html#box:10022204)
-- **Green Hunter Hat**
+- [Green Hunter Hat](equipment.html#item:50023250)
    - From [Wooden Box 1](boxes.html#box:10022401)
    - From [Wooden Box 2](boxes.html#box:10022402)
    - From [Treasure Chest 7](boxes.html#box:10022107)
@@ -405,27 +405,27 @@ Lv 55
 
 ##### Male
 
-- **Cobalt Protection Hat**
+- [Cobalt Protection Hat](equipment.html#item:50023251)
 - [Protection Jacket(M)](equipment.html#item:50006850)
 - [Protection Pants(M)](equipment.html#item:50014050)
 - [Protection Shoes(M)](equipment.html#item:50062050)
 
 ##### Female
 
-- **Cobalt Protection Hat**
+- [Cobalt Protection Hat](equipment.html#item:50023251)
 - [Protection Suit(Top)(F)](equipment.html#item:50004150)
 - [Protection Set(Bottom)(F)](equipment.html#item:50012650)
 
 ##### Other options
 
 - Alt hat
-   - **Mint Protection Hat**
+   - [Mint Protection Hat](equipment.html#item:50023252)
 
 ##### How to get
 
 - [Protection Jacket(M)](equipment.html#item:50006850), [Protection Pants(M)](equipment.html#item:50014050), [Protection Shoes(M)](equipment.html#item:50062050), [Protection Suit(Top)(F)](equipment.html#item:50004150) and [Protection Set(Bottom)(F)](equipment.html#item:50012650)
    - From [Ghost Buster Gadoo](shops.html#npc:11000382), a reward of the [Lv 55 Armor Quest](quest-lv55-armor.md) twice
-- **Cobalt Protection Hat** and **Mint Protection Hat**
+- [Cobalt Protection Hat](equipment.html#item:50023251) and [Mint Protection Hat](equipment.html#item:50023252)
    - From [Container 2](boxes.html#box:10022202)
    - From [Container 3](boxes.html#box:10022203)
 

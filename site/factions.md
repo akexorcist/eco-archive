@@ -21,10 +21,10 @@ When you join, the commander gives you your faction's Knight Card and an **Acrop
 
 | Faction | Knight Card | Armor at 30 Fame |
 |---|---|---|
-| East Faction | **Fareast Knight Card** | **East Faction Leather Armor** |
-| West Faction | **Morg Knight Card** | **Western Faction Leather Armor** |
-| South Faction | **Iron South Knight Card** | **South Faction Leather Armor** |
-| North Faction | **Northern Knight Card** | **North Faction Leather Armor** |
+| East Faction | **Fareast Knight Card** | [East Faction Leather Armor](equipment.html#item:60300000) |
+| West Faction | **Morg Knight Card** | [Western Faction Leather Armor](equipment.html#item:60400000) |
+| South Faction | **Iron South Knight Card** | [South Faction Leather Armor](equipment.html#item:60500000) |
+| North Faction | **Northern Knight Card** | [North Faction Leather Armor](equipment.html#item:60600000) |
 
 - You can't leave your faction or change to another one.
 - You don't need to have joined a faction to take part in [Knight Training](knight-training.md). The side you fight for in a battle doesn't have to be your own faction.

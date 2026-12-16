@@ -194,11 +194,11 @@ Applies Time Span.
 
 ### Weapons
 
-**Staff** 28 items **Book** 9 items
+**Staff** 151 items **Book** 61 items
 
 ### Armor
 
-**All armor for Astralist** 965 items
+**All armor for Astralist** 7,657 items
 
 ### Job outfits
 
@@ -208,20 +208,20 @@ Lv 30
 
 ##### Male
 
-- **Starry Crown**
-- **Hoshii / Astralist(M)**
-- **Hoshii / Temple(M)**
+- [Starry Crown](equipment.html#item:50047100)
+- [Hoshii / Astralist(M)](equipment.html#item:60129200)
+- [Hoshii / Temple(M)](equipment.html#item:50215700)
 
 ##### Female
 
-- **Starry Crown**
-- **Hoshii / Astralist(F)**
-- **Hoshii / Oasis(F)**
+- [Starry Crown](equipment.html#item:50047100)
+- [Hoshii / Astralist(F)](equipment.html#item:60129300)
+- [Hoshii / Oasis(F)](equipment.html#item:50215800)
 
 ##### Other options
 
 - Alt hair accessory
-   - **Hoshiyu Hair Ornament**
+   - [Hoshiyu Hair Ornament](equipment.html#item:50047200)
 
 #### Hunter set
 
@@ -229,13 +229,13 @@ Lv 45
 
 ##### Male
 
-- **High Crow Hat**
+- [High Crow Hat](equipment.html#item:50037050)
 - [Hunter Uniform(M)](equipment.html#item:50009500)
 - [Straw Sandals(M)](equipment.html#item:50064900)
 
 ##### Female
 
-- **High Crow Hat**
+- [High Crow Hat](equipment.html#item:50037050)
 - [Female Shaman Robe(F)](equipment.html#item:50008100)
 - [Female Shaman Slim Pants(F)](equipment.html#item:50014700)
 - [Female Shaman Straw Sandals(F)](equipment.html#item:50063800)
@@ -249,8 +249,8 @@ Lv 45
 
 ##### How to get
 
-- All pieces except the **High Crow Hat** from [Fallen Titania](shops.html#npc:11000399), a reward of the [Lv 45 Armor Quest](quest-lv45-armor.md)
-- **High Crow Hat**
+- All pieces except the [High Crow Hat](equipment.html#item:50037050) from [Fallen Titania](shops.html#npc:11000399), a reward of the [Lv 45 Armor Quest](quest-lv45-armor.md)
+- [High Crow Hat](equipment.html#item:50037050)
    - From [Wooden Box 7](boxes.html#box:10022407)
    - From [Wooden Box 14](boxes.html#box:10022414)
    - From [Treasure Chest 8](boxes.html#box:10022108)
@@ -272,21 +272,21 @@ Lv 65
 
 - [Grass Dyed Crow Hat](equipment.html#item:50037151)
 - [Robe with Indigo Blue Sash(F)](equipment.html#item:50008150)
-- **Samurai Slim Pants(F)**
+- [Samurai Slim Pants(F)](equipment.html#item:50014751)
 - [Seductive Straw Sandals(F)](equipment.html#item:50063850)
 
 ##### Other options
 
 - Alt hair accessory
-   - **Grass Dyed High Crow Hat**
+   - [Grass Dyed High Crow Hat](equipment.html#item:50037152)
 - Alt pants
    - [Samurai Baggy Pants(F)](equipment.html#item:50014752)
 
 ##### How to get
 
-- [Grass Dyed Crow Hat](equipment.html#item:50037151), [Grass Dyed Hunter Uniform(M)](equipment.html#item:50009550), [Grass Dyed Straw Sandals(M)](equipment.html#item:50064950), [Robe with Indigo Blue Sash(F)](equipment.html#item:50008150), **Samurai Slim Pants(F)** and [Seductive Straw Sandals(F)](equipment.html#item:50063850)
+- [Grass Dyed Crow Hat](equipment.html#item:50037151), [Grass Dyed Hunter Uniform(M)](equipment.html#item:50009550), [Grass Dyed Straw Sandals(M)](equipment.html#item:50064950), [Robe with Indigo Blue Sash(F)](equipment.html#item:50008150), [Samurai Slim Pants(F)](equipment.html#item:50014751) and [Seductive Straw Sandals(F)](equipment.html#item:50063850)
    - From the [Lv 65 Armor Quest](quest-lv65-armor.md), 1 piece per **Queen Key**
-- **Grass Dyed High Crow Hat**
+- [Grass Dyed High Crow Hat](equipment.html#item:50037152)
    - From [Container 5](boxes.html#box:10022205)
 
 #### Youkai set
@@ -295,16 +295,16 @@ Lv 65
 
 ##### Male
 
-- **Youkai / Altare**
-- **Youkai / Astralist(M)**
-- **Youkai / Forium (M)**
+- [Youkai / Altare](equipment.html#item:50124100)
+- [Youkai / Astralist(M)](equipment.html#item:60147500)
+- [Youkai / Forium (M)](equipment.html#item:50231000)
 
 ##### Female
 
-- **Youkai / Altare**
-- **Youkai / Astralist(F)**
-- **Youkai / Fons (F)**
-- **Youkai's Overknee(F)**
+- [Youkai / Altare](equipment.html#item:50124100)
+- [Youkai / Astralist(F)](equipment.html#item:60147600)
+- [Youkai / Fons (F)](equipment.html#item:50231100)
+- [Youkai's Overknee(F)](equipment.html#item:50011568)
 
 ##### How to get
 
@@ -324,14 +324,14 @@ Lv 75
 
 ##### Female
 
-- **Elementalist Tiara(F)**
+- [Elementalist Tiara(F)](equipment.html#item:50038650)
 - [Ethnic Dress(F)](equipment.html#item:60101600)
 - [Ethnic Shoes(M)](equipment.html#item:50065700)
 
 ##### How to get
 
-- All pieces except the **Elementalist Tiara(F)** from [Princess Chunsoon](shops.html#npc:11000260), a reward of the [Lv 75 Armor Quest](quest-lv75-armor.md)
-- **Elementalist Tiara(F)**
+- All pieces except the [Elementalist Tiara(F)](equipment.html#item:50038650) from [Princess Chunsoon](shops.html#npc:11000260), a reward of the [Lv 75 Armor Quest](quest-lv75-armor.md)
+- [Elementalist Tiara(F)](equipment.html#item:50038650)
    - From [Treasure Chest 13](boxes.html#box:10022113)
    - From [Treasure Chest 14](boxes.html#box:10022114)
    - From [Treasure Chest 17](boxes.html#box:10022117)
@@ -345,20 +345,20 @@ Lv 75
 
 ##### Male
 
-- **\[True\] Starry Crown**
-- **\[True\] Hoshii / Astralist (M)**
-- **\[True\] Hoshii / Temple (M)**
+- [\[True\] Starry Crown](equipment.html#item:50047101)
+- [\[True\] Hoshii / Astralist (M)](equipment.html#item:60129201)
+- [\[True\] Hoshii / Temple (M)](equipment.html#item:50215701)
 
 ##### Female
 
-- **\[True\] Starry Crown**
-- **\[True\] Hoshii / Astralist (F)**
-- **\[True\] Hoshii / Oasis (F)**
+- [\[True\] Starry Crown](equipment.html#item:50047101)
+- [\[True\] Hoshii / Astralist (F)](equipment.html#item:60129301)
+- [\[True\] Hoshii / Oasis (F)](equipment.html#item:50215801)
 
 ##### Other options
 
 - Alt hair accessory
-   - **\[True\] Hoshiyu's Hair Ornament**
+   - [\[True\] Hoshiyu's Hair Ornament](equipment.html#item:50047201)
 
 #### Anima set
 

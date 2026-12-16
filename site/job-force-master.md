@@ -205,11 +205,11 @@ Temporarily prevents the target's elemental defense buffs and innate elemental d
 
 ### Weapons
 
-**Staff** 26 items **Book** 9 items
+**Staff** 148 items **Book** 61 items
 
 ### Armor
 
-**All armor for Force Master** 962 items
+**All armor for Force Master** 7,655 items
 
 ### Job outfits
 
@@ -219,20 +219,20 @@ Lv 30
 
 ##### Male
 
-- **Force Beret**
-- **Reijutsu / Force Master(M)**
-- **Ghost / Sanctuary(M)**
+- [Force Beret](equipment.html#item:50114400)
+- [Reijutsu / Force Master(M)](equipment.html#item:60129000)
+- [Ghost / Sanctuary(M)](equipment.html#item:50215500)
 
 ##### Female
 
-- **Force Beret**
-- **Reijutsu / Force Master(F)**
-- **Reijutsu / Shrine(F)**
+- [Force Beret](equipment.html#item:50114400)
+- [Reijutsu / Force Master(F)](equipment.html#item:60129100)
+- [Reijutsu / Shrine(F)](equipment.html#item:50215600)
 
 ##### Other options
 
 - Alt head accessory
-   - **Force Beret**
+   - [Force Beret](equipment.html#item:50047000)
 
 #### Sorcerer set
 
@@ -290,15 +290,15 @@ Lv 65
 
 ##### Male
 
-- **Tengi / Hawk**
-- **Tengi / Force Master(M)**
-- **Tengi / Tempera Torre (M)**
+- [Tengi / Hawk](equipment.html#item:50124000)
+- [Tengi / Force Master(M)](equipment.html#item:60147300)
+- [Tengi / Tempera Torre (M)](equipment.html#item:50230800)
 
 ##### Female
 
-- **Tengi / Hawk**
-- **Tengi / Force Master(F)**
-- **Tengi / Tempera Torre (F)**
+- [Tengi / Hawk](equipment.html#item:50124000)
+- [Tengi / Force Master(F)](equipment.html#item:60147400)
+- [Tengi / Tempera Torre (F)](equipment.html#item:50230900)
 
 ##### How to get
 
@@ -332,20 +332,20 @@ Lv 75
 
 ##### Male
 
-- **\[True\] Force Beret**
-- **\[True\] Spiritual Costume / Force Master (M)**
-- **\[True\] Reijutsu / Sanctuary (M)**
+- [\[True\] Force Beret](equipment.html#item:50114401)
+- [\[True\] Spiritual Costume / Force Master (M)](equipment.html#item:60129001)
+- [\[True\] Reijutsu / Sanctuary (M)](equipment.html#item:50215501)
 
 ##### Female
 
-- **\[True\] Force Beret**
-- **\[True\] Spiritual Costume / Force Master (F)**
-- **\[True\] Reijutsu / Shrine (F)**
+- [\[True\] Force Beret](equipment.html#item:50114401)
+- [\[True\] Spiritual Costume / Force Master (F)](equipment.html#item:60129101)
+- [\[True\] Reijutsu / Shrine (F)](equipment.html#item:50215601)
 
 ##### Other options
 
 - Alt head accessory
-   - **\[True\] Force Valletta**
+   - [\[True\] Force Valletta](equipment.html#item:50047001)
 
 #### Genius set
 

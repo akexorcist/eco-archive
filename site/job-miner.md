@@ -328,11 +328,11 @@ Throws a stone at a target, dealing physical damage and having a fixed chance to
 
 ### Weapons
 
-**Hammer** 36 items
+**Other Weapon** 213 items **Hammer** 181 items
 
 ### Armor
 
-**All armor for Miner (Tatarabe)** 908 items
+**All armor for Miner (Tatarabe)** 7,568 items
 
 ### Job outfits
 
@@ -344,20 +344,20 @@ Lv 35
 
 - [Blacksmith Bandana](equipment.html#item:50025200)
 - [Miner Arm Guard(M)](equipment.html#item:50004200)
-- **Work Pants(M)**
+- [Work Pants(M)](equipment.html#item:50012800)
 - [Work Sandals(M)](equipment.html#item:50012900)
 
 ##### Female
 
 - [Blacksmith Bandana](equipment.html#item:50025200)
 - [Miner Arm Guard(F)(Drapery)](equipment.html#item:50007400)
-- **Work Pants(F)**
-- **Work Sandals(F)**
+- [Work Pants(F)](equipment.html#item:50014300)
+- [Work Sandals(F)](equipment.html#item:50062600)
 
 ##### Other options
 
 - Alt top
-   - **Miner Fabric Arm Guard(F)**
+   - [Miner Fabric Arm Guard(F)](equipment.html#item:50006500)
 
 ##### How to get
 
@@ -365,10 +365,10 @@ Lv 35
    - [Crafted](crafting.html#recipe:1277) with [Tailoring](job-farmer.md#skill:2054)
 - [Miner Arm Guard(M)](equipment.html#item:50004200) and [Miner Arm Guard(F)(Drapery)](equipment.html#item:50007400)
    - From [Wooden Box 6](boxes.html#box:10022406)
-- **Miner Fabric Arm Guard(F)**
+- [Miner Fabric Arm Guard(F)](equipment.html#item:50006500)
    - From [Wooden Box 6](boxes.html#box:10022406)
    - From [Wooden Box 13](boxes.html#box:10022413)
-- **Work Pants(M)**
+- [Work Pants(M)](equipment.html#item:50012800)
    - From [Wooden Box 1](boxes.html#box:10022401)
    - From [Wooden Box 2](boxes.html#box:10022402)
    - From [Wooden Box 3](boxes.html#box:10022403)
@@ -393,12 +393,12 @@ Lv 35
    - From [Treasure Chest 5](boxes.html#box:10022105)
    - From [Container 4](boxes.html#box:10022204)
    - Sold by [Solo](shops.html#npc:11000509), a reward of the [Lv 35 Armor Quest](quest-lv35-armor.md)
-- **Work Pants(F)**
+- [Work Pants(F)](equipment.html#item:50014300)
    - From [Treasure Chest 7](boxes.html#box:10022107)
    - From [Treasure Chest 10](boxes.html#box:10022110)
    - From [Treasure Chest 12](boxes.html#box:10022112)
    - From [Container 4](boxes.html#box:10022204)
-- **Work Sandals(F)**
+- [Work Sandals(F)](equipment.html#item:50062600)
    - From [Treasure Chest 7](boxes.html#box:10022107)
    - From [Treasure Chest 10](boxes.html#box:10022110)
    - From [Treasure Chest 12](boxes.html#box:10022112)
@@ -412,21 +412,21 @@ Lv 55
 - [Geologist Bandana](equipment.html#item:50021051)
 - [Geologist Arm Guard(M)](equipment.html#item:50004250)
 - [Miner Pants(M)](equipment.html#item:50012850)
-- **Geologist Sandals(M)**
+- [Geologist Sandals(M)](equipment.html#item:50012950)
 
 ##### Female
 
 - [Geologist Bandana](equipment.html#item:50021051)
 - [Geologist Arm Guard(F)(Drapery)](equipment.html#item:50007450)
 - [Geologist Pants(M)](equipment.html#item:50014350)
-- **Geologist Sandals(F)**
+- [Geologist Sandals(F)](equipment.html#item:50062650)
 
 ##### Other options
 
 - Alt head piece
    - [Miner Ribbon Bandana](equipment.html#item:50025250)
 - Alt top
-   - **Geologist Arm Guard(F)(Bear Top)**
+   - [Geologist Arm Guard(F)(Bear Top)](equipment.html#item:50007451)
 
 ##### How to get
 
@@ -434,7 +434,7 @@ Lv 55
    - From [Novice Adventurer Porol](shops.html#npc:11000384), a reward of the [Lv 55 Armor Quest](quest-lv55-armor.md) twice
 - [Geologist Bandana](equipment.html#item:50021051) and [Miner Ribbon Bandana](equipment.html#item:50025250)
    - From [Miriaria](shops.html#npc:11000385), a reward of the [Lv 55 Armor Quest](quest-lv55-armor.md)
-- **Geologist Sandals(M)**, **Geologist Sandals(F)** and **Geologist Arm Guard(F)(Bear Top)**
+- [Geologist Sandals(M)](equipment.html#item:50012950), [Geologist Sandals(F)](equipment.html#item:50062650) and [Geologist Arm Guard(F)(Bear Top)](equipment.html#item:50007451)
    - From [Container 2](boxes.html#box:10022202)
    - From [Container 3](boxes.html#box:10022203)
 

@@ -9,7 +9,7 @@ Source page: [armor-crafting.html](armor-crafting.html)
 - [Armor Construction](job-blacksmith.md#skill:2017) is a [Blacksmith](job-blacksmith.md) skill, learned at Job Level 15, with 10 levels. Its recipes go up to Lv 5.
 - Each skill level opens the recipes of that level.
 - Armor succeeds 100% of the time, except [Silver Parts](materials.html#item:10018002) at 77%. Most pieces come out better some of the time:
-   - 5%: the +1 version, such as **Leather Armor +1**
+   - 5%: the +1 version, such as [Leather Armor +1](equipment.html#item:60000011)
    - 3%: the +2 version
    - 1%: the +3 version
 - Plate armor and metal shields use [Iron Plate](materials.html#item:10038616), made from 1 × [Iron Bullion](materials.html#item:10016100) and 1 × [Distilled Water](materials.html#item:10000204) with a [Miner Furnace](materials.html#item:10033100) ([Lv 4](crafting.html#recipe:1064)).
@@ -100,9 +100,9 @@ The **Weaponsmith** in the [Iron City Weaponsmith](maps.html#map:10066000), [Low
 
 | Trade | Armor |
 |---|---|
-| 10 × [Flame Iron](materials.html#item:10015701) | 1 of:**Flame Iron Armor** **Red Flame Iron Helm** **Flame Iron Shoes** **Flame Iron Boots** |
-| 10 × [Ghost Iron](materials.html#item:10015702) | **Ogre Armor** |
-| 10 × [Spiegel Iron](materials.html#item:10015800) | **Hunter Iron Armor** |
+| 10 × [Flame Iron](materials.html#item:10015701) | 1 of:[Flame Iron Armor](equipment.html#item:60001900) [Red Flame Iron Helm](equipment.html#item:50021700) [Flame Iron Shoes](equipment.html#item:50061100) [Flame Iron Boots](equipment.html#item:50010600) |
+| 10 × [Ghost Iron](materials.html#item:10015702) | [Ogre Armor](equipment.html#item:60002000) |
+| 10 × [Spiegel Iron](materials.html#item:10015800) | [Hunter Iron Armor](equipment.html#item:60002200) |
 
 ## Related
 

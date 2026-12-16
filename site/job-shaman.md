@@ -340,11 +340,11 @@ Checks the target's elemental property.
 
 ### Weapons
 
-**Staff** 28 items **Book** 9 items
+**Other Weapon** 213 items **Staff** 150 items **Book** 60 items
 
 ### Armor
 
-**All armor for Shaman** 932 items
+**All armor for Shaman** 7,588 items
 
 ### Job outfits
 
@@ -354,16 +354,16 @@ Lv 35
 
 ##### Male
 
-- **Kitsune Headband**
+- [Kitsune Headband](equipment.html#item:50025400)
 - [Fairy Robe(M)](equipment.html#item:50007100)
-- **Fairy Capri Pants(M)**
+- [Fairy Capri Pants(M)](equipment.html#item:50014200)
 - [Clogs(M)](equipment.html#item:50062300)
 
 ##### Female
 
-- **Kitsune Headband**
+- [Kitsune Headband](equipment.html#item:50025400)
 - [Fairy Robe(F)](equipment.html#item:50004000)
-- **Clogs(F)**
+- [Clogs(F)](equipment.html#item:50012700)
 
 ##### Other options
 
@@ -378,7 +378,7 @@ Lv 35
    - Sold by [Sewing Shop](shops.html#npc:11000218)
 - [Clogs(M)](equipment.html#item:50062300)
    - [Crafted](crafting.html#recipe:1066) with [Armor Construction](job-blacksmith.md#skill:2017)
-- **Kitsune Headband**
+- [Kitsune Headband](equipment.html#item:50025400)
    - From [Wooden Box 6](boxes.html#box:10022406)
    - From [Wooden Box 7](boxes.html#box:10022407)
    - From [Wooden Box 12](boxes.html#box:10022412)
@@ -389,12 +389,12 @@ Lv 35
    - From [Treasure Chest 12](boxes.html#box:10022112)
    - From [Container 4](boxes.html#box:10022204)
    - From [Container 5](boxes.html#box:10022205)
-- **Fairy Capri Pants(M)**
+- [Fairy Capri Pants(M)](equipment.html#item:50014200)
    - From [Treasure Chest 7](boxes.html#box:10022107)
    - From [Treasure Chest 10](boxes.html#box:10022110)
    - From [Treasure Chest 12](boxes.html#box:10022112)
    - From [Container 4](boxes.html#box:10022204)
-- **Clogs(F)**
+- [Clogs(F)](equipment.html#item:50012700)
    - From [Wooden Box 1](boxes.html#box:10022401)
    - From [Wooden Box 2](boxes.html#box:10022402)
    - From [Wooden Box 3](boxes.html#box:10022403)
@@ -415,16 +415,16 @@ Lv 55
 
 ##### Male
 
-- **Fairy Headband**
+- [Fairy Headband](equipment.html#item:50025450)
 - [Festive Robe(M)](equipment.html#item:50007150)
 - [Festive Capri Pants(M)](equipment.html#item:50014250)
-- **Iron Clogs(M)**
+- [Iron Clogs(M)](equipment.html#item:50062350)
 
 ##### Female
 
-- **Fairy Headband**
+- [Fairy Headband](equipment.html#item:50025450)
 - [Festive Robe(F)](equipment.html#item:50004050)
-- **Iron Clogs(F)**
+- [Iron Clogs(F)](equipment.html#item:50012750)
 
 ##### Other options
 
@@ -437,12 +437,12 @@ Lv 55
    - From [Talented Astrologer Remia](shops.html#npc:11000383), a reward of the [Lv 55 Armor Quest](quest-lv55-armor.md)
 - [Gorgeous Headband](equipment.html#item:50025452)
    - From [Miriaria](shops.html#npc:11000385), a reward of the [Lv 55 Armor Quest](quest-lv55-armor.md)
-- **Fairy Headband**
+- [Fairy Headband](equipment.html#item:50025450)
    - From [Wooden Box 7](boxes.html#box:10022407)
    - From [Treasure Chest 8](boxes.html#box:10022108)
    - From [Container 2](boxes.html#box:10022202)
    - From [Container 3](boxes.html#box:10022203)
-- **Iron Clogs(M)** and **Iron Clogs(F)**
+- [Iron Clogs(M)](equipment.html#item:50062350) and [Iron Clogs(F)](equipment.html#item:50012750)
    - From [Container 2](boxes.html#box:10022202)
    - From [Container 3](boxes.html#box:10022203)
 

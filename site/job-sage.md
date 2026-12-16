@@ -258,11 +258,11 @@ Reduces the chance that the character is chosen as the possession target when an
 
 ### Weapons
 
-**Staff** 26 items **Book** 9 items
+**Other Weapon** 212 items **Staff** 147 items **Book** 60 items
 
 ### Armor
 
-**All armor for Sage** 962 items
+**All armor for Sage** 7,643 items
 
 ### Job outfits
 

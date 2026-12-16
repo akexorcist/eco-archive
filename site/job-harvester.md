@@ -191,11 +191,11 @@ Summons Neko-Gurumi.
 
 ### Weapons
 
-**Hammer** 33 items **Axe** 30 items **Spear** 4 items
+**Other Weapon** 211 items **Hammer** 175 items **Axe** 124 items **Spear** 45 items
 
 ### Armor
 
-**All armor for Harvester** 939 items
+**All armor for Harvester** 7,628 items
 
 ### Job outfits
 
@@ -205,20 +205,20 @@ Lv 30
 
 ##### Male
 
-- **Harvest Beret**
-- **Harvesting / Harvester(M)**
-- **Harvesting / Earth(M)**
+- [Harvest Beret](equipment.html#item:50114800)
+- [Harvesting / Harvester(M)](equipment.html#item:60130000)
+- [Harvesting / Earth(M)](equipment.html#item:50216500)
 
 ##### Female
 
-- **Harvest Beret**
-- **Harvesting / Harvester(F)**
-- **Harvesting / Accord(F)**
+- [Harvest Beret](equipment.html#item:50114800)
+- [Harvesting / Harvester(F)](equipment.html#item:60130100)
+- [Harvesting / Accord(F)](equipment.html#item:50216600)
 
 ##### Other options
 
 - Alt head accessory
-   - **Fruitful Katyusha**
+   - [Fruitful Katyusha](equipment.html#item:50047600)
 
 #### Pharmacist set
 
@@ -280,22 +280,22 @@ Lv 65
 
 ##### Male
 
-- **Toyoi / Cool Tous**
-- **Toyoi / Harvester(M)**
-- **Toyoi / Collige (M)**
-- **Toyoi Backpack**
+- [Toyoi / Cool Tous](equipment.html#item:50125000)
+- [Toyoi / Harvester(M)](equipment.html#item:60148300)
+- [Toyoi / Collige (M)](equipment.html#item:50231800)
+- [Toyoi Backpack](equipment.html#item:50081600)
 
 ##### Female
 
-- **Toyoi / Cool Tous**
-- **Toyoi / Harvester(F)**
-- **Toyoi / Collige (F)**
-- **Toyoi Backpack**
+- [Toyoi / Cool Tous](equipment.html#item:50125000)
+- [Toyoi / Harvester(F)](equipment.html#item:60148400)
+- [Toyoi / Collige (F)](equipment.html#item:50231900)
+- [Toyoi Backpack](equipment.html#item:50081600)
 
 ##### Other options
 
 - Alt hat
-   - **Toyoi / Benedictio**
+   - [Toyoi / Benedictio](equipment.html#item:50125100)
 
 ##### How to get
 
@@ -333,20 +333,20 @@ Lv 75
 
 ##### Male
 
-- **\[True\] Harvest Beret**
-- **\[True\] Harvest (M)**
-- **\[True\] Kari / Earth (M)**
+- [\[True\] Harvest Beret](equipment.html#item:50114801)
+- [\[True\] Harvest (M)](equipment.html#item:60130001)
+- [\[True\] Kari / Earth (M)](equipment.html#item:50216501)
 
 ##### Female
 
-- **\[True\] Harvest Beret**
-- **\[True\] Harvest (F)**
-- **\[True\] Kari / Accord (F)**
+- [\[True\] Harvest Beret](equipment.html#item:50114801)
+- [\[True\] Harvest (F)](equipment.html#item:60130101)
+- [\[True\] Kari / Accord (F)](equipment.html#item:50216601)
 
 ##### Other options
 
 - Alt head accessory
-   - **\[True\] Fruitful Katyusha**
+   - [\[True\] Fruitful Katyusha](equipment.html#item:50047601)
 
 #### Noble set
 
