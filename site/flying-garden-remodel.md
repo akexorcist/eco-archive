@@ -53,6 +53,7 @@ Remodel your [Flying Garden](flying-garden.md) on [Tonka Island](maps.html#map:1
 
 - **Airship Deck**: **Captain Pirate** in the [Pirate Assembly Hall](maps.html#map:10054100) on [Enigma Group Fortress(North)](maps.html#map:10054100).
    **Captain Pirate**
+   - The hall is on Pirate Island. [How to get to Pirate Island](enigma-group-fortress.md#pirate-island)
 - [Turbo Engine](crafting.html#recipe:355): [Suspicious Man](maps.html#map:20146000) on [Light Tower Bottom Floor](maps.html#map:20146000).
    **Suspicious Man**
 - **Miracle**: the [Pirate Tiny](maps.html#map:10071000) on the shipwreck deck on [Tiny Island](maps.html#map:10071000).

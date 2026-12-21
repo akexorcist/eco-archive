@@ -2443,3 +2443,9 @@ td:has(a.ent.inicon-only) { white-space: nowrap; }
 .fspcard .fspmany { margin: 0; }
 .fspcard .fsppts { margin-bottom: 8px; }
 .fspcard .fspmany { margin: -2px 0 8px; }
+
+/* a spot minimap with its in-game render beside it (Enigma Group Fortress HQ door); the render matches the minimap's height */
+.maprow.sidescene { flex-wrap: nowrap; align-items: flex-start; }
+.maprow.sidescene > figure.scene { margin: 0; flex: 1 1 auto; min-width: 0; }
+.maprow.sidescene > figure.scene img { height: 260px; width: auto; max-width: 100%; object-fit: cover; }
+@media (max-width: 640px) { .maprow.sidescene { flex-wrap: wrap; } .maprow.sidescene > figure.scene img { height: auto; } }
