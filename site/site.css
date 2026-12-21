@@ -2449,3 +2449,12 @@ td:has(a.ent.inicon-only) { white-space: nowrap; }
 .maprow.sidescene > figure.scene { margin: 0; flex: 1 1 auto; min-width: 0; }
 .maprow.sidescene > figure.scene img { height: 260px; width: auto; max-width: 100%; object-fit: cover; }
 @media (max-width: 640px) { .maprow.sidescene { flex-wrap: wrap; } .maprow.sidescene > figure.scene img { height: auto; } }
+
+/* 2 in-game renders side by side, each with a caption (Flying Garden Remodel: Rocket / Magic Wing sail) */
+.maprow.pair { flex-wrap: nowrap; }
+.maprow.pair > figure.scene { margin: 0; flex: 1 1 0; min-width: 0; }
+.maprow.pair > figure.scene img { width: 100%; height: auto; }
+.maprow.pair > figure.scene figcaption { margin-top: 6px; text-align: center; }
+@media (max-width: 640px) { .maprow.pair { flex-wrap: wrap; } .maprow.pair > figure.scene { flex-basis: 100%; } }
+.maprow.pair.single > figure.scene { flex: 0 0 calc(50% - 8px); }
+@media (max-width: 640px) { .maprow.pair.single > figure.scene { flex-basis: 100%; } }

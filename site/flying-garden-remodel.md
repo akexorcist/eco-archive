@@ -67,6 +67,7 @@ Remodel your [Flying Garden](flying-garden.md) on [Tonka Island](maps.html#map:1
 ### 5. Choose your sail
 
 - When all parts are in, Selena gives you an **Airship Sail Material List** and finishes the remodel. Choose the sail style:
+   Rocket Magic Wing
    - **Rocket**: you get a **Rocket Sail**.
    - **Magic Wing**: you get a **Wing Sail**.
 - You also get **10** × **Morg Fossil Fuel** to fly with.
@@ -75,6 +76,7 @@ Remodel your [Flying Garden](flying-garden.md) on [Tonka Island](maps.html#map:1
 
 - Carry a [Catty Booster](materials.html#item:10049500) while you collect the flight parts. Selena trades it for a **Booster Sail** and finishes the remodel.
 - The **Booster Sail** needs no **Morg Fossil Fuel**.
+   Booster
 
 ## A new sail later
 
@@ -82,10 +84,15 @@ Remodel your [Flying Garden](flying-garden.md) on [Tonka Island](maps.html#map:1
 
 ## Fuel
 
-- Flying burns **Morg Fossil Fuel**.
-- These sell it:
+- Load **Morg Fossil Fuel** into your Flying Garden at its helm.
+- Each flight burns **10**.
+- Buy it for **250 G** each from 1 of these NPCs:
    - The [Furniture Carpenter](maps.html#map:10023000) in [Uptown](maps.html#map:10023000)
-   - The [Governmental Refinery](maps.html#map:10060000) in [Morg City](maps.html#map:10060000)
+      **Furniture Carpenter**
+   - The **Refinery Receptionist** in the [Governmental Refinery](maps.html#map:10060000) in [Morg City](maps.html#map:10060000)
+      **Refinery Receptionist**
+- Or break the [Morg Fossil Fuel](monsters.html#monster:30061000) gathering points in [Morg City](maps.html#map:10060000). They drop **Morg Fossil Fuel**.
+   [Morg City](maps.html#map:10060000)
 
 ## Related
 
