@@ -173,11 +173,14 @@ Cook them with [Cook](job-farmer.md#skill:2040). Higher kinds add a fish from [F
 
 ## Partner Chronicle Rebirth
 
-**Requirement:** partner at **Base Lv 110**, and your character is reborn (see [Rebirth Quest](quest-reincarnation.md)). DEM characters need the [Lv. 100 Parts](quest-lv100-parts.md) event instead.
+**Requirement:** partner at **Base Lv 110**, or **Base Lv 50** with a **Partner Chronicle Seal Jewel**, and your character is reborn (see [Rebirth Quest](quest-reincarnation.md)). DEM characters need the [Lv. 100 Parts](quest-lv100-parts.md) event instead.
 
 - Talk to [Partner Old Master](maps.html#map:10031000) in [Acronia Southern Plains](maps.html#map:10031000).
    **Partner Old Master**
+- You get 1 **Partner Chronicle Seal Jewel** when your character is reborn. Rebirthing a partner with it uses it up.
 - The partner goes back to **Base Lv 1**. Its base stats rise a lot, and it can learn skills only reborn partners get.
+- Its trust and [Partner Rank](#partner-rank) stay the same. Its growth points go back to unassigned.
+- You can use a reborn partner even if your character isn't reborn.
 
 ## Trading or dropping a partner
 
