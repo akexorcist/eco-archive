@@ -5,7 +5,7 @@ import { writeCode, readCode, writeGroup, readGroup } from './look-code.js';
 import { openData } from './data.js';
 
 // on the published page: https://eco-assets.akexorcist.dev/viewer/
-const ASSETS = document.documentElement.dataset.assets || 'assets/';
+const HOME = document.documentElement.dataset.home || '', ASSETS = document.documentElement.dataset.assets || `${HOME}assets/`;
 const RACES = ['Emil', 'Titania', 'Dominion', 'DEM'];
 const SLOTS = [['head', 'Head'], ['face', 'Face'], ['neck', 'Neck'], ['upper', 'Top'], ['lower', 'Bottom'], ['socks', 'Socks'], ['shoes', 'Shoes'],
   ['back', 'Back'], ['right', 'Right hand'], ['left', 'Left hand']];
@@ -24,18 +24,47 @@ let pending = 0, bytes = 0;
 const cache = new Map();
 function once(key, make) {
   if (!cache.has(key)) {
-    busy(1);
-    const p = make().finally(() => busy(-1));
+    busy(1, key);
+    const p = make().finally(() => busy(-1, key));
     p.catch(() => cache.delete(key));
     cache.set(key, p);
   }
   return cache.get(key);
 }
-function busy(d) { pending += d; }
-async function fetchBin(path, base = ASSETS) {
+// the loading bar: shapes and motions are the first part, their textures (known only once the shapes are here) the rest
+const load = { on: true, from: 0, at: 0, since: 0, leave: 0, all: { shape: 0, tex: 0 }, done: { shape: 0, tex: 0 } };
+function busy(d, key) {
+  pending += d;
+  if (!load.on) return;
+  const kind = key.startsWith('tex/') ? 'tex' : 'shape', { all, done } = load;
+  if (d > 0) all[kind]++; else done[kind] = Math.min(all[kind], done[kind] + 1);
+  const part = 0.4 * done.shape / Math.max(1, all.shape) + 0.6 * done.tex / Math.max(1, all.tex, all.shape);
+  progress(load.from + (1 - load.from) * part);
+}
+function progress(to) { load.at = Math.max(load.at, Math.min(1, to)); $('loading').style.setProperty('--at', load.at.toFixed(3)); }
+function loadStart() {
+  if (load.on) return;
+  clearTimeout(load.leave);
+  Object.assign(load, { on: true, from: 0, at: 0, since: performance.now(), all: { shape: 0, tex: 0 }, done: { shape: 0, tex: 0 } });
+  // back to empty at once, not sliding backwards
+  const box = $('loading');
+  box.classList.add('reset');
+  progress(0);
+  box.offsetWidth;
+  box.classList.remove('reset');
+  box.classList.add('on');
+}
+// the bar fills up and is seen full before the box goes; a box that never showed goes at once
+function loadEnd() {
+  progress(1);
+  load.on = false;
+  clearTimeout(load.leave);
+  load.leave = setTimeout(() => $('loading').classList.remove('on'), performance.now() - load.since > 180 ? 450 : 0);
+}
+async function fetchBin(path, base = ASSETS, heard) {
   const r = await fetch(base + path);
   if (!r.ok) throw new Error(`${path}: ${r.status}`);
-  const b = await r.arrayBuffer();
+  const b = await (heard && r.body ? new Response(r.body.pipeThrough(new TransformStream({ transform(part, out) { heard(part.byteLength); out.enqueue(part); } }))) : r).arrayBuffer();
   bytes += b.byteLength;
   return b;
 }
@@ -423,7 +452,8 @@ async function setRoom(s) {
 
 /* ---------- camera ---------- */
 // left-right turns the character and the scene stays still; up-down moves the camera from straight above down to just over the floor
-const STACKED = matchMedia('(max-width: 1000px)');
+// same width as the container rule in viewer.css
+const STACKED = { get matches() { return document.querySelector('.vapp').parentElement.clientWidth <= 860; } };
 let framed = 1;
 const VIEWS = { front: [0, 82, 4.3], left: [90, 82, 4.3], right: [-90, 82, 4.3], back: [180, 82, 4.3], game: [0, 52, 7] }, FLOOR_GAP = 0.15;
 let glide = null, yaw = 0;
@@ -723,14 +753,14 @@ function apply(next) {
   body.catch(fail);
   built = Promise.all([body, roomed]);
   const note = built;
-  $('loading').hidden = false;
-  built.catch(() => {}).then(() => { if (note === built) $('loading').hidden = true; });
+  loadStart();
+  built.catch(() => {}).then(() => { if (note === built) loadEnd(); });
   draw();
   // the address always opens the look on screen; browsers may refuse very frequent updates
   if (old) try { history.replaceState(null, '', '#' + encode(next)); } catch { /* the next change catches up */ }
 }
 function step(from, to) { if (from.length) { to.push(state); apply(from.pop()); } }
-function fail(e) { console.error(e); say('Some files did not load. Check your connection and try again.'); }
+function fail(e) { console.error(e); if (!M) loadEnd(); say('Some files did not load. Check your connection and try again.'); }
 
 function wearItem(s, id) {
   const it = M.items[id];
@@ -1375,7 +1405,7 @@ function splitter() {
     const step = { ArrowLeft: 24, ArrowUp: 24, ArrowRight: -24, ArrowDown: -24 }[e.key];
     if (step) { e.preventDefault(); set(now() + step); keep(); }
   };
-  addEventListener('resize', put);
+  new ResizeObserver(put).observe(app);
   put();
 }
 
@@ -1545,8 +1575,13 @@ function wire() {
 }
 
 async function start() {
+  // outside the viewer's own box, so it is placed by the window
+  document.body.append($('tip'));
   // the lists always come with the page itself: R2 sends one large file slowly
-  M = openData(JSON.parse(new TextDecoder().decode(await fetchBin(document.documentElement.dataset.look, 'assets/'))));
+  // they are about 2.8 MB and take the first part of the loading bar
+  let got = 0;
+  M = openData(JSON.parse(new TextDecoder().decode(await fetchBin(document.documentElement.dataset.look, `${HOME}assets/`, (n) => { got += n; progress(0.35 * Math.min(1, got / 2.8e6)); }))));
+  load.from = load.at;
   wire();
   size();
   look('front', true);

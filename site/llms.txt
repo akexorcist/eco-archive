@@ -7,6 +7,7 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 ## Pages
 
 - [Home](index.md): [HTML](index.html)
+- [Character Viewer](character-viewer.md): [HTML](character-viewer.html)
 - [Monsters](monsters.md): [HTML](monsters.html)
 - [Privacy Policy](privacy.md): [HTML](privacy.html)
 - [Sources & Credits](references.md): [HTML](references.html)

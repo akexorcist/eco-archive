@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en" data-look="data-eee2a3e059.json" data-assets="https://eco-assets.akexorcist.dev/viewer/" data-home="./character-viewer/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Character Viewer · ECO Archive – Emil Chronicle Online Wiki</title>
+<meta name="description" content="Dress up an Emil Chronicle Online character in 3D: try outfits, weapons, hair, faces, poses and mounts, then save the look, share it or export a picture.">
+<link rel="canonical" href="https://eco.akexorcist.dev/character-viewer.html">
+<link rel="alternate" type="text/markdown" href="https://eco.akexorcist.dev/character-viewer.md">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ECO Archive">
+<meta property="og:title" content="Character Viewer">
+<meta property="og:description" content="Dress up an Emil Chronicle Online character in 3D: try outfits, weapons, hair, faces, poses and mounts, then save the look, share it or export a picture.">
+<meta property="og:url" content="https://eco.akexorcist.dev/character-viewer.html">
+<meta property="og:image" content="https://eco.akexorcist.dev/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ECO Archive logo">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eco.akexorcist.dev/"}, {"@type": "ListItem", "position": 2, "name": "Character Viewer", "item": "https://eco.akexorcist.dev/character-viewer.html"}]}</script>
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('theme');if(t)d.setAttribute('data-theme',t);if(localStorage.getItem('navCollapsed')==='1')d.classList.add('nav-collapsed')}catch(e){}})()</script>
+<link rel="stylesheet" href="site.css?v=fa76078515">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="./character-viewer/viewer.css?v=884fe1309b">
+<script type="importmap">{"imports":{"three":"./character-viewer/lib/three.module.min.js?v=512c8b83df","./character-viewer/data.js":"./character-viewer/data.js?v=e093b907f7","./character-viewer/look-code.js":"./character-viewer/look-code.js?v=b2298a8eee","./character-viewer/lib/BufferGeometryUtils.js":"./character-viewer/lib/BufferGeometryUtils.js?v=1fbbb62144","./character-viewer/lib/GLTFLoader.js":"./character-viewer/lib/GLTFLoader.js?v=1e94b9c2ad","./character-viewer/lib/OrbitControls.js":"./character-viewer/lib/OrbitControls.js?v=339028c236","./character-viewer/lib/three.module.min.js":"./character-viewer/lib/three.module.min.js?v=512c8b83df"}}</script>
+<script type="module" src="./character-viewer/viewer.js?v=16b6812b6f"></script>
+</head>
+<body class="home viewerpage">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M16.59 8.59 12 13.17 7.41 8.59 6 10l6 6 6-6z"/></symbol>
+<symbol id="i-left" viewBox="0 0 24 24"><path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></symbol>
+<symbol id="i-right" viewBox="0 0 24 24"><path d="M10 6 8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></symbol>
+<symbol id="i-unfold" viewBox="0 0 24 24"><path d="M12 5.83 15.17 9l1.41-1.41L12 3 7.41 7.59 8.83 9 12 5.83zm0 12.34L8.83 15l-1.41 1.41L12 21l4.59-4.59L15.17 15 12 18.17z"/></symbol>
+<symbol id="i-fold" viewBox="0 0 24 24"><path d="M7.41 18.59 8.83 20 12 16.83 15.17 20l1.41-1.41L12 14l-4.59 4.59zm9.18-13.18L15.17 4 12 7.17 8.83 4 7.41 5.41 12 10l4.59-4.59z"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.39 5.39 0 0 1-4.4 2.26 5.4 5.4 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM2 13h2a1 1 0 0 0 0-2H2a1 1 0 0 0 0 2zm18 0h2a1 1 0 0 0 0-2h-2a1 1 0 0 0 0 2zM11 2v2a1 1 0 0 0 2 0V2a1 1 0 0 0-2 0zm0 18v2a1 1 0 0 0 2 0v-2a1 1 0 0 0-2 0zM5.99 4.58a1 1 0 0 0-1.41 1.41l1.06 1.06a1 1 0 0 0 1.41-1.41L5.99 4.58zm12.37 12.37a1 1 0 0 0-1.41 1.41l1.06 1.06a1 1 0 0 0 1.41-1.41l-1.06-1.06zm1.06-10.96a1 1 0 0 0-1.41-1.41l-1.06 1.06a1 1 0 0 0 1.41 1.41l1.06-1.06zM7.05 18.36a1 1 0 0 0-1.41-1.41l-1.06 1.06a1 1 0 0 0 1.41 1.41l1.06-1.06z"/></symbol>
+<symbol id="i-auto" viewBox="0 0 24 24"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zm1-17.93a8 8 0 0 1 0 15.86V4.07z"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <button class="iconbtn" id="menubtn" aria-label="Open navigation" aria-controls="drawer" aria-expanded="false"><svg class="i"><use href="#i-menu"/></svg></button>
+  <a class="brand" href="index.html" aria-label="ECO Archive home"><img class="logo" src="assets/misc_img/logo/eco_logo_topbar.webp" alt="" width="56" height="44"><span class="name">ECO Archive</span></a>
+  <div class="search" role="search">
+    <label for="q"><svg class="i"><use href="#i-search"/></svg><span class="visually-hidden">Search pages</span></label>
+    <input id="q" type="search" placeholder="Search jobs, quests, items…" aria-label="Search jobs, quests, items" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list">
+    <ul class="results" id="results" role="listbox" aria-label="Search results" hidden></ul>
+  </div>
+  <div class="thememenu">
+    <button class="iconbtn" id="themebtn" aria-haspopup="menu" aria-expanded="false" aria-controls="thememenu" aria-label="Theme"><svg class="i"><use href="#i-auto"/></svg></button>
+    <div class="menu" id="thememenu" role="menu" aria-label="Theme" hidden>
+      <button role="menuitemradio" data-mode="system" aria-checked="true"><svg class="i"><use href="#i-auto"/></svg>System<svg class="i check"><use href="#i-check"/></svg></button>
+      <button role="menuitemradio" data-mode="light" aria-checked="false"><svg class="i"><use href="#i-sun"/></svg>Light<svg class="i check"><use href="#i-check"/></svg></button>
+      <button role="menuitemradio" data-mode="dark" aria-checked="false"><svg class="i"><use href="#i-moon"/></svg>Dark<svg class="i check"><use href="#i-check"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="scrim" id="scrim" hidden></div>
+<div class="frame">
+  <nav class="drawer" id="drawer" aria-label="Site">
+    <div class="head"><span>ECO Archive</span><button class="iconbtn" aria-label="Close navigation"><svg class="i"><use href="#i-close"/></svg></button></div>
+    <ul><li><a href="index.html">Home</a></li><li><details><summary>Story<svg class="i"><use href="#i-down"/></svg></summary><ul><li><a href="story.html">Story Overview</a></li><li><details><summary>Main Story<svg class="i"><use href="#i-down"/></svg></summary><ul><li><a href="story-the-path-we-walk.html">The Path We Walk</a></li><li><a href="story-the-world-begins-to-move.html">World in Motion</a></li><li><a href="story-beyond-the-truth.html">Beyond the Truth</a></li><li><a href="story-final-battle.html">Final Battle</a></li></ul></details></li><li><details><summary>Bonus Story<svg class="i"><use href="#i-down"/></svg></summary><ul><li><a href="story-saga14.html">Deep Green Door</a></li><li><a href="story-saga15.html">Eternal Bond</a></li><li><a href="story-saga16.html">Ice Queen Memories</a></li><li><a href="story-saga18.html">Red Rusted City</a></li></ul></details></li></ul></details></li><li><details><summary>Getting started<svg class="i"><use href="#i-down"/></svg></summary><ul><li><a href="game-basics.html">Game Basics</a></li><li><a href="races.html">Races</a></li><li><a href="stat-points.html">Status Points</a></li><li><a href="chat-commands.html">Chat Commands</a></li><li><a href="save-points.html">Save Points</a></li></ul></details></li><li><details><summary>Game systems<svg class="i"><use href="#i-down"/></svg></summary><ul><li><a href="another-chronicle.html">Another Chronicle</a></li><li><a href="arena-pvp.html">Arena PvP</a></li><li><a href="automata.html">Automata</a></li><li><a href="bosses.html">Bosses</a></li><li><a href="cp.html">CP</a></li><li><a href="catties.html">Catties</a></li><li><a href="champion-battle.html">Champion Battle</a></li><li><a href="city-defense-battle.html">City Defense Battle</a></li><li><a href="demic-chips.html">DEMIC Chips</a></li><li><a href="dual-job.html">Dual Job</a></li><li><a href="element-fairies.html">Element Fairies</a></li><li><a href="equipment-upgrades.html">Equipment Upgrades</a></li><li><a href="factions.html">Factions</a></li><li><a href="fame.html">Fame</a></li><li><a href="farming.html">Farming</a></li><li><a href="fishing.html">Fishing</a></li><li><details><summary>Flying Garden<svg class="i"><use href="#i-down"/></svg></summary><ul><li><a href="flying-garden.html">Flying Garden Basics</a></li><li><a href="flying-garden-remodel.html">Flying Garden Remodel</a></li><li><a href="flying-garden-second.html">Second Flying Garden</a></li><li><a href="flying-garden-parts.html">Flying Garden Parts</a></li></ul></details></li><li><a href="furniture.html">Furniture</a></li><li><a href="hair-dye.html">Hair Dye</a></li><li><a href="hairstyles.html">Hairstyles</a></li><li><a href="getting-pets.html">How to Get Pets</a></li><li><a href="iris-cards.html">Iris Cards</a></li><li><a href="ability-vectors.html">Iris Cards – Ability Vectors</a></li><li><a href="item-recycle.html">Item Recycle</a></li><li><a href="item-repair.html">Item Repair</a></li><li><a href="job-switching.html">Job Switching</a></li><li><a href="knight-training.html">Knight Training</a></li><li><a href="marionettes.html">Marionettes &amp; Golems</a></li><li><a href="medal-machines.html">Medal Machines</a></li><li><a href="mentorship.html">Mentorship</a></li><li><a href="partner-equipment.html">Partner Equipment</a></li><li><a href="partners.html">Partners</a></li><li><a href="pet-raising.html">Pet Raising</a></li><li><a href="possession.html">Possession</a></li><li><a href="pvp-skill-changes.html">PvP Skill Changes</a></li><li><a href="ring.html">Ring</a></li><li><a href="shops.html">Shops &amp; Merchants</a></li><li><a href="soul-system.html">Soul System</a></li><li><a href="stamps.html">Stamps</a></li><li><a href="story-field.html">Story Field</a></li><li><a href="tiny-island.html">Tiny Island</a></li><li><a href="titles.html">Titles</a></li><li><a href="wedding.html">Wedding</a></li></ul></details></li><li><details><summary>Jobs<svg class="i"><use href="#i-down"/></svg></summary><ul><li><a href="jobs.html">All jobs</a></li><li><details><summary>Fighter<svg class="i"><use href="#i-down"/></svg></summary><ul><li><a href="job-scout.html">Scout</a></li><li><a href="job-assassin.html">Assassin</a></li><li><a href="job-commando.html">Commando</a></li><li><a href="job-eraser.html">Eraser</a></li><li><a href="job-swordsman.html">Swordsman</a></li><li><a href="job-blade-master.html">Blade Master</a></li><li><a href="job-bounty-hunter.html">Bounty Hunter</a></li><li><a href="job-gladiator.html">Gladiator</a></li><li><a href="job-fencer.html">Fencer</a></li><li><a href="job-knight.html">Knight</a></li><li><a href="job-dark-stalker.html">Dark Stalker</a></li><li><a href="job-guardian.html">Guardian</a></li><li><a href="job-archer.html">Archer</a></li><li><a href="job-striker.html">Striker</a></li><li><a href="job-gunner.html">Gunner</a></li><li><a href="job-hawkeye.html">Hawkeye</a></li></ul></details></li><li><details><summary>Spell User<svg class="i"><use href="#i-down"/></svg></summary><ul><li><a href="job-warlock.html">Warlock</a></li><li><a href="job-cabalist.html">Cabalist</a></li><li><a href="job-necromancer.html">Necromancer</a></li><li><a href="job-soultaker.html">Soul Taker</a></li><li><a href="job-vates.html">Vates</a></li><li><a href="job-druid.html">Druid</a></li><li><a href="job-bard.html">Bard</a></li><li><a href="job-cardinal.html">Cardinal</a></li><li><a href="job-shaman.html">Shaman</a></li><li><a href="job-elementalist.html">Elementalist</a></li><li><a href="job-enchanter.html">Enchanter</a></li><li><a href="job-astralist.html">Astralist</a></li><li><a href="job-wizard.html">Wizard</a></li><li><a href="job-sorcerer.html">Sorcerer</a></li><li><a href="job-sage.html">Sage</a></li><li><a href="job-force-master.html">Force Master</a></li></ul></details></li><li><details><summary>Backpacker<svg class="i"><use href="#i-down"/></svg></summary><ul><li><a href="job-farmer.html">Farmer</a></li><li><a href="job-alchemist.html">Alchemist</a></li><li><a href="job-marionettist.html">Marionettist</a></li><li><a href="job-harvester.html">Harvester</a></li><li><a href="job-miner.html">Miner (Tatarabe)</a></li><li><a href="job-blacksmith.html">Blacksmith</a></li><li><a href="job-engineer.html">Engineer (Machinery)</a></li><li><a href="job-maestro.html">Maestro</a></li><li><a href="job-ranger.html">Ranger</a></li><li><a href="job-explorer.html">Explorer</a></li><li><a href="job-treasure-hunter.html">Treasure Hunter</a></li><li><a href="job-strider.html">Strider</a></li><li><a href="job-merchant.html">Merchant</a></li><li><a href="job-trader.html">Trader</a></li><li><a href="job-gambler.html">Gambler</a></li><li><a href="job-royal-dealer.html">Royal Dealer</a></li></ul></details></li><li><details><summary>Other jobs<svg class="i"><use href="#i-down"/></svg></summary><ul><li><a href="job-breeder.html">Breeder</a></li><li><a href="job-gardener.html">Gardener</a></li><li><a href="job-joker.html">Joker</a></li><li><a href="job-novice.html">Novice</a></li></ul></details></li></ul></details></li><li><details><summary>Quests<svg class="i"><use href="#i-down"/></svg></summary><ul><li><a href="quest-another-chronicle-prologue.html">Another Chronicle Prologue</a></li><li><a href="quest-catty-ai.html">Catty (Ai) Quest</a></li><li><a href="quest-catty-akane.html">Catty (Akane) Quest</a></li><li><a href="quest-catty-anzu.html">Catty (Anzu) Quest</a></li><li><a href="quest-catty-kurumi.html">Catty (Kurumi Wakana) Quest</a></li><li><a href="quest-catty-midori-rebirth.html">Catty (Midori Rebirth) Quest</a></li><li><a href="quest-catty-momo.html">Catty (Momo) Quest</a></li><li><a href="quest-catty-sora.html">Catty (Sora) Quest</a></li><li><a href="quest-catty-sumire.html">Catty (Sumire) Quest</a></li><li><a href="quest-catty-yamabuki.html">Catty (Yamabuki) Quest</a></li><li><a href="quest-cleaning.html">Cleaning Quests</a></li><li><a href="quest-endless-corridor.html">Endless Corridor Quests</a></li><li><a href="free-skill-points.html">Free Skill Points</a></li><li><a href="quest-heart-of-the-machine.html">Heart of the Machine</a></li><li><a href="quest-lv35-armor.html">Lv 35 Armor Quest</a></li><li><a href="quest-lv45-armor.html">Lv 45 Armor Quest</a></li><li><a href="quest-lv55-armor.html">Lv 55 Armor Quest</a></li><li><a href="quest-lv55-hat-shoes.html">Lv 55 Backpacker Hat &amp; Shoes Quest</a></li><li><a href="quest-lv55-fsu-hat-shoes.html">Lv 55 Fighter &amp; Spell User Hat &amp; Shoes Quest</a></li><li><a href="quest-lv60-weapon.html">Lv 60 Weapon Quest</a></li><li><a href="quest-lv65-armor.html">Lv 65 Armor Quest</a></li><li><a href="lv70-armor-shop.html">Lv 70 Armor Shop</a></li><li><a href="quest-lv75-armor.html">Lv 75 Armor Quest</a></li><li><a href="quest-lv85-armor.html">Lv 85 Armor Quest</a></li><li><a href="quest-lv90-weapon.html">Lv 90 Weapon Quest</a></li><li><a href="quest-lv99-armor.html">Lv 99 Armor Quest</a></li><li><a href="quest-lv99-weapon.html">Lv 99 Weapon Quest</a></li><li><a href="quest-lv110-weapon.html">Lv 110 Weapon Quest</a></li><li><a href="quest-lv120-weapon.html">Lv 120 Weapon Quest</a></li><li><a href="quest-lv100-parts.html">Lv. 100 Parts</a></li><li><a href="quest-counter.html">Quest Counter</a></li><li><a href="quest-reincarnation.html">Rebirth Quest</a></li><li><a href="quest-tutorial.html">Tutorial Quests</a></li></ul></details></li><li><details><summary>Items<svg class="i"><use href="#i-down"/></svg></summary><ul><li><a href="boxes.html">Boxes</a></li><li><a href="dem-parts.html">DEM Parts</a></li><li><a href="petals.html">Flower Petals</a></li><li><a href="food-items.html">Food and Healing Items</a></li><li><a href="upgrade-crystals.html">Upgrade Crystals</a></li><li><a href="equipment.html">Weapons &amp; Armor</a></li></ul></details></li><li><details><summary>Crafting<svg class="i"><use href="#i-down"/></svg></summary><ul><li><a href="accessory-crafting.html">Accessory Crafting</a></li><li><a href="armor-crafting.html">Armor Crafting</a></li><li><a href="chemical-preparation.html">Chemical Preparation</a></li><li><a href="cooking.html">Cooking</a></li><li><details><summary>Recipes &amp; Materials<svg class="i"><use href="#i-down"/></svg></summary><ul><li><a href="crafting.html">Craftable Items</a></li><li><a href="materials.html">Crafting Materials</a></li></ul></details></li><li><a href="fairy-scrolls.html">Fairy Scrolls</a></li><li><a href="figure-construction.html">Figure Construction</a></li><li><a href="horticulture-craft.html">Horticulture Craft</a></li><li><a href="juice-creation.html">Juice Creation</a></li><li><a href="machinery-crafting.html">Machinery Crafting</a></li><li><a href="marionette-construction.html">Marionette Crafting</a></li><li><a href="metal-refining.html">Metal Refining</a></li><li><a href="refining.html">Refining</a></li><li><a href="repair-kit-crafting.html">Repair Kit Crafting</a></li><li><a href="seed-create.html">Seed Create</a></li><li><a href="tailoring.html">Tailoring</a></li><li><a href="weapon-crafting.html">Weapon Crafting</a></li><li><a href="woodcraft.html">Woodcraft</a></li></ul></details></li><li><a href="character-viewer.html" aria-current="page">Character Viewer</a></li><li><a href="monsters.html">Monsters</a></li><li><details><summary>Maps<svg class="i"><use href="#i-down"/></svg></summary><ul><li><a href="maps.html">All Maps</a></li><li><details><summary>Travel<svg class="i"><use href="#i-down"/></svg></summary><ul><li><a href="airships-and-rides.html">Airships &amp; Rides</a></li><li><a href="baobab-forest.html">Baobab Forest</a></li><li><a href="between-the-worlds.html">Between the Worlds</a></li><li><a href="carmine-desert.html">Carmine Desert</a></li><li><a href="city-passes.html">City Passes</a></li><li><a href="dominion-world.html">Dominion World</a></li><li><a href="emil-world-cities.html">Emil World Cities</a></li><li><a href="enigma-group-fortress.html">Enigma Group Fortress</a></li><li><a href="farm.html">Farm</a></li><li><a href="sky-tower-pass.html">Sky Tower Pass</a></li><li><a href="titania-world.html">Titania World</a></li><li><a href="tonka-pass.html">Tonka Pass</a></li></ul></details></li><li><details><summary>Dungeons<svg class="i"><use href="#i-down"/></svg></summary><ul><li><a href="ancient-ark.html">Ancient Ark</a></li><li><a href="ancient-ruins.html">Ancient Ruins</a></li><li><a href="carmine-brick-ruins.html">Carmine Brick Ruins</a></li><li><a href="daily-dungeon.html">Daily Dungeon</a></li><li><a href="dimension-dungeons.html">Dimension Dungeons</a></li><li><a href="eastern-dungeon.html">Eastern Dungeon</a></li><li><a href="endless-corridor.html">Endless Corridor</a></li><li><a href="light-tower.html">Light Tower</a></li><li><a href="mai-mai-ruins.html">Mai Mai Ruins</a></li><li><a href="northern-underground.html">Northern Underground</a></li><li><a href="old-acropolis.html">Old Acropolis</a></li><li><a href="oracle-wind-cave.html">Oracle Wind Cave</a></li><li><a href="sky-tower.html">Sky Tower</a></li><li><a href="submarine-cave.html">Submarine Cave</a></li><li><a href="undead-castle.html">Undead Castle</a></li><li><a href="underground-water-facility.html">Underground Water Facility</a></li></ul></details></li></ul></details></li><li><details><summary>Miscellaneous<svg class="i"><use href="#i-down"/></svg></summary><ul><li><a href="misc-logo.html">Logo</a></li><li><a href="misc-videos.html">Trailer</a></li><li><details><summary>Artwork<svg class="i"><use href="#i-down"/></svg></summary><ul><li><a href="misc-catty-art.html">Catty &amp; Pet Art</a></li><li><a href="art-partners.html">Partner Art</a></li><li><a href="art-races.html">Character Art</a></li><li><a href="art-jobs.html">Job Art</a></li><li><a href="misc-monster-artwork.html">Marionette &amp; Monster Artwork</a></li><li><a href="art-seasonal.html">Seasonal Art</a></li><li><a href="art-sketches.html">Concept Sketches</a></li></ul></details></li><li><a href="misc-servers.html">Official Servers</a></li></ul></details></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="references.html">Sources &amp; Credits</a></li></ul>
+  </nav>
+  <main class="content" id="main" tabindex="-1">
+<div class="vapp">
+  <section class="vstage" aria-label="3D view">
+    <canvas id="view" aria-label="Character preview. Drag left or right to turn the character, up or down to move the camera. Scroll or pinch to zoom, right-drag or two fingers to move."></canvas>
+    <div id="crop" class="vcrop" hidden></div>
+    <div id="loading" class="vload on" role="status">Loading<i aria-hidden="true"></i></div>
+    <div class="vtop">
+      <button type="button" id="undo" class="vicon" aria-label="Undo" title="Undo"><svg viewBox="0 0 24 24"><path d="M12.5 8c-2.65 0-5.05 1-6.9 2.6L2 7v9h9l-3.62-3.62A8 8 0 0 1 20.1 16l2.37-.78A10.5 10.5 0 0 0 12.5 8z"/></svg></button>
+      <button type="button" id="redo" class="vicon" aria-label="Redo" title="Redo"><svg viewBox="0 0 24 24"><path d="M18.4 10.6A10.45 10.45 0 0 0 11.5 8a10.5 10.5 0 0 0-9.96 7.22L3.9 16a8 8 0 0 1 12.7-3.62L13 16h9V7z"/></svg></button>
+    </div>
+    <div id="camera" class="vcam" role="group" aria-label="Camera">
+      <div class="vzoom">
+        <button type="button" class="vicon" data-move="in" aria-label="Zoom in" title="Zoom in"><svg class="vlens" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM15.3 15.3l5.2 5.2M7.5 10.5h6M10.5 7.5v6"/></svg></button>
+        <button type="button" class="vicon" data-move="out" aria-label="Zoom out" title="Zoom out"><svg class="vlens" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM15.3 15.3l5.2 5.2M7.5 10.5h6"/></svg></button>
+      </div>
+      <div class="vpad">
+        <button type="button" class="vicon" data-move="up" aria-label="Look from higher" title="Look from higher"><svg viewBox="0 0 24 24"><path d="M7.4 15.4 12 10.8l4.6 4.6L18 14l-6-6-6 6z"/></svg></button>
+        <button type="button" class="vicon" data-move="left" aria-label="Turn left" title="Turn left"><svg viewBox="0 0 24 24"><path d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4L10.8 12z"/></svg></button>
+        <button type="button" id="camtoggle" class="vicon"><svg class="vlens" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18M9.5 5.5L12 3l2.5 2.5M9.5 18.5L12 21l2.5-2.5M5.5 9.5L3 12l2.5 2.5M18.5 9.5L21 12l-2.5 2.5"/><path class="vslash" d="M4 4l16 16"/></svg></button>
+        <button type="button" class="vicon" data-move="right" aria-label="Turn right" title="Turn right"><svg viewBox="0 0 24 24"><path d="M8.6 16.6 10 18l6-6-6-6-1.4 1.4 4.6 4.6z"/></svg></button>
+        <button type="button" class="vicon" data-move="down" aria-label="Look from lower" title="Look from lower"><svg viewBox="0 0 24 24"><path d="M7.4 8.6 12 13.2l4.6-4.6L18 10l-6 6-6-6z"/></svg></button>
+      </div>
+    </div>
+    <div class="vbar">
+      <div class="vplay" id="player">
+        <button type="button" id="play" class="vicon" aria-label="Pause"><svg class="pa" viewBox="0 0 24 24"><path d="M6 19h4V5H6zm8-14v14h4V5z"/></svg><svg class="pl" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+        <select id="pose" aria-label="Pose"></select>
+        <div class="vseek"><input id="seek" type="range" min="0" max="1" step="1" value="0" aria-label="Pose time"></div>
+      </div>
+      <div class="vviews" role="group" aria-label="Angles">
+        <button type="button" class="vchip" data-view="front">Front</button><button type="button" class="vchip" data-view="left" title="The character's left side">Left</button><button type="button" class="vchip" data-view="right" title="The character's right side">Right</button><button type="button" class="vchip" data-view="back">Back</button><button type="button" class="vchip" data-view="game">In-game</button>
+      </div>
+    </div>
+    <div id="toast" class="vtoast" role="status" hidden></div>
+  </section>
+  <div id="split" class="vsplit" role="separator" tabindex="0" aria-label="Resize the panel" title="Drag to resize, double-click to reset"></div>
+  <section class="vpanel" aria-label="Panel">
+    <h1>Character Viewer</h1>
+    <div class="vtabs" role="tablist" aria-label="Settings">
+      <button type="button" role="tab" id="tab-character" aria-controls="pane-character" aria-selected="false" tabindex="-1" aria-label="Character" title="Character"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0zM4 20.5c0-3.8 3.6-6 8-6s8 2.2 8 6"/></svg></button>
+      <button type="button" role="tab" id="tab-equipment" aria-controls="pane-equipment" aria-selected="false" tabindex="-1" aria-label="Equipment" title="Equipment"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 3 3 6l2 5 2-1v11h10V10l2 1 2-5-5.5-3a3.5 3.5 0 0 1-7 0z"/></svg></button>
+      <button type="button" role="tab" id="tab-ride" aria-controls="pane-ride" aria-selected="false" tabindex="-1" aria-label="Ride" title="Ride"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0zM22 16.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0zM5.5 16.5l3.5-7h6.5M9 9.5l3.5 7h-7M12.5 16.5l3-7M18.5 16.5L15.5 6H18M7.5 7h3"/></svg></button>
+      <button type="button" role="tab" id="tab-scenes" aria-controls="pane-scenes" aria-selected="false" tabindex="-1" aria-label="Scene" title="Scene"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 19.5 9 8.5l4 6.8 2.3-3.6 6.2 7.8zM19.5 6a2 2 0 1 1-4 0 2 2 0 0 1 4 0z"/></svg></button>
+      <button type="button" role="tab" id="tab-preset" aria-controls="pane-preset" aria-selected="false" tabindex="-1" aria-label="Preset" title="Preset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12v17l-6-4.5-6 4.5z"/></svg></button>
+      <button type="button" role="tab" id="tab-export" aria-controls="pane-export" aria-selected="false" tabindex="-1" aria-label="Export" title="Export"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.5v-12M7.5 8 12 3.5 16.5 8M8 11.5H5v9h14v-9h-3"/></svg></button>
+    </div>
+    <div class="vpane" role="tabpanel" id="pane-character" aria-labelledby="tab-character" hidden>
+      <div class="vkeep"><div id="parts" class="vparts" role="group" aria-label="Part"></div></div>
+      <div id="body">
+      <h2>Race</h2>
+      <div id="race" class="vchips" role="group" aria-label="Race"></div>
+      <h2>Gender</h2>
+      <div id="gender" class="vchips" role="group" aria-label="Gender"></div>
+      </div>
+      <div id="huebox"><p id="huename" class="vhuename"></p><div id="hues" class="vhues" role="group"></div></div>
+      <div id="hairbox" class="vsearch"><input id="findhair" class="vfield" type="search" placeholder="Search hair styles" aria-label="Search by hair name"><button type="button" id="unfindhair" title="Clear search" aria-label="Clear search" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+      <div id="heads" class="vheads"></div>
+    </div>
+    <div class="vpane" role="tabpanel" id="pane-equipment" aria-labelledby="tab-equipment" hidden>
+      <div class="vfilter"><div class="vsearch"><input id="find" class="vfield" type="search" placeholder="Search items" aria-label="Search by item name"><button type="button" id="unfind" title="Clear search" aria-label="Clear search" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+      <select id="job" class="vfield" aria-label="Job"><option value="">All jobs</option></select></div>
+      <div class="vkeep"><div id="slots" class="vslots" role="group" aria-label="Slot"><button type="button" id="strip" class="vslotopen vclear" title="Remove all items" aria-label="Clear: remove all items"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 7h15M9.5 7V4.5h5V7M6.5 7l1 12.5h9l1-12.5M10 10.5v5.5M14 10.5v5.5"/></svg><span>Clear</span></button></div></div>
+      <div id="gear" class="vgear"></div>
+    </div>
+    <div class="vpane" role="tabpanel" id="pane-ride" aria-labelledby="tab-ride" hidden>
+      <div id="ridefilter" class="vfilter"><div class="vsearch"><input id="findride" class="vfield" type="search" placeholder="Search mounts" aria-label="Search by mount name"><button type="button" id="unfindride" title="Clear search" aria-label="Clear search" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+      <select id="seatcount" class="vfield" aria-label="Seats"><option value="">All seats</option><option value="1">1 seat</option><option value="2">2 seats</option><option value="3">3 seats</option><option value="4">4 seats</option></select></div>
+      <div id="seats" class="vslots" role="group" aria-label="Mount and seats"><button type="button" id="unride" class="vslotopen vclear" title="Remove mount and passengers" aria-label="Clear: remove mount and passengers"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 7h15M9.5 7V4.5h5V7M6.5 7l1 12.5h9l1-12.5M10 10.5v5.5M14 10.5v5.5"/></svg><span>Clear</span></button></div>
+      <div id="rides" class="vgear"></div>
+      <div id="riders" class="vheads person" role="group" aria-label="Presets"></div>
+      <div id="noriders"><p>No presets yet.</p><button type="button" id="keepride" class="vbtn">Save preset</button></div>
+    </div>
+    <div class="vpane" role="tabpanel" id="pane-scenes" aria-labelledby="tab-scenes" hidden>
+      <button type="button" role="checkbox" id="bare" class="vcheck"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Show wall and floor</button>
+      <div class="vkeep"><div id="roomkind" class="vchips" role="group" aria-label="Part"></div></div>
+      <div id="rooms" class="vrooms"></div>
+    </div>
+    <div class="vpane" role="tabpanel" id="pane-preset" aria-labelledby="tab-preset" hidden>
+      <div class="vrow"><button type="button" id="keep" class="vbtn" title="Save preset" aria-label="Save preset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><button type="button" id="load" class="vbtn line" title="Import" aria-label="Import"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7 10.5l5 5 5-5M4 20.5h16"/></svg></button></div>
+      <ul id="presets" class="vpresets"></ul>
+    </div>
+    <div class="vpane" role="tabpanel" id="pane-export" aria-labelledby="tab-export" hidden>
+      <div id="preview" class="vpreview"><canvas role="img" aria-label="Preview"></canvas></div>
+      <div class="vopt"><h3>Shape</h3><div id="shape" class="vchips" role="group" aria-label="Shape"></div></div>
+      <div class="vopt"><h3>Size</h3><div id="px" class="vchips" role="group" aria-label="Size"></div></div>
+      <div class="vopt"><h3>Format</h3><div id="format" class="vchips" role="group" aria-label="Format"></div></div>
+      <div class="vopt"><h3>Background</h3><div id="backdrop" class="vchips" role="group" aria-label="Background"></div></div>
+      <div class="vrow vouts">
+        <button type="button" id="save" class="vbtn wide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7 10.5l5 5 5-5M4 20.5h16"/></svg>Download</button>
+        <button type="button" id="copyimage" class="vbtn line" title="Copy image" aria-label="Copy image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 8.5h12v12h-12zM15.5 5V3.5h-12v12H5M8.5 18l3.5-3.8 2.8 2.8 1.7-1.6 4 3.6M16.8 12h.01"/></svg></button>
+        <button type="button" id="sharenow" class="vbtn line" title="Copy link" aria-label="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4L12 18.4"/></svg></button>
+      </div>
+    </div>
+  </section>
+  <div id="tip" class="vtip" role="status"></div>
+  <dialog id="ask" class="vask" aria-labelledby="asktitle">
+    <form method="dialog">
+      <h2 id="asktitle"></h2>
+      <div id="askswap" class="vswap" hidden></div>
+      <textarea id="asktext" class="vfield" rows="1" autocomplete="off" spellcheck="false" enterkeyhint="done" aria-labelledby="asktitle" aria-describedby="askwrong"></textarea>
+      <p id="askwrong" class="vwrong" role="alert"></p>
+      <div class="vaskacts"><button type="button" id="askno" class="vtext">Cancel</button><button type="submit" id="askyes" class="vbtn"></button></div>
+    </form>
+  </dialog>
+</div>
+  </main>
+  
+</div>
+<script src="ga-config.js"></script>
+<script src="search-index.js"></script>
+<script src="site.js?v=f055043b76"></script>
+</body>
+</html>

@@ -224,7 +224,7 @@
   });
   document.addEventListener('click', function (e) { if (!e.target.closest('.search')) { list.hidden = true; input.setAttribute('aria-expanded', 'false'); } });
   document.addEventListener('keydown', function (e) {
-    if (e.key === '/' && document.activeElement.tagName !== 'INPUT') { e.preventDefault(); input.focus(); }
+    if (e.key === '/' && !/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)) { e.preventDefault(); input.focus(); }
   });
 
   // carousels
@@ -273,7 +273,7 @@
   });
 
   // tabs
-  var tablist = document.querySelector('[role=tablist]');
+  var tablist = document.querySelector('[role=tablist]:not(.vtabs)');
   if (tablist) {
     var tabs = Array.prototype.slice.call(tablist.querySelectorAll('[role=tab]'));
     var select = function (tab, focus) {
