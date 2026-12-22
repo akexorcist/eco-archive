@@ -1,0 +1,1580 @@
+import * as THREE from 'three';
+import { OrbitControls } from './lib/OrbitControls.js';
+import { GLTFLoader } from './lib/GLTFLoader.js';
+import { writeCode, readCode, writeGroup, readGroup } from './look-code.js';
+import { openData } from './data.js';
+
+// on the published page: https://eco-assets.akexorcist.dev/viewer/
+const ASSETS = document.documentElement.dataset.assets || 'assets/';
+const RACES = ['Emil', 'Titania', 'Dominion', 'DEM'];
+const SLOTS = [['head', 'Head'], ['face', 'Face'], ['neck', 'Neck'], ['upper', 'Top'], ['lower', 'Bottom'], ['socks', 'Socks'], ['shoes', 'Shoes'],
+  ['back', 'Back'], ['right', 'Right hand'], ['left', 'Left hand']];
+// possession seats of a mount, by the game's numbers
+const SEAT_NAMES = { 1: 'Right hand', 2: 'Left hand', 3: 'Chest', 4: 'Armor' };
+const WEAR_ORDER = ['socks', 'lower', 'upper', 'shoes', 'neck', 'back', 'left', 'right', 'face', 'head'];
+// the room: any wall with any floor; `first` is the id that share codes count from, so a number never moves
+const ROOM = { wall: { name: 'Wall', first: 30040000, start: 30040001 }, floor: { name: 'Floor', first: 30050100, start: 30050101 } };
+const ROOM_HALF = 4.66, WALL_GAP = 2, RIDE_GAP = 1.2, SKY = 0xa9cbe6;
+const BODY = { 36: 1, 37: 1, 38: 1 }, HAIR = 6, FACE = 5, TAIL = 23, TIGHTS = 33, SCALE = 0.01, OUTLINE_PX = 1.3, SLOT_FIRST = 5;
+const $ = (id) => document.getElementById(id);
+const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+
+/* ---------- loading (every file once) ---------- */
+let pending = 0, bytes = 0;
+const cache = new Map();
+function once(key, make) {
+  if (!cache.has(key)) {
+    busy(1);
+    const p = make().finally(() => busy(-1));
+    p.catch(() => cache.delete(key));
+    cache.set(key, p);
+  }
+  return cache.get(key);
+}
+function busy(d) { pending += d; }
+async function fetchBin(path, base = ASSETS) {
+  const r = await fetch(base + path);
+  if (!r.ok) throw new Error(`${path}: ${r.status}`);
+  const b = await r.arrayBuffer();
+  bytes += b.byteLength;
+  return b;
+}
+// shapes and textures are kept only while they are in recent use: the full lists would fill a phone's memory
+const KEEP = { 'tex/': 260, 'geo/': 160 };
+function trim(kind) {
+  const keys = [...cache.keys()].filter((k) => k.startsWith(kind)), over = keys.length - KEEP[kind];
+  if (over < 40) return;
+  const worn = new Set(shown ? allParts(shown).flatMap((p) => ['geo/' + p.name, ...Object.values(p.tex).map((t) => 'tex/' + t.name)]) : []);
+  for (const key of keys.slice(0, over)) {
+    if (worn.has(key)) continue;
+    cache.get(key).then((x) => {
+      if (kind === 'geo/') { for (const m of x.meshes) { m.geometry.dispose(); m.edge.dispose(); } return; }
+      const name = key.slice(4), made = mats.get(name);
+      if (made && made[0].map === x) { for (const m of made) m.dispose(); mats.delete(name); }
+      x.dispose();
+    }, () => {});
+    cache.delete(key);
+  }
+}
+// moves an entry to the recent end
+function touch(key) { const p = cache.get(key); if (p) { cache.delete(key); cache.set(key, p); } return p; }
+const VIEW = { f4: Float32Array, i2: Int16Array, u2: Uint16Array, i1: Int8Array, u1: Uint8Array };
+async function readPack(path) {
+  const buf = await fetchBin(path), n = new DataView(buf).getUint32(0, true);
+  const head = JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 4, n)));
+  const get = (k) => { const v = head.b[k]; return v && new VIEW[v[2]](buf, 4 + n + v[0], v[1]); };
+  return { head, get };
+}
+
+const loadTexture = (name) => touch('tex/' + name) || once('tex/' + name, async () => {
+  const blob = new Blob([await fetchBin(`${M.file('tex/' + name)}.webp`)], { type: 'image/webp' });
+  const t = new THREE.Texture(await createImageBitmap(blob, { premultiplyAlpha: 'none', colorSpaceConversion: 'none' }));
+  t.flipY = false;
+  t.colorSpace = THREE.SRGBColorSpace;
+  t.wrapS = t.wrapT = THREE.RepeatWrapping;
+  t.anisotropy = 4;
+  t.needsUpdate = true;
+  return t;
+});
+
+const loadGeo = (name) => touch('geo/' + name) || once('geo/' + name, async () => {
+  const { head, get } = await readPack(`${M.file('geo/' + name)}.bin`), bind = get('bind');
+  const bones = head.bones.map((n, i) => ({ name: n, parent: head.parents[i], bind: new THREE.Matrix4().fromArray(bind, i * 16) }));
+  for (const b of bones) {
+    b.inv = b.bind.clone().invert();
+    b.rest = b.parent < 0 ? b.bind : bones[b.parent].bind.clone().invert().multiply(b.bind);
+  }
+  const meshes = head.meshes.map((m) => {
+    const open = (q, [lo, span], w) => { const f = new Float32Array(q.length); for (let i = 0; i < f.length; i++) f[i] = lo[i % w] + q[i] / 65535 * span[i % w]; return f; };
+    const g = new THREE.BufferGeometry(), n = m.k, count = get('p' + n).length / 3, skinned = !!get('j' + n);
+    g.setAttribute('position', new THREE.BufferAttribute(open(get('p' + n), m.p, 3), 3));
+    g.setAttribute('normal', new THREE.BufferAttribute(get('n' + n), 3, true));
+    g.setAttribute('uv', new THREE.BufferAttribute(open(get('u' + n), m.u, 2), 2));
+    g.setAttribute('skinIndex', new THREE.BufferAttribute(get('j' + n) || new Uint8Array(count * 4), 4));
+    let w = get('w' + n);
+    if (!w) { w = new Uint8Array(count * 4); for (let i = 0; i < count; i++) w[i * 4] = 255; }
+    g.setAttribute('skinWeight', new THREE.BufferAttribute(w, 4, true));
+    g.setIndex(new THREE.BufferAttribute(get('i' + n), 1));
+    // the outline uses normals averaged over hard edges, so its hull has no cracks
+    const edge = g.clone();
+    for (const [k, a] of Object.entries(g.attributes)) edge.setAttribute(k, a);
+    edge.setIndex(g.index);
+    edge.setAttribute('normal', new THREE.BufferAttribute(get('e' + n), 3, true));
+    return { name: m.n, geometry: g, edge, skinned };
+  });
+  return { bones, meshes, used: head.used };
+});
+
+const loadAnim = (name) => once('anim/' + name, async () => {
+  const { head, get } = await readPack(`${M.file('anim/' + name)}.bin`), K = head.t.length, raw = { T: get('T'), R: get('R'), S: get('S') };
+  const at = { T: 0, R: 0, S: 0 };
+  const tracks = head.bones.map((_, i) => {
+    const tr = {};
+    for (const [c, w] of [['T', 3], ['R', 4], ['S', 3]]) {
+      const moves = head[c][i] === '1', len = (moves ? K : 1) * w;
+      tr[c] = { d: raw[c].subarray(at[c], at[c] + len), moves };
+      at[c] += len;
+    }
+    return tr;
+  });
+  return { name, times: head.t, length: head.t[K - 1], index: new Map(head.bones.map((n, i) => [n, i])), tracks,
+    local: head.bones.map(() => new THREE.Matrix4()), at: -1 };
+});
+
+const v0 = new THREE.Vector3(), v1 = new THREE.Vector3(), s0 = new THREE.Vector3(), s1 = new THREE.Vector3(), q0 = new THREE.Quaternion(), q1 = new THREE.Quaternion();
+function sample(a, ms) {
+  const t = a.length ? ms % a.length : 0;
+  if (a.at === t) return a;
+  a.at = t;
+  let k = 0;
+  while (k < a.times.length - 2 && a.times[k + 1] <= t) k++;
+  const next = Math.min(k + 1, a.times.length - 1), span = a.times[next] - a.times[k], f = span > 0 ? (t - a.times[k]) / span : 0;
+  a.tracks.forEach((tr, i) => {
+    const { T, R, S } = tr;
+    v0.fromArray(T.d, T.moves ? k * 3 : 0); if (T.moves) v0.lerp(v1.fromArray(T.d, next * 3), f);
+    s0.fromArray(S.d, S.moves ? k * 3 : 0); if (S.moves) s0.lerp(s1.fromArray(S.d, next * 3), f);
+    q0.fromArray(R.d, R.moves ? k * 4 : 0).normalize(); if (R.moves) q0.slerp(q1.fromArray(R.d, next * 4).normalize(), f);
+    a.local[i].compose(v0, q0, s0);
+  });
+  return a;
+}
+
+/* ---------- stage ---------- */
+const canvas = $('view');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(35, 1, 0.05, 200);
+const controls = new OrbitControls(camera, canvas);
+Object.assign(controls, { enableDamping: true, dampingFactor: 0.12, minDistance: 0.5, maxDistance: 7.5, minAzimuthAngle: 0, maxAzimuthAngle: 0, enableRotate: false });
+scene.add(new THREE.AmbientLight(0xffffff, Math.PI * 0.84));
+const sun = new THREE.DirectionalLight(0xffffff, Math.PI * 0.34);
+sun.position.set(-2.5, 6, 3.5);
+sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -2.5, right: 2.5, top: 3, bottom: -2.5, near: 0.5, far: 14 });
+sun.shadow.bias = -0.0006;
+sun.shadow.radius = 3;
+scene.add(sun);
+const plain = new THREE.Mesh(new THREE.PlaneGeometry(12, 12).rotateX(-Math.PI / 2), new THREE.ShadowMaterial({ opacity: 0.28 }));
+plain.receiveShadow = true;
+scene.add(plain);
+const actor = new THREE.Group();
+actor.scale.setScalar(SCALE);
+scene.add(actor);
+const outline = { value: new THREE.Vector2() };
+
+function outlineMaterial(map) {
+  const m = new THREE.MeshBasicMaterial({ color: 0x000000, map, alphaTest: 0.5, side: THREE.BackSide });
+  // the game's edge pass: back faces pushed out along the screen-space normal by a fixed width
+  m.onBeforeCompile = (s) => {
+    s.uniforms.edge = outline;
+    s.vertexShader = 'uniform vec2 edge;\n' + s.vertexShader.replace('#include <project_vertex>', `#include <project_vertex>
+      vec2 dir = -normalize(transformedNormal).xy;
+      gl_Position.xy += (length(dir) > 1e-4 ? normalize(dir) : vec2(0.0)) * edge * gl_Position.w;
+      gl_Position.z += 0.00004 * gl_Position.w;`);
+  };
+  return m;
+}
+const mats = new Map();
+function materials(texName, map) {
+  // the texture may have been dropped and loaded again since
+  if (!mats.has(texName) || mats.get(texName)[0].map !== map) mats.set(texName, [new THREE.MeshLambertMaterial({ map, alphaTest: 0.5, side: THREE.DoubleSide }), outlineMaterial(map)]);
+  return mats.get(texName);
+}
+
+/* ---------- character: same joining rules as our picture renderer ---------- */
+let M, shown = null, clock = 0, playing = true, duration = 1, buildId = 0;
+const charOf = (s) => M.chars.find((c) => c.race === s.race && c.gender === s.gender);
+const eyeOf = (id) => { for (const f of M.faces) for (const e of f.eyes) if (e[0] === id) return e; };
+const canWear = (it, s) => it.races[s.race] && it.genders[s.gender];
+
+const rideOf = (s) => M.rides[s.wear.ride];
+const seatsOf = (s) => (rideOf(s) ? Object.keys(rideOf(s).seats).map(Number) : []);
+// passengers are kept in order, so they stay when another mount has other seats: [seat, passenger or undefined]
+const seated = (s) => seatsOf(s).map((n, i) => [n, s.party[i]]);
+// a character without its mount, passengers, room and pose
+function personOf({ race, gender, hair, tail, hue, face, wear }) { const { ride, ...worn } = wear; return { race, gender, hair, tail, hue, face, wear: worn }; }
+// on a mount the pose is a column of the game's motion table; every attack looks the same there, and emotes are not possible
+const rideCol = (s) => { const p = M.poses[s.pose]; return p.by ? Math.min(p.n, 25) : 1; };
+// the game puts weapons away for the riding motions
+const handsFree = (m) => (m >= 800 && m < 900) || (m >= 2000 && m < 2500) || m >= 8000;
+function lookCodes(s, motion) {
+  const c = charOf(s), look = { ...c.look }, two = (n) => String(n).padStart(2, '0');
+  look[HAIR] = `03_${two(s.hair)}_${two(s.hue)}`;
+  if (s.tail >= 0) look[TAIL] = `04_${two(s.tail)}_${two(s.hue)}`;
+  look[FACE] = eyeOf(s.face)[1];
+  for (const slot of WEAR_ORDER) {
+    const it = M.items[s.wear[slot]];
+    if (!it || (motion && (slot === 'right' || slot === 'left') && it.type !== 'ACCESORY_FINGER' && handsFree(+motion))) continue;
+    for (const [col, v] of Object.entries(it.look)) {
+      if (v === 'null') delete look[col];
+      // two pairs of trousers have no male legs in the game's files: the legs stay as they were
+      else if (!BODY[col] || M.part(`0${s.gender}_${v}`)) look[col] = v;
+    }
+  }
+  // hats that bring their own hair, and ears and veils in the wearer's hair colour
+  for (const col in look) if (M.tinted(look[col])) look[col] = look[col].slice(0, -2) + two(s.hue);
+  if (look[TIGHTS]) {
+    for (const col in BODY) {
+      // a leg shape that has no version in this colour keeps its own
+      const socks = look[col] && look[col].replace(/_[^_]+$/, '_' + two(+look[TIGHTS]));
+      if (socks && M.part(`0${s.gender}_${socks}`)) look[col] = socks;
+    }
+    delete look[TIGHTS];
+  }
+  return Object.entries(look).map(([col, v]) => [+col, v.split('_').length === 3 ? `0${s.gender}_${v}` : v]).sort((a, b) => a[0] - b[0]);
+}
+function motionId(s) {
+  if (rideOf(s)) return rideOf(s).by[rideCol(s)];
+  const p = M.poses[s.pose];
+  if (p.m) return p.m;
+  const held = M.items[s.wear.right];
+  const id = p.by[held ? held.motion : 0] || p.by[0];
+  return M.moves(`0${s.gender}_00`, id) ? id : p.by[0];
+}
+const animName = (as, m) => (M.moves(as, m) ? `${as}_${m}` : M.moves(as.slice(0, 2) + '_00', m) ? `${as.slice(0, 2)}_00_${m}` : null);
+
+const loadTextures = (tex) => Promise.all(Object.entries(tex).map(async ([mesh, [name, line]]) => [mesh, { name, line, map: await loadTexture(name) }]));
+async function loadMount(s) {
+  const ride = rideOf(s);
+  if (!ride) return null;
+  const [geo, tex, anim] = await Promise.all([loadGeo(ride.geo), loadTextures(ride.tex), loadAnim(ride.moves[rideCol(s)] || ride.moves[1])]);
+  return { col: 0, code: ride.geo, name: ride.geo, geo, tex: Object.fromEntries(tex), anim, used: true, noSkirt: false, scale: ride.scale, middle: ride.middle };
+}
+async function loadParts(s) {
+  const ride = rideOf(s), sitting = seated(s).filter(([, who]) => who);
+  const [list, mount, ...party] = await Promise.all([ride && ride.hidden ? [] : loadBody(s, ride && motionId(s)), loadMount(s), ...sitting.map(([n, who]) => loadBody(who, ride.seats[n][rideCol(s)]))]);
+  list.mount = mount;
+  list.party = sitting.map(([n], i) => ({ seat: SEAT + n, list: party[i] }));
+  return list;
+}
+// `riding` is the motion a seat gives
+async function loadBody(s, riding) {
+  const motion = riding || motionId(s);
+  const list = await Promise.all(lookCodes(s, riding).filter(([, code]) => M.part(code) || console.warn('no part', code)).map(async ([col, code]) => {
+    const p = M.part(code), [geo, tex] = await Promise.all([loadGeo(p.geo),
+      loadTextures(p.tex)]);
+    let anim = null;
+    // a shape held by its attachment point alone, like most swords, only follows that point
+    const used = geo.used.some((n) => !/^s\d\d$/.test(n)), main = animName(p.as, motion), stand = animName(p.as, '111');
+    if (used || geo.bones.length > 1) {
+      anim = main || stand ? await loadAnim(main || stand) : null;
+      // a motion that keys none of this part's bones: it keeps its standing shape
+      if (used && anim && stand && main !== stand && !geo.bones.some((b) => anim.index.has(b.name))) anim = await loadAnim(stand);
+    }
+    return { col, code, name: p.geo, geo, tex: Object.fromEntries(tex), anim, used, noSkirt: (M.skirtKept[p.geo] || []).includes(anim && anim.name) };
+  }));
+  // the body's motion also moves bones named like those of faces, hair and other attached parts, but measured from the body:
+  // an attached part without its own version of the motion keeps its own standing one
+  const body = bonesOf(skeletonOf(list));
+  await Promise.all(list.map(async (p) => {
+    const { as } = M.part(p.code);
+    if (!p.used || !p.anim || p.anim.name.startsWith(as + '_') || !attached(p, body)) return;
+    p.anim = M.moves(as, '111') ? await loadAnim(`${as}_111`) : null;
+  }));
+  list.bare = (await loadGeo(`0${s.gender}_00_00`)).bones;
+  return list;
+}
+const skeletonOf = (list) => list.reduce((a, p) => (p.geo.bones.length > 1 && p.anim && (!a || p.geo.bones.length > a.geo.bones.length) ? p : a), null);
+const bonesOf = (part) => new Set(part ? part.geo.bones.map((b) => b.name) : []);
+const joined = (p, body) => p.used && p.geo.used.every((n) => body.has(n));
+const attached = (p, body) => !joined(p, body) && p.col >= SLOT_FIRST;
+// joins loaded parts into one character inside `group`
+function assemble(list, group) {
+  const skel = skeletonOf(list), body = bonesOf(skel);
+  for (const p of list) {
+    p.body = joined(p, body);
+    p.slot = attached(p, body) ? `s${String(p.col - SLOT_FIRST).padStart(2, '0')}` : null;
+    p.world = p.geo.bones.map(() => new THREE.Matrix4());
+    p.bones = p.geo.bones.map(() => new THREE.Bone());
+    p.root = new THREE.Bone();
+    p.objects = [];
+    const skinned = new THREE.Skeleton(p.bones, p.geo.bones.map((b) => b.inv)), rigid = new THREE.Skeleton([p.root], [new THREE.Matrix4()]);
+    for (const m of p.geo.meshes) {
+      const t = p.tex[m.name];
+      if (!t) continue;
+      const [skin, edge] = materials(t.name, t.map);
+      for (const mat of t.line ? [skin, edge] : [skin]) {
+        const o = new THREE.SkinnedMesh(mat === edge ? m.edge : m.geometry, mat);
+        o.bindMode = THREE.DetachedBindMode;
+        o.bind(m.skinned ? skinned : rigid, new THREE.Matrix4());
+        o.frustumCulled = false;
+        o.castShadow = mat === skin;
+        o.receiveShadow = false;
+        if (mat === edge) o.userData.edge = true;
+        group.add(o);
+        p.objects.push(o);
+      }
+    }
+  }
+  const mount = list.mount && assemble([list.mount], group);
+  if (mount) Object.assign(mount, { scale: list.mount.scale, middle: list.mount.middle });
+  // where heads, hats and bags attach: always the bare body's points. Clothes and shoes carry their own copies, at other heights
+  const points = !skel || !list.bare ? [] : list.bare.filter((b) => /^s\d\d$/.test(b.name) && b.parent >= 0)
+    .map((b) => ({ name: b.name, on: skel.geo.bones.findIndex((x) => x.name === list.bare[b.parent].name), bind: b.bind })).filter((x) => x.on >= 0);
+  return { parts: list, skel, points, mount, party: (list.party || []).map((p) => ({ seat: p.seat, figure: assemble(p.list, group) })) };
+}
+const allFigures = (f) => [f, ...(f.mount ? [f.mount] : []), ...f.party.map((p) => p.figure)];
+const allParts = (f) => allFigures(f).flatMap((x) => x.parts);
+function takeApart(figure) { for (const p of allParts(figure)) for (const o of p.objects) { o.removeFromParent(); o.skeleton.dispose(); } }
+async function build(s) {
+  const id = ++buildId, list = await loadParts(s);
+  if (id !== buildId) return;
+  if (shown) takeApart(shown);
+  shown = assemble(list, actor);
+  const last = duration;
+  const lead = (shown.mount || shown).skel;
+  duration = lead ? lead.anim.length : 1;
+  if (last !== duration) clock %= duration;
+  trim('tex/');
+  trim('geo/');
+  $('seek').max = duration;
+}
+
+const slotAt = new THREE.Matrix4(), tmp = new THREE.Matrix4(), ORIGIN = new THREE.Matrix4();
+// like the character's own attachment points, the seat is stored relative to the bone it hangs on
+const SEAT = 's_chara';
+// an extra root some model files carry; motions are made without it
+const FILE_ROOT = 'Fbx_Root', NONE = new THREE.Matrix4();
+function pose(ms, figure = shown, from = ORIGIN) {
+  if (!figure) return;
+  if (figure.mount) {
+    // the middle of the mount stands on the turning point, so a long one fits closer to the camera
+    const { scale, middle: [x, z] } = figure.mount;
+    pose(ms, figure.mount, new THREE.Matrix4().makeScale(scale, scale, scale).setPosition(-x, 0, -z));
+    // the rider follows the mount's seat
+    const { skel } = figure.mount, at = (name) => { const i = skel.geo.bones.findIndex((b) => b.name === name); return i < 0 ? from : skel.bones[i].matrixWorld; };
+    for (const p of figure.party) pose(ms, p.figure, at(p.seat));
+    from = at(SEAT);
+  }
+  if (!figure.skel) return;
+  const { parts, skel } = figure;
+  const slots = new Map();
+  const walk = (p, forSlots) => {
+    const a = p.anim && sample(p.anim, ms);
+    p.geo.bones.forEach((b, i) => {
+      let k = a ? a.index.get(b.name) : undefined;
+      if (p.noSkirt && !forSlots && b.name.startsWith('Bone_sk')) k = undefined;
+      const local = k !== undefined ? a.local[k] : (forSlots && /^s\d\d$/.test(b.name)) || b.name.startsWith(SEAT) ? b.bind : b.name === FILE_ROOT ? NONE : b.rest;
+      if (b.parent < 0) p.world[i].copy(local); else p.world[i].multiplyMatrices(p.world[b.parent], local);
+      if (forSlots) slots.set(b.name, p.world[i].clone());
+    });
+  };
+  walk(skel, true);
+  for (const { name, on, bind } of figure.points) {
+    const k = skel.anim.index.get(name);
+    slots.set(name, new THREE.Matrix4().multiplyMatrices(skel.world[on], k === undefined ? bind : skel.anim.local[k]));
+  }
+  for (const p of parts) {
+    if (p.used) walk(p, false);
+    const at = p.slot ? slots.get(p.slot) : null;
+    const seen = !p.slot || at;
+    slotAt.copy(from);
+    if (at) slotAt.multiply(at);
+    for (const o of p.objects) o.visible = !!seen;
+    p.root.matrixWorld.copy(slotAt);
+    // parts with no motion stay in their modelled pose
+    p.bones.forEach((b, i) => b.matrixWorld.multiplyMatrices(slotAt, p.used && p.anim ? p.world[i] : tmp.copy(p.geo.bones[i].bind)));
+  }
+}
+
+/* ---------- room ---------- */
+let world = null, sceneId = 0;
+const loadRoom = (id) => once('room/' + id, async () => {
+  const g = await new GLTFLoader().parseAsync(await fetchBin(`${M.file('room/' + id)}.glb`), '');
+  g.scene.traverse((o) => {
+    if (!o.isMesh) return;
+    const m = o.material;
+    o.material = new THREE.MeshLambertMaterial({ map: m.map, color: m.color, vertexColors: m.vertexColors, alphaTest: m.alphaTest, transparent: m.transparent,
+      opacity: m.opacity, depthWrite: m.depthWrite, side: m.side });
+    o.receiveShadow = !m.transparent;
+  });
+  return g.scene;
+});
+const loadRooms = (s) => (s.bare ? [] : Promise.all([loadRoom(s.wall), loadRoom(s.floor)]));
+// the character stands the same distance from the thickest part of every wall
+// how much room a look needs: the circle it turns in and its height
+const sizeOf = (s) => (rideOf(s) || { size: [0, 0] }).size;
+// a wide mount also needs its own space to the wall, and the largest a bigger room, so the camera stays inside it
+function roomFit(s) {
+  const [wide] = sizeOf(s), gap = wide ? Math.max(WALL_GAP, wide) + RIDE_GAP : WALL_GAP, thick = M.rooms.wall.find((w) => w.id === s.wall).depth || 0;
+  const scale = wide ? Math.max(1, (VIEWS.front[2] * frameOf(s, 1).k + gap) / (2 * ROOM_HALF - thick)) : 1;
+  return { scale, z: (ROOM_HALF - thick) * scale - gap };
+}
+function placeRoom(room, s) {
+  const { scale, z } = roomFit(s);
+  room.scale.setScalar(scale);
+  room.position.z = z;
+}
+async function setRoom(s) {
+  const id = ++sceneId, parts = await loadRooms(s);
+  if (id !== sceneId) return;
+  if (world) world.removeFromParent();
+  world = parts.length ? new THREE.Group() : null;
+  if (world) {
+    world.add(...parts);
+    placeRoom(world, s);
+    scene.add(world);
+  }
+  plain.visible = !world;
+  scene.background = world ? new THREE.Color(SKY) : null;
+}
+
+/* ---------- camera ---------- */
+// left-right turns the character and the scene stays still; up-down moves the camera from straight above down to just over the floor
+const STACKED = matchMedia('(max-width: 1000px)');
+let framed = 1;
+const VIEWS = { front: [0, 82, 4.3], left: [90, 82, 4.3], right: [-90, 82, 4.3], back: [180, 82, 4.3], game: [0, 52, 7] }, FLOOR_GAP = 0.15;
+let glide = null, yaw = 0;
+const REACH = controls.maxDistance;
+// a mount and its rider fill the view as the character alone does: a higher aim and a longer distance
+function frameOf(s, aspect = camera.aspect) {
+  const [wide, tall] = s ? sizeOf(s) : [0, 0], half = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+  const need = Math.max(tall * 0.74 / half, wide * 1.12 / half / Math.min(1.5, aspect)) + wide * 0.6;
+  return { aim: Math.max(0.86, tall * 0.52), k: tall ? Math.max(1, need / VIEWS.front[2]) : 1 };
+}
+const near = (a) => Math.atan2(Math.sin(a), Math.cos(a));
+function look(name, now) {
+  tilt = 0;
+  const { aim, k } = frameOf(state), [turn, ph, near_] = VIEWS[name], r = near_ * k, target = new THREE.Vector3(0, aim, 0), want = -THREE.MathUtils.degToRad(turn);
+  const fit = k > 1 ? 1 : Math.max(1, 0.62 / camera.aspect);
+  const to = new THREE.Vector3().setFromSphericalCoords(Math.min(r * fit, controls.maxDistance), THREE.MathUtils.degToRad(ph), 0).add(target);
+  if (now) { glide = null; camera.position.copy(to); controls.target.copy(target); actor.rotation.y = yaw = want; controls.update(); } else glide = { to, target, t: 0, from: camera.position.clone(), aim: controls.target.clone(), yaw: actor.rotation.y, turn: near(want - actor.rotation.y) };
+}
+// another mount: same angle, new distance
+function reframe(old) {
+  const was = frameOf(old), now = frameOf(state), seat = new THREE.Vector3(0, now.aim, 0);
+  controls.maxDistance = REACH * now.k;
+  const s = new THREE.Spherical().setFromVector3(camera.position.clone().sub(controls.target));
+  s.radius = Math.min(s.radius / was.k * now.k, controls.maxDistance);
+  s.makeSafe();
+  glide = { to: new THREE.Vector3().setFromSpherical(s).add(seat), target: seat, t: 0, from: camera.position.clone(), aim: controls.target.clone(), yaw: actor.rotation.y, turn: near(yaw - actor.rotation.y) };
+  const half = Math.max(2.5, sizeOf(state)[0] + 0.8, sizeOf(state)[1]);
+  Object.assign(sun.shadow.camera, { left: -half, right: half, top: half + 0.5, bottom: -half });
+  sun.shadow.camera.updateProjectionMatrix();
+}
+function limitCamera() {
+  controls.target.y = Math.max(controls.target.y, FLOOR_GAP);
+  const d = camera.position.distanceTo(controls.target);
+  controls.maxPolarAngle = Math.acos(THREE.MathUtils.clamp((FLOOR_GAP - controls.target.y) / d, -1, 1));
+}
+function nudge(turn, tilt, zoom) {
+  glide = null;
+  yaw += turn;
+  const s = new THREE.Spherical().setFromVector3(camera.position.clone().sub(controls.target));
+  s.radius = THREE.MathUtils.clamp(s.radius * zoom, controls.minDistance, controls.maxDistance);
+  s.phi = THREE.MathUtils.clamp(s.phi + tilt, 0.001, controls.maxPolarAngle);
+  camera.position.setFromSpherical(s).add(controls.target);
+}
+controls.addEventListener('start', () => { if (glide) yaw = actor.rotation.y; glide = null; });
+// one drag does one thing: the first few pixels choose turning (left-right) or tilting (up-down) until release
+const fingers = new Map(), AXIS_AFTER = 5;
+let axis = null, tilt = 0;
+canvas.addEventListener('pointerdown', (e) => {
+  if (e.button !== 0) return;
+  fingers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+  canvas.setPointerCapture(e.pointerId);
+  axis = fingers.size > 1 ? 'none' : null;
+});
+canvas.addEventListener('pointermove', (e) => {
+  const from = fingers.get(e.pointerId);
+  // two fingers zoom and move; a drag with a modifier key moves
+  if (!from || axis === 'none' || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  const dx = e.clientX - from.x, dy = e.clientY - from.y;
+  if (!axis) {
+    if (Math.hypot(dx, dy) < AXIS_AFTER) return;
+    axis = Math.abs(dx) >= Math.abs(dy) ? 'turn' : 'tilt';
+    if (glide) { yaw = actor.rotation.y; glide = null; }
+  }
+  const angle = 2 * Math.PI / canvas.clientHeight;
+  if (axis === 'turn') yaw += dx * angle; else tilt -= dy * angle;
+  fingers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+});
+function easeTilt(dt) {
+  if (Math.abs(tilt) < 1e-5) return;
+  const step = tilt * (1 - Math.exp(-dt / 45)), s = new THREE.Spherical().setFromVector3(camera.position.clone().sub(controls.target));
+  const want = s.phi + step;
+  s.phi = THREE.MathUtils.clamp(want, 0.001, Math.max(0.001, controls.maxPolarAngle));
+  // at a limit the rest of the push is dropped, so dragging back responds at once
+  tilt = s.phi === want ? tilt - step : 0;
+  camera.position.setFromSpherical(s).add(controls.target);
+}
+for (const t of ['pointerup', 'pointercancel']) addEventListener(t, (e) => fingers.delete(e.pointerId));
+
+/* ---------- frame ---------- */
+function size() {
+  const w = canvas.clientWidth, h = canvas.clientHeight, r = Math.min(devicePixelRatio, 2);
+  if (canvas.width !== Math.round(w * r) || canvas.height !== Math.round(h * r)) {
+    renderer.setPixelRatio(r);
+    renderer.setSize(w, h, false);
+    // small screens: frame the character above the floating controls and let the scene run on underneath them
+    framed = STACKED.matches ? Math.max(80, h - document.querySelector('.vbar').offsetHeight - 8) : h;
+  }
+  frameCamera();
+}
+// small screens have no preview: with the Export tab open the view itself shows the whole picture, marked by a frame
+const cropping = () => STACKED.matches && !$('pane-export').hidden;
+function frameCamera() {
+  const w = canvas.clientWidth, h = canvas.clientHeight;
+  const crop = cropping(), tall = crop ? Math.min(framed, w / picture.shape) : framed, wide = crop ? tall * picture.shape : w, left = (w - wide) / 2, top = (framed - tall) / 2, k = tall / framed;
+  camera.aspect = wide / tall;
+  camera.setViewOffset(wide, tall, -left, -top, w, h);
+  outline.value.set(2 * OUTLINE_PX * k / w, 2 * OUTLINE_PX * k / h);
+  $('crop').hidden = !crop;
+  if (crop) Object.assign($('crop').style, { left: `${left}px`, top: `${top}px`, width: `${wide}px`, height: `${tall}px` });
+}
+let prev = performance.now();
+function frame(now) {
+  const dt = Math.min(now - prev, 100);
+  prev = now;
+  size();
+  if (glide) {
+    glide.t = Math.min(1, glide.t + dt / 350);
+    const e = 1 - (1 - glide.t) ** 3;
+    controls.target.lerpVectors(glide.aim, glide.target, e);
+    const a = new THREE.Spherical().setFromVector3(glide.from.clone().sub(glide.aim)), b = new THREE.Spherical().setFromVector3(glide.to.clone().sub(glide.target));
+    camera.position.setFromSphericalCoords(a.radius + (b.radius - a.radius) * e, a.phi + (b.phi - a.phi) * e, 0).add(controls.target);
+    actor.rotation.y = yaw = glide.yaw + glide.turn * e;
+    if (glide.t === 1) glide = null;
+  }
+  actor.rotation.y += (yaw - actor.rotation.y) * (1 - Math.exp(-dt / 45));
+  limitCamera();
+  easeTilt(dt);
+  controls.update();
+  if (playing) {
+    clock += dt;
+    $('seek').value = clock % duration;
+  }
+  $('seek').style.setProperty('--at', $('seek').value / $('seek').max);
+  drawNextCard();
+  pose(clock);
+  if (!$('pane-export').hidden && !STACKED.matches) drawPreview();
+  const restore = cropping() && seeThrough() && hideScene();
+  renderer.render(scene, camera);
+  if (restore) restore();
+  requestAnimationFrame(frame);
+}
+
+// leaves only the character; gives back the function that restores the rest
+function hideScene() {
+  const keep = [scene.background, scene.fog, plain.visible, world], shown = world && world.visible;
+  scene.background = scene.fog = null;
+  plain.visible = false;
+  if (world) world.visible = false;
+  return () => { [scene.background, scene.fog, plain.visible] = keep; if (keep[3]) keep[3].visible = shown; };
+}
+// the picture keeps its own shape whatever the panel's width: same camera and height, more or less of the scene at the sides
+function shapeCamera(W, H) {
+  camera.clearViewOffset();
+  camera.aspect = W / H;
+  camera.updateProjectionMatrix();
+  const k = H / framed;
+  outline.value.set(2 * OUTLINE_PX * k / W, 2 * OUTLINE_PX * k / H);
+}
+// what Download would save right now, drawn in a corner of the main canvas just before the main picture covers it
+const PREVIEW_TALL = 320;
+function drawPreview() {
+  const box = $('preview'), shot = box.firstElementChild, ratio = renderer.getPixelRatio();
+  const tall = Math.min(PREVIEW_TALL, box.clientWidth / picture.shape), W = Math.round(tall * picture.shape), H = Math.round(tall);
+  // a view smaller than the preview: draw smaller, show at the same size
+  const less = Math.min(1, canvas.clientWidth / W, canvas.clientHeight / H), w = Math.floor(W * less), h = Math.floor(H * less), pw = Math.floor(w * ratio), ph = Math.floor(h * ratio), ink = shot.getContext('2d');
+  if (shot.width !== pw || shot.height !== ph) { shot.width = pw; shot.height = ph; }
+  Object.assign(shot.style, { width: `${W}px`, height: `${H}px` });
+  const restore = seeThrough() && hideScene();
+  shapeCamera(W, H);
+  renderer.setScissorTest(true);
+  renderer.setScissor(0, 0, w, h);
+  renderer.setViewport(0, 0, w, h);
+  renderer.render(scene, camera);
+  ink.clearRect(0, 0, pw, ph);
+  ink.drawImage(canvas, 0, canvas.height - ph, pw, ph, 0, 0, pw, ph);
+  renderer.setScissorTest(false);
+  renderer.setViewport(0, 0, canvas.width / ratio, canvas.height / ratio);
+  if (restore) restore();
+  frameCamera();
+}
+async function exportImage(long, clear, type = 'image/png') {
+  const W = Math.round(long * Math.min(1, picture.shape)), H = Math.round(long / Math.max(1, picture.shape));
+  const restore = clear && hideScene();
+  renderer.setPixelRatio(1);
+  renderer.setSize(W, H, false);
+  shapeCamera(W, H);
+  renderer.render(scene, camera);
+  // toBlob takes its copy at once, so the scene can come back before the file is ready
+  const blob = new Promise((ok) => canvas.toBlob(ok, type, 1));
+  if (restore) restore();
+  canvas.width = 0;
+  size();
+  return blob;
+}
+
+/* ---------- preset cards: drawn live, only when they scroll into view ---------- */
+const SHOT = 320, drawn = new Map(), ready = [];
+const cardCamera = (aspect, from, to, fov = 35) => { const c = new THREE.PerspectiveCamera(fov, aspect, 0.05, 50); c.position.set(...from); c.lookAt(...to); return c; };
+// how each kind of card is taken; hair and face cards have no floor and no wall
+const TAKES = {
+  preset: { wide: SHOT, tall: SHOT, camera: cardCamera(1, [0, 1.25, 3.2], [0, 0.95, 0]) },
+  hair: { wide: 200, tall: 240, plain: true, camera: cardCamera(200 / 240, [0.45, 1.36, 2.1], [0, 1.2, 0], 20) },
+  person: { wide: 200, tall: 240, plain: true, camera: cardCamera(200 / 240, [0.35, 1.1, 5.2], [0, 0.86, 0], 22) },
+  face: { wide: 200, tall: 200, plain: true, camera: cardCamera(1, [0, 1.22, 1.12], [0, 1.19, 0], 20) },
+};
+// a preset card steps back for a mount
+function cardFor(s) {
+  const { aim, k } = frameOf(s);
+  return k === 1 && !rideOf(s) ? TAKES.preset.camera : cardCamera(1, [0, aim + 0.3 * k, 3.4 * k], [0, aim, 0]);
+}
+let seen = null;
+function watchCards() {
+  if (seen) seen.disconnect();
+  seen = new IntersectionObserver((all) => { for (const e of all) { e.target.dataset.near = e.isIntersecting ? 1 : ''; if (e.isIntersecting) loadCard(e.target); } }, { root: $('pane-preset'), rootMargin: '120px 0px' });
+  for (const pic of $('presets').querySelectorAll('.vpic')) if (!pic.querySelector('canvas')) seen.observe(pic);
+}
+async function loadCard(pic) {
+  if (pic.dataset.busy) return;
+  pic.dataset.busy = 1;
+  let again = false;
+  // cards that only fly past in a quick scroll load nothing
+  await new Promise((r) => setTimeout(r, 70));
+  if (!pic.isConnected || !pic.dataset.near) { delete pic.dataset.busy; return; }
+  try {
+    const key = pic.dataset.key, look = pic.look ? pic.look() : decode(pic.dataset.code).state, [list, rooms] = await Promise.all([loadParts(look), loadRooms(look)]);
+    // scrolled away or redrawn while it loaded
+    if (pic.isConnected && pic.dataset.near && pic.dataset.key === key) ready.push({ pic, key, look, list, rooms });
+    else if (pic.isConnected && pic.dataset.near) again = true;
+  } catch (e) { console.error(e); }
+  delete pic.dataset.busy;
+  if (again) loadCard(pic);
+}
+// one card a frame, in a corner of the main canvas just before the main picture covers it
+function drawNextCard() {
+  let next;
+  do next = ready.shift(); while (next && (!next.pic.isConnected || !next.pic.dataset.near || next.pic.dataset.key !== next.key));
+  if (!next) return;
+  const { pic, look, list, rooms } = next, take = TAKES[pic.dataset.take || 'preset'], ratio = renderer.getPixelRatio(), less = Math.min(1, canvas.width / take.wide, canvas.height / take.tall), W = Math.floor(take.wide * less), H = Math.floor(take.tall * less), was = [scene.background, plain.visible, world && world.visible, outline.value.clone()];
+  const group = new THREE.Group(), room = new THREE.Group();
+  group.scale.setScalar(SCALE);
+  const figure = assemble(list, group);
+  pose(0, figure);
+  for (const x of rooms) room.add(x.clone());
+  placeRoom(room, look);
+  actor.visible = false;
+  if (world) world.visible = false;
+  plain.visible = look.bare && !take.plain;
+  scene.background = look.bare ? null : new THREE.Color(SKY);
+  scene.add(group, room);
+  const shot = take.plain ? take.camera : cardFor(look);
+  outline.value.set(2.2 / W, 2.2 / H);
+  renderer.setScissorTest(true);
+  renderer.setScissor(0, 0, W / ratio, H / ratio);
+  renderer.setViewport(0, 0, W / ratio, H / ratio);
+  renderer.render(scene, shot);
+  const card = el('canvas', { width: W, height: H }), ink = card.getContext('2d');
+  if (!take.plain) { ink.fillStyle = getComputedStyle(document.querySelector('.vstage')).backgroundColor; ink.fillRect(0, 0, W, H); }
+  ink.drawImage(canvas, 0, canvas.height - H, W, H, 0, 0, W, H);
+  group.removeFromParent();
+  room.removeFromParent();
+  takeApart(figure);
+  actor.visible = true;
+  [scene.background, plain.visible] = was;
+  if (world) world.visible = was[2];
+  outline.value.copy(was[3]);
+  renderer.setScissorTest(false);
+  renderer.setViewport(0, 0, canvas.width / ratio, canvas.height / ratio);
+  (take.plain ? drawnHeads : drawn).set(pic.dataset.key, card);
+  if (drawnHeads.size > 160) drawnHeads.delete(drawnHeads.keys().next().value);
+  card.className = 'new';
+  card.onanimationend = () => { card.className = ''; };
+  pic.replaceChildren(card);
+  if (!ready.length) { trim('tex/'); trim('geo/'); }
+  if (!take.plain) seen.unobserve(pic);
+}
+
+/* ---------- state, undo, presets ---------- */
+// the starting hair and face: share codes without a head open with these, so they must never change
+const START_HEAD = [{ hair: 0, tail: -1, hue: 51, face: 1000 }, { hair: 40, tail: -1, hue: 51, face: 1000 }];
+const headOf = (s) => ({ hair: s.hair, tail: s.tail, hue: s.hue, face: s.face });
+const startHead = (s) => JSON.stringify(headOf(s)) === JSON.stringify(START_HEAD[s.gender]);
+const hasHair = (s) => M.hairs[s.gender].some(([h, t]) => h === s.hair && t === s.tail);
+const fresh = (race = 0, gender = 1) => ({ race, gender, ...START_HEAD[gender], wear: starter(gender), party: [], pose: 0, bare: false, wall: ROOM.wall.start, floor: ROOM.floor.start });
+function starter(gender) {
+  const wear = {};
+  for (const id of M.chars.find((c) => c.gender === gender).start) wear[M.items[id].slot] = String(id);
+  return wear;
+}
+let state, past = [], future = [], built = null, roomed = null;
+const copy = (s) => ({ ...s, wear: { ...s.wear }, party: [...s.party] });
+function change(edit) {
+  const next = copy(state);
+  edit(next);
+  if (JSON.stringify(next) === JSON.stringify(state)) return;
+  past.push(state);
+  if (past.length > 100) past.shift();
+  future = [];
+  apply(next);
+}
+function apply(next) {
+  const old = state;
+  state = next;
+  if (!old || old.bare !== next.bare || old.wall !== next.wall || old.floor !== next.floor || old.wear.ride !== next.wear.ride) { roomed = setRoom(next); roomed.catch(fail); }
+  if (!old || old.pose !== next.pose) clock = 0;
+  if ((old && old.wear.ride) !== next.wear.ride) { reframe(old); clock = 0; if (!old) look('front', true); }
+  const body = build(next);
+  body.catch(fail);
+  built = Promise.all([body, roomed]);
+  const note = built;
+  $('loading').hidden = false;
+  built.catch(() => {}).then(() => { if (note === built) $('loading').hidden = true; });
+  draw();
+  // the address always opens the look on screen; browsers may refuse very frequent updates
+  if (old) try { history.replaceState(null, '', '#' + encode(next)); } catch { /* the next change catches up */ }
+}
+function step(from, to) { if (from.length) { to.push(state); apply(from.pop()); } }
+function fail(e) { console.error(e); say('Some files did not load. Check your connection and try again.'); }
+
+function wearItem(s, id) {
+  const it = M.items[id];
+  for (const [slot, other] of Object.entries(s.wear)) {
+    const o = M.items[other];
+    if ((it.covers || []).includes(slot) || (o.covers || []).includes(it.slot)) delete s.wear[slot];
+  }
+  s.wear[it.slot] = id;
+}
+function clean(s) { for (const [slot, id] of Object.entries(s.wear)) if (!M.items[id] || !canWear(M.items[id], s)) delete s.wear[slot]; return s; }
+
+// undefined: a code from before the rooms, which gets the starting room; 0: no room
+function roomOf(wall, floor) {
+  const pick = (kind, n) => { const id = n + ROOM[kind].first - 1; return M.rooms[kind].some((x) => x.id === id) ? id : ROOM[kind].start; };
+  return { bare: wall === 0, wall: pick('wall', wall), floor: pick('floor', floor) };
+}
+const whoCode = (s) => ({ race: s.race, gender: s.gender, items: Object.values(s.wear).map(Number), ...(!startHead(s) && { head: headOf(s) }) });
+const encode = (s) => writeGroup({ ...whoCode(s), pose: M.poses[s.pose].n, wall: s.bare ? 0 : s.wall - ROOM.wall.first + 1, floor: s.bare ? 0 : s.floor - ROOM.floor.first + 1 },
+  seated(s).filter(([, who]) => who).map(([seat, who]) => ({ seat, ...whoCode(who) })));
+// takes a link, a bare code or the name of a saved picture
+function decode(text) {
+  const code = text.trim().replace(/^.*#(look=)?/, '').replace(/^.*eco_/, '').replace(/( ?\(\d+\))?\.(png|jpe?g|webp)$/i, '');
+  if (code.startsWith('WzE')) try { return decodeOld(code); } catch { /* a new code can start the same way */ }
+  const { look, party } = readGroup(code), s = { ...whoFrom(look), pose: Math.max(0, M.poses.findIndex((x) => x.n === look.pose)), ...roomOf(look.wall, look.floor), party: [] };
+  const seats = seatsOf(s);
+  for (const p of party) if (seats.includes(p.seat)) s.party[seats.indexOf(p.seat)] = personOf(whoFrom(p));
+  // no gaps: an empty seat is null, as it is after a passenger is removed
+  s.party = Array.from(s.party, (p) => p || null);
+  return { state: s, name: '' };
+}
+function whoFrom({ race, gender, items, head }) {
+  const s = { race, gender, ...START_HEAD[gender], wear: {} };
+  if (head && hasHair({ gender, ...head })) Object.assign(s, { hair: head.hair, tail: head.tail });
+  if (head && M.hues.some(([h]) => h === head.hue)) s.hue = head.hue;
+  if (head && eyeOf(head.face)) s.face = head.face;
+  // as it was made: no item pushes out another here, so a code never changes when the rules for picking items do
+  for (const n of items) { const id = M.same[n] || n; if (M.items[id]) s.wear[M.items[id].slot] = String(id); }
+  return clean(s);
+}
+// codes made before the short form
+function decodeOld(code) {
+  const a = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(code.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0))));
+  const int = (v, n) => (Number.isInteger(v) && v >= 0 && v < n ? v : 0);
+  if (!Array.isArray(a) || a[0] !== 1 || !Array.isArray(a[5])) throw new Error('bad code');
+  const s = { race: int(a[1], 4), gender: int(a[2], 2), ...START_HEAD[int(a[2], 2)], pose: int(a[3], M.poses.length), ...roomOf(a[4] ? undefined : 0), wear: {}, party: [] };
+  for (const n of a[5].slice(0, 20)) { const id = M.same[n] || n; if (M.items[id]) wearItem(s, String(id)); }
+  return { state: clean(s), name: String(a[6] || '').slice(0, NAME_MAX) };
+}
+const KEY = 'eco-viewer-presets';
+// { id, name, code }; kept in memory, `opened` is the id of the one on screen
+let presets = [], opened = null;
+const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+function readPresets() {
+  let list;
+  try { list = JSON.parse(localStorage.getItem(KEY)); } catch { /* blocked or damaged: start empty */ }
+  presets = (Array.isArray(list) ? list : []).filter((p) => p && typeof p.code === 'string' && typeof p.name === 'string').map(({ id, name, code }) => ({ id: id || newId(), name, code }));
+}
+function writePresets() {
+  try { localStorage.setItem(KEY, JSON.stringify(presets)); } catch { say('Your browser is blocking storage, so presets can\'t be saved.'); }
+  drawPresets();
+}
+const sameLook = (code, look = state) => { try { return encode(decode(code).state) === encode(look); } catch { return false; } };
+const findOpened = () => { opened = (presets.find((p) => sameLook(p.code)) || {}).id || null; };
+const nameTaken = (name, id) => presets.some((p) => p.id !== id && p.name.trim().toLowerCase() === name.trim().toLowerCase());
+function freeName(base, from) { let n = from; while (nameTaken(`${base} ${n}`)) n++; return `${base} ${n}`; }
+function addPreset(name) {
+  const p = { id: newId(), name, code: encode(state) };
+  presets.push(p);
+  opened = p.id;
+  writePresets();
+  $('presets').lastChild.scrollIntoView({ block: 'nearest' });
+}
+
+/* ---------- panels ---------- */
+function removeButton(it, act) {
+  const b = el('button', { type: 'button', className: 'vremove', title: `Remove ${it.name}`, onclick: act });
+  b.setAttribute('aria-label', b.title);
+  b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+  return b;
+}
+// the worn item that also takes this slot, such as a dress for Bottom or a two-handed weapon for Left hand
+const coveredBy = (slot) => Object.values(state.wear).find((id) => (M.items[id].covers || []).includes(slot));
+let slotShown = 'upper', sayTimer;
+function say(text) { $('toast').textContent = text; $('toast').hidden = false; clearTimeout(sayTimer); sayTimer = setTimeout(() => { $('toast').hidden = true; }, 3500); }
+// the game's own race and gender marks, at twice their pixel size
+function mark(name) {
+  const [w, h] = M.marks[name];
+  return el('img', { alt: '', src: `${ASSETS}icon/${name}.webp`, className: 'vmark', width: w * 2, height: h * 2 });
+}
+function chips(box, items, active, pick) {
+  box.replaceChildren(...items.map(([v, label, icon]) => { const b = el('button', { type: 'button', className: 'vchip', textContent: label }); if (icon) b.prepend(mark(icon)); b.setAttribute('aria-pressed', v === active); b.onclick = () => pick(v); return b; }));
+}
+let posesDrawn = null;
+function drawPoses() {
+  const riding = !!rideOf(state);
+  if (posesDrawn !== riding) {
+    posesDrawn = riding;
+    const groups = new Map(), rank = (g) => `${['Basic', 'Emotes'].indexOf(g) < 0 ? 2 : ['Basic', 'Emotes'].indexOf(g)} ${g}`;
+    M.poses.forEach((p, i) => {
+      if (riding && !(p.by && p.n <= 25)) return;
+      if (!groups.has(p.group)) groups.set(p.group, el('optgroup', { label: p.group }));
+      groups.get(p.group).append(el('option', { value: i, textContent: riding ? p.name.replace(' 1', '') : p.name }));
+    });
+    $('pose').replaceChildren(...(riding ? groups.get('Basic').children : [...groups].sort((a, b) => order.compare(rank(a[0]), rank(b[0]))).map(([, g]) => g)));
+  }
+  $('pose').value = riding ? M.poses.findIndex((p) => p.by && p.n === rideCol(state)) : state.pose;
+}
+function draw() {
+  chips($('race'), RACES.map((r, i) => [i, r, `race-${i}`]), state.race, (v) => change((s) => { s.race = v; clean(s); }));
+  chips($('gender'), [[0, 'Male', 'gender-0'], [1, 'Female', 'gender-1']], state.gender, (v) => change((s) => {
+    const { ride, ...worn } = s.wear, was = JSON.stringify(starter(s.gender)) === JSON.stringify(worn);
+    const plainHair = s.hair === START_HEAD[s.gender].hair && s.tail === START_HEAD[s.gender].tail;
+    s.gender = v;
+    if (plainHair || !hasHair(s)) Object.assign(s, { hair: START_HEAD[v].hair, tail: START_HEAD[v].tail });
+    if (was) { s.wear = starter(v); if (ride) s.wear.ride = ride; }
+    clean(s);
+  }));
+  drawPoses();
+  drawHeads();
+  drawRoom();
+  $('undo').disabled = !past.length;
+  $('redo').disabled = !future.length;
+  drawGear();
+  drawRide();
+  markPresets();
+}
+const icon = (it) => (!it.icon ? el('span', { className: 'vnoicon' }) : el('img', { src: `${ASSETS}${M.file('icon/' + it.icon)}.webp`, alt: '', width: 32, height: 32, loading: 'lazy' }));
+// brings the chosen item into view; `top` is for a newly opened list, which otherwise starts from its first item
+function showPicked(list, top) {
+  const own = getComputedStyle(list).overflowY === 'auto', view = own ? list : list.closest('.vpane'), bar = own ? null : view.querySelector('.vkeep');
+  if (top) view.scrollTop = own ? 0 : Math.min(view.scrollTop, bar.offsetTop);
+  const item = list.querySelector('[aria-pressed=true]');
+  if (!item) return;
+  const box = view.getBoundingClientRect(), at = item.getBoundingClientRect(), from = bar ? Math.max(box.top, bar.getBoundingClientRect().bottom) : box.top;
+  // a chosen card in the first row needs no scrolling in a list that just opened: the search above it stays in view
+  if (!own && !view.scrollTop && at.top - list.getBoundingClientRect().top < 10) return;
+  if (at.top < from || at.bottom > box.bottom) {
+    const free = box.top + (bar ? bar.offsetHeight : 0);
+    // too tall for the space left: its top edge shows, not its middle
+    view.scrollTop += Math.min(at.top - free - 6, (at.top + at.bottom) / 2 - (free + box.bottom) / 2);
+  }
+}
+/* ---------- hair and face: cards drawn live in the chosen colour ---------- */
+const PARTS = [['body', 'Body', 'Race and gender'], ['hair', 'Hair', 'Hair style'], ['dye', 'Dye', 'Hair color'], ['face', 'Face', 'Face'], ['eyes', 'Eyes', 'Eye color']], drawnHeads = new Map();
+let partShown = 'body', headsDrawn = '', headsSeen = null;
+const thumbs = {};
+// neighbouring colours sit together: by hue, then the greys from dark to light
+function hueOrder(c) {
+  const [r, g, b] = [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16) / 255), hsl = new THREE.Color(r, g, b).getHSL({}, THREE.LinearSRGBColorSpace);
+  return hsl.s < 0.17 ? 10 + hsl.l : (hsl.h + 0.06) % 1;
+}
+const faceOf = (id) => M.faces.find((f) => f.eyes.some((e) => e[0] === id));
+// the same eye colour on another face; faces with fewer colours get the closest one
+function eyeAt(f, id) {
+  const now = faceOf(id), at = now.eyes.findIndex((e) => e[0] === id);
+  if (now.eyes.length === f.eyes.length) return f.eyes[at][0];
+  const rgb = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)), a = rgb(now.eyes[at][2]);
+  const far = (e) => rgb(e[2]).reduce((sum, v, i) => sum + (v - a[i]) ** 2, 0);
+  return f.eyes.reduce((best, e) => (far(e) < far(best) ? e : best))[0];
+}
+function headCard(pic, key) {
+  if (pic.dataset.key === key) return;
+  // the last picture stays until the new one is ready
+  pic.dataset.key = key;
+  headsSeen.unobserve(pic);
+  headsSeen.observe(pic);
+}
+function copyOf(from) {
+  const to = el('canvas', { width: from.width, height: from.height });
+  to.getContext('2d').drawImage(from, 0, 0);
+  return to;
+}
+// a canvas can only be in one place: a second card of the same character gets a copy
+function showKept(pic, kept) { pic.replaceChildren(kept.isConnected && kept.parentElement !== pic ? copyOf(kept) : kept); }
+// in view: its kept picture, or a new one. Out of view: lets go of it, so hundreds of cards don't fill the memory
+function headSeen(all) {
+  for (const { target: pic, isIntersecting } of all) {
+    pic.dataset.near = isIntersecting ? 1 : '';
+    if (!isIntersecting) { pic.replaceChildren(); continue; }
+    const kept = drawnHeads.get(pic.dataset.key);
+    if (kept) showKept(pic, kept); else loadCard(pic);
+  }
+}
+function drawParts() {
+  const base = { ...fresh(0, state.gender), bare: true }, eye = eyeOf(state.face)[2], hue = M.hues.find(([h]) => h === state.hue)[2];
+  if (!$('parts').children.length) {
+    headsSeen = new IntersectionObserver(headSeen, { root: $('pane-character'), rootMargin: '120px 0px' });
+    $('parts').replaceChildren(...PARTS.map(([k, label, title]) => {
+      const pic = el('span', { className: { hair: 'vthumb vpic', face: 'vthumb vpic', dye: 'vdot', eyes: 'vdot' }[k] || 'vrace' });
+      if (k === 'hair' || k === 'face') pic.dataset.take = k;
+      thumbs[k] = pic;
+      const b = el('button', { type: 'button', className: 'vpart', title, onclick: () => { partShown = k; drawHeads(); $('pane-character').scrollTop = 0; if (k === 'hair' || k === 'face') showPicked($('heads')); } }, pic, el('span', { textContent: label }));
+      b.setAttribute('aria-label', title);
+      return b;
+    }));
+  }
+  PARTS.forEach(([k], i) => $('parts').children[i].setAttribute('aria-pressed', k === partShown));
+  thumbs.body.replaceChildren(mark(`race-${state.race}`));
+  thumbs.dye.style.setProperty('--c', hue);
+  thumbs.eyes.style.setProperty('--c', eye);
+  for (const k of ['hair', 'face']) {
+    const now = headOf(state);
+    thumbs[k].look = () => ({ ...base, ...now });
+    headCard(thumbs[k], `${k} now ${state.gender} ${Object.values(now).join(' ')}`);
+  }
+}
+function drawHues() {
+  const dye = partShown === 'dye', field = dye ? 'hue' : 'face';
+  const colours = dye ? M.hues.map(([h, name, c]) => [h, name, c]).sort((a, b) => hueOrder(a[2]) - hueOrder(b[2])) : faceOf(state.face).eyes.map(([id, , c], i) => [id, `Eye color ${i + 1}`, c]);
+  const held = document.activeElement.parentElement === $('hues') ? [...$('hues').children].indexOf(document.activeElement) : -1;
+  const named = (name) => { $('huename').textContent = name; }, now = () => named(colours.find(([v]) => v === state[field])[1]);
+  $('huename').hidden = !dye;
+  now();
+  $('hues').setAttribute('aria-label', dye ? 'Hair color' : 'Eye color');
+  $('hues').replaceChildren(...colours.map(([v, name, c]) => {
+    const b = el('button', { type: 'button', className: 'vhue', title: dye ? '' : name, onclick: () => change((s) => { s[field] = v; }) });
+    b.onpointerenter = (e) => { if (e.pointerType === 'mouse') named(name); };
+    b.onpointerleave = now;
+    b.setAttribute('aria-label', name);
+    b.setAttribute('aria-pressed', state[field] === v);
+    b.style.setProperty('--c', c);
+    return b;
+  }));
+  if (held >= 0 && $('hues').children[held]) $('hues').children[held].focus({ preventScroll: true });
+}
+function drawHeads() {
+  drawParts();
+  const hair = partShown === 'hair', cards = hair || partShown === 'face', hues = partShown === 'dye' || partShown === 'eyes';
+  $('body').hidden = partShown !== 'body';
+  $('huebox').hidden = !hues;
+  $('heads').hidden = !cards;
+  $('hairbox').hidden = !hair;
+  if (hues) drawHues();
+  if (!cards) return;
+  const q = hair ? $('findhair').value.trim().toLowerCase() : '', key = `${partShown} ${state.gender} ${q}`;
+  $('unfindhair').hidden = !$('findhair').value;
+  if (headsDrawn !== key) {
+    headsDrawn = key;
+    for (const b of $('heads').children) if (b.now) headsSeen.unobserve(b.firstChild);
+    const base = { ...fresh(0, state.gender), bare: true };
+    $('heads').className = `vheads ${partShown}`;
+    const named = (x, i) => [x, (hair ? x[2] : x.name) || `${hair ? 'Hair' : 'Face'} ${i + 1}`];
+    const rows = (hair ? M.hairs[state.gender] : M.faces).map(named).filter(([, name]) => name.toLowerCase().includes(q));
+    fill($('heads'), rows, ([x, name]) => {
+      const pic = el('span', { className: 'vpic' }), b = el('button', { type: 'button', className: 'vlook', title: name }, pic);
+      b.setAttribute('aria-label', name);
+      pic.dataset.take = partShown;
+      if (hair) {
+        b.now = () => state.hair === x[0] && state.tail === x[1];
+        pic.keyNow = () => `h${state.gender} ${x[0]} ${x[1]} ${state.hue}`;
+        pic.look = () => ({ ...base, hair: x[0], tail: x[1], hue: state.hue, face: state.face });
+        b.onclick = () => change((s) => { s.hair = x[0]; s.tail = x[1]; });
+      } else {
+        const own = () => eyeAt(x, state.face);
+        b.now = () => x === faceOf(state.face);
+        pic.keyNow = () => `f${state.gender} ${own()} ${state.hair} ${state.tail} ${state.hue}`;
+        pic.look = () => ({ ...base, ...headOf(state), face: own() });
+        b.onclick = () => change((s) => { s.face = own(); });
+      }
+      headCard(pic, pic.keyNow());
+      return b;
+    }, ([x]) => (hair ? state.hair === x[0] && state.tail === x[1] : x === faceOf(state.face)));
+    if (!rows.length) $('heads').append(el('p', { className: 'vnone', textContent: 'No hair styles found.' }));
+  }
+  for (const b of $('heads').children) {
+    if (!b.now) continue;
+    b.setAttribute('aria-pressed', b.now());
+    headCard(b.firstChild, b.firstChild.keyNow());
+  }
+}
+/* ---------- ride: the mount, then who sits on it ---------- */
+// 'mount', 'rider' or the place of a passenger in state.party
+let seatShown = 'mount', ridesDrawn = '', ridersSeen = null;
+const whoKey = (who) => writeCode({ ...whoCode(who), pose: 0, wall: 0, floor: 0 });
+const standing = (who) => ({ ...who, party: [], pose: 0, bare: true, wall: ROOM.wall.start, floor: ROOM.floor.start });
+function whoPicture(who, take) {
+  const pic = el('span', { className: take === 'hair' ? 'vthumb vpic' : 'vpic' });
+  pic.dataset.take = take;
+  pic.look = () => standing(who);
+  const key = `${take} ${whoKey(who)}`, kept = drawnHeads.get(key);
+  pic.dataset.key = key;
+  if (kept) showKept(pic, kept);
+  ridersSeen.observe(pic);
+  return pic;
+}
+function sit(s, who, at) {
+  if (at === 'rider') { const { ride } = s.wear; Object.assign(s, copy({ ...who, party: s.party })); if (ride) s.wear.ride = ride; return; }
+  while (s.party.length < at) s.party.push(null);
+  s.party[at] = who;
+}
+function drawRide() {
+  if ($('pane-ride').hidden) return;
+  if (!ridersSeen) ridersSeen = new IntersectionObserver(headSeen, { root: $('pane-ride'), rootMargin: '120px 0px' });
+  const ride = rideOf(state), mount = M.items[state.wear.ride], tiles = [['mount', 'Mount']];
+  if (ride && !ride.hidden) tiles.push(['rider', 'Rider']);
+  seated(state).forEach(([n], i) => tiles.push([i, SEAT_NAMES[n]]));
+  if (!tiles.some(([k]) => k === seatShown)) seatShown = 'mount';
+  const slid = $('seats').scrollLeft, clear = $('unride'), cleared = document.activeElement === clear, focused = [...$('seats').querySelectorAll('.vslot')].findIndex((x) => x.contains(document.activeElement));
+  const boxes = tiles.map(([k, label]) => {
+    const who = k === 'rider' ? personOf(state) : k === 'mount' ? null : state.party[k], full = k === 'mount' ? !!mount : !!who;
+    const open = el('button', { type: 'button', className: 'vslotopen', title: k === 'mount' && mount ? mount.name : '' },
+      who ? whoPicture(who, 'hair') : full ? icon(mount) : el('span', { className: 'vslotmark', textContent: k === 'mount' ? '–' : '+' }), el('span', { textContent: label }));
+    open.setAttribute('aria-pressed', k === seatShown);
+    open.setAttribute('aria-label', `${label}${full ? (k === 'mount' ? `: ${mount.name}` : '') : ': empty'}`);
+    open.onclick = () => { seatShown = k; $('findride').value = ''; drawRide(); const now = $('seats').querySelectorAll('.vslot')[tiles.findIndex(([x]) => x === k)]; now.firstChild.focus({ preventScroll: true }); slideTo($('seats'), now); if (k === 'mount') showPicked($('rides'), true); else showPicked($('riders'), true); };
+    const box = el('div', { className: `vslot${full ? ' worn' : ''}${k === 0 ? ' vnewrow' : ''}` }, open);
+    if (full && k !== 'rider') box.append(removeButton({ name: k === 'mount' ? mount.name : `passenger: ${label}` }, () => change((s) => { if (k === 'mount') delete s.wear.ride; else s.party[k] = null; })));
+    return box;
+  }), first = tiles.filter(([k]) => typeof k === 'string').length;
+  $('seats').replaceChildren(...boxes.slice(0, first), clear, ...boxes.slice(first));
+  $('seats').scrollLeft = slid;
+  clear.disabled = !mount;
+  if (focused >= 0) boxes[Math.min(focused, boxes.length - 1)].firstChild.focus({ preventScroll: true });
+  else if (cleared) (clear.disabled ? boxes[0].firstChild : clear).focus({ preventScroll: true });
+  const mounts = seatShown === 'mount';
+  // the search stays in its place and looks through the list below it
+  const what = mounts ? 'mounts' : 'presets';
+  $('findride').placeholder = `Search ${what}`;
+  $('findride').setAttribute('aria-label', `Search ${what} by name`);
+  $('findride').disabled = !mounts && !presets.length;
+  $('unfindride').hidden = !$('findride').value;
+  $('seatcount').hidden = $('rides').hidden = !mounts;
+  $('riders').hidden = mounts || !presets.length;
+  $('noriders').hidden = mounts || !!presets.length;
+  if (mounts) drawMounts(); else drawRiders();
+}
+function drawMounts() {
+  const q = $('findride').value.trim().toLowerCase(), many = +$('seatcount').value, key = JSON.stringify([q, many, state.race, state.gender]);
+  if (key !== ridesDrawn) {
+    ridesDrawn = key;
+    const count = (id) => 1 + Object.keys(M.rides[id].seats).length;
+    const rows = Object.keys(M.rides).map((id) => [id, M.items[id]]).filter(([id, it]) => it.find.includes(q) && canWear(it, state) && (!many || count(id) === many)).sort((a, b) => order.compare(a[1].name, b[1].name));
+    fill($('rides'), rows, ([id, it]) => {
+      const name = el('span', { textContent: it.name }), b = el('button', { type: 'button', className: 'vitem' }, icon(it), name);
+      if (count(id) > 1) b.append(el('span', { className: 'vseats', textContent: `${count(id)} seats` }));
+      b.onpointerenter = () => { b.title = cut(name) ? it.name : ''; };
+      b.now = () => state.wear.ride === id;
+      b.onclick = () => change((s) => { if (s.wear.ride === id) delete s.wear.ride; else s.wear.ride = id; });
+      return b;
+    }, ([id]) => state.wear.ride === id, true);
+    if (!rows.length) $('rides').append(el('p', { className: 'vnone', textContent: 'No mounts found.' }));
+  }
+  for (const b of $('rides').children) if (b.now) b.setAttribute('aria-pressed', b.now());
+}
+function drawRiders() {
+  const now = seatShown === 'rider' ? personOf(state) : state.party[seatShown], at = seatShown, key = now && whoKey(now), listed = new Set(), q = $('findride').value.trim().toLowerCase();
+  const held = [...$('riders').children].indexOf(document.activeElement);
+  $('riders').replaceChildren(...presets.flatMap((p) => {
+    if (!p.name.toLowerCase().includes(q)) return [];
+    let who;
+    try { who = personOf(decode(p.code).state); } catch { return []; }
+    // a seat takes only the character: presets that differ in mount, passengers, room or pose are one choice, named after the first
+    const id = whoKey(who);
+    if (listed.has(id)) return [];
+    listed.add(id);
+    const on = id === key, name = el('span', { className: 'vname', textContent: p.name }), b = el('button', { type: 'button', className: 'vlook' }, whoPicture(who, 'person'), name);
+    b.onpointerenter = () => { b.title = cut(name) ? p.name : ''; };
+    b.setAttribute('aria-pressed', on);
+    // like equipment: choosing the same one again takes it off, except the rider
+    b.onclick = () => change((s) => { if (!on) sit(s, who, at); else if (at !== 'rider') s.party[at] = null; });
+    return b;
+  }));
+  if (!$('riders').children.length) $('riders').append(el('p', { className: 'vnone', textContent: 'No presets found.' }));
+  if (held >= 0 && $('riders').children[held]) $('riders').children[held].focus({ preventScroll: true });
+}
+let roomKind = 'wall', roomDrawn = '';
+function drawRoom() {
+  const off = state.bare;
+  let opened = false;
+  $('bare').setAttribute('aria-checked', !off);
+  chips($('roomkind'), Object.entries(ROOM).map(([k, x]) => [k, x.name]), roomKind, (v) => { roomKind = v; drawRoom(); });
+  // the pictures stay in place while only the choice changes
+  if (roomDrawn !== roomKind) {
+    roomDrawn = roomKind;
+    $('rooms').replaceChildren(...M.rooms[roomKind].map((x) => {
+      const b = el('button', { type: 'button', className: 'vroom' }, el('img', { src: `${ASSETS}${M.file('room/' + x.id)}.webp`, alt: '', width: 240, height: 160, loading: 'lazy' }), el('span', { textContent: x.name }));
+      b.dataset.id = x.id;
+      b.onclick = () => change((s) => { s[roomKind] = x.id; });
+      return b;
+    }));
+    opened = true;
+  }
+  for (const b of $('rooms').children) { b.disabled = off; b.setAttribute('aria-pressed', !off && +b.dataset.id === state[roomKind]); }
+  for (const b of $('roomkind').children) { b.disabled = off; if (off) b.setAttribute('aria-pressed', false); }
+  if (opened) showPicked($('rooms'), true);
+}
+let gearDrawn = '';
+const order = new Intl.Collator('en', { numeric: true });
+// long lists: builds the rows around the chosen one, then more each time an end of them comes near.
+// `even`: all rows have one height, so an empty space can stand for the ones above
+const STEP = 90, more = new Map();
+function fill(list, rows, make, chosen, even) {
+  const at = rows.findIndex(chosen), above = el('i', { className: 'vend' }), end = el('i', { className: 'vend' }), columns = getComputedStyle(list).gridTemplateColumns.split(' ').length;
+  let first = even && at > STEP ? Math.floor((at - 40) / columns) * columns : 0, last = first;
+  if (more.has(list)) more.get(list).disconnect();
+  const build = (from, to) => rows.slice(from, to).map((row) => { const b = make(row); b.setAttribute('aria-pressed', b.now()); return b; });
+  const down = (to) => { end.before(...build(last, to)); last = to; if (last >= rows.length) end.remove(); };
+  const up = (from) => { above.after(...build(from, first)); first = from; if (first) lift(); else above.remove(); };
+  const lift = () => { const [x, y] = [list.querySelector('button'), parseFloat(getComputedStyle(list).rowGap)]; above.style.height = `${first / columns * (x.offsetHeight + y) - y}px`; };
+  const watch = new IntersectionObserver((all) => {
+    for (const { target, isIntersecting } of all) {
+      if (!isIntersecting || !target.isConnected) continue;
+      if (target === end) down(last + STEP); else up(Math.max(0, first - Math.floor(STEP / columns) * columns));
+      // still in sight after adding: look again
+      if (target.isConnected) { watch.unobserve(target); watch.observe(target); }
+    }
+  }, { root: getComputedStyle(list).overflowY === 'auto' ? list : list.closest('.vpane'), rootMargin: '900px 0px' });
+  more.set(list, watch);
+  list.replaceChildren(...(first ? [above] : []), end);
+  down(Math.max(first + STEP, at + 40));
+  if (first) lift();
+  for (const x of [above, end]) if (x.isConnected) watch.observe(x);
+}
+function drawGear() {
+  const slid = $('slots').scrollLeft;
+  const strip = $('strip');
+  $('slots').replaceChildren(...SLOTS.map(([slot, name]) => {
+    const id = state.wear[slot], from = id ? null : coveredBy(slot), it = M.items[id || from];
+    const open = el('button', { type: 'button', className: 'vslotopen', title: it ? (from ? `Part of ${it.name}` : it.name) : '' }, it ? (it.icon ? icon(it) : el('span', { className: 'vslotmark', textContent: '✓' })) : el('span', { className: 'vslotmark', textContent: '–' }), el('span', { textContent: name }));
+    open.setAttribute('aria-pressed', slot === slotShown);
+    open.setAttribute('aria-label', it ? `${name}: ${from ? 'part of ' : ''}${it.name}` : `${name}: empty`);
+    open.onclick = () => { slotShown = slot; $('find').value = ''; drawGear(); const now = $('slots').children[SLOTS.findIndex(([k]) => k === slot)]; now.firstChild.focus({ preventScroll: true }); slideTo($('slots'), now); showPicked($('gear'), true); };
+    const box = el('div', { className: 'vslot' }, open);
+    if (from) box.classList.add('covered');
+    if (id) {
+      box.classList.add('worn');
+      const off = removeButton(it, () => { change((s) => { delete s.wear[slot]; }); $('slots').children[SLOTS.findIndex(([k]) => k === slot)].firstChild.focus({ preventScroll: true }); });
+      box.append(off);
+    }
+    return box;
+  }), strip);
+  strip.disabled = !SLOTS.some(([slot]) => state.wear[slot]);
+  $('slots').scrollLeft = slid;
+  const q = $('find').value.trim().toLowerCase(), job = $('job').value;
+  $('unfind').hidden = !$('find').value;
+  // drawn when its tab opens
+  if ($('pane-equipment').hidden) return;
+  // a covered slot lists the item that covers it first, so its name and a way to take it off are there too
+  const cover = q ? null : coveredBy(slotShown), key = JSON.stringify([q || slotShown, job, state.race, state.gender, cover]);
+  if (key !== gearDrawn) {
+    gearDrawn = key;
+    const rows = Object.entries(M.items).filter(([id, it]) => (q ? it.slot !== 'ride' && it.find.includes(q) : it.slot === slotShown) && id !== cover && canWear(it, state) && (!job || it.jobs[0] === 'ALL' || it.jobs.includes(job)))
+      .sort((a, b) => order.compare(a[1].name, b[1].name));
+    if (cover) rows.unshift([cover, M.items[cover]]);
+    fill($('gear'), rows, ([id, it]) => {
+      const name = el('span', { textContent: it.name }), b = el('button', { type: 'button', className: 'vitem' }, icon(it), name);
+      b.onpointerenter = () => { b.title = cut(name) ? it.name : ''; };
+      b.now = () => state.wear[it.slot] === id;
+      b.onclick = () => change((s) => { if (state.wear[it.slot] === id) delete s.wear[it.slot]; else wearItem(s, id); });
+      return b;
+    }, ([id, it]) => state.wear[it.slot] === id, true);
+    if (!rows.length) $('gear').append(el('p', { className: 'vnone', textContent: 'No items found.' }));
+  }
+  for (const b of $('gear').children) if (b.now) b.setAttribute('aria-pressed', b.now());
+}
+// is this name cut with …? asked on hover, because the panel's width decides
+const cut = (name) => name.scrollWidth > name.clientWidth || name.scrollHeight > name.clientHeight + 1;
+const NAME_MAX = 100;
+// one dialog for every question: gives the typed text ('' without a text box), or null when closed; `check` returns what is wrong
+function ask({ title, yes, text, hint = '', max = NAME_MAX, danger = false, readOnly = false, swap, check = () => '' }) {
+  const box = $('ask'), input = $('asktext'), typed = text !== undefined;
+  $('asktitle').textContent = title;
+  Object.assign($('askyes'), { textContent: yes, disabled: false });
+  $('askyes').classList.toggle('danger', danger);
+  $('askno').hidden = readOnly;
+  $('askwrong').textContent = '';
+  $('askswap').hidden = !swap;
+  $('askswap').replaceChildren(...(swap ? swap.map(lookPicture) : []));
+  Object.assign(input, { hidden: !typed, value: text || '', placeholder: hint, readOnly });
+  if (max) input.maxLength = max; else input.removeAttribute('maxlength');
+  const ready = () => { $('askwrong').textContent = ''; $('askyes').disabled = typed && !input.value.trim(); };
+  // the box grows with the text; Enter answers instead of starting a new line
+  const grow = () => { input.style.height = 'auto'; input.style.height = `${input.scrollHeight + 2}px`; };
+  input.oninput = () => { if (/[\r\n]/.test(input.value)) input.value = input.value.replace(/[\r\n]+/g, max ? ' ' : ''); ready(); grow(); };
+  input.onkeydown = (e) => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); $('askyes').click(); } };
+  ready();
+  return new Promise((done) => {
+    let answer = null;
+    box.querySelector('form').onsubmit = (e) => {
+      e.preventDefault();
+      const value = typed ? input.value.trim() : '', wrong = typed && !value ? ' ' : check(value);
+      if (wrong) { $('askwrong').textContent = wrong; input.focus(); return; }
+      answer = value;
+      box.close();
+    };
+    $('askno').onclick = () => box.close();
+    let outside = false;
+    box.onpointerdown = (e) => { outside = e.target === box; };
+    box.onclick = (e) => { if (outside && e.target === box) box.close(); };
+    box.onclose = () => done(answer);
+    box.showModal();
+    if (typed) { grow(); input.focus(); input.select(); } else $('askno').focus();
+  });
+}
+// a picture of a look for the dialog: a copy of its card if there is one, otherwise drawn now
+function lookPicture([label, code]) {
+  const pic = el('span', { className: 'vpic' }), key = [...drawn.keys()].find((k) => k.endsWith(` ${code}`));
+  if (key) {
+    pic.append(copyOf(drawn.get(key)));
+  } else {
+    Object.assign(pic.dataset, { code, key: `ask ${code}`, near: 1 });
+    // loads once the dialog is on the page
+    setTimeout(() => loadCard(pic));
+  }
+  return el('figure', {}, pic, el('figcaption', { textContent: label }));
+}
+const askName = (title, text, id) => ask({ title, text, yes: 'Save', hint: 'Preset name', check: (n) => (nameTaken(n, id) ? 'You already have a preset with this name.' : '') });
+const PRESET_ICONS = {
+  Update: 'M4.5 6a1.5 1.5 0 0 1 1.5-1.5h10l3.5 3.5v10a1.5 1.5 0 0 1-1.5 1.5H6A1.5 1.5 0 0 1 4.5 18zM8 4.5v4.5h7V4.5M7.5 19.5v-6h9v6',
+  Rename: 'M4.5 19.5l1-4.2L16.2 4.6a1.6 1.6 0 0 1 2.3 0l.9.9a1.6 1.6 0 0 1 0 2.3L8.7 18.5zM14 6.8l3.2 3.2',
+  Share: 'M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4L12 18.4',
+  Delete: 'M4.5 7h15M9.5 7V4.5h5V7M6.5 7l1 12.5h9l1-12.5M10 10.5v5.5M14 10.5v5.5',
+};
+function drawPresets() {
+  const at = document.activeElement.closest('.vpreset'), part = at && document.activeElement.className.split(' ').pop(), was = at && at.dataset.id;
+  $('presets').replaceChildren(...presets.map((p) => {
+    const act = (name, title, run) => {
+      const b = el('button', { type: 'button', className: `vact ${name.toLowerCase()}`, title, onclick: run });
+      b.setAttribute('aria-label', `${title}: ${p.name}`);
+      b.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${PRESET_ICONS[name]}"/></svg>`;
+      return b;
+    };
+    const pic = el('span', { className: 'vpic' });
+    pic.dataset.code = p.code;
+    pic.dataset.key = `${p.id} ${p.code}`;
+    if (drawn.has(pic.dataset.key)) pic.append(drawn.get(pic.dataset.key));
+    else pic.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11.5a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.5 20.5a7.5 7.5 0 0 1 15 0z"/></svg>';
+    const name = el('span', { className: 'vname', textContent: p.name });
+    const open = el('button', { type: 'button', className: 'vopen' }, pic, name);
+    open.onpointerenter = () => { open.title = cut(name) ? p.name : ''; };
+    open.onclick = () => {
+      let look;
+      try { look = decode(p.code).state; } catch { say('This preset can\'t be read.'); return; }
+      opened = p.id;
+      change((s) => Object.assign(s, look));
+      markPresets();
+    };
+    const row = el('li', { className: 'vpreset' }, open, el('span', { className: 'vacts' },
+      act('Update', 'Replace with the current look', async () => {
+        if (await ask({ title: `Replace ${p.name} with the current look?`, yes: 'Replace', swap: [['Before', p.code], ['After', encode(state)]] }) === null) return;
+        p.code = encode(state);
+        opened = p.id;
+        writePresets();
+        focusPreset(p.id);
+      }),
+      act('Rename', 'Rename', async () => { const n = await askName('Rename preset', p.name, p.id); if (n) { p.name = n; writePresets(); focusPreset(p.id); } }),
+      act('Share', 'Copy link', (e) => share(encode(decode(p.code).state), e.currentTarget)),
+      act('Delete', 'Delete', async () => {
+        if (await ask({ title: `Delete ${p.name}?`, yes: 'Delete', danger: true }) === null) return;
+        presets = presets.filter((x) => x.id !== p.id);
+        if (opened === p.id) opened = null;
+        writePresets();
+        $('keep').focus({ preventScroll: true });
+      })));
+    row.dataset.id = p.id;
+    return row;
+  }));
+  drawRide();
+  if (!presets.length) $('presets').append(el('li', { className: 'vnone', textContent: 'No presets yet.' }));
+  for (const key of drawn.keys()) if (!presets.some((p) => key === `${p.id} ${p.code}`)) drawn.delete(key);
+  watchCards();
+  markPresets();
+  // the rows are new: put the keyboard back where it was
+  if (was) { const row = [...$('presets').children].find((x) => x.dataset.id === was), b = row && row.querySelector('.' + part); if (b && !b.hidden) b.focus({ preventScroll: true }); }
+}
+function focusPreset(id) { const row = [...$('presets').children].find((x) => x.dataset.id === id); if (row) row.firstChild.focus({ preventScroll: true }); }
+// green for the opened preset; every preset that differs from the current look can be replaced with it
+function markPresets() {
+  for (const row of $('presets').querySelectorAll('.vpreset')) {
+    const p = presets.find((x) => x.id === row.dataset.id), on = p.id === opened;
+    row.classList.toggle('on', on);
+    row.firstChild.setAttribute('aria-pressed', on);
+    row.querySelector('.update').hidden = sameLook(p.code);
+  }
+}
+// a short answer right above the button that was pressed
+let tipTimer;
+function tell(button, text) {
+  const tip = $('tip'), hide = () => { clearTimeout(tipTimer); tip.classList.remove('on'); removeEventListener('scroll', hide, true); removeEventListener('resize', hide); };
+  hide();
+  tip.textContent = text;
+  const at = button.getBoundingClientRect(), wide = tip.offsetWidth, left = Math.min(innerWidth - wide - 8, Math.max(8, at.left + at.width / 2 - wide / 2));
+  Object.assign(tip.style, { left: `${left}px`, top: `${Math.max(8, at.top - tip.offsetHeight - 10)}px` });
+  tip.style.setProperty('--point', `${at.left + at.width / 2 - left}px`);
+  tip.classList.add('on');
+  addEventListener('scroll', hide, true);
+  addEventListener('resize', hide);
+  tipTimer = setTimeout(hide, 1800);
+}
+// the button's icon turns into a tick for as long as the answer shows
+const ticks = new WeakMap();
+function tick(button) {
+  clearTimeout(ticks.get(button));
+  button.querySelector('.vtick')?.remove();
+  button.insertAdjacentHTML('beforeend', '<svg class="vtick" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M5 12.5l4.5 4.5L19 7.5"/></svg>');
+  button.classList.add('done');
+  ticks.set(button, setTimeout(() => { button.classList.remove('done'); ticks.set(button, setTimeout(() => button.querySelector('.vtick')?.remove(), 200)); }, 1800));
+}
+async function share(code, button) {
+  const link = location.href.split('#')[0] + '#' + code;
+  try { await navigator.clipboard.writeText(link); tell(button, 'Link copied'); tick(button); } catch { ask({ title: 'Copy this link', text: link, yes: 'Close', max: 0, readOnly: true }); }
+}
+
+/* ---------- panel size: width beside the viewer, height below it on small screens ---------- */
+const SIZE_KEY = 'eco-viewer-panel';
+const LIMITS = { wide: { viewer: 420, side: 400 }, stacked: { viewer: 340, side: 160 } };
+let sideShare = {};
+try { sideShare = JSON.parse(localStorage.getItem(SIZE_KEY)) || {}; } catch { /* storage blocked: the size lasts for this visit */ }
+function splitter() {
+  const app = document.querySelector('.vapp'), bar = $('split'), panel = document.querySelector('.vpanel');
+  const mode = () => (STACKED.matches ? 'stacked' : 'wide');
+  const room = () => (STACKED.matches ? app.clientHeight - bar.offsetHeight : app.clientWidth - bar.offsetWidth);
+  const now = () => (STACKED.matches ? panel.offsetHeight : panel.offsetWidth);
+  const range = () => {
+    const { viewer, side } = LIMITS[mode()], all = room();
+    // a window too small for both minimums is shared in the same proportion
+    return all < viewer + side ? [all * side / (viewer + side), all * side / (viewer + side)] : [side, all - viewer];
+  };
+  const put = () => {
+    app.style.removeProperty('--side');
+    const share = sideShare[mode()], [lo, hi] = range(), want = share > 0 && share < 1 ? share * room() : now();
+    app.style.setProperty('--side', `${Math.round(Math.min(hi, Math.max(lo, want)))}px`);
+    bar.setAttribute('aria-orientation', STACKED.matches ? 'horizontal' : 'vertical');
+    bar.setAttribute('aria-valuemin', Math.round(lo));
+    bar.setAttribute('aria-valuemax', Math.round(hi));
+    bar.setAttribute('aria-valuenow', now());
+  };
+  const keep = () => { try { localStorage.setItem(SIZE_KEY, JSON.stringify(sideShare)); } catch { /* as above */ } };
+  const set = (px) => { const [lo, hi] = range(); sideShare[mode()] = Math.min(hi, Math.max(lo, px)) / room(); put(); };
+  let from = null;
+  bar.onpointerdown = (e) => {
+    if (e.button !== 0) return;
+    from = { at: STACKED.matches ? e.clientY : e.clientX, px: now(), id: e.pointerId };
+    bar.setPointerCapture(e.pointerId);
+    bar.classList.add('held');
+    app.classList.add('sizing');
+  };
+  bar.onpointermove = (e) => { if (from && e.pointerId === from.id) set(from.px + from.at - (STACKED.matches ? e.clientY : e.clientX)); };
+  bar.onpointerup = bar.onpointercancel = () => { if (!from) return; from = null; bar.classList.remove('held'); app.classList.remove('sizing'); keep(); };
+  bar.ondblclick = () => { delete sideShare[mode()]; put(); keep(); };
+  bar.onkeydown = (e) => {
+    const step = { ArrowLeft: 24, ArrowUp: 24, ArrowRight: -24, ArrowDown: -24 }[e.key];
+    if (step) { e.preventDefault(); set(now() + step); keep(); }
+  };
+  addEventListener('resize', put);
+  put();
+}
+
+// a row that scrolls sideways when it does not fit: swipe, wheel or mouse drag, with a fade where there is more
+function slider(row) {
+  row.classList.add('vslide');
+  const edges = () => {
+    row.classList.toggle('before', row.scrollLeft > 1);
+    row.classList.toggle('after', row.scrollLeft < row.scrollWidth - row.clientWidth - 1);
+  };
+  row.addEventListener('scroll', edges, { passive: true });
+  new ResizeObserver(edges).observe(row);
+  new MutationObserver(edges).observe(row, { childList: true });
+  row.addEventListener('wheel', (e) => {
+    if (row.scrollWidth <= row.clientWidth || Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    e.preventDefault();
+    row.scrollLeft += e.deltaY;
+  }, { passive: false });
+  let from = null;
+  row.addEventListener('pointerdown', (e) => { if (e.pointerType === 'mouse' && e.button === 0) from = { x: e.clientX, left: row.scrollLeft, moved: false }; });
+  row.addEventListener('pointermove', (e) => {
+    if (!from) return;
+    if (!from.moved && Math.abs(e.clientX - from.x) < 5) return;
+    // capturing only once it moves keeps a plain click on the button
+    if (!from.moved) { from.moved = true; row.setPointerCapture(e.pointerId); }
+    row.scrollLeft = from.left - (e.clientX - from.x);
+  });
+  for (const t of ['pointerup', 'pointercancel']) addEventListener(t, () => { from = null; });
+  edges();
+}
+function slideTo(row, item) {
+  const a = row.getBoundingClientRect(), b = item.getBoundingClientRect();
+  row.scrollTo({ left: row.scrollLeft + b.left + b.width / 2 - a.left - a.width / 2, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+}
+
+const FORMATS = { png: { name: 'PNG', type: 'image/png', alpha: true }, jpg: { name: 'JPG', type: 'image/jpeg', alpha: false }, webp: { name: 'WebP', type: 'image/webp', alpha: true } };
+// a browser that cannot write WebP (Safari) would hand back a PNG
+if (!document.createElement('canvas').toDataURL('image/webp').startsWith('data:image/webp')) delete FORMATS.webp;
+const SHAPES = [[1, '1:1', 'Square'], [3 / 4, '3:4', 'Portrait'], [4 / 3, '4:3', 'Landscape'], [16 / 9, '16:9', 'Wide']];
+// a file name has a limit of 255: a very long group code leaves the passengers out
+const fileCode = () => { const code = encode(state); return code.length > 240 ? code.split('-')[0] : code; };
+const picture = { shape: 1, size: 1000, format: 'png', clear: false };
+const seeThrough = () => picture.clear && FORMATS[picture.format].alpha;
+function drawExport() {
+  chips($('shape'), SHAPES.map(([v, label]) => [v, label]), picture.shape, (v) => { picture.shape = v; drawExport(); });
+  for (const [i, b] of [...$('shape').children].entries()) { b.title = SHAPES[i][2]; b.setAttribute('aria-label', `${SHAPES[i][2]} ${SHAPES[i][1]}`); }
+  chips($('px'), [[1000, '1000 px'], [2000, '2000 px']], picture.size, (v) => { picture.size = v; drawExport(); });
+  chips($('format'), Object.entries(FORMATS).map(([k, f]) => [k, f.name]), picture.format, (v) => { picture.format = v; drawExport(); });
+  chips($('backdrop'), [[false, 'Scene'], [true, 'Transparent']], seeThrough(), (v) => { picture.clear = v; drawExport(); });
+  $('backdrop').lastChild.disabled = !FORMATS[picture.format].alpha;
+  $('preview').classList.toggle('solid', !FORMATS[picture.format].alpha);
+}
+
+function tabs() {
+  const all = [...document.querySelectorAll('[role=tab]')];
+  const show = (t) => {
+    for (const x of all) {
+      x.setAttribute('aria-selected', x === t);
+      x.tabIndex = x === t ? 0 : -1;
+      $(x.getAttribute('aria-controls')).hidden = x !== t;
+    }
+    const list = { 'tab-character': 'heads', 'tab-equipment': 'gear', 'tab-ride': 'rides', 'tab-scenes': 'rooms' }[t.id];
+    if (list === 'gear') drawGear();
+    if (list === 'rides') drawRide();
+    if (list && !$(list).hidden) showPicked($(list));
+   
+  };
+  for (const [i, t] of all.entries()) {
+    t.onclick = () => show(t);
+    t.onkeydown = (e) => {
+      const to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: all.length - 1 }[e.key];
+      if (to === undefined) return;
+      e.preventDefault();
+      const next = all[(to + all.length) % all.length];
+      show(next);
+      next.focus();
+    };
+  }
+  slider($('slots'));
+  slider($('seats'));
+  show(all[0]);
+}
+
+function wire() {
+  splitter();
+  tabs();
+  drawExport();
+  $('pose').onchange = (e) => change((s) => { s.pose = +e.target.value; });
+  $('bare').onclick = () => change((s) => { s.bare = !s.bare; });
+  $('find').oninput = () => { drawGear(); $('gear').scrollTop = 0; };
+  $('job').append(...Object.entries(M.jobNames).sort((a, b) => order.compare(a[1], b[1])).map(([value, textContent]) => el('option', { value, textContent })));
+  $('job').onchange = () => { $('job').classList.toggle('on', !!$('job').value); drawGear(); showPicked($('gear'), true); };
+  $('findhair').oninput = () => { drawHeads(); $('pane-character').scrollTop = 0; };
+  $('unfindhair').onclick = () => { $('findhair').value = ''; drawHeads(); showPicked($('heads'), true); $('findhair').focus({ preventScroll: true }); };
+  $('unfind').onclick = () => { $('find').value = ''; drawGear(); showPicked($('gear'), true); $('find').focus({ preventScroll: true }); };
+  $('unride').onclick = () => { seatShown = 'mount'; change((s) => { delete s.wear.ride; s.party = []; }); };
+  $('strip').onclick = () => change((s) => { const { ride } = s.wear; s.wear = ride ? { ride } : {}; });
+  $('findride').oninput = () => { drawRide(); $('rides').scrollTop = $('riders').scrollTop = 0; };
+  $('unfindride').onclick = () => { $('findride').value = ''; drawRide(); showPicked($(seatShown === 'mount' ? 'rides' : 'riders'), true); $('findride').focus({ preventScroll: true }); };
+  $('seatcount').onchange = () => { $('seatcount').classList.toggle('on', !!$('seatcount').value); drawRide(); showPicked($('rides'), true); };
+  $('keepride').onclick = () => $('keep').onclick();
+  $('undo').onclick = () => step(past, future);
+  $('redo').onclick = () => step(future, past);
+  const setPlay = (on) => { playing = on; $('play').setAttribute('aria-label', on ? 'Pause' : 'Play'); $('play').classList.toggle('on', on); $('player').classList.toggle('paused', !on); };
+  $('play').onclick = () => setPlay(!playing);
+  $('seek').oninput = (e) => { setPlay(false); clock = +e.target.value; };
+  setPlay(true);
+  for (const b of document.querySelectorAll('[data-view]')) b.onclick = () => look(b.dataset.view);
+  const showCamera = (on) => {
+    $('camera').classList.toggle('off', !on);
+    $('camtoggle').classList.toggle('on', on);
+    $('camtoggle').title = on ? 'Hide camera buttons' : 'Show camera buttons';
+    $('camtoggle').setAttribute('aria-label', $('camtoggle').title);
+  };
+  let cameraShown = true;
+  try { cameraShown = localStorage.getItem('eco-viewer-camera') !== 'off'; } catch { /* storage blocked: shown */ }
+  showCamera(cameraShown);
+  $('camtoggle').onclick = () => {
+    const on = $('camera').classList.contains('off');
+    $('camera').classList.add('moving');
+    showCamera(on);
+    try { localStorage.setItem('eco-viewer-camera', on ? 'on' : 'off'); } catch { /* lasts for this visit */ }
+  };
+  const moves = { left: [-0.2, 0, 1], right: [0.2, 0, 1], up: [0, -0.07, 1], down: [0, 0.07, 1], in: [0, 0, 0.88], out: [0, 0, 1.14] };
+  for (const b of document.querySelectorAll('[data-move]')) {
+    let timer;
+    const stop = () => clearInterval(timer), go = () => nudge(...moves[b.dataset.move].map((v, i) => (i === 2 ? v ** 0.25 : v / 4)));
+    b.onpointerdown = () => { stop(); go(); timer = setInterval(go, 33); };
+    b.onpointerup = b.onpointerleave = b.onpointercancel = stop;
+    b.onclick = (e) => { if (e.detail === 0) nudge(...moves[b.dataset.move]); };
+  }
+  $('save').onclick = async () => {
+    const blob = await exportImage(picture.size, seeThrough(), FORMATS[picture.format].type), a = el('a', { href: URL.createObjectURL(blob), download: `eco_${fileCode()}.${picture.format}` });
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+  };
+  $('keep').onclick = async () => { const n = await askName('Save preset', freeName('Preset', presets.length + 1)); if (n) addPreset(n); };
+  $('sharenow').onclick = () => share(encode(state), $('sharenow'));
+  // the clipboard only takes PNG
+  $('copyimage').hidden = !(window.ClipboardItem && navigator.clipboard && navigator.clipboard.write);
+  $('copyimage').onclick = async () => {
+    try { await navigator.clipboard.write([new ClipboardItem({ 'image/png': exportImage(picture.size, seeThrough()) })]); tell($('copyimage'), 'Image copied'); tick($('copyimage')); } catch (e) { console.error(e); tell($('copyimage'), 'Couldn\'t copy the image'); }
+  };
+  $('load').onclick = async () => {
+    const c = await ask({ title: 'Import', text: '', yes: 'Import', hint: 'Link or code', max: 0, check: (v) => { try { decode(v); return ''; } catch { return 'That code can\'t be read.'; } } });
+    if (!c) return;
+    const d = decode(c);
+    const had = presets.find((p) => sameLook(p.code, d.state));
+    let name;
+    if (!had) {
+      name = await askName('Save preset', d.name ? (nameTaken(d.name) ? freeName(d.name.slice(0, NAME_MAX - 4), 2) : d.name) : freeName('Preset', presets.length + 1));
+      if (!name) return;
+    }
+    change((s) => Object.assign(s, d.state));
+    if (had) { opened = had.id; markPresets(); } else addPreset(name);
+    const card = [...$('presets').children].find((x) => x.dataset.id === opened);
+    card.scrollIntoView({ block: 'nearest' });
+    focusPreset(opened);
+    // after the scroll has settled, which would close the answer
+    requestAnimationFrame(() => requestAnimationFrame(() => tell(card, had ? 'Already in your presets' : 'Preset imported')));
+  };
+  addEventListener('keydown', (e) => {
+    if (!(e.metaKey || e.ctrlKey) || e.key.toLowerCase() !== 'z' || e.target.matches('input, textarea')) return;
+    e.preventDefault();
+    if (e.shiftKey) step(future, past); else step(past, future);
+  });
+}
+
+async function start() {
+  // the lists always come with the page itself: R2 sends one large file slowly
+  M = openData(JSON.parse(new TextDecoder().decode(await fetchBin(document.documentElement.dataset.look, 'assets/'))));
+  wire();
+  size();
+  look('front', true);
+  let first = fresh();
+  if (location.hash.length > 1) try { first = decode(location.hash).state; } catch { say('That share link can\'t be read.'); }
+  readPresets();
+  apply(first);
+  findOpened();
+  drawPresets();
+  addEventListener('storage', (e) => { if (e.key === KEY) { readPresets(); drawPresets(); } });
+  addEventListener('hashchange', () => { try { const d = decode(location.hash); change((s) => Object.assign(s, d.state)); findOpened(); markPresets(); } catch { say('That share link can\'t be read.'); } });
+  requestAnimationFrame(frame);
+}
+// for automated checks
+window.viewer = { change, look, exportImage, encode, decode, get state() { return state; }, get bytes() { return bytes; }, get pending() { return pending; }, get M() { return M; },
+  // the size of every drawn part of a look, in game units
+  async probe(s, ms = 0) {
+    const figure = assemble(await loadParts(s), new THREE.Group()), v = new THREE.Vector3(), out = [];
+    pose(ms, figure);
+    for (const p of allParts(figure)) {
+      const box = new THREE.Box3(), meshes = p.objects.filter((o) => o.visible && !o.userData.edge);
+      for (const o of meshes) for (let i = 0, n = o.geometry.attributes.position.count; i < n; i += 1 + (n >> 7)) box.expandByPoint(o.applyBoneTransform(i, v.fromBufferAttribute(o.geometry.attributes.position, i)));
+      out.push({ col: p.col, code: p.code, meshes: meshes.length, wanted: p.geo.meshes.length, box: meshes.length ? [...box.min.toArray(), ...box.max.toArray()].map(Math.round) : null });
+    }
+    takeApart(figure);
+    trim('tex/');
+    trim('geo/');
+    return out;
+  },
+  freeze(ms) { $('seek').value = ms; $('seek').oninput({ target: { value: ms } }); }, turn(deg) { VIEWS.test = [deg, 78, 4.3]; look('test', true); }, get duration() { return duration; }, get cam() { return { y: camera.position.y, z: camera.position.z, up: 90 - THREE.MathUtils.radToDeg(controls.getPolarAngle()), yaw: THREE.MathUtils.radToDeg(actor.rotation.y) }; } };
+start().catch(fail);

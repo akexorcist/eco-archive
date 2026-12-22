@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-look="data-eee2a3e059.json" data-assets="https://eco-assets.akexorcist.dev/viewer/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Character Viewer · ECO Archive – Emil Chronicle Online Wiki</title>
+<meta name="description" content="Dress up an Emil Chronicle Online character in 3D: try outfits, weapons, hair, faces, poses and mounts, then save the look, share it or export a picture.">
+<link rel="canonical" href="https://eco.akexorcist.dev/viewer/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ECO Archive">
+<meta property="og:title" content="Character Viewer · ECO Archive – Emil Chronicle Online Wiki">
+<meta property="og:description" content="Dress up an Emil Chronicle Online character in 3D: try outfits, weapons, hair, faces, poses and mounts, then save the look, share it or export a picture.">
+<meta property="og:url" content="https://eco.akexorcist.dev/viewer/">
+<meta property="og:image" content="https://eco.akexorcist.dev/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ECO Archive logo">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "ECO Character Viewer", "url": "https://eco.akexorcist.dev/viewer/", "description": "Dress up an Emil Chronicle Online character in 3D: try outfits, weapons, hair, faces, poses and mounts, then save the look, share it or export a picture.", "applicationCategory": "GameApplication", "operatingSystem": "Any"}</script>
+<link rel="icon" href="../favicon.ico">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="viewer.css?v=d6498a325d">
+<script type="importmap">{"imports":{"three":"./lib/three.module.min.js?v=512c8b83df","./data.js":"./data.js?v=e093b907f7","./look-code.js":"./look-code.js?v=b2298a8eee","./lib/BufferGeometryUtils.js":"./lib/BufferGeometryUtils.js?v=1fbbb62144","./lib/GLTFLoader.js":"./lib/GLTFLoader.js?v=1e94b9c2ad","./lib/OrbitControls.js":"./lib/OrbitControls.js?v=339028c236","./lib/three.module.min.js":"./lib/three.module.min.js?v=512c8b83df"}}</script>
+<script type="module" src="viewer.js?v=5af5bd63f8"></script>
+</head>
+<body class="vbody">
+<main class="vapp">
+  <section class="vstage" aria-label="3D view">
+    <canvas id="view" aria-label="Character preview. Drag left or right to turn the character, up or down to move the camera. Scroll or pinch to zoom, right-drag or two fingers to move."></canvas>
+    <div id="crop" class="vcrop" hidden></div>
+    <div id="loading" class="vload" role="status">Loading…</div>
+    <div class="vtop">
+      <button type="button" id="undo" class="vicon" aria-label="Undo" title="Undo"><svg viewBox="0 0 24 24"><path d="M12.5 8c-2.65 0-5.05 1-6.9 2.6L2 7v9h9l-3.62-3.62A8 8 0 0 1 20.1 16l2.37-.78A10.5 10.5 0 0 0 12.5 8z"/></svg></button>
+      <button type="button" id="redo" class="vicon" aria-label="Redo" title="Redo"><svg viewBox="0 0 24 24"><path d="M18.4 10.6A10.45 10.45 0 0 0 11.5 8a10.5 10.5 0 0 0-9.96 7.22L3.9 16a8 8 0 0 1 12.7-3.62L13 16h9V7z"/></svg></button>
+    </div>
+    <div id="camera" class="vcam" role="group" aria-label="Camera">
+      <div class="vzoom">
+        <button type="button" class="vicon" data-move="in" aria-label="Zoom in" title="Zoom in"><svg class="vlens" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM15.3 15.3l5.2 5.2M7.5 10.5h6M10.5 7.5v6"/></svg></button>
+        <button type="button" class="vicon" data-move="out" aria-label="Zoom out" title="Zoom out"><svg class="vlens" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM15.3 15.3l5.2 5.2M7.5 10.5h6"/></svg></button>
+      </div>
+      <div class="vpad">
+        <button type="button" class="vicon" data-move="up" aria-label="Look from higher" title="Look from higher"><svg viewBox="0 0 24 24"><path d="M7.4 15.4 12 10.8l4.6 4.6L18 14l-6-6-6 6z"/></svg></button>
+        <button type="button" class="vicon" data-move="left" aria-label="Turn left" title="Turn left"><svg viewBox="0 0 24 24"><path d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4L10.8 12z"/></svg></button>
+        <button type="button" id="camtoggle" class="vicon"><svg class="vlens" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18M9.5 5.5L12 3l2.5 2.5M9.5 18.5L12 21l2.5-2.5M5.5 9.5L3 12l2.5 2.5M18.5 9.5L21 12l-2.5 2.5"/><path class="vslash" d="M4 4l16 16"/></svg></button>
+        <button type="button" class="vicon" data-move="right" aria-label="Turn right" title="Turn right"><svg viewBox="0 0 24 24"><path d="M8.6 16.6 10 18l6-6-6-6-1.4 1.4 4.6 4.6z"/></svg></button>
+        <button type="button" class="vicon" data-move="down" aria-label="Look from lower" title="Look from lower"><svg viewBox="0 0 24 24"><path d="M7.4 8.6 12 13.2l4.6-4.6L18 10l-6 6-6-6z"/></svg></button>
+      </div>
+    </div>
+    <div class="vbar">
+      <div class="vplay" id="player">
+        <button type="button" id="play" class="vicon" aria-label="Pause"><svg class="pa" viewBox="0 0 24 24"><path d="M6 19h4V5H6zm8-14v14h4V5z"/></svg><svg class="pl" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+        <select id="pose" aria-label="Pose"></select>
+        <div class="vseek"><input id="seek" type="range" min="0" max="1" step="1" value="0" aria-label="Pose time"></div>
+      </div>
+      <div class="vviews" role="group" aria-label="Angles">
+        <button type="button" class="vchip" data-view="front">Front</button><button type="button" class="vchip" data-view="left" title="The character's left side">Left</button><button type="button" class="vchip" data-view="right" title="The character's right side">Right</button><button type="button" class="vchip" data-view="back">Back</button><button type="button" class="vchip" data-view="game">In-game</button>
+      </div>
+    </div>
+    <div id="toast" class="vtoast" role="status" hidden></div>
+  </section>
+  <div id="split" class="vsplit" role="separator" tabindex="0" aria-label="Resize the panel" title="Drag to resize, double-click to reset"></div>
+  <section class="vpanel" aria-label="Panel">
+    <h1>Character Viewer</h1>
+    <div class="vtabs" role="tablist" aria-label="Settings">
+      <button type="button" role="tab" id="tab-character" aria-controls="pane-character" aria-selected="false" tabindex="-1" aria-label="Character" title="Character"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0zM4 20.5c0-3.8 3.6-6 8-6s8 2.2 8 6"/></svg></button>
+      <button type="button" role="tab" id="tab-equipment" aria-controls="pane-equipment" aria-selected="false" tabindex="-1" aria-label="Equipment" title="Equipment"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 3 3 6l2 5 2-1v11h10V10l2 1 2-5-5.5-3a3.5 3.5 0 0 1-7 0z"/></svg></button>
+      <button type="button" role="tab" id="tab-ride" aria-controls="pane-ride" aria-selected="false" tabindex="-1" aria-label="Ride" title="Ride"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0zM22 16.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0zM5.5 16.5l3.5-7h6.5M9 9.5l3.5 7h-7M12.5 16.5l3-7M18.5 16.5L15.5 6H18M7.5 7h3"/></svg></button>
+      <button type="button" role="tab" id="tab-scenes" aria-controls="pane-scenes" aria-selected="false" tabindex="-1" aria-label="Scene" title="Scene"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 19.5 9 8.5l4 6.8 2.3-3.6 6.2 7.8zM19.5 6a2 2 0 1 1-4 0 2 2 0 0 1 4 0z"/></svg></button>
+      <button type="button" role="tab" id="tab-preset" aria-controls="pane-preset" aria-selected="false" tabindex="-1" aria-label="Preset" title="Preset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12v17l-6-4.5-6 4.5z"/></svg></button>
+      <button type="button" role="tab" id="tab-export" aria-controls="pane-export" aria-selected="false" tabindex="-1" aria-label="Export" title="Export"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.5v-12M7.5 8 12 3.5 16.5 8M8 11.5H5v9h14v-9h-3"/></svg></button>
+    </div>
+    <div class="vpane" role="tabpanel" id="pane-character" aria-labelledby="tab-character" hidden>
+      <div class="vkeep"><div id="parts" class="vparts" role="group" aria-label="Part"></div></div>
+      <div id="body">
+      <h2>Race</h2>
+      <div id="race" class="vchips" role="group" aria-label="Race"></div>
+      <h2>Gender</h2>
+      <div id="gender" class="vchips" role="group" aria-label="Gender"></div>
+      </div>
+      <div id="huebox"><p id="huename" class="vhuename"></p><div id="hues" class="vhues" role="group"></div></div>
+      <div id="hairbox" class="vsearch"><input id="findhair" class="vfield" type="search" placeholder="Search hair styles" aria-label="Search by hair name"><button type="button" id="unfindhair" title="Clear search" aria-label="Clear search" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+      <div id="heads" class="vheads"></div>
+    </div>
+    <div class="vpane" role="tabpanel" id="pane-equipment" aria-labelledby="tab-equipment" hidden>
+      <div class="vfilter"><div class="vsearch"><input id="find" class="vfield" type="search" placeholder="Search items" aria-label="Search by item name"><button type="button" id="unfind" title="Clear search" aria-label="Clear search" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+      <select id="job" class="vfield" aria-label="Job"><option value="">All jobs</option></select></div>
+      <div class="vkeep"><div id="slots" class="vslots" role="group" aria-label="Slot"><button type="button" id="strip" class="vslotopen vclear" title="Remove all items" aria-label="Clear: remove all items"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 7h15M9.5 7V4.5h5V7M6.5 7l1 12.5h9l1-12.5M10 10.5v5.5M14 10.5v5.5"/></svg><span>Clear</span></button></div></div>
+      <div id="gear" class="vgear"></div>
+    </div>
+    <div class="vpane" role="tabpanel" id="pane-ride" aria-labelledby="tab-ride" hidden>
+      <div id="ridefilter" class="vfilter"><div class="vsearch"><input id="findride" class="vfield" type="search" placeholder="Search mounts" aria-label="Search by mount name"><button type="button" id="unfindride" title="Clear search" aria-label="Clear search" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+      <select id="seatcount" class="vfield" aria-label="Seats"><option value="">All seats</option><option value="1">1 seat</option><option value="2">2 seats</option><option value="3">3 seats</option><option value="4">4 seats</option></select></div>
+      <div id="seats" class="vslots" role="group" aria-label="Mount and seats"><button type="button" id="unride" class="vslotopen vclear" title="Remove mount and passengers" aria-label="Clear: remove mount and passengers"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 7h15M9.5 7V4.5h5V7M6.5 7l1 12.5h9l1-12.5M10 10.5v5.5M14 10.5v5.5"/></svg><span>Clear</span></button></div>
+      <div id="rides" class="vgear"></div>
+      <div id="riders" class="vheads person" role="group" aria-label="Presets"></div>
+      <div id="noriders"><p>No presets yet.</p><button type="button" id="keepride" class="vbtn">Save preset</button></div>
+    </div>
+    <div class="vpane" role="tabpanel" id="pane-scenes" aria-labelledby="tab-scenes" hidden>
+      <button type="button" role="checkbox" id="bare" class="vcheck"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Show wall and floor</button>
+      <div class="vkeep"><div id="roomkind" class="vchips" role="group" aria-label="Part"></div></div>
+      <div id="rooms" class="vrooms"></div>
+    </div>
+    <div class="vpane" role="tabpanel" id="pane-preset" aria-labelledby="tab-preset" hidden>
+      <div class="vrow"><button type="button" id="keep" class="vbtn" title="Save preset" aria-label="Save preset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><button type="button" id="load" class="vbtn line" title="Import" aria-label="Import"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7 10.5l5 5 5-5M4 20.5h16"/></svg></button></div>
+      <ul id="presets" class="vpresets"></ul>
+    </div>
+    <div class="vpane" role="tabpanel" id="pane-export" aria-labelledby="tab-export" hidden>
+      <div id="preview" class="vpreview"><canvas role="img" aria-label="Preview"></canvas></div>
+      <div class="vopt"><h3>Shape</h3><div id="shape" class="vchips" role="group" aria-label="Shape"></div></div>
+      <div class="vopt"><h3>Size</h3><div id="px" class="vchips" role="group" aria-label="Size"></div></div>
+      <div class="vopt"><h3>Format</h3><div id="format" class="vchips" role="group" aria-label="Format"></div></div>
+      <div class="vopt"><h3>Background</h3><div id="backdrop" class="vchips" role="group" aria-label="Background"></div></div>
+      <div class="vrow vouts">
+        <button type="button" id="save" class="vbtn wide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7 10.5l5 5 5-5M4 20.5h16"/></svg>Download</button>
+        <button type="button" id="copyimage" class="vbtn line" title="Copy image" aria-label="Copy image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 8.5h12v12h-12zM15.5 5V3.5h-12v12H5M8.5 18l3.5-3.8 2.8 2.8 1.7-1.6 4 3.6M16.8 12h.01"/></svg></button>
+        <button type="button" id="sharenow" class="vbtn line" title="Copy link" aria-label="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4L12 18.4"/></svg></button>
+      </div>
+    </div>
+  </section>
+  <div id="tip" class="vtip" role="status"></div>
+  <dialog id="ask" class="vask" aria-labelledby="asktitle">
+    <form method="dialog">
+      <h2 id="asktitle"></h2>
+      <div id="askswap" class="vswap" hidden></div>
+      <textarea id="asktext" class="vfield" rows="1" autocomplete="off" spellcheck="false" enterkeyhint="done" aria-labelledby="asktitle" aria-describedby="askwrong"></textarea>
+      <p id="askwrong" class="vwrong" role="alert"></p>
+      <div class="vaskacts"><button type="button" id="askno" class="vtext">Cancel</button><button type="submit" id="askyes" class="vbtn"></button></div>
+    </form>
+  </dialog>
+</main>
+</body>
+</html>
