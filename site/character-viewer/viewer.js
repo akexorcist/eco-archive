@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import { OrbitControls } from './lib/OrbitControls.js';
 import { GLTFLoader } from './lib/GLTFLoader.js';
-import { writeCode, readCode, writeGroup, readGroup } from './look-code.js';
+import { ALONE, writeCode, readCode, writeGroup, readGroup } from './look-code.js';
 import { openData } from './data.js';
 
 // on the published page: https://eco-assets.akexorcist.dev/viewer/
@@ -170,6 +170,7 @@ function sample(a, ms) {
 
 /* ---------- stage ---------- */
 const canvas = $('view');
+canvas.parentElement.addEventListener('contextmenu', (e) => e.preventDefault());
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -219,11 +220,18 @@ const eyeOf = (id) => { for (const f of M.faces) for (const e of f.eyes) if (e[0
 const canWear = (it, s) => it.races[s.race] && it.genders[s.gender];
 
 const rideOf = (s) => M.rides[s.wear.ride];
+// a partner walks beside the character; like the game, a character has either a mount or a partner
+const petOf = (s) => M.pets[s.wear.pet];
+const PETS = ['pet', 'ride'];
+// the partner alone, with its character hidden
+const isAlone = (s) => !!(s.alone && petOf(s));
+function withPet(s, slot, id) { const was = isAlone(s); for (const x of PETS) delete s.wear[x]; if (id) s.wear[slot] = id; s.alone = was && !!petOf(s); }
+const keepPet = (from, to) => { for (const x of PETS) if (from[x]) to[x] = from[x]; return to; };
 const seatsOf = (s) => (rideOf(s) ? Object.keys(rideOf(s).seats).map(Number) : []);
 // passengers are kept in order, so they stay when another mount has other seats: [seat, passenger or undefined]
 const seated = (s) => seatsOf(s).map((n, i) => [n, s.party[i]]);
-// a character without its mount, passengers, room and pose
-function personOf({ race, gender, hair, tail, hue, face, wear }) { const { ride, ...worn } = wear; return { race, gender, hair, tail, hue, face, wear: worn }; }
+// a character without its mount or partner, passengers, room and pose
+function personOf({ race, gender, hair, tail, hue, face, wear }) { const { ride, pet, ...worn } = wear; return { race, gender, hair, tail, hue, face, wear: worn }; }
 // on a mount the pose is a column of the game's motion table; every attack looks the same there, and emotes are not possible
 const rideCol = (s) => { const p = M.poses[s.pose]; return p.by ? Math.min(p.n, 25) : 1; };
 // the game puts weapons away for the riding motions
@@ -262,7 +270,9 @@ function motionId(s) {
   const id = p.by[held ? held.motion : 0] || p.by[0];
   return M.moves(`0${s.gender}_00`, id) ? id : p.by[0];
 }
-const animName = (as, m) => (M.moves(as, m) ? `${as}_${m}` : M.moves(as.slice(0, 2) + '_00', m) ? `${as.slice(0, 2)}_00_${m}` : null);
+// bodies of partners (02 to 07) borrow the motions they lack from the character of the same gender
+const plainBody = (as) => `0${+as.slice(0, 2) % 2}_00`;
+const animName = (as, m) => { const from = [as, as.slice(0, 2) + '_00', plainBody(as)].find((x) => M.moves(x, m)); return from ? `${from}_${m}` : null; };
 
 const loadTextures = (tex) => Promise.all(Object.entries(tex).map(async ([mesh, [name, line]]) => [mesh, { name, line, map: await loadTexture(name) }]));
 async function loadMount(s) {
@@ -271,17 +281,28 @@ async function loadMount(s) {
   const [geo, tex, anim] = await Promise.all([loadGeo(ride.geo), loadTextures(ride.tex), loadAnim(ride.moves[rideCol(s)] || ride.moves[1])]);
   return { col: 0, code: ride.geo, name: ride.geo, geo, tex: Object.fromEntries(tex), anim, used: true, noSkirt: false, scale: ride.scale, middle: ride.middle };
 }
+async function loadPet(s) {
+  const pet = petOf(s);
+  if (!pet) return null;
+  const { scale, middle } = pet, stand = isAlone(s) ? [0, 0] : pet.stand;
+  // some partners are dressed characters
+  if (pet.look) return Object.assign(await loadJoined(pet.look, pet.by[rideCol(s)], plainBody(pet.look[0][1])), { scale, middle, stand });
+  const [geo, tex, anim] = await Promise.all([loadGeo(pet.geo), loadTextures(pet.tex), loadAnim(pet.moves[rideCol(s)] || pet.moves[1])]);
+  return Object.assign([{ col: 0, code: pet.geo, name: pet.geo, geo, tex: Object.fromEntries(tex), anim, used: true, noSkirt: false }], { scale, middle, stand });
+}
 async function loadParts(s) {
   const ride = rideOf(s), sitting = seated(s).filter(([, who]) => who);
-  const [list, mount, ...party] = await Promise.all([ride && ride.hidden ? [] : loadBody(s, ride && motionId(s)), loadMount(s), ...sitting.map(([n, who]) => loadBody(who, ride.seats[n][rideCol(s)]))]);
+  const [list, mount, pet, ...party] = await Promise.all([(ride && ride.hidden) || isAlone(s) ? [] : loadBody(s, ride && motionId(s)), loadMount(s), loadPet(s), ...sitting.map(([n, who]) => loadBody(who, ride.seats[n][rideCol(s)]))]);
   list.mount = mount;
+  list.pet = pet;
   list.party = sitting.map(([n], i) => ({ seat: SEAT + n, list: party[i] }));
   return list;
 }
 // `riding` is the motion a seat gives
-async function loadBody(s, riding) {
-  const motion = riding || motionId(s);
-  const list = await Promise.all(lookCodes(s, riding).filter(([, code]) => M.part(code) || console.warn('no part', code)).map(async ([col, code]) => {
+const loadBody = (s, riding) => loadJoined(lookCodes(s, riding), riding || motionId(s), `0${s.gender}_00`);
+// `plain` is the bare body whose attachment points are used
+async function loadJoined(codes, motion, plain) {
+  const list = await Promise.all(codes.filter(([, code]) => M.part(code) || console.warn('no part', code)).map(async ([col, code]) => {
     const p = M.part(code), [geo, tex] = await Promise.all([loadGeo(p.geo),
       loadTextures(p.tex)]);
     let anim = null;
@@ -302,7 +323,7 @@ async function loadBody(s, riding) {
     if (!p.used || !p.anim || p.anim.name.startsWith(as + '_') || !attached(p, body)) return;
     p.anim = M.moves(as, '111') ? await loadAnim(`${as}_111`) : null;
   }));
-  list.bare = (await loadGeo(`0${s.gender}_00_00`)).bones;
+  list.bare = (await loadGeo(`${plain}_00`)).bones;
   return list;
 }
 const skeletonOf = (list) => list.reduce((a, p) => (p.geo.bones.length > 1 && p.anim && (!a || p.geo.bones.length > a.geo.bones.length) ? p : a), null);
@@ -339,12 +360,14 @@ function assemble(list, group) {
   }
   const mount = list.mount && assemble([list.mount], group);
   if (mount) Object.assign(mount, { scale: list.mount.scale, middle: list.mount.middle });
+  const pet = list.pet && assemble(list.pet, group);
+  if (pet) Object.assign(pet, { scale: list.pet.scale, middle: list.pet.middle, stand: list.pet.stand });
   // where heads, hats and bags attach: always the bare body's points. Clothes and shoes carry their own copies, at other heights
   const points = !skel || !list.bare ? [] : list.bare.filter((b) => /^s\d\d$/.test(b.name) && b.parent >= 0)
     .map((b) => ({ name: b.name, on: skel.geo.bones.findIndex((x) => x.name === list.bare[b.parent].name), bind: b.bind })).filter((x) => x.on >= 0);
-  return { parts: list, skel, points, mount, party: (list.party || []).map((p) => ({ seat: p.seat, figure: assemble(p.list, group) })) };
+  return { parts: list, skel, points, mount, pet, party: (list.party || []).map((p) => ({ seat: p.seat, figure: assemble(p.list, group) })) };
 }
-const allFigures = (f) => [f, ...(f.mount ? [f.mount] : []), ...f.party.map((p) => p.figure)];
+const allFigures = (f) => [f, ...(f.mount ? [f.mount] : []), ...(f.pet ? [f.pet] : []), ...f.party.map((p) => p.figure)];
 const allParts = (f) => allFigures(f).flatMap((x) => x.parts);
 function takeApart(figure) { for (const p of allParts(figure)) for (const o of p.objects) { o.removeFromParent(); o.skeleton.dispose(); } }
 async function build(s) {
@@ -376,6 +399,12 @@ function pose(ms, figure = shown, from = ORIGIN) {
     const { skel } = figure.mount, at = (name) => { const i = skel.geo.bones.findIndex((b) => b.name === name); return i < 0 ? from : skel.bones[i].matrixWorld; };
     for (const p of figure.party) pose(ms, p.figure, at(p.seat));
     from = at(SEAT);
+  }
+  if (figure.pet) {
+    // side by side, with the middle of both on the turning point
+    const { scale, middle: [x, z], stand: [own, its] } = figure.pet;
+    pose(ms, figure.pet, new THREE.Matrix4().makeScale(scale, scale, scale).setPosition(its - x, 0, -z));
+    from = new THREE.Matrix4().makeTranslation(own, 0, 0);
   }
   if (!figure.skel) return;
   const { parts, skel } = figure;
@@ -424,10 +453,10 @@ const loadRoom = (id) => once('room/' + id, async () => {
 const loadRooms = (s) => (s.bare ? [] : Promise.all([loadRoom(s.wall), loadRoom(s.floor)]));
 // the character stands the same distance from the thickest part of every wall
 // how much room a look needs: the circle it turns in and its height
-const sizeOf = (s) => (rideOf(s) || { size: [0, 0] }).size;
+const sizeOf = (s) => (isAlone(s) ? petOf(s).alone : (rideOf(s) || petOf(s) || { size: [0, 0] }).size);
 // a wide mount also needs its own space to the wall, and the largest a bigger room, so the camera stays inside it
 function roomFit(s) {
-  const [wide] = sizeOf(s), gap = wide ? Math.max(WALL_GAP, wide) + RIDE_GAP : WALL_GAP, thick = M.rooms.wall.find((w) => w.id === s.wall).depth || 0;
+  const [wide] = sizeOf(s), gap = petOf(s) ? Math.max(WALL_GAP, wide + RIDE_GAP) : wide ? Math.max(WALL_GAP, wide) + RIDE_GAP : WALL_GAP, thick = M.rooms.wall.find((w) => w.id === s.wall).depth || 0;
   const scale = wide ? Math.max(1, (VIEWS.front[2] * frameOf(s, 1).k + gap) / (2 * ROOM_HALF - thick)) : 1;
   return { scale, z: (ROOM_HALF - thick) * scale - gap };
 }
@@ -460,13 +489,18 @@ let glide = null, yaw = 0;
 const REACH = controls.maxDistance;
 // a mount and its rider fill the view as the character alone does: a higher aim and a longer distance
 function frameOf(s, aspect = camera.aspect) {
-  const [wide, tall] = s ? sizeOf(s) : [0, 0], half = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+  const [wide, tall, low] = s ? sizeOf(s) : [0, 0], half = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+  if (s && isAlone(s)) {
+    // a partner alone fills the view as the character does, even a very small one
+    const own = tall - low;
+    return { aim: (tall + low) / 2 + own * 0.09, k: Math.max(0.2, Math.max(own * 0.92 / half, wide * 1.12 / half / Math.min(1.5, aspect) + wide * 0.6) / VIEWS.front[2]) };
+  }
   const need = Math.max(tall * 0.74 / half, wide * 1.12 / half / Math.min(1.5, aspect)) + wide * 0.6;
   return { aim: Math.max(0.86, tall * 0.52), k: tall ? Math.max(1, need / VIEWS.front[2]) : 1 };
 }
 const near = (a) => Math.atan2(Math.sin(a), Math.cos(a));
 function look(name, now) {
-  tilt = 0;
+  tilt = 0; slid.set(0, 0);
   const { aim, k } = frameOf(state), [turn, ph, near_] = VIEWS[name], r = near_ * k, target = new THREE.Vector3(0, aim, 0), want = -THREE.MathUtils.degToRad(turn);
   const fit = k > 1 ? 1 : Math.max(1, 0.62 / camera.aspect);
   const to = new THREE.Vector3().setFromSphericalCoords(Math.min(r * fit, controls.maxDistance), THREE.MathUtils.degToRad(ph), 0).add(target);
@@ -475,7 +509,7 @@ function look(name, now) {
 // another mount: same angle, new distance
 function reframe(old) {
   const was = frameOf(old), now = frameOf(state), seat = new THREE.Vector3(0, now.aim, 0);
-  controls.maxDistance = REACH * now.k;
+  controls.maxDistance = REACH * Math.max(1, now.k);
   const s = new THREE.Spherical().setFromVector3(camera.position.clone().sub(controls.target));
   s.radius = Math.min(s.radius / was.k * now.k, controls.maxDistance);
   s.makeSafe();
@@ -483,6 +517,17 @@ function reframe(old) {
   const half = Math.max(2.5, sizeOf(state)[0] + 0.8, sizeOf(state)[1]);
   Object.assign(sun.shadow.camera, { left: -half, right: half, top: half + 0.5, bottom: -half });
   sun.shadow.camera.updateProjectionMatrix();
+}
+// how far the view may move from the character: part of it always stays on screen
+function reach() {
+  const [wide, tall] = sizeOf(state), high = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) * camera.position.distanceTo(controls.target);
+  return { side: Math.max(0.4, wide) + high * Math.min(1, camera.aspect) * 0.5, top: (isAlone(state) ? tall : Math.max(1.45, tall)) + high * 0.4 };
+}
+// the same limit for every way to move: arrows, two fingers or a right-drag
+function keepNear() {
+  if (glide || !state) return;
+  const { side, top } = reach(), at = controls.target, by = new THREE.Vector3(THREE.MathUtils.clamp(at.x, -side, side) - at.x, Math.min(0, top - at.y), THREE.MathUtils.clamp(at.z, -side, side) - at.z);
+  at.add(by); camera.position.add(by);
 }
 function limitCamera() {
   controls.target.y = Math.max(controls.target.y, FLOOR_GAP);
@@ -521,6 +566,22 @@ canvas.addEventListener('pointermove', (e) => {
   if (axis === 'turn') yaw += dx * angle; else tilt -= dy * angle;
   fingers.set(e.pointerId, { x: e.clientX, y: e.clientY });
 });
+// the arrows move the camera their way: a part of the view's height at a time, eased
+const slid = new THREE.Vector2();
+function slide(x, y) {
+  if (glide) { yaw = actor.rotation.y; glide = null; }
+  const tall = 2 * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) * camera.position.distanceTo(controls.target);
+  slid.x += x * tall; slid.y += y * tall;
+}
+function easeSlide(dt) {
+  if (slid.lengthSq() < 1e-8) return;
+  const step = slid.clone().multiplyScalar(1 - Math.exp(-dt / 45)), by = new THREE.Vector3(step.x, 0, 0).add(new THREE.Vector3().setFromMatrixColumn(camera.matrix, 1).multiplyScalar(step.y));
+  slid.sub(step);
+  const to = controls.target.clone().add(by), { side, top } = reach();
+  if (Math.abs(to.x) > side && to.x * by.x > 0) by.x = slid.x = 0;
+  if ((to.y < FLOOR_GAP && by.y < 0) || (to.y > top && by.y > 0)) by.y = by.z = slid.y = 0;
+  camera.position.add(by); controls.target.add(by);
+}
 function easeTilt(dt) {
   if (Math.abs(tilt) < 1e-5) return;
   const step = tilt * (1 - Math.exp(-dt / 45)), s = new THREE.Spherical().setFromVector3(camera.position.clone().sub(controls.target));
@@ -569,9 +630,11 @@ function frame(now) {
     if (glide.t === 1) glide = null;
   }
   actor.rotation.y += (yaw - actor.rotation.y) * (1 - Math.exp(-dt / 45));
+  easeSlide(dt);
   limitCamera();
   easeTilt(dt);
   controls.update();
+  keepNear();
   if (playing) {
     clock += dt;
     $('seek').value = clock % duration;
@@ -652,7 +715,7 @@ const TAKES = {
 // a preset card steps back for a mount
 function cardFor(s) {
   const { aim, k } = frameOf(s);
-  return k === 1 && !rideOf(s) ? TAKES.preset.camera : cardCamera(1, [0, aim + 0.3 * k, 3.4 * k], [0, aim, 0]);
+  return k === 1 && !rideOf(s) && !petOf(s) ? TAKES.preset.camera : cardCamera(1, [0, aim + 0.3 * k, 3.4 * k], [0, aim, 0]);
 }
 let seen = null;
 function watchCards() {
@@ -726,7 +789,7 @@ const START_HEAD = [{ hair: 0, tail: -1, hue: 51, face: 1000 }, { hair: 40, tail
 const headOf = (s) => ({ hair: s.hair, tail: s.tail, hue: s.hue, face: s.face });
 const startHead = (s) => JSON.stringify(headOf(s)) === JSON.stringify(START_HEAD[s.gender]);
 const hasHair = (s) => M.hairs[s.gender].some(([h, t]) => h === s.hair && t === s.tail);
-const fresh = (race = 0, gender = 1) => ({ race, gender, ...START_HEAD[gender], wear: starter(gender), party: [], pose: 0, bare: false, wall: ROOM.wall.start, floor: ROOM.floor.start });
+const fresh = (race = 0, gender = 1) => ({ race, gender, ...START_HEAD[gender], wear: starter(gender), party: [], alone: false, pose: 0, bare: false, wall: ROOM.wall.start, floor: ROOM.floor.start });
 function starter(gender) {
   const wear = {};
   for (const id of M.chars.find((c) => c.gender === gender).start) wear[M.items[id].slot] = String(id);
@@ -743,12 +806,14 @@ function change(edit) {
   future = [];
   apply(next);
 }
+// what decides the room's size and the camera's distance
+const framedBy = (s) => (s ? `${PETS.map((x) => s.wear[x] || '')} ${isAlone(s)}` : `${PETS.map(() => '')} false`);
 function apply(next) {
   const old = state;
   state = next;
-  if (!old || old.bare !== next.bare || old.wall !== next.wall || old.floor !== next.floor || old.wear.ride !== next.wear.ride) { roomed = setRoom(next); roomed.catch(fail); }
+  if (!old || old.bare !== next.bare || old.wall !== next.wall || old.floor !== next.floor || framedBy(old) !== framedBy(next)) { roomed = setRoom(next); roomed.catch(fail); }
   if (!old || old.pose !== next.pose) clock = 0;
-  if ((old && old.wear.ride) !== next.wear.ride) { reframe(old); clock = 0; if (!old) look('front', true); }
+  if (framedBy(old) !== framedBy(next)) { reframe(old); clock = 0; if (!old) look('front', true); }
   const body = build(next);
   body.catch(fail);
   built = Promise.all([body, roomed]);
@@ -778,13 +843,14 @@ function roomOf(wall, floor) {
   return { bare: wall === 0, wall: pick('wall', wall), floor: pick('floor', floor) };
 }
 const whoCode = (s) => ({ race: s.race, gender: s.gender, items: Object.values(s.wear).map(Number), ...(!startHead(s) && { head: headOf(s) }) });
-const encode = (s) => writeGroup({ ...whoCode(s), pose: M.poses[s.pose].n, wall: s.bare ? 0 : s.wall - ROOM.wall.first + 1, floor: s.bare ? 0 : s.floor - ROOM.floor.first + 1 },
+const encode = (s) => writeGroup({ ...whoCode(s), pose: isAlone(s) ? ALONE + rideCol(s) : M.poses[s.pose].n, wall: s.bare ? 0 : s.wall - ROOM.wall.first + 1, floor: s.bare ? 0 : s.floor - ROOM.floor.first + 1 },
   seated(s).filter(([, who]) => who).map(([seat, who]) => ({ seat, ...whoCode(who) })));
 // takes a link, a bare code or the name of a saved picture
 function decode(text) {
   const code = text.trim().replace(/^.*#(look=)?/, '').replace(/^.*eco_/, '').replace(/( ?\(\d+\))?\.(png|jpe?g|webp)$/i, '');
   if (code.startsWith('WzE')) try { return decodeOld(code); } catch { /* a new code can start the same way */ }
-  const { look, party } = readGroup(code), s = { ...whoFrom(look), pose: Math.max(0, M.poses.findIndex((x) => x.n === look.pose)), ...roomOf(look.wall, look.floor), party: [] };
+  const { look, party } = readGroup(code), alone = look.pose >= ALONE, s = { ...whoFrom(look), alone, pose: Math.max(0, M.poses.findIndex((x) => x.n === look.pose - (alone ? ALONE : 0))), ...roomOf(look.wall, look.floor), party: [] };
+  s.alone = isAlone(s);
   const seats = seatsOf(s);
   for (const p of party) if (seats.includes(p.seat)) s.party[seats.indexOf(p.seat)] = personOf(whoFrom(p));
   // no gaps: an empty seat is null, as it is after a passenger is removed
@@ -805,7 +871,7 @@ function decodeOld(code) {
   const a = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(code.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0))));
   const int = (v, n) => (Number.isInteger(v) && v >= 0 && v < n ? v : 0);
   if (!Array.isArray(a) || a[0] !== 1 || !Array.isArray(a[5])) throw new Error('bad code');
-  const s = { race: int(a[1], 4), gender: int(a[2], 2), ...START_HEAD[int(a[2], 2)], pose: int(a[3], M.poses.length), ...roomOf(a[4] ? undefined : 0), wear: {}, party: [] };
+  const s = { race: int(a[1], 4), gender: int(a[2], 2), ...START_HEAD[int(a[2], 2)], pose: int(a[3], M.poses.length), ...roomOf(a[4] ? undefined : 0), wear: {}, party: [], alone: false };
   for (const n of a[5].slice(0, 20)) { const id = M.same[n] || n; if (M.items[id]) wearItem(s, String(id)); }
   return { state: clean(s), name: String(a[6] || '').slice(0, NAME_MAX) };
 }
@@ -855,27 +921,28 @@ function chips(box, items, active, pick) {
 }
 let posesDrawn = null;
 function drawPoses() {
-  const riding = !!rideOf(state);
-  if (posesDrawn !== riding) {
-    posesDrawn = riding;
+  // on a mount, or a partner alone: only the poses it has itself
+  const alone = isAlone(state), riding = !!rideOf(state) || alone, own = alone && petOf(state).moves, has = (p) => p.by && p.n <= 25 && (!own || !!own[p.n]), kind = riding ? M.poses.filter(has).map((p) => p.n).join() : 'all';
+  if (posesDrawn !== kind) {
+    posesDrawn = kind;
     const groups = new Map(), rank = (g) => `${['Basic', 'Emotes'].indexOf(g) < 0 ? 2 : ['Basic', 'Emotes'].indexOf(g)} ${g}`;
     M.poses.forEach((p, i) => {
-      if (riding && !(p.by && p.n <= 25)) return;
+      if (riding && !has(p)) return;
       if (!groups.has(p.group)) groups.set(p.group, el('optgroup', { label: p.group }));
       groups.get(p.group).append(el('option', { value: i, textContent: riding ? p.name.replace(' 1', '') : p.name }));
     });
     $('pose').replaceChildren(...(riding ? groups.get('Basic').children : [...groups].sort((a, b) => order.compare(rank(a[0]), rank(b[0]))).map(([, g]) => g)));
   }
-  $('pose').value = riding ? M.poses.findIndex((p) => p.by && p.n === rideCol(state)) : state.pose;
+  $('pose').value = riding ? Math.max(0, M.poses.findIndex((p) => has(p) && p.n === rideCol(state))) : state.pose;
 }
 function draw() {
   chips($('race'), RACES.map((r, i) => [i, r, `race-${i}`]), state.race, (v) => change((s) => { s.race = v; clean(s); }));
   chips($('gender'), [[0, 'Male', 'gender-0'], [1, 'Female', 'gender-1']], state.gender, (v) => change((s) => {
-    const { ride, ...worn } = s.wear, was = JSON.stringify(starter(s.gender)) === JSON.stringify(worn);
+    const { ride, pet, ...worn } = s.wear, was = JSON.stringify(starter(s.gender)) === JSON.stringify(worn);
     const plainHair = s.hair === START_HEAD[s.gender].hair && s.tail === START_HEAD[s.gender].tail;
     s.gender = v;
     if (plainHair || !hasHair(s)) Object.assign(s, { hair: START_HEAD[v].hair, tail: START_HEAD[v].tail });
-    if (was) { s.wear = starter(v); if (ride) s.wear.ride = ride; }
+    if (was) s.wear = keepPet({ ride, pet }, starter(v));
     clean(s);
   }));
   drawPoses();
@@ -1031,9 +1098,10 @@ function drawHeads() {
     headCard(b.firstChild, b.firstChild.keyNow());
   }
 }
-/* ---------- ride: the mount, then who sits on it ---------- */
-// 'mount', 'rider' or the place of a passenger in state.party
-let seatShown = 'mount', ridesDrawn = '', ridersSeen = null;
+/* ---------- pet: a partner beside the character, or a mount and who sits on it ---------- */
+// 'partner', 'mount', 'rider' or the place of a passenger in state.party
+let seatShown = 'partner', ridesDrawn = '', ridersSeen = null;
+const PETS_AT = { partner: { slot: 'pet', label: 'Partner', many: 'partners', all: () => M.pets }, mount: { slot: 'ride', label: 'Mount', many: 'mounts', all: () => M.rides } };
 const whoKey = (who) => writeCode({ ...whoCode(who), pose: 0, wall: 0, floor: 0 });
 const standing = (who) => ({ ...who, party: [], pose: 0, bare: true, wall: ROOM.wall.start, floor: ROOM.floor.start });
 function whoPicture(who, take) {
@@ -1047,61 +1115,74 @@ function whoPicture(who, take) {
   return pic;
 }
 function sit(s, who, at) {
-  if (at === 'rider') { const { ride } = s.wear; Object.assign(s, copy({ ...who, party: s.party })); if (ride) s.wear.ride = ride; return; }
+  if (at === 'rider') { const own = s.wear; Object.assign(s, copy({ ...who, party: s.party })); keepPet(own, s.wear); return; }
   while (s.party.length < at) s.party.push(null);
   s.party[at] = who;
+}
+// shows or hides the character beside its partner
+function selfTile(label) {
+  const on = !isAlone(state), eye = el('span', { className: 'veye' }), b = el('button', { type: 'button', className: 'vslotopen', title: on ? 'Hide character' : 'Show character' }, whoPicture(personOf(state), 'hair'), el('span', { textContent: label }));
+  eye.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.5"/>${on ? '' : '<path d="M4 4l16 16"/>'}</svg>`;
+  b.setAttribute('role', 'switch');
+  b.setAttribute('aria-checked', on);
+  b.setAttribute('aria-label', 'Show character');
+  b.onclick = () => change((s) => { s.alone = !isAlone(s); });
+  return el('div', { className: `vslot ${on ? 'worn' : 'vaway'}` }, b, eye);
 }
 function drawRide() {
   if ($('pane-ride').hidden) return;
   if (!ridersSeen) ridersSeen = new IntersectionObserver(headSeen, { root: $('pane-ride'), rootMargin: '120px 0px' });
-  const ride = rideOf(state), mount = M.items[state.wear.ride], tiles = [['mount', 'Mount']];
+  const ride = rideOf(state), tiles = Object.entries(PETS_AT).map(([k, { label }]) => [k, label]), itemAt = (k) => PETS_AT[k] && M.items[state.wear[PETS_AT[k].slot]];
   if (ride && !ride.hidden) tiles.push(['rider', 'Rider']);
+  if (petOf(state)) tiles.push(['self', 'Character']);
   seated(state).forEach(([n], i) => tiles.push([i, SEAT_NAMES[n]]));
-  if (!tiles.some(([k]) => k === seatShown)) seatShown = 'mount';
+  if (!tiles.some(([k]) => k === seatShown)) seatShown = petOf(state) ? 'partner' : 'mount';
   const slid = $('seats').scrollLeft, clear = $('unride'), cleared = document.activeElement === clear, focused = [...$('seats').querySelectorAll('.vslot')].findIndex((x) => x.contains(document.activeElement));
   const boxes = tiles.map(([k, label]) => {
-    const who = k === 'rider' ? personOf(state) : k === 'mount' ? null : state.party[k], full = k === 'mount' ? !!mount : !!who;
-    const open = el('button', { type: 'button', className: 'vslotopen', title: k === 'mount' && mount ? mount.name : '' },
-      who ? whoPicture(who, 'hair') : full ? icon(mount) : el('span', { className: 'vslotmark', textContent: k === 'mount' ? '–' : '+' }), el('span', { textContent: label }));
+    if (k === 'self') return selfTile(label);
+    const pet = PETS_AT[k], it = itemAt(k), who = k === 'rider' ? personOf(state) : pet ? null : state.party[k], full = !!(it || who);
+    const open = el('button', { type: 'button', className: 'vslotopen', title: it ? it.name : '' },
+      who ? whoPicture(who, 'hair') : it ? icon(it) : el('span', { className: 'vslotmark', textContent: pet ? '–' : '+' }), el('span', { textContent: label }));
     open.setAttribute('aria-pressed', k === seatShown);
-    open.setAttribute('aria-label', `${label}${full ? (k === 'mount' ? `: ${mount.name}` : '') : ': empty'}`);
-    open.onclick = () => { seatShown = k; $('findride').value = ''; drawRide(); const now = $('seats').querySelectorAll('.vslot')[tiles.findIndex(([x]) => x === k)]; now.firstChild.focus({ preventScroll: true }); slideTo($('seats'), now); if (k === 'mount') showPicked($('rides'), true); else showPicked($('riders'), true); };
+    open.setAttribute('aria-label', `${label}${full ? (it ? `: ${it.name}` : '') : ': empty'}`);
+    open.onclick = () => { seatShown = k; $('findride').value = ''; drawRide(); const now = $('seats').querySelectorAll('.vslot')[tiles.findIndex(([x]) => x === k)]; now.firstChild.focus({ preventScroll: true }); slideTo($('seats'), now); showPicked($(pet ? 'rides' : 'riders'), true); };
     const box = el('div', { className: `vslot${full ? ' worn' : ''}${k === 0 ? ' vnewrow' : ''}` }, open);
-    if (full && k !== 'rider') box.append(removeButton({ name: k === 'mount' ? mount.name : `passenger: ${label}` }, () => change((s) => { if (k === 'mount') delete s.wear.ride; else s.party[k] = null; })));
+    if (full && k !== 'rider') box.append(removeButton({ name: it ? it.name : `passenger: ${label}` }, () => change((s) => { if (it) withPet(s); else s.party[k] = null; })));
     return box;
   }), first = tiles.filter(([k]) => typeof k === 'string').length;
   $('seats').replaceChildren(...boxes.slice(0, first), clear, ...boxes.slice(first));
   $('seats').scrollLeft = slid;
-  clear.disabled = !mount;
+  clear.disabled = !ride && !petOf(state);
   if (focused >= 0) boxes[Math.min(focused, boxes.length - 1)].firstChild.focus({ preventScroll: true });
   else if (cleared) (clear.disabled ? boxes[0].firstChild : clear).focus({ preventScroll: true });
-  const mounts = seatShown === 'mount';
+  const pets = PETS_AT[seatShown];
   // the search stays in its place and looks through the list below it
-  const what = mounts ? 'mounts' : 'presets';
+  const what = pets ? pets.many : 'presets';
   $('findride').placeholder = `Search ${what}`;
   $('findride').setAttribute('aria-label', `Search ${what} by name`);
-  $('findride').disabled = !mounts && !presets.length;
+  $('findride').disabled = !pets && !presets.length;
   $('unfindride').hidden = !$('findride').value;
-  $('seatcount').hidden = $('rides').hidden = !mounts;
-  $('riders').hidden = mounts || !presets.length;
-  $('noriders').hidden = mounts || !!presets.length;
-  if (mounts) drawMounts(); else drawRiders();
+  $('seatcount').hidden = seatShown !== 'mount';
+  $('rides').hidden = !pets;
+  $('riders').hidden = pets || !presets.length;
+  $('noriders').hidden = pets || !!presets.length;
+  if (pets) drawPets(pets); else drawRiders();
 }
-function drawMounts() {
-  const q = $('findride').value.trim().toLowerCase(), many = +$('seatcount').value, key = JSON.stringify([q, many, state.race, state.gender]);
+function drawPets({ slot, many: kind, all }) {
+  const q = $('findride').value.trim().toLowerCase(), list = all(), many = slot === 'ride' ? +$('seatcount').value : 0, key = JSON.stringify([slot, q, many, state.race, state.gender]);
   if (key !== ridesDrawn) {
     ridesDrawn = key;
-    const count = (id) => 1 + Object.keys(M.rides[id].seats).length;
-    const rows = Object.keys(M.rides).map((id) => [id, M.items[id]]).filter(([id, it]) => it.find.includes(q) && canWear(it, state) && (!many || count(id) === many)).sort((a, b) => order.compare(a[1].name, b[1].name));
+    const count = (id) => 1 + Object.keys(list[id].seats || {}).length;
+    const rows = Object.keys(list).map((id) => [id, M.items[id]]).filter(([id, it]) => it.find.includes(q) && canWear(it, state) && (!many || count(id) === many)).sort((a, b) => order.compare(a[1].name, b[1].name));
     fill($('rides'), rows, ([id, it]) => {
       const name = el('span', { textContent: it.name }), b = el('button', { type: 'button', className: 'vitem' }, icon(it), name);
       if (count(id) > 1) b.append(el('span', { className: 'vseats', textContent: `${count(id)} seats` }));
       b.onpointerenter = () => { b.title = cut(name) ? it.name : ''; };
-      b.now = () => state.wear.ride === id;
-      b.onclick = () => change((s) => { if (s.wear.ride === id) delete s.wear.ride; else s.wear.ride = id; });
+      b.now = () => state.wear[slot] === id;
+      b.onclick = () => change((s) => withPet(s, slot, s.wear[slot] === id ? null : id));
       return b;
-    }, ([id]) => state.wear.ride === id, true);
-    if (!rows.length) $('rides').append(el('p', { className: 'vnone', textContent: 'No mounts found.' }));
+    }, ([id]) => state.wear[slot] === id, true);
+    if (!rows.length) $('rides').append(el('p', { className: 'vnone', textContent: `No ${kind} found.` }));
   }
   for (const b of $('rides').children) if (b.now) b.setAttribute('aria-pressed', b.now());
 }
@@ -1202,7 +1283,7 @@ function drawGear() {
   const cover = q ? null : coveredBy(slotShown), key = JSON.stringify([q || slotShown, job, state.race, state.gender, cover]);
   if (key !== gearDrawn) {
     gearDrawn = key;
-    const rows = Object.entries(M.items).filter(([id, it]) => (q ? it.slot !== 'ride' && it.find.includes(q) : it.slot === slotShown) && id !== cover && canWear(it, state) && (!job || it.jobs[0] === 'ALL' || it.jobs.includes(job)))
+    const rows = Object.entries(M.items).filter(([id, it]) => (q ? !PETS.includes(it.slot) && it.find.includes(q) : it.slot === slotShown) && id !== cover && canWear(it, state) && (!job || it.jobs[0] === 'ALL' || it.jobs.includes(job)))
       .sort((a, b) => order.compare(a[1].name, b[1].name));
     if (cover) rows.unshift([cover, M.items[cover]]);
     fill($('gear'), rows, ([id, it]) => {
@@ -1366,7 +1447,7 @@ async function share(code, button) {
 
 /* ---------- panel size: width beside the viewer, height below it on small screens ---------- */
 const SIZE_KEY = 'eco-viewer-panel';
-const LIMITS = { wide: { viewer: 420, side: 400 }, stacked: { viewer: 340, side: 160 } };
+const LIMITS = { wide: { viewer: 420, side: 460 }, stacked: { viewer: 340, side: 160 } };
 let sideShare = {};
 try { sideShare = JSON.parse(localStorage.getItem(SIZE_KEY)) || {}; } catch { /* storage blocked: the size lasts for this visit */ }
 function splitter() {
@@ -1469,7 +1550,8 @@ function tabs() {
     }
     const list = { 'tab-character': 'heads', 'tab-equipment': 'gear', 'tab-ride': 'rides', 'tab-scenes': 'rooms' }[t.id];
     if (list === 'gear') drawGear();
-    if (list === 'rides') drawRide();
+    // opens at the kind that is out
+    if (list === 'rides') { if (PETS_AT[seatShown]) seatShown = rideOf(state) ? 'mount' : petOf(state) ? 'partner' : seatShown; drawRide(); }
     if (list && !$(list).hidden) showPicked($(list));
    
   };
@@ -1501,10 +1583,10 @@ function wire() {
   $('findhair').oninput = () => { drawHeads(); $('pane-character').scrollTop = 0; };
   $('unfindhair').onclick = () => { $('findhair').value = ''; drawHeads(); showPicked($('heads'), true); $('findhair').focus({ preventScroll: true }); };
   $('unfind').onclick = () => { $('find').value = ''; drawGear(); showPicked($('gear'), true); $('find').focus({ preventScroll: true }); };
-  $('unride').onclick = () => { seatShown = 'mount'; change((s) => { delete s.wear.ride; s.party = []; }); };
-  $('strip').onclick = () => change((s) => { const { ride } = s.wear; s.wear = ride ? { ride } : {}; });
+  $('unride').onclick = () => { if (!PETS_AT[seatShown]) seatShown = 'mount'; change((s) => { withPet(s); s.party = []; }); };
+  $('strip').onclick = () => change((s) => { s.wear = keepPet(s.wear, {}); });
   $('findride').oninput = () => { drawRide(); $('rides').scrollTop = $('riders').scrollTop = 0; };
-  $('unfindride').onclick = () => { $('findride').value = ''; drawRide(); showPicked($(seatShown === 'mount' ? 'rides' : 'riders'), true); $('findride').focus({ preventScroll: true }); };
+  $('unfindride').onclick = () => { $('findride').value = ''; drawRide(); showPicked($(PETS_AT[seatShown] ? 'rides' : 'riders'), true); $('findride').focus({ preventScroll: true }); };
   $('seatcount').onchange = () => { $('seatcount').classList.toggle('on', !!$('seatcount').value); drawRide(); showPicked($('rides'), true); };
   $('keepride').onclick = () => $('keep').onclick();
   $('undo').onclick = () => step(past, future);
@@ -1529,13 +1611,25 @@ function wire() {
     showCamera(on);
     try { localStorage.setItem('eco-viewer-camera', on ? 'on' : 'off'); } catch { /* lasts for this visit */ }
   };
+  // the arrows turn the character or move the camera
+  let sliding = false;
+  const ARROWS = { up: ['Look from higher', 'Move up'], left: ['Turn left', 'Move left'], right: ['Turn right', 'Move right'], down: ['Look from lower', 'Move down'] };
+  const slides = { left: [-1, 0], right: [1, 0], up: [0, 1], down: [0, -1] };
+  const showMode = () => {
+    $('cammode').classList.toggle('move', sliding);
+    $('cammode').title = sliding ? 'Switch arrows to turn' : 'Switch arrows to move';
+    $('cammode').setAttribute('aria-label', $('cammode').title);
+    for (const [k, names] of Object.entries(ARROWS)) { const b = document.querySelector(`[data-move="${k}"]`); b.title = names[+sliding]; b.setAttribute('aria-label', b.title); }
+  };
+  showMode();
+  $('cammode').onclick = () => { sliding = !sliding; showMode(); };
   const moves = { left: [-0.2, 0, 1], right: [0.2, 0, 1], up: [0, -0.07, 1], down: [0, 0.07, 1], in: [0, 0, 0.88], out: [0, 0, 1.14] };
   for (const b of document.querySelectorAll('[data-move]')) {
     let timer;
-    const stop = () => clearInterval(timer), go = () => nudge(...moves[b.dataset.move].map((v, i) => (i === 2 ? v ** 0.25 : v / 4)));
+    const stop = () => clearInterval(timer), part = (n) => (sliding && slides[b.dataset.move] ? slide(...slides[b.dataset.move].map((v) => v * 0.06 / n)) : nudge(...moves[b.dataset.move].map((v, i) => (i === 2 ? v ** (1 / n) : v / n)))), go = () => part(4);
     b.onpointerdown = () => { stop(); go(); timer = setInterval(go, 33); };
     b.onpointerup = b.onpointerleave = b.onpointercancel = stop;
-    b.onclick = (e) => { if (e.detail === 0) nudge(...moves[b.dataset.move]); };
+    b.onclick = (e) => { if (e.detail === 0) part(1); };
   }
   $('save').onclick = async () => {
     const blob = await exportImage(picture.size, seeThrough(), FORMATS[picture.format].type), a = el('a', { href: URL.createObjectURL(blob), download: `eco_${fileCode()}.${picture.format}` });

@@ -5,8 +5,10 @@
    Layout: 1 | race 2 bits | gender 1 | pose 14 | wall 10 | floor 10 | 27 per item id, written in 0-9A-Za-z.
    Wall and floor count from the first room item id, plus 1; both 0 = no room.
    Hair and face add 40 bits after the floor, only when they differ from the starting ones: style 10 | extra piece 9 (0 = none) | colour 7 | face id 14.
+   A partner shown without its character adds ALONE to the pose number, which stays far below it.
    Passengers of a mount follow as codes of their own after a '-', with no room, and their seat number (1-4) in the place of the pose.
    Codes from before the rooms have an 8-bit scene instead (0 = no scene) and are still read. */
+export const ALONE = 16000;
 const DIGITS = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz', HEAD_BITS = 38, HAIR_HEAD_BITS = 78, OLD_HEAD_BITS = 26, ITEM_BITS = 27;
 
 // `head` is { hair, tail, hue, face }, left out for the starting hair and face

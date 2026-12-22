@@ -4,44 +4,44 @@
 .vbody, .viewerpage .content { container: viewer / inline-size; }
 .viewerpage .frame { gap: 0; padding: 0; }
 .viewerpage .content { padding: 0; outline: none; }
-.vapp { display: grid; grid-template-columns: minmax(0, 1fr) 14px var(--side, clamp(450px, 37cqi, 560px)); height: 100dvh; }
+.vapp { display: grid; grid-template-columns: minmax(0, 1fr) 14px var(--side, clamp(500px, 38cqi, 600px)); height: 100dvh; }
 .viewerpage .vapp { height: calc(100dvh - 72px); }
+/* room for the cookie banner until it is answered; on a phone the page scrolls instead */
+@media (min-width: 840px) { .viewerpage :is(.vapp, .drawer) { height: calc(100dvh - 72px - var(--consent-h, 0px)); } }
 .vapp button, .vapp select, .vapp input { font: inherit; color: inherit; }
 .vapp button { cursor: pointer; border: 0; background: none; }
 .vapp :focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
 .vstage { container-type: size; position: relative; min-width: 0; background: var(--surface-container-high); overflow: hidden; }
+/* a long press must not select the controls or open the browser's menu */
+.vstage { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+.vtop, .vcam, .vbar { touch-action: manipulation; }
 #view { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; outline-offset: -2px; }
 .vicon { width: 44px; height: 44px; border-radius: 22px; display: grid; place-items: center; background: var(--surface-container) !important; color: var(--on-surface); padding: 0; }
 .vicon:hover { background: var(--surface-container-highest) !important; }
 .vicon:disabled { opacity: 0.45; cursor: default; }
 .vicon svg { width: 24px; height: 24px; fill: currentColor; }
 .vtop { position: absolute; top: 16px; left: 16px; display: flex; gap: 8px; }
-#camtoggle .vslash { display: none; }
-#camtoggle.on .vslash { display: block; }
-/* zoom beside a cross of arrows */
-.vcam { --b: 44px; position: absolute; top: 16px; right: 16px; display: flex; align-items: center; gap: 14px; pointer-events: none; }
+#camtoggle:not(.on) .vshut, #camtoggle.on .vopen { display: none; }
+#cammode .vmovemark, #cammode.move .vturnmark { display: none; }
+#cammode.move .vmovemark { display: block; }
+/* zoom beside a cross of arrows, with the hide button in the corner of the cross */
+.vcam { --b: 44px; --far: calc(var(--b) * 0.4); position: absolute; top: 16px; right: 16px; display: flex; align-items: center; gap: 14px; pointer-events: none; }
 .vcam .vicon { width: var(--b); height: var(--b); pointer-events: auto; }
-.vzoom { display: flex; flex-direction: column; border-radius: 22px; background: var(--surface-container); }
+.vzoom { display: flex; flex-direction: column; gap: 3px; }
 .vpad { display: grid; grid-template-columns: repeat(3, var(--b)); grid-template-rows: repeat(3, var(--b)); gap: 3px; }
-#camtoggle { grid-area: 2 / 2; position: relative; z-index: 1; }
-/* hidden: only the button that brings them back stays, moved out to the corner */
-.vcam.off #camtoggle { transform: translate(calc(var(--b) + 3px), calc(-3px - var(--b))); }
-.vcam.off .vzoom, .vcam.off .vpad [data-move] { visibility: hidden; opacity: 0; transform: translate(var(--x, 0), var(--y, 0)); }
-.vcam.off [data-move] { pointer-events: none; }
+#cammode { grid-area: 2 / 2; }
+#camtoggle { grid-area: 1 / 3; }
+/* hidden: only the button that brings them back stays */
+.vcam.off .vgo { visibility: hidden; opacity: 0; transform: translate(var(--x, 0), var(--y, 0)); pointer-events: none; }
 /* everything slides only a short way; the arrows move away from the middle button */
-.vcam { --far: calc(var(--b) * 0.4); }
 .vpad [data-move="up"] { --y: var(--far); }
 .vpad [data-move="down"] { --y: calc(-1 * var(--far)); }
 .vpad [data-move="left"] { --x: var(--far); }
 .vpad [data-move="right"] { --x: calc(-1 * var(--far)); }
-.vzoom { --x: 14px; }
+.vzoom .vgo { --x: 14px; }
 /* only after a press, so nothing moves while the page opens */
-.vcam.moving .vzoom, .vcam.moving .vpad [data-move] { transition: transform 240ms cubic-bezier(0.2, 0, 0, 1), opacity 180ms, visibility 240ms; }
-.vcam.moving #camtoggle { transition: transform 260ms cubic-bezier(0.2, 0, 0, 1); }
-/* showing: the button comes back first, then the rest. Hiding: the rest starts to go first */
-.vcam.moving:not(.off) .vzoom, .vcam.moving:not(.off) .vpad [data-move] { transition-delay: 220ms; }
-.vcam.moving.off #camtoggle { transition-delay: 120ms; }
-@media (prefers-reduced-motion: reduce) { .vcam.moving .vzoom, .vcam.moving .vpad button { transition: none !important; } }
+.vcam.moving .vgo { transition: transform 240ms cubic-bezier(0.2, 0, 0, 1), opacity 180ms, visibility 240ms; }
+@media (prefers-reduced-motion: reduce) { .vcam.moving .vicon { transition: none !important; } }
 .vpad [data-move="up"] { grid-area: 1 / 2; }
 .vpad [data-move="left"] { grid-area: 2 / 1; }
 .vpad [data-move="right"] { grid-area: 2 / 3; }
@@ -127,6 +127,10 @@
 .vapp .vclear:hover { background: #d84343; }
 .vclear svg { width: 26px; height: 32px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .vapp .vclear:disabled { opacity: 0.35; cursor: default; background: var(--surface-container); color: var(--on-surface); }
+.vapp .veye { position: absolute; top: 4px; right: 4px; width: 24px; height: 24px; color: var(--on-primary-container); pointer-events: none; }
+.veye svg { display: block; width: 22px; height: 22px; margin: 1px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.vapp .vaway .veye { color: var(--on-surface); }
+.vaway .vthumb { opacity: 0.35; }
 .vremove svg { display: block; width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .vapp .vremove:hover { background: #e05252; }
 .vfield { box-sizing: border-box; width: 100%; min-width: 0; height: 44px; padding: 0 14px; margin-bottom: 10px; border: 1px solid var(--outline-variant); border-radius: 10px; background: var(--surface); }
@@ -324,7 +328,7 @@
   #pane-scenes .vkeep { position: sticky; z-index: 1; top: -24px; margin: -8px -6px 0; padding: 8px 6px 0; background: var(--surface-container-low); }
   .vbar { left: 8px; right: 8px; bottom: 8px; }
   /* a little smaller, to stay off the character */
-  .vcam { --b: 40px; top: 8px; right: 8px; gap: 6px; }
+  .vcam { --b: 40px; gap: 6px; top: 8px; right: 8px; }
   .vtop { top: 8px; left: 8px; }
   .vtoast { bottom: 140px; }
 }
