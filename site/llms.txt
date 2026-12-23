@@ -292,7 +292,7 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 - [data/dem-parts.json](data/dem-parts.json): DEM parts from the DEM Parts page (229 entries)
 - [data/demic-chips.json](data/demic-chips.json): DEMIC chips (940 entries)
 - [data/dual-jobs.json](data/dual-jobs.json): Dual job systems (12 entries)
-- [data/equipment.json](data/equipment.json): Weapons and armor from the Weapons & Armor page (10862 entries)
+- [data/equipment.json](data/equipment.json): Weapons and armor from the Weapons & Armor page (10870 entries)
 - [data/fishing.json](data/fishing.json): Fishing catches (192 entries)
 - [data/iris-cards.json](data/iris-cards.json): Iris cards (1040 entries)
 - [data/items.json](data/items.json): Every item in the game data (28725 entries)

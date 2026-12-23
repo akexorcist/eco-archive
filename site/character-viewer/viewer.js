@@ -7,6 +7,11 @@ import { openData } from './data.js';
 // on the published page: https://eco-assets.akexorcist.dev/viewer/
 const HOME = document.documentElement.dataset.home || '', ASSETS = document.documentElement.dataset.assets || `${HOME}assets/`;
 const RACES = ['Emil', 'Titania', 'Dominion', 'DEM'];
+// a DEM in Machina form wears parts in slots of their own; its clothes stay, unseen, until it is back in its normal form
+const DEM_SLOTS = [['dhead', 'Head'], ['dbody', 'Body'], ['darm', 'Arm'], ['dleg', 'Leg'], ['dback', 'Back']];
+const DEM_ORDER = ['dbody', 'dleg', 'darm', 'dhead', 'dback'];
+// chr_act_tbl.csv rows of a Machina DEM: bare hands, and the hover rows 11 after the two-legged ones
+const MACHINA_HANDS = 87, HOVER_STEP = 11, LEGS = 3;
 const SLOTS = [['head', 'Head'], ['face', 'Face'], ['neck', 'Neck'], ['upper', 'Top'], ['lower', 'Bottom'], ['socks', 'Socks'], ['shoes', 'Shoes'],
   ['back', 'Back'], ['right', 'Right hand'], ['left', 'Left hand']];
 // possession seats of a mount, by the game's numbers
@@ -15,6 +20,7 @@ const WEAR_ORDER = ['socks', 'lower', 'upper', 'shoes', 'neck', 'back', 'left', 
 // the room: any wall with any floor; `first` is the id that share codes count from, so a number never moves
 const ROOM = { wall: { name: 'Wall', first: 30040000, start: 30040001 }, floor: { name: 'Floor', first: 30050100, start: 30050101 } };
 const ROOM_HALF = 4.66, WALL_GAP = 2, RIDE_GAP = 1.2, SKY = 0xa9cbe6;
+const DEM_BIT = 50111700, DEM_COL_ARM = 39;
 const BODY = { 36: 1, 37: 1, 38: 1 }, HAIR = 6, FACE = 5, TAIL = 23, TIGHTS = 33, SCALE = 0.01, OUTLINE = 0.0049, SLOT_FIRST = 5;
 const $ = (id) => document.getElementById(id);
 const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
@@ -217,11 +223,16 @@ function materials(texName, map) {
 let M, shown = null, clock = 0, playing = true, duration = 1, buildId = 0;
 const charOf = (s) => M.chars.find((c) => c.race === s.race && c.gender === s.gender);
 const eyeOf = (id) => { for (const f of M.faces) for (const e of f.eyes) if (e[0] === id) return e; };
+// a DEM in its normal form is drawn with its own model (06, 07), everyone else with the shared one of their gender
+const modelOf = (s) => charOf(s).model;
+// the race's own version of a starting face (face ids stay those of the Emil ones): [part, eye colour]
+const faceLook = (s, id = s.face) => (M.raceFaces[s.race] || {})[id] || eyeOf(id).slice(1);
 const canWear = (it, s) => it.races[s.race] && it.genders[s.gender];
 
-const rideOf = (s) => M.rides[s.wear.ride];
+// like the game, a DEM in Machina form has no mount or partner out (they are kept for its normal form)
+const rideOf = (s) => (s.machina ? undefined : M.rides[s.wear.ride]);
 // a partner walks beside the character; like the game, a character has either a mount or a partner
-const petOf = (s) => M.pets[s.wear.pet];
+const petOf = (s) => (s.machina ? undefined : M.pets[s.wear.pet]);
 const PETS = ['pet', 'ride'];
 // the partner alone, with its character hidden
 const isAlone = (s) => !!(s.alone && petOf(s));
@@ -231,23 +242,35 @@ const seatsOf = (s) => (rideOf(s) ? Object.keys(rideOf(s).seats).map(Number) : [
 // passengers are kept in order, so they stay when another mount has other seats: [seat, passenger or undefined]
 const seated = (s) => seatsOf(s).map((n, i) => [n, s.party[i]]);
 // a character without its mount or partner, passengers, room and pose
-function personOf({ race, gender, hair, tail, hue, face, wear }) { const { ride, pet, ...worn } = wear; return { race, gender, hair, tail, hue, face, wear: worn }; }
+function personOf({ race, gender, machina, hair, tail, hue, face, wear }) { const { ride, pet, ...worn } = wear; return { race, gender, machina: !!machina, hair, tail, hue, face, wear: worn }; }
 // on a mount the pose is a column of the game's motion table; every attack looks the same there, and emotes are not possible
 const rideCol = (s) => { const p = M.poses[s.pose]; return p.by ? Math.min(p.n, 25) : 1; };
 // the game puts weapons away for the riding motions
 const handsFree = (m) => (m >= 800 && m < 900) || (m >= 2000 && m < 2500) || m >= 8000;
+const isHover = (s) => { const leg = M.items[s.wear.dleg]; return !!leg && leg.look[LEGS] === 'null'; };
+// Machina form: a slot with no part shows the starting Ogul or Orco part (the bare arm, nothing on the back)
+function machinaCodes(s) {
+  const look = {}, base = charOf(s).machina;
+  for (const slot of DEM_ORDER) if (!M.items[s.wear[slot]]) Object.assign(look, base[slot]);
+  for (const slot of DEM_ORDER) {
+    const it = M.items[s.wear[slot]];
+    if (it) for (const [col, v] of Object.entries(it.look)) { if (v === 'null') delete look[col]; else look[col] = v; }
+  }
+  return Object.entries(look).map(([col, v]) => [+col, v.split('_').length === 3 ? `${modelOf(s)}_${v}` : v]).sort((a, b) => a[0] - b[0]);
+}
 function lookCodes(s, motion) {
-  const c = charOf(s), look = { ...c.look }, two = (n) => String(n).padStart(2, '0');
+  if (s.machina) return machinaCodes(s);
+  const c = charOf(s), look = { ...c.look }, two = (n) => String(n).padStart(2, '0'), model = c.model;
   look[HAIR] = `03_${two(s.hair)}_${two(s.hue)}`;
   if (s.tail >= 0) look[TAIL] = `04_${two(s.tail)}_${two(s.hue)}`;
-  look[FACE] = eyeOf(s.face)[1];
+  look[FACE] = faceLook(s)[0];
   for (const slot of WEAR_ORDER) {
     const it = M.items[s.wear[slot]];
     if (!it || (motion && (slot === 'right' || slot === 'left') && it.type !== 'ACCESORY_FINGER' && handsFree(+motion))) continue;
     for (const [col, v] of Object.entries(it.look)) {
       if (v === 'null') delete look[col];
       // two pairs of trousers have no male legs in the game's files: the legs stay as they were
-      else if (!BODY[col] || M.part(`0${s.gender}_${v}`)) look[col] = v;
+      else if (!BODY[col] || M.part(`${model}_${v}`)) look[col] = v;
     }
   }
   // hats that bring their own hair, and ears and veils in the wearer's hair colour
@@ -256,14 +279,35 @@ function lookCodes(s, motion) {
     for (const col in BODY) {
       // a leg shape that has no version in this colour keeps its own
       const socks = look[col] && look[col].replace(/_[^_]+$/, '_' + two(+look[TIGHTS]));
-      if (socks && M.part(`0${s.gender}_${socks}`)) look[col] = socks;
+      if (socks && M.part(`${model}_${socks}`)) look[col] = socks;
     }
     delete look[TIGHTS];
   }
-  return Object.entries(look).map(([col, v]) => [+col, v.split('_').length === 3 ? `0${s.gender}_${v}` : v]).sort((a, b) => a[0] - b[0]);
+  return Object.entries(look).map(([col, v]) => [+col, v.split('_').length === 3 ? `${model}_${v}` : v]).sort((a, b) => a[0] - b[0]);
+}
+// the arm part's row of the motion table, its hover row on legs that float; dem_act_tbl.csv stands in for motions a Machina DEM lacks
+// the motion of pose i in Machina form, or nothing when the Machina form has no such motion (dem_act_tbl.csv puts most emotes back to standing)
+function machinaPick(s, i) {
+  const p = M.poses[i], arm = M.items[s.wear.darm], hover = isHover(s), type = arm && p.by && p.by[arm.motion] ? arm.motion : MACHINA_HANDS, still = hover ? '900' : '111';
+  let m = p.m || p.by[hover && p.by[type + HOVER_STEP] ? type + HOVER_STEP : type];
+  const alt = M.demActs[m];
+  if (hover ? !/^9\d\d$/.test(m) : !M.moves('00_30', m)) { m = alt && alt[+hover]; if (m === still) return null; }
+  return m && M.moves('00_30', m) ? m : null;
+}
+const machinaMotion = (s) => machinaPick(s, s.pose) || (isHover(s) ? '900' : '111');
+// a Machina DEM stands when its pose has no Machina motion; the normal-form pose comes back with the normal form if the pose was left alone
+function settlePose(s) {
+  if (s.machina) {
+    if (!machinaPick(s, s.pose)) { if (s.wasPose === undefined) s.wasPose = s.pose; s.pose = 0; }
+  } else if (s.wasPose !== undefined) {
+    if (s.pose === 0) s.pose = s.wasPose;
+    delete s.wasPose;
+  }
+  return s;
 }
 function motionId(s) {
   if (rideOf(s)) return rideOf(s).by[rideCol(s)];
+  if (s.machina) return machinaMotion(s);
   const p = M.poses[s.pose];
   if (p.m) return p.m;
   const held = M.items[s.wear.right];
@@ -272,7 +316,10 @@ function motionId(s) {
 }
 // bodies of partners (02 to 07) borrow the motions they lack from the character of the same gender
 const plainBody = (as) => `0${+as.slice(0, 2) % 2}_00`;
-const animName = (as, m) => { const from = [as, as.slice(0, 2) + '_00', plainBody(as)].find((x) => M.moves(x, m)); return from ? `${from}_${m}` : null; };
+// a part borrowed from the shared set keeps that part's own motions (a hair's sway) where the race has none of its own
+const ownAs = (p) => (p.from ? [p.as, p.from] : [p.as]);
+// in Machina form everything moves with the Machina skeleton (00_30)
+const animName = (p, m, machina) => { const from = [...ownAs(p), ...(machina ? ['00_30'] : [p.as.slice(0, 2) + '_00', plainBody(p.as)])].find((x) => M.moves(x, m)); return from ? `${from}_${m}` : null; };
 
 const loadTextures = (tex) => Promise.all(Object.entries(tex).map(async ([mesh, [name, line]]) => [mesh, { name, line, map: await loadTexture(name) }]));
 async function loadMount(s) {
@@ -286,7 +333,7 @@ async function loadPet(s) {
   if (!pet) return null;
   const { scale, middle } = pet, stand = isAlone(s) ? [0, 0] : pet.stand;
   // some partners are dressed characters
-  if (pet.look) return Object.assign(await loadJoined(pet.look, pet.by[rideCol(s)], plainBody(pet.look[0][1])), { scale, middle, stand });
+  if (pet.look) return Object.assign(await loadJoined(pet.look, pet.by[rideCol(s)], `${plainBody(pet.look[0][1])}_00`), { scale, middle, stand });
   const [geo, tex, anim] = await Promise.all([loadGeo(pet.geo), loadTextures(pet.tex), loadAnim(pet.moves[rideCol(s)] || pet.moves[1])]);
   return Object.assign([{ col: 0, code: pet.geo, name: pet.geo, geo, tex: Object.fromEntries(tex), anim, used: true, noSkirt: false }], { scale, middle, stand });
 }
@@ -299,15 +346,21 @@ async function loadParts(s) {
   return list;
 }
 // `riding` is the motion a seat gives
-const loadBody = (s, riding) => loadJoined(lookCodes(s, riding), riding || motionId(s), `0${s.gender}_00`);
+const loadBody = (s, riding) => { const codes = lookCodes(s, riding); return loadJoined(codes, riding || motionId(s), bareOf(s, codes), s.machina); };
+// the shape whose attachment points heads and bags use: the bare body, or in Machina form the body part (else the arm, else any part)
+function bareOf(s, codes) {
+  if (!s.machina) return `${modelOf(s)}_00_00`;
+  const at = (col) => (codes.find(([c]) => c === col) || [])[1], code = at(2) || at(DEM_COL_ARM) || (codes[0] || [])[1];
+  return code ? M.part(code).geo : null;
+}
 // `plain` is the bare body whose attachment points are used
-async function loadJoined(codes, motion, plain) {
+async function loadJoined(codes, motion, bare, machina = false) {
   const list = await Promise.all(codes.filter(([, code]) => M.part(code) || console.warn('no part', code)).map(async ([col, code]) => {
     const p = M.part(code), [geo, tex] = await Promise.all([loadGeo(p.geo),
       loadTextures(p.tex)]);
     let anim = null;
     // a shape held by its attachment point alone, like most swords, only follows that point
-    const used = geo.used.some((n) => !/^s\d\d$/.test(n)), main = animName(p.as, motion), stand = animName(p.as, '111');
+    const used = geo.used.some((n) => !/^s\d\d$/.test(n)), main = animName(p, motion, machina), stand = animName(p, '111', machina);
     if (used || geo.bones.length > 1) {
       anim = main || stand ? await loadAnim(main || stand) : null;
       // a motion that keys none of this part's bones: it keeps its standing shape
@@ -319,11 +372,12 @@ async function loadJoined(codes, motion, plain) {
   // an attached part without its own version of the motion keeps its own standing one
   const body = bonesOf(skeletonOf(list));
   await Promise.all(list.map(async (p) => {
-    const { as } = M.part(p.code);
-    if (!p.used || !p.anim || p.anim.name.startsWith(as + '_') || !attached(p, body)) return;
-    p.anim = M.moves(as, '111') ? await loadAnim(`${as}_111`) : null;
+    const own = ownAs(M.part(p.code));
+    if (!p.used || !p.anim || own.some((x) => p.anim.name.startsWith(x + '_')) || !attached(p, body)) return;
+    const still = own.find((x) => M.moves(x, '111'));
+    p.anim = still ? await loadAnim(`${still}_111`) : null;
   }));
-  list.bare = (await loadGeo(`${plain}_00`)).bones;
+  list.bare = bare ? (await loadGeo(bare)).bones : null;
   return list;
 }
 const skeletonOf = (list) => list.reduce((a, p) => (p.geo.bones.length > 1 && p.anim && (!a || p.geo.bones.length > a.geo.bones.length) ? p : a), null);
@@ -815,17 +869,20 @@ const START_HEAD = [{ hair: 0, tail: -1, hue: 51, face: 1000 }, { hair: 40, tail
 const headOf = (s) => ({ hair: s.hair, tail: s.tail, hue: s.hue, face: s.face });
 const startHead = (s) => JSON.stringify(headOf(s)) === JSON.stringify(START_HEAD[s.gender]);
 const hasHair = (s) => M.hairs[s.gender].some(([h, t]) => h === s.hair && t === s.tail);
-const fresh = (race = 0, gender = 1) => ({ race, gender, ...START_HEAD[gender], wear: starter(gender), party: [], alone: false, pose: 0, bare: false, wall: ROOM.wall.start, floor: ROOM.floor.start });
-function starter(gender) {
+const fresh = (race = 0, gender = 1) => ({ race, gender, machina: false, ...START_HEAD[gender], wear: starter(gender, race), party: [], alone: false, pose: 0, bare: false, wall: ROOM.wall.start, floor: ROOM.floor.start });
+function starter(gender, race = 0) {
   const wear = {};
-  for (const id of M.chars.find((c) => c.gender === gender).start) wear[M.items[id].slot] = String(id);
+  for (const id of charOf({ race, gender }).start) wear[M.items[id].slot] = String(id);
   return wear;
 }
+// the same items, in any order
+const sameWear = (a, b) => { const k = (w) => JSON.stringify(Object.entries(w).sort()); return k(a) === k(b); };
 let state, past = [], future = [], built = null, roomed = null;
 const copy = (s) => ({ ...s, wear: { ...s.wear }, party: [...s.party] });
 function change(edit) {
   const next = copy(state);
   edit(next);
+  settlePose(next);
   if (JSON.stringify(next) === JSON.stringify(state)) return;
   past.push(state);
   if (past.length > 100) past.shift();
@@ -833,7 +890,7 @@ function change(edit) {
   apply(next);
 }
 // what decides the room's size and the camera's distance
-const framedBy = (s) => (s ? `${PETS.map((x) => s.wear[x] || '')} ${isAlone(s)}` : `${PETS.map(() => '')} false`);
+const framedBy = (s) => (s ? `${PETS.map((x) => (s.machina ? '' : s.wear[x] || ''))} ${isAlone(s)}` : `${PETS.map(() => '')} false`);
 function apply(next) {
   const old = state;
   state = next;
@@ -868,7 +925,7 @@ function roomOf(wall, floor) {
   const pick = (kind, n) => { const id = n + ROOM[kind].first - 1; return M.rooms[kind].some((x) => x.id === id) ? id : ROOM[kind].start; };
   return { bare: wall === 0, wall: pick('wall', wall), floor: pick('floor', floor) };
 }
-const whoCode = (s) => ({ race: s.race, gender: s.gender, items: Object.values(s.wear).map(Number), ...(!startHead(s) && { head: headOf(s) }) });
+const whoCode = (s) => ({ race: s.race, gender: s.gender, ...(s.machina && { machina: true }), items: Object.values(s.wear).map(Number), ...(!startHead(s) && { head: headOf(s) }) });
 const encode = (s) => writeGroup({ ...whoCode(s), pose: isAlone(s) ? ALONE + rideCol(s) : M.poses[s.pose].n, wall: s.bare ? 0 : s.wall - ROOM.wall.first + 1, floor: s.bare ? 0 : s.floor - ROOM.floor.first + 1 },
   seated(s).filter(([, who]) => who).map(([seat, who]) => ({ seat, ...whoCode(who) })));
 // takes a link, a bare code or the name of a saved picture
@@ -877,29 +934,33 @@ function decode(text) {
   if (code.startsWith('WzE')) try { return decodeOld(code); } catch { /* a new code can start the same way */ }
   const { look, party } = readGroup(code), alone = look.pose >= ALONE, s = { ...whoFrom(look), alone, pose: Math.max(0, M.poses.findIndex((x) => x.n === look.pose - (alone ? ALONE : 0))), ...roomOf(look.wall, look.floor), party: [] };
   s.alone = isAlone(s);
+  settlePose(s);
+  delete s.wasPose;
   const seats = seatsOf(s);
   for (const p of party) if (seats.includes(p.seat)) s.party[seats.indexOf(p.seat)] = personOf(whoFrom(p));
   // no gaps: an empty seat is null, as it is after a passenger is removed
   s.party = Array.from(s.party, (p) => p || null);
   return { state: s, name: '' };
 }
-function whoFrom({ race, gender, items, head }) {
-  const s = { race, gender, ...START_HEAD[gender], wear: {} };
+function whoFrom({ race, gender, machina, items, head }) {
+  const s = { race, gender, machina: race === 3 && !!machina, ...START_HEAD[gender], wear: {} };
   if (head && hasHair({ gender, ...head })) Object.assign(s, { hair: head.hair, tail: head.tail });
   if (head && M.hues.some(([h]) => h === head.hue)) s.hue = head.hue;
   if (head && eyeOf(head.face)) s.face = head.face;
   // as it was made: no item pushes out another here, so a code never changes when the rules for picking items do
   for (const n of items) { const id = M.same[n] || n; if (M.items[id]) s.wear[M.items[id].slot] = String(id); }
-  return clean(s);
+  clean(s);
+  return s;
 }
 // codes made before the short form
 function decodeOld(code) {
   const a = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(code.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0))));
   const int = (v, n) => (Number.isInteger(v) && v >= 0 && v < n ? v : 0);
   if (!Array.isArray(a) || a[0] !== 1 || !Array.isArray(a[5])) throw new Error('bad code');
-  const s = { race: int(a[1], 4), gender: int(a[2], 2), ...START_HEAD[int(a[2], 2)], pose: int(a[3], M.poses.length), ...roomOf(a[4] ? undefined : 0), wear: {}, party: [], alone: false };
+  const s = { race: int(a[1], 4), gender: int(a[2], 2), machina: false, ...START_HEAD[int(a[2], 2)], pose: int(a[3], M.poses.length), ...roomOf(a[4] ? undefined : 0), wear: {}, party: [], alone: false };
   for (const n of a[5].slice(0, 20)) { const id = M.same[n] || n; if (M.items[id]) wearItem(s, String(id)); }
-  return { state: clean(s), name: String(a[6] || '').slice(0, NAME_MAX) };
+  clean(s);
+  return { state: s, name: String(a[6] || '').slice(0, NAME_MAX) };
 }
 const KEY = 'eco-viewer-presets';
 // { id, name, code }; kept in memory, `opened` is the id of the one on screen
@@ -934,7 +995,8 @@ function removeButton(it, act) {
   return b;
 }
 // the worn item that also takes this slot, such as a dress for Bottom or a two-handed weapon for Left hand
-const coveredBy = (slot) => Object.values(state.wear).find((id) => (M.items[id].covers || []).includes(slot));
+const coveredIn = (s, slot) => Object.values(s.wear).find((id) => (M.items[id].covers || []).includes(slot));
+const coveredBy = (slot) => coveredIn(state, slot);
 let slotShown = 'upper', sayTimer;
 function say(text) { $('toast').textContent = text; $('toast').hidden = false; clearTimeout(sayTimer); sayTimer = setTimeout(() => { $('toast').hidden = true; }, 3500); }
 // the game's own race and gender marks, at twice their pixel size
@@ -948,12 +1010,13 @@ function chips(box, items, active, pick) {
 let posesDrawn = null;
 function drawPoses() {
   // on a mount, or a partner alone: only the poses it has itself
-  const alone = isAlone(state), riding = !!rideOf(state) || alone, own = alone && petOf(state).moves, has = (p) => p.by && p.n <= 25 && (!own || !!own[p.n]), kind = riding ? M.poses.filter(has).map((p) => p.n).join() : 'all';
+  const alone = isAlone(state), riding = !!rideOf(state) || alone, own = alone && petOf(state).moves, has = (p) => p.by && p.n <= 25 && (!own || !!own[p.n]);
+  const machina = state.machina && M.poses.map((p, i) => !!machinaPick(state, i)), kind = riding ? M.poses.filter(has).map((p) => p.n).join() : machina ? 'm' + machina.map(Number).join('') : 'all';
   if (posesDrawn !== kind) {
     posesDrawn = kind;
     const groups = new Map(), rank = (g) => `${['Basic', 'Emotes'].indexOf(g) < 0 ? 2 : ['Basic', 'Emotes'].indexOf(g)} ${g}`;
     M.poses.forEach((p, i) => {
-      if (riding && !has(p)) return;
+      if ((riding && !has(p)) || (machina && !machina[i])) return;
       if (!groups.has(p.group)) groups.set(p.group, []);
       const o = el('div', { className: 'vopt', tabIndex: -1, textContent: riding ? p.name.replace(' 1', '') : p.name });
       o.setAttribute('role', 'option');
@@ -1126,15 +1189,28 @@ document.addEventListener('scroll', stir, { capture: true, passive: true });
 document.addEventListener('selectionchange', () => { const b = selectedRow(), was = selected; if (b === was) return; selected = b; if (was) rowRoll(was); if (b) rowRoll(b); });
 document.addEventListener('click', (e) => { const b = e.target.closest?.('.vpick'); if (b && selectedRow() === b) { e.stopPropagation(); e.preventDefault(); } }, true);
 function draw() {
-  chips($('race'), RACES.map((r, i) => [i, r, `race-${i}`]), state.race, (v) => change((s) => { s.race = v; clean(s); }));
+  chips($('race'), RACES.map((r, i) => [i, r, `race-${i}`]), state.race, (v) => change((s) => {
+    const { ride, pet, ...worn } = s.wear, was = sameWear(starter(s.gender, s.race), worn);
+    s.race = v;
+    if (v !== 3) s.machina = false;
+    if (was) s.wear = keepPet({ ride, pet }, starter(s.gender, v));
+    clean(s);
+    // a DEM wears its Bit unless something else is on its face
+    if (v === 3 && !s.wear.face && !coveredIn(s, 'face')) wearItem(s, String(DEM_BIT));
+  }));
   chips($('gender'), [[0, 'Male', 'gender-0'], [1, 'Female', 'gender-1']], state.gender, (v) => change((s) => {
-    const { ride, pet, ...worn } = s.wear, was = JSON.stringify(starter(s.gender)) === JSON.stringify(worn);
+    const { ride, pet, ...worn } = s.wear, was = sameWear(starter(s.gender, s.race), worn);
     const plainHair = s.hair === START_HEAD[s.gender].hair && s.tail === START_HEAD[s.gender].tail;
     s.gender = v;
     if (plainHair || !hasHair(s)) Object.assign(s, { hair: START_HEAD[v].hair, tail: START_HEAD[v].tail });
-    if (was) s.wear = keepPet({ ride, pet }, starter(v));
+    if (was) s.wear = keepPet({ ride, pet }, starter(v, s.race));
     clean(s);
   }));
+  $('formbox').hidden = state.race !== 3;
+  // a Machina DEM has no mount or partner: the Pet tab is away until the normal form
+  $('tab-ride').hidden = !!state.machina;
+  if (state.machina && $('tab-ride').getAttribute('aria-selected') === 'true') $('tab-character').click();
+  chips($('form'), [[false, 'Normal'], [true, 'Machina']], !!state.machina, (v) => change((s) => { s.machina = v; }));
   drawPoses();
   drawHeads();
   drawRoom();
@@ -1203,7 +1279,7 @@ function headSeen(all) {
   }
 }
 function drawParts() {
-  const base = { ...fresh(0, state.gender), bare: true }, eye = eyeOf(state.face)[2], hue = M.hues.find(([h]) => h === state.hue)[2];
+  const base = { ...fresh(state.race, state.gender), bare: true }, eye = faceLook(state)[1], hue = M.hues.find(([h]) => h === state.hue)[2];
   if (!$('parts').children.length) {
     headsSeen = new IntersectionObserver(headSeen, { root: $('pane-character'), rootMargin: '120px 0px' });
     $('parts').replaceChildren(...PARTS.map(([k, label, title]) => {
@@ -1215,19 +1291,21 @@ function drawParts() {
       return b;
     }));
   }
-  PARTS.forEach(([k], i) => $('parts').children[i].setAttribute('aria-pressed', k === partShown));
+  // a Machina DEM has no hair or face to choose
+  if (state.machina) partShown = 'body';
+  PARTS.forEach(([k], i) => { const b = $('parts').children[i]; b.setAttribute('aria-pressed', k === partShown); b.hidden = state.machina && k !== 'body'; });
   thumbs.body.replaceChildren(mark(`race-${state.race}`));
   thumbs.dye.style.setProperty('--c', hue);
   thumbs.eyes.style.setProperty('--c', eye);
   for (const k of ['hair', 'face']) {
     const now = headOf(state);
     thumbs[k].look = () => ({ ...base, ...now });
-    headCard(thumbs[k], `${k} now ${state.gender} ${Object.values(now).join(' ')}`);
+    headCard(thumbs[k], `${k} now ${state.race} ${state.gender} ${Object.values(now).join(' ')}`);
   }
 }
 function drawHues() {
   const dye = partShown === 'dye', field = dye ? 'hue' : 'face';
-  const colours = dye ? M.hues.map(([h, name, c]) => [h, name, c]).sort((a, b) => hueOrder(a[2]) - hueOrder(b[2])) : faceOf(state.face).eyes.map(([id, , c], i) => [id, `Eye color ${i + 1}`, c]);
+  const colours = dye ? M.hues.map(([h, name, c]) => [h, name, c]).sort((a, b) => hueOrder(a[2]) - hueOrder(b[2])) : faceOf(state.face).eyes.map(([id], i) => [id, `Eye color ${i + 1}`, faceLook(state, id)[1]]);
   const held = document.activeElement.parentElement === $('hues') ? [...$('hues').children].indexOf(document.activeElement) : -1;
   const named = (name) => { $('huename').textContent = name; }, now = () => named(colours.find(([v]) => v === state[field])[1]);
   $('huename').hidden = !dye;
@@ -1253,12 +1331,12 @@ function drawHeads() {
   $('hairbox').hidden = !hair;
   if (hues) drawHues();
   if (!cards) return;
-  const q = hair ? $('findhair').value.trim().toLowerCase() : '', key = `${partShown} ${state.gender} ${q}`;
+  const q = hair ? $('findhair').value.trim().toLowerCase() : '', key = `${partShown} ${state.race} ${state.gender} ${q}`;
   $('unfindhair').hidden = !$('findhair').value;
   if (headsDrawn !== key) {
     headsDrawn = key;
     for (const b of $('heads').children) if (b.now) headsSeen.unobserve(b.firstChild);
-    const base = { ...fresh(0, state.gender), bare: true };
+    const base = { ...fresh(state.race, state.gender), bare: true };
     $('heads').className = `vheads ${partShown}`;
     const named = (x, i) => [x, (hair ? x[2] : x.name) || `${hair ? 'Hair' : 'Face'} ${i + 1}`, hair ? x[2] : x.name];
     const rows = (hair ? M.hairs[state.gender] : M.faces).map(named).filter(([, name]) => name.toLowerCase().includes(q));
@@ -1271,13 +1349,13 @@ function drawHeads() {
       pic.dataset.take = partShown;
       if (hair) {
         b.now = () => state.hair === x[0] && state.tail === x[1];
-        pic.keyNow = () => `h${state.gender} ${x[0]} ${x[1]} ${state.hue}`;
+        pic.keyNow = () => `h${state.race} ${state.gender} ${x[0]} ${x[1]} ${state.hue}`;
         pic.look = () => ({ ...base, hair: x[0], tail: x[1], hue: state.hue, face: state.face });
         b.onclick = () => change((s) => { s.hair = x[0]; s.tail = x[1]; });
       } else {
         const own = () => eyeAt(x, state.face);
         b.now = () => x === faceOf(state.face);
-        pic.keyNow = () => `f${state.gender} ${own()} ${state.hair} ${state.tail} ${state.hue}`;
+        pic.keyNow = () => `f${state.race} ${state.gender} ${own()} ${state.hair} ${state.tail} ${state.hue}`;
         pic.look = () => ({ ...base, ...headOf(state), face: own() });
         b.onclick = () => change((s) => { s.face = own(); });
       }
@@ -1448,9 +1526,16 @@ function fill(list, rows, make) {
   down(STEP);
   if (end.isConnected) watch.observe(end);
 }
+// the slots of the form on show
+const slotsOf = (s) => (s.machina ? DEM_SLOTS : SLOTS);
+let slotsDrawn = null;
 function drawGear() {
   const slid = $('slots').scrollLeft;
-  const strip = $('strip');
+  const strip = $('strip'), SLOTS = slotsOf(state);
+  if (!SLOTS.some(([k]) => k === slotShown)) slotShown = state.machina ? 'dbody' : 'upper';
+  // another form: its row starts from the left
+  const again = slotsDrawn === SLOTS;
+  slotsDrawn = SLOTS;
   $('slots').replaceChildren(...SLOTS.map(([slot, name]) => {
     const id = state.wear[slot], from = id ? null : coveredBy(slot), it = M.items[id || from];
     const open = el('button', { type: 'button', className: 'vslotopen', title: it ? (from ? `Part of ${it.name}` : it.name) : '' }, it ? (it.icon ? icon(it) : el('span', { className: 'vslotmark', textContent: '✓' })) : el('span', { className: 'vslotmark', textContent: '–' }), el('span', { textContent: name }));
@@ -1467,16 +1552,16 @@ function drawGear() {
     return box;
   }), strip);
   strip.disabled = !SLOTS.some(([slot]) => state.wear[slot]);
-  $('slots').scrollLeft = slid;
+  $('slots').scrollLeft = again ? slid : 0;
   const q = $('find').value.trim().toLowerCase(), job = $('job').value;
   $('unfind').hidden = !$('find').value;
   // drawn when its tab opens
   if ($('pane-equipment').hidden) return;
   // a covered slot lists the item that covers it first, so its name and a way to take it off are there too
-  const cover = q ? null : coveredBy(slotShown), key = JSON.stringify([q || slotShown, job, state.race, state.gender, cover]);
+  const cover = q ? null : coveredBy(slotShown), key = JSON.stringify([q || slotShown, job, state.race, state.gender, !!state.machina, cover]);
   if (key !== gearDrawn) {
     gearDrawn = key;
-    const rows = Object.entries(M.items).filter(([id, it]) => (q ? !PETS.includes(it.slot) && it.find.includes(q) : it.slot === slotShown) && id !== cover && canWear(it, state) && (!job || it.jobs[0] === 'ALL' || it.jobs.includes(job)))
+    const rows = Object.entries(M.items).filter(([id, it]) => (q ? SLOTS.some(([k]) => k === it.slot) && it.find.includes(q) : it.slot === slotShown) && id !== cover && canWear(it, state) && (!job || it.jobs[0] === 'ALL' || it.jobs.includes(job)))
       .sort((a, b) => order.compare(a[1].name, b[1].name));
     if (cover) rows.unshift([cover, M.items[cover]]);
     fill($('gear'), rows, ([id, it]) => {
@@ -1750,13 +1835,14 @@ function tabs() {
     // the open tab tapped again glides back to the top; another tab opens at its top at once
     $(t.getAttribute('aria-controls')).scrollTo({ top: 0, behavior: again && !matchMedia('(prefers-reduced-motion: reduce)').matches ? 'smooth' : 'auto' });
   };
-  for (const [i, t] of all.entries()) {
+  for (const t of all) {
     t.onclick = () => show(t);
     t.onkeydown = (e) => {
-      const to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: all.length - 1 }[e.key];
+      const shown = all.filter((x) => !x.hidden), at = shown.indexOf(t);
+      const to = { ArrowRight: at + 1, ArrowLeft: at - 1, Home: 0, End: shown.length - 1 }[e.key];
       if (to === undefined) return;
       e.preventDefault();
-      const next = all[(to + all.length) % all.length];
+      const next = shown[(to + shown.length) % shown.length];
       show(next);
       next.focus();
     };
@@ -1770,7 +1856,7 @@ function wire() {
   splitter();
   tabs();
   drawExport();
-  popMenu({ button: $('pose'), menu: $('posemenu'), root: $('pose').parentElement, items: () => [...$('posemenu').querySelectorAll('[role="option"]')], current: (o) => o.getAttribute('aria-selected') === 'true', pick: (o) => { poseAt = +o.dataset.value; poseText(); change((s) => { s.pose = poseAt; }); } });
+  popMenu({ button: $('pose'), menu: $('posemenu'), root: $('pose').parentElement, items: () => [...$('posemenu').querySelectorAll('[role="option"]')], current: (o) => o.getAttribute('aria-selected') === 'true', pick: (o) => { poseAt = +o.dataset.value; poseText(); change((s) => { s.pose = poseAt; delete s.wasPose; }); } });
   let poseWidth = 0;
   new ResizeObserver(([e]) => { if (e.contentRect.width !== poseWidth) { poseWidth = e.contentRect.width; poseText(); } }).observe($('posetext').parentElement);
   still.onchange = () => { poseText(); rollAll(); };
@@ -1786,7 +1872,8 @@ function wire() {
   $('unfindhair').onclick = () => { $('findhair').value = ''; drawHeads(); toList($('heads')); $('findhair').focus({ preventScroll: true }); };
   $('unfind').onclick = () => { $('find').value = ''; drawGear(); toList($('gear')); $('find').focus({ preventScroll: true }); };
   $('unride').onclick = () => { if (!PETS_AT[seatShown]) seatShown = 'mount'; change((s) => { withPet(s); s.party = []; }); };
-  $('strip').onclick = () => change((s) => { s.wear = keepPet(s.wear, {}); });
+  // takes off what the form on show wears, and keeps the rest
+  $('strip').onclick = () => change((s) => { const keep = new Set(slotsOf(s).map(([k]) => k)); s.wear = Object.fromEntries(Object.entries(s.wear).filter(([k]) => !keep.has(k))); });
   $('findride').oninput = () => { drawRide(); toList($(PETS_AT[seatShown] ? 'rides' : 'riders')); };
   $('unfindride').onclick = () => { $('findride').value = ''; drawRide(); toList($(PETS_AT[seatShown] ? 'rides' : 'riders')); $('findride').focus({ preventScroll: true }); };
   $('seatcount').onchange = () => { $('seatcount').classList.toggle('on', !!$('seatcount').value); drawRide(); toList($('rides')); };
@@ -1933,7 +2020,7 @@ async function start() {
   requestAnimationFrame(frame);
 }
 // for automated checks
-window.viewer = { change, look, exportImage, encode, decode, get state() { return state; }, get bytes() { return bytes; }, get pending() { return pending; }, get M() { return M; },
+window.viewer = { change, look, exportImage, encode, decode, fresh, codes: (s = state) => lookCodes(s), anims: () => shown && shown.parts.map((x) => `${x.code}:${x.anim && x.anim.name}${x.slot ? '@' + x.slot : ''}`), get state() { return state; }, get bytes() { return bytes; }, get pending() { return pending; }, get M() { return M; },
   // the size of every drawn part of a look, in game units
   async probe(s, ms = 0) {
     const figure = assemble(await loadParts(s), new THREE.Group()), v = new THREE.Vector3(), out = [];
