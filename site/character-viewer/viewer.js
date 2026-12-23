@@ -15,7 +15,7 @@ const WEAR_ORDER = ['socks', 'lower', 'upper', 'shoes', 'neck', 'back', 'left', 
 // the room: any wall with any floor; `first` is the id that share codes count from, so a number never moves
 const ROOM = { wall: { name: 'Wall', first: 30040000, start: 30040001 }, floor: { name: 'Floor', first: 30050100, start: 30050101 } };
 const ROOM_HALF = 4.66, WALL_GAP = 2, RIDE_GAP = 1.2, SKY = 0xa9cbe6;
-const BODY = { 36: 1, 37: 1, 38: 1 }, HAIR = 6, FACE = 5, TAIL = 23, TIGHTS = 33, SCALE = 0.01, OUTLINE_PX = 1.3, SLOT_FIRST = 5;
+const BODY = { 36: 1, 37: 1, 38: 1 }, HAIR = 6, FACE = 5, TAIL = 23, TIGHTS = 33, SCALE = 0.01, OUTLINE = 0.0049, SLOT_FIRST = 5;
 const $ = (id) => document.getElementById(id);
 const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
 
@@ -192,16 +192,16 @@ scene.add(plain);
 const actor = new THREE.Group();
 actor.scale.setScalar(SCALE);
 scene.add(actor);
-const outline = { value: new THREE.Vector2() };
+const outline = { value: OUTLINE };
 
 function outlineMaterial(map) {
   const m = new THREE.MeshBasicMaterial({ color: 0x000000, map, alphaTest: 0.5, side: THREE.BackSide });
-  // the game's edge pass: back faces pushed out along the screen-space normal by a fixed width
+  // the game's edge pass: back faces pushed out along the screen-space normal by a fixed width in the world, so it scales with zoom like the model
   m.onBeforeCompile = (s) => {
     s.uniforms.edge = outline;
-    s.vertexShader = 'uniform vec2 edge;\n' + s.vertexShader.replace('#include <project_vertex>', `#include <project_vertex>
+    s.vertexShader = 'uniform float edge;\n' + s.vertexShader.replace('#include <project_vertex>', `#include <project_vertex>
       vec2 dir = -normalize(transformedNormal).xy;
-      gl_Position.xy += (length(dir) > 1e-4 ? normalize(dir) : vec2(0.0)) * edge * gl_Position.w;
+      gl_Position.xy += (length(dir) > 1e-4 ? normalize(dir) : vec2(0.0)) * edge * vec2(projectionMatrix[0][0], projectionMatrix[1][1]);
       gl_Position.z += 0.00004 * gl_Position.w;`);
   };
   return m;
@@ -481,13 +481,35 @@ async function setRoom(s) {
 
 /* ---------- camera ---------- */
 // left-right turns the character and the scene stays still; up-down moves the camera from straight above down to just over the floor
-// same width as the container rule in viewer.css
-const STACKED = { get matches() { return document.querySelector('.vapp').parentElement.clientWidth <= 860; } };
-let framed = 1;
+// same width and query as the container rule in viewer.css: a short landscape screen keeps the panel beside the view
+const NARROW = { get matches() { return document.querySelector('.vapp').parentElement.clientWidth <= 860; } };
+const SHORT = matchMedia('(orientation: landscape) and (max-height: 500px)');
+const STACKED = { get matches() { return NARROW.matches && !SHORT.matches; } };
 const VIEWS = { front: [0, 82, 4.3], left: [90, 82, 4.3], right: [-90, 82, 4.3], back: [180, 82, 4.3], game: [0, 52, 7] }, FLOOR_GAP = 0.15;
 let glide = null, yaw = 0;
 const REACH = controls.maxDistance;
-// a mount and its rider fill the view as the character alone does: a higher aim and a longer distance
+// the view aims at the height of the middle of what is drawn; mounts and partners already stand centred on the turning point
+const centre = new THREE.Vector3(0, 0.86, 0), bounds = new THREE.Box3(), at = new THREE.Vector3();
+let measured = null, middle = 0.86;
+// measured once a look, in the first frame of its pose, so the view doesn't sway with the motion
+function measure() {
+  measured = shown;
+  pose(0);
+  bounds.makeEmpty();
+  for (const o of actor.children) {
+    if (!o.visible || o.userData.edge) continue;
+    for (let i = 0, n = o.geometry.attributes.position.count; i < n; i++) bounds.expandByPoint(o.getVertexPosition(i, at));
+  }
+  if (!bounds.isEmpty()) middle = (bounds.min.y + bounds.max.y) / 2 * SCALE;
+}
+function follow() {
+  if (!shown) return;
+  if (measured !== shown) measure();
+  const by = new THREE.Vector3(0, middle - centre.y, 0);
+  centre.y = middle;
+  if (glide) { glide.target.add(by); glide.to.add(by); } else { controls.target.add(by); camera.position.add(by); }
+}
+// a mount and its rider fill the view as the character alone does: a longer distance, and for the preset cards a higher aim
 function frameOf(s, aspect = camera.aspect) {
   const [wide, tall, low] = s ? sizeOf(s) : [0, 0], half = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
   if (s && isAlone(s)) {
@@ -499,16 +521,26 @@ function frameOf(s, aspect = camera.aspect) {
   return { aim: Math.max(0.86, tall * 0.52), k: tall ? Math.max(1, need / VIEWS.front[2]) : 1 };
 }
 const near = (a) => Math.atan2(Math.sin(a), Math.cos(a));
+// the angle chip names the preset in view until the user turns or tilts away from it
+const VIEW_NAMES = { front: 'Front', left: 'Left', right: 'Right', back: 'Back', game: 'In-game' };
+let viewName = 'front';
+function showView() {
+  $('anglename').textContent = VIEW_NAMES[viewName] || 'Custom';
+  for (const b of $('anglemenu').children) b.setAttribute('aria-checked', b.dataset.view === viewName);
+}
+function leaveView() { if (viewName) { viewName = null; showView(); } }
 function look(name, now) {
   tilt = 0; slid.set(0, 0);
-  const { aim, k } = frameOf(state), [turn, ph, near_] = VIEWS[name], r = near_ * k, target = new THREE.Vector3(0, aim, 0), want = -THREE.MathUtils.degToRad(turn);
+  viewName = VIEW_NAMES[name] ? name : null;
+  showView();
+  const { k } = frameOf(state), [turn, ph, near_] = VIEWS[name], r = near_ * k, target = centre.clone(), want = -THREE.MathUtils.degToRad(turn);
   const fit = k > 1 ? 1 : Math.max(1, 0.62 / camera.aspect);
   const to = new THREE.Vector3().setFromSphericalCoords(Math.min(r * fit, controls.maxDistance), THREE.MathUtils.degToRad(ph), 0).add(target);
   if (now) { glide = null; camera.position.copy(to); controls.target.copy(target); actor.rotation.y = yaw = want; controls.update(); } else glide = { to, target, t: 0, from: camera.position.clone(), aim: controls.target.clone(), yaw: actor.rotation.y, turn: near(want - actor.rotation.y) };
 }
 // another mount: same angle, new distance
 function reframe(old) {
-  const was = frameOf(old), now = frameOf(state), seat = new THREE.Vector3(0, now.aim, 0);
+  const was = frameOf(old), now = frameOf(state), seat = centre.clone();
   controls.maxDistance = REACH * Math.max(1, now.k);
   const s = new THREE.Spherical().setFromVector3(camera.position.clone().sub(controls.target));
   s.radius = Math.min(s.radius / was.k * now.k, controls.maxDistance);
@@ -521,7 +553,8 @@ function reframe(old) {
 // how far the view may move from the character: part of it always stays on screen
 function reach() {
   const [wide, tall] = sizeOf(state), high = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) * camera.position.distanceTo(controls.target);
-  return { side: Math.max(0.4, wide) + high * Math.min(1, camera.aspect) * 0.5, top: (isAlone(state) ? tall : Math.max(1.45, tall)) + high * 0.4 };
+  // the old look's middle until the new one is drawn, so a mount still loading doesn't push the view down
+  return { side: Math.max(0.4, wide) + high * Math.min(1, camera.aspect) * 0.5, top: Math.max(centre.y, (isAlone(state) ? tall : Math.max(1.45, tall)) + high * 0.4) };
 }
 // the same limit for every way to move: arrows, two fingers or a right-drag
 function keepNear() {
@@ -536,6 +569,7 @@ function limitCamera() {
 }
 function nudge(turn, tilt, zoom) {
   glide = null;
+  if (turn || tilt) leaveView();
   yaw += turn;
   const s = new THREE.Spherical().setFromVector3(camera.position.clone().sub(controls.target));
   s.radius = THREE.MathUtils.clamp(s.radius * zoom, controls.minDistance, controls.maxDistance);
@@ -561,6 +595,7 @@ canvas.addEventListener('pointermove', (e) => {
     if (Math.hypot(dx, dy) < AXIS_AFTER) return;
     axis = Math.abs(dx) >= Math.abs(dy) ? 'turn' : 'tilt';
     if (glide) { yaw = actor.rotation.y; glide = null; }
+    leaveView();
   }
   const angle = 2 * Math.PI / canvas.clientHeight;
   if (axis === 'turn') yaw += dx * angle; else tilt -= dy * angle;
@@ -599,21 +634,12 @@ function size() {
   if (canvas.width !== Math.round(w * r) || canvas.height !== Math.round(h * r)) {
     renderer.setPixelRatio(r);
     renderer.setSize(w, h, false);
-    // small screens: frame the character above the floating controls and let the scene run on underneath them
-    framed = STACKED.matches ? Math.max(80, h - document.querySelector('.vbar').offsetHeight - 8) : h;
   }
   frameCamera();
 }
-// small screens have no preview: with the Export tab open the view itself shows the whole picture, marked by a frame
-const cropping = () => STACKED.matches && !$('pane-export').hidden;
 function frameCamera() {
-  const w = canvas.clientWidth, h = canvas.clientHeight;
-  const crop = cropping(), tall = crop ? Math.min(framed, w / picture.shape) : framed, wide = crop ? tall * picture.shape : w, left = (w - wide) / 2, top = (framed - tall) / 2, k = tall / framed;
-  camera.aspect = wide / tall;
-  camera.setViewOffset(wide, tall, -left, -top, w, h);
-  outline.value.set(2 * OUTLINE_PX * k / w, 2 * OUTLINE_PX * k / h);
-  $('crop').hidden = !crop;
-  if (crop) Object.assign($('crop').style, { left: `${left}px`, top: `${top}px`, width: `${wide}px`, height: `${tall}px` });
+  camera.aspect = canvas.clientWidth / canvas.clientHeight;
+  camera.updateProjectionMatrix();
 }
 let prev = performance.now();
 function frame(now) {
@@ -641,11 +667,10 @@ function frame(now) {
   }
   $('seek').style.setProperty('--at', $('seek').value / $('seek').max);
   drawNextCard();
+  follow();
   pose(clock);
-  if (!$('pane-export').hidden && !STACKED.matches) drawPreview();
-  const restore = cropping() && seeThrough() && hideScene();
+  if (!$('pane-export').hidden) drawPreview();
   renderer.render(scene, camera);
-  if (restore) restore();
   requestAnimationFrame(frame);
 }
 
@@ -659,17 +684,17 @@ function hideScene() {
 }
 // the picture keeps its own shape whatever the panel's width: same camera and height, more or less of the scene at the sides
 function shapeCamera(W, H) {
-  camera.clearViewOffset();
   camera.aspect = W / H;
   camera.updateProjectionMatrix();
-  const k = H / framed;
-  outline.value.set(2 * OUTLINE_PX * k / W, 2 * OUTLINE_PX * k / H);
 }
 // what Download would save right now, drawn in a corner of the main canvas just before the main picture covers it
 const PREVIEW_TALL = 320;
 function drawPreview() {
-  const box = $('preview'), shot = box.firstElementChild, ratio = renderer.getPixelRatio();
-  const tall = Math.min(PREVIEW_TALL, box.clientWidth / picture.shape), W = Math.round(tall * picture.shape), H = Math.round(tall);
+  const box = $('preview'), shot = box.firstElementChild, ratio = renderer.getPixelRatio(), pane = $('pane-export');
+  // a short panel: small enough that the Shape row shows under it without scrolling
+  const below = $('shape').parentElement.getBoundingClientRect().bottom - box.getBoundingClientRect().bottom;
+  const room = pane.clientHeight - parseFloat(getComputedStyle(pane).paddingTop) - below - 12;
+  const tall = Math.min(PREVIEW_TALL, box.clientWidth / picture.shape, Math.max(120, room)), W = Math.round(tall * picture.shape), H = Math.round(tall);
   // a view smaller than the preview: draw smaller, show at the same size
   const less = Math.min(1, canvas.clientWidth / W, canvas.clientHeight / H), w = Math.floor(W * less), h = Math.floor(H * less), pw = Math.floor(w * ratio), ph = Math.floor(h * ratio), ink = shot.getContext('2d');
   if (shot.width !== pw || shot.height !== ph) { shot.width = pw; shot.height = ph; }
@@ -704,7 +729,7 @@ async function exportImage(long, clear, type = 'image/png') {
 
 /* ---------- preset cards: drawn live, only when they scroll into view ---------- */
 const SHOT = 320, drawn = new Map(), ready = [];
-const cardCamera = (aspect, from, to, fov = 35) => { const c = new THREE.PerspectiveCamera(fov, aspect, 0.05, 50); c.position.set(...from); c.lookAt(...to); return c; };
+const cardCamera = (aspect, from, to, fov = 35) => { const c = new THREE.PerspectiveCamera(fov, aspect, 0.05, 50); c.position.set(...from); c.lookAt(...to); c.userData.reach = c.position.distanceTo(new THREE.Vector3(...to)); return c; };
 // how each kind of card is taken; hair and face cards have no floor and no wall
 const TAKES = {
   preset: { wide: SHOT, tall: SHOT, camera: cardCamera(1, [0, 1.25, 3.2], [0, 0.95, 0]) },
@@ -744,7 +769,7 @@ function drawNextCard() {
   let next;
   do next = ready.shift(); while (next && (!next.pic.isConnected || !next.pic.dataset.near || next.pic.dataset.key !== next.key));
   if (!next) return;
-  const { pic, look, list, rooms } = next, take = TAKES[pic.dataset.take || 'preset'], ratio = renderer.getPixelRatio(), less = Math.min(1, canvas.width / take.wide, canvas.height / take.tall), W = Math.floor(take.wide * less), H = Math.floor(take.tall * less), was = [scene.background, plain.visible, world && world.visible, outline.value.clone()];
+  const { pic, look, list, rooms } = next, take = TAKES[pic.dataset.take || 'preset'], ratio = renderer.getPixelRatio(), less = Math.min(1, canvas.width / take.wide, canvas.height / take.tall), W = Math.floor(take.wide * less), H = Math.floor(take.tall * less), was = [scene.background, plain.visible, world && world.visible, outline.value];
   const group = new THREE.Group(), room = new THREE.Group();
   group.scale.setScalar(SCALE);
   const figure = assemble(list, group);
@@ -757,7 +782,8 @@ function drawNextCard() {
   scene.background = look.bare ? null : new THREE.Color(SKY);
   scene.add(group, room);
   const shot = take.plain ? take.camera : cardFor(look);
-  outline.value.set(2.2 / W, 2.2 / H);
+  // cards keep their thin line of about a pixel whatever their camera's distance
+  outline.value = 2.2 / H * shot.userData.reach * Math.tan(THREE.MathUtils.degToRad(shot.fov / 2));
   renderer.setScissorTest(true);
   renderer.setScissor(0, 0, W / ratio, H / ratio);
   renderer.setViewport(0, 0, W / ratio, H / ratio);
@@ -771,7 +797,7 @@ function drawNextCard() {
   actor.visible = true;
   [scene.background, plain.visible] = was;
   if (world) world.visible = was[2];
-  outline.value.copy(was[3]);
+  outline.value = was[3];
   renderer.setScissorTest(false);
   renderer.setViewport(0, 0, canvas.width / ratio, canvas.height / ratio);
   (take.plain ? drawnHeads : drawn).set(pic.dataset.key, card);
@@ -928,13 +954,177 @@ function drawPoses() {
     const groups = new Map(), rank = (g) => `${['Basic', 'Emotes'].indexOf(g) < 0 ? 2 : ['Basic', 'Emotes'].indexOf(g)} ${g}`;
     M.poses.forEach((p, i) => {
       if (riding && !has(p)) return;
-      if (!groups.has(p.group)) groups.set(p.group, el('optgroup', { label: p.group }));
-      groups.get(p.group).append(el('option', { value: i, textContent: riding ? p.name.replace(' 1', '') : p.name }));
+      if (!groups.has(p.group)) groups.set(p.group, []);
+      const o = el('div', { className: 'vopt', tabIndex: -1, textContent: riding ? p.name.replace(' 1', '') : p.name });
+      o.setAttribute('role', 'option');
+      o.dataset.value = i;
+      groups.get(p.group).push(o);
     });
-    $('pose').replaceChildren(...(riding ? groups.get('Basic').children : [...groups].sort((a, b) => order.compare(rank(a[0]), rank(b[0]))).map(([, g]) => g)));
+    $('posemenu').replaceChildren(...(riding ? groups.get('Basic') : [...groups].sort((a, b) => order.compare(rank(a[0]), rank(b[0]))).map(([name, opts], g) => {
+      const head = el('div', { className: 'vgroup', id: `posegroup-${g}`, textContent: name }), box = el('div', {}, head, ...opts);
+      head.setAttribute('role', 'presentation');
+      box.setAttribute('role', 'group');
+      box.setAttribute('aria-labelledby', head.id);
+      return box;
+    })));
   }
-  $('pose').value = riding ? Math.max(0, M.poses.findIndex((p) => has(p) && p.n === rideCol(state))) : state.pose;
+  poseAt = riding ? Math.max(0, M.poses.findIndex((p) => has(p) && p.n === rideCol(state))) : state.pose;
+  poseText();
 }
+const still = matchMedia('(prefers-reduced-motion: reduce)');
+// text too long for its box runs on like a ticker, stopping each time the name is back at the start
+function roll(box, text) {
+  unroll(box);
+  if (text.scrollWidth - text.clientWidth < 1 || !text.clientWidth || still.matches) return;
+  // the copy is hidden from screen readers and selection, so the name is read and copied once
+  const copy = el('span', { className: 'vdup', textContent: text.textContent });
+  copy.setAttribute('aria-hidden', 'true');
+  text.append(copy);
+  box.classList.add('run');
+  const lap = copy.getBoundingClientRect().left - text.getBoundingClientRect().left, hold = 1.5, all = lap / 35 + hold;
+  box.roll = text.animate([
+    { offset: 0, transform: 'none' },
+    { offset: hold / all, transform: 'none' },
+    { offset: 1, transform: `translateX(${-lap}px)` },
+  ], { duration: all * 1000, iterations: Infinity });
+}
+function unroll(box) {
+  box.roll?.cancel();
+  box.roll = null;
+  box.querySelector('.vdup')?.remove();
+  box.classList.remove('run');
+}
+let poseAt = 0;
+function poseText() {
+  let name = '';
+  for (const o of $('posemenu').querySelectorAll('[role="option"]')) { const on = +o.dataset.value === poseAt; o.setAttribute('aria-selected', on); if (on) name = o.textContent; }
+  const text = $('posetext');
+  $('pose').setAttribute('aria-label', name ? `Pose: ${name}` : 'Pose');
+  unroll(text.parentElement);
+  if (text.textContent !== name) text.textContent = name;
+  roll(text.parentElement, text);
+}
+// a chip's choices open above it, or below when the room above is short, one menu at a time: arrows, Home/End, PageUp/PageDown and first letters move, Enter picks, Esc or a tap outside closes
+const menus = [];
+function popMenu({ button, menu, root, items, current, pick }) {
+  let typed = '', typedAt = 0;
+  const place = () => placeMenu(button, menu), layer = 'showPopover' in menu;
+  // the top layer keeps the menu above the panel and out of the 3D view's clipping
+  if (layer) menu.popover = 'manual';
+  let shown = false, motion = null;
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  const animate = (on) => {
+    const from = motion ? getComputedStyle(menu) : null, up = menu.dataset.side === 'above';
+    if (motion) { motion.onfinish = null; motion.cancel(); }
+    const rest = { opacity: 1, transform: 'none' }, away = still.matches ? { opacity: 0, transform: 'none' } : { opacity: 0, transform: `translateY(${up ? 6 : -6}px) scale(0.96)` };
+    const start = from ? { opacity: from.opacity, transform: from.transform } : on ? away : rest;
+    motion = menu.animate([start, on ? rest : away], { duration: still.matches ? 100 : on ? 170 : 120, easing: on ? 'cubic-bezier(0.05, 0.7, 0.1, 1)' : 'cubic-bezier(0.3, 0, 1, 1)', fill: on ? 'none' : 'forwards' });
+    const done = motion;
+    done.onfinish = () => {
+      motion = null;
+      if (on) return;
+      done.cancel();
+      menu.hidden = true;
+      if (layer && menu.matches(':popover-open')) menu.hidePopover();
+    };
+  };
+  const open = (on, focus) => {
+    if (on) for (const m of menus) if (m !== open) m(false);
+    if (on === shown) return;
+    shown = on;
+    menu.inert = !on;
+    button.setAttribute('aria-expanded', on);
+    if (on) {
+      menu.hidden = false;
+      if (layer && !menu.matches(':popover-open')) menu.showPopover();
+      place();
+      const x = button.getBoundingClientRect().left - parseFloat(menu.style.left);
+      menu.style.transformOrigin = `${Math.max(0, Math.min(x, menu.offsetWidth))}px ${menu.dataset.side === 'above' ? '100%' : '0'}`;
+      const all = items(), b = all.find(current) || all[0];
+      if (b) {
+        b.focus({ preventScroll: true });
+        menu.scrollTop = b.offsetTop - (menu.clientHeight - b.offsetHeight) / 2;
+      }
+    } else if (focus) button.focus();
+    animate(on);
+  };
+  menus.push(open);
+  button.onclick = () => open(!shown);
+  button.addEventListener('keydown', (e) => { if (e.key === 'ArrowUp' || e.key === 'ArrowDown') { e.preventDefault(); open(true); } });
+  menu.addEventListener('click', (e) => { const b = e.target.closest('[role="option"], [role="menuitemradio"]'); if (b) { open(false, true); pick(b); } });
+  // a tap on a group name keeps the focus on the chosen row
+  menu.addEventListener('mousedown', (e) => { if (!e.target.closest('[role="option"], [role="menuitemradio"]')) e.preventDefault(); });
+  menu.addEventListener('keydown', (e) => {
+    const all = items(), i = all.indexOf(document.activeElement), page = Math.max(1, Math.floor(menu.clientHeight / 44) - 1);
+    if (e.key === 'Escape' || e.key === 'Tab') { if (e.key === 'Escape') e.preventDefault(); open(false, true); return; }
+    let to = { ArrowDown: (i + 1) % all.length, ArrowUp: (i - 1 + all.length) % all.length, Home: 0, End: all.length - 1, PageDown: Math.min(i + page, all.length - 1), PageUp: Math.max(i - page, 0) }[e.key];
+    if (to === undefined && e.key.length === 1 && !e.ctrlKey && !e.metaKey && !e.altKey && !(e.key === ' ' && !typed)) {
+      typed = (e.timeStamp - typedAt < 700 ? typed : '') + e.key.toLowerCase();
+      typedAt = e.timeStamp;
+      const from = typed.length === 1 ? i + 1 : Math.max(i, 0);
+      for (let k = 0; k < all.length; k++) { const b = all[(from + k) % all.length]; if (b.textContent.toLowerCase().startsWith(typed)) { to = (from + k) % all.length; break; } }
+      e.preventDefault();
+    } else if ((e.key === 'Enter' || e.key === ' ') && i >= 0) { e.preventDefault(); all[i].click(); return; }
+    if (to === undefined) return;
+    e.preventDefault();
+    all[to].focus();
+  });
+  addEventListener('pointerdown', (e) => { if (shown && !root.contains(e.target)) open(false); });
+  addEventListener('resize', () => { if (shown) place(); });
+  addEventListener('scroll', (e) => { if (shown && e.target !== menu) place(); }, true);
+  new ResizeObserver(() => { if (shown) place(); }).observe(button.closest('.vstage'));
+  return open;
+}
+// as wide as its names need, inside the window and below the site header; above the chip when it fits there or has the most room
+function placeMenu(button, menu) {
+  const edge = 8, gap = 8, at = button.getBoundingClientRect(), head = document.querySelector('.topbar');
+  const width = document.documentElement.clientWidth, height = document.documentElement.clientHeight;
+  const top = Math.max(0, head?.getClientRects().length ? head.getBoundingClientRect().bottom : 0) + edge;
+  Object.assign(menu.style, { left: '0px', top: '0px', minWidth: `${at.width}px`, maxWidth: `${width - edge * 2}px`, maxHeight: 'none' });
+  // offset sizes, as the open and close motion scales the menu
+  const natural = menu.offsetHeight, above = at.top - gap - top, below = height - edge - at.bottom - gap;
+  const up = above >= Math.min(natural, 320) || above >= below, room = Math.max(0, Math.floor(up ? above : below));
+  menu.style.maxHeight = `${room}px`;
+  const h = menu.offsetHeight, w = menu.offsetWidth;
+  menu.style.top = `${up ? at.top - gap - h : at.bottom + gap}px`;
+  menu.style.left = `${Math.max(edge, Math.min(at.left, width - edge - w))}px`;
+  menu.dataset.side = up ? 'above' : 'below';
+}
+// every list name that does not fit rolls while in sight, except while the list moves or its text is being selected
+const inView = new Set(), watched = new Set();
+let moving = false, calm = 0, selected = null;
+const inSight = new IntersectionObserver((all) => { for (const { target, isIntersecting } of all) { if (isIntersecting) inView.add(target); else inView.delete(target); rowRoll(target); } });
+function rowRoll(b, again) {
+  const box = b.querySelector('.vroll'), on = b.isConnected && inView.has(b) && !moving && b !== selected;
+  if (!box) return;
+  if (!on || again) { if (b.rolling) unroll(box); b.rolling = false; }
+  if (on && !b.rolling) { b.rolling = true; roll(box, box.firstChild); }
+}
+function watchRows(list) {
+  for (const b of watched) if (!b.isConnected) { watched.delete(b); inView.delete(b); inSight.unobserve(b); }
+  for (const b of list.querySelectorAll('.vpick')) if (!watched.has(b) && b.querySelector('.vroll')) { watched.add(b); inSight.observe(b); }
+}
+function stir() {
+  if (!moving) { moving = true; for (const b of inView) rowRoll(b); }
+  clearTimeout(calm);
+  calm = setTimeout(() => { moving = false; for (const b of inView) rowRoll(b, true); }, 600);
+}
+const rollAll = () => { for (const b of inView) rowRoll(b, true); };
+function rowRolls(list) {
+  let width = 0;
+  new ResizeObserver(([e]) => { if (e.contentRect.width !== width) { width = e.contentRect.width; stir(); } }).observe(list);
+}
+// a div, not a button: a long press on its name selects the text for the system copy menu
+function pickRow(className, ...kids) {
+  const b = el('div', { className: `${className} vpick`, tabIndex: 0 }, ...kids);
+  b.setAttribute('role', 'button');
+  b.onkeydown = (e) => { if ((e.key === 'Enter' || e.key === ' ') && !e.repeat) { e.preventDefault(); b.click(); } };
+  return b;
+}
+const selectedRow = () => { const s = getSelection(), n = s.rangeCount && !s.isCollapsed ? s.anchorNode : null; return n ? (n.nodeType === 1 ? n : n.parentElement).closest('.vpick') : null; };
+document.addEventListener('scroll', stir, { capture: true, passive: true });
+document.addEventListener('selectionchange', () => { const b = selectedRow(), was = selected; if (b === was) return; selected = b; if (was) rowRoll(was); if (b) rowRoll(b); });
+document.addEventListener('click', (e) => { const b = e.target.closest?.('.vpick'); if (b && selectedRow() === b) { e.stopPropagation(); e.preventDefault(); } }, true);
 function draw() {
   chips($('race'), RACES.map((r, i) => [i, r, `race-${i}`]), state.race, (v) => change((s) => { s.race = v; clean(s); }));
   chips($('gender'), [[0, 'Male', 'gender-0'], [1, 'Female', 'gender-1']], state.gender, (v) => change((s) => {
@@ -955,20 +1145,21 @@ function draw() {
   markPresets();
 }
 const icon = (it) => (!it.icon ? el('span', { className: 'vnoicon' }) : el('img', { src: `${ASSETS}${M.file('icon/' + it.icon)}.webp`, alt: '', width: 32, height: 32, loading: 'lazy' }));
-// brings the chosen item into view; `top` is for a newly opened list, which otherwise starts from its first item
-function showPicked(list, top) {
-  const own = getComputedStyle(list).overflowY === 'auto', view = own ? list : list.closest('.vpane'), bar = own ? null : view.querySelector('.vkeep');
-  if (top) view.scrollTop = own ? 0 : Math.min(view.scrollTop, bar.offsetTop);
-  const item = list.querySelector('[aria-pressed=true]');
+// scrolls back up to where the list starts if the tab is further down
+function toList(list) {
+  const view = list.closest('.vpane');
+  if (!list.offsetParent) return;
+  view.scrollTop = Math.min(view.scrollTop, list.getBoundingClientRect().top - view.getBoundingClientRect().top + view.scrollTop);
+}
+// the open inner tab tapped again: glides to the chosen item, building rows up to it first
+function toPicked(list) {
+  let item;
+  while (!(item = list.querySelector('[aria-pressed=true]')) && list.more && list.more());
   if (!item) return;
-  const box = view.getBoundingClientRect(), at = item.getBoundingClientRect(), from = bar ? Math.max(box.top, bar.getBoundingClientRect().bottom) : box.top;
-  // a chosen card in the first row needs no scrolling in a list that just opened: the search above it stays in view
-  if (!own && !view.scrollTop && at.top - list.getBoundingClientRect().top < 10) return;
-  if (at.top < from || at.bottom > box.bottom) {
-    const free = box.top + (bar ? bar.offsetHeight : 0);
-    // too tall for the space left: its top edge shows, not its middle
-    view.scrollTop += Math.min(at.top - free - 6, (at.top + at.bottom) / 2 - (free + box.bottom) / 2);
-  }
+  const view = list.closest('.vpane'), box = view.getBoundingClientRect(), at = item.getBoundingClientRect();
+  // too tall for the space: its top edge shows, not its middle
+  const by = at.height > box.height ? at.top - box.top - 6 : (at.top + at.bottom) / 2 - (box.top + box.bottom) / 2;
+  view.scrollTo({ top: view.scrollTop + by, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
 }
 /* ---------- hair and face: cards drawn live in the chosen colour ---------- */
 const PARTS = [['body', 'Body', 'Race and gender'], ['hair', 'Hair', 'Hair style'], ['dye', 'Dye', 'Hair color'], ['face', 'Face', 'Face'], ['eyes', 'Eyes', 'Eye color']], drawnHeads = new Map();
@@ -1019,7 +1210,7 @@ function drawParts() {
       const pic = el('span', { className: { hair: 'vthumb vpic', face: 'vthumb vpic', dye: 'vdot', eyes: 'vdot' }[k] || 'vrace' });
       if (k === 'hair' || k === 'face') pic.dataset.take = k;
       thumbs[k] = pic;
-      const b = el('button', { type: 'button', className: 'vpart', title, onclick: () => { partShown = k; drawHeads(); $('pane-character').scrollTop = 0; if (k === 'hair' || k === 'face') showPicked($('heads')); } }, pic, el('span', { textContent: label }));
+      const b = el('button', { type: 'button', className: 'vpart', title, onclick: () => { if (partShown === k) { toPicked($({ body: 'body', dye: 'hues', eyes: 'hues' }[k] || 'heads')); return; } partShown = k; drawHeads(); $('pane-character').scrollTop = 0; } }, pic, el('span', { textContent: label }));
       b.setAttribute('aria-label', title);
       return b;
     }));
@@ -1069,10 +1260,13 @@ function drawHeads() {
     for (const b of $('heads').children) if (b.now) headsSeen.unobserve(b.firstChild);
     const base = { ...fresh(0, state.gender), bare: true };
     $('heads').className = `vheads ${partShown}`;
-    const named = (x, i) => [x, (hair ? x[2] : x.name) || `${hair ? 'Hair' : 'Face'} ${i + 1}`];
+    const named = (x, i) => [x, (hair ? x[2] : x.name) || `${hair ? 'Hair' : 'Face'} ${i + 1}`, hair ? x[2] : x.name];
     const rows = (hair ? M.hairs[state.gender] : M.faces).map(named).filter(([, name]) => name.toLowerCase().includes(q));
-    fill($('heads'), rows, ([x, name]) => {
-      const pic = el('span', { className: 'vpic' }), b = el('button', { type: 'button', className: 'vlook', title: name }, pic);
+    fill($('heads'), rows, ([x, name, shown]) => {
+      // an empty caption keeps unnamed tiles as tall as the named ones
+      const pic = el('span', { className: 'vpic' }), cap = el('span', { textContent: shown || '' }), b = pickRow('vlook', pic, el('span', { className: 'vroll vcap' }, cap));
+      b.title = shown ? '' : name;
+      if (shown) b.onpointerenter = () => { b.title = cut(cap) ? shown : ''; };
       b.setAttribute('aria-label', name);
       pic.dataset.take = partShown;
       if (hair) {
@@ -1089,7 +1283,7 @@ function drawHeads() {
       }
       headCard(pic, pic.keyNow());
       return b;
-    }, ([x]) => (hair ? state.hair === x[0] && state.tail === x[1] : x === faceOf(state.face)));
+    });
     if (!rows.length) $('heads').append(el('p', { className: 'vnone', textContent: 'No hair styles found.' }));
   }
   for (const b of $('heads').children) {
@@ -1097,6 +1291,7 @@ function drawHeads() {
     b.setAttribute('aria-pressed', b.now());
     headCard(b.firstChild, b.firstChild.keyNow());
   }
+  watchRows($('heads'));
 }
 /* ---------- pet: a partner beside the character, or a mount and who sits on it ---------- */
 // 'partner', 'mount', 'rider' or the place of a passenger in state.party
@@ -1145,7 +1340,7 @@ function drawRide() {
       who ? whoPicture(who, 'hair') : it ? icon(it) : el('span', { className: 'vslotmark', textContent: pet ? '–' : '+' }), el('span', { textContent: label }));
     open.setAttribute('aria-pressed', k === seatShown);
     open.setAttribute('aria-label', `${label}${full ? (it ? `: ${it.name}` : '') : ': empty'}`);
-    open.onclick = () => { seatShown = k; $('findride').value = ''; drawRide(); const now = $('seats').querySelectorAll('.vslot')[tiles.findIndex(([x]) => x === k)]; now.firstChild.focus({ preventScroll: true }); slideTo($('seats'), now); showPicked($(pet ? 'rides' : 'riders'), true); };
+    open.onclick = () => { if (seatShown === k && !$('findride').value) { toPicked($(pet ? 'rides' : 'riders')); return; } seatShown = k; $('findride').value = ''; drawRide(); const now = $('seats').querySelectorAll('.vslot')[tiles.findIndex(([x]) => x === k)]; now.firstChild.focus({ preventScroll: true }); slideTo($('seats'), now); toList($(pet ? 'rides' : 'riders')); };
     const box = el('div', { className: `vslot${full ? ' worn' : ''}${k === 0 ? ' vnewrow' : ''}` }, open);
     if (full && k !== 'rider') box.append(removeButton({ name: it ? it.name : `passenger: ${label}` }, () => change((s) => { if (it) withPet(s); else s.party[k] = null; })));
     return box;
@@ -1175,16 +1370,17 @@ function drawPets({ slot, many: kind, all }) {
     const count = (id) => 1 + Object.keys(list[id].seats || {}).length;
     const rows = Object.keys(list).map((id) => [id, M.items[id]]).filter(([id, it]) => it.find.includes(q) && canWear(it, state) && (!many || count(id) === many)).sort((a, b) => order.compare(a[1].name, b[1].name));
     fill($('rides'), rows, ([id, it]) => {
-      const name = el('span', { textContent: it.name }), b = el('button', { type: 'button', className: 'vitem' }, icon(it), name);
+      const name = el('span', { textContent: it.name }), b = pickRow('vitem', icon(it), el('span', { className: 'vroll' }, name));
       if (count(id) > 1) b.append(el('span', { className: 'vseats', textContent: `${count(id)} seats` }));
       b.onpointerenter = () => { b.title = cut(name) ? it.name : ''; };
       b.now = () => state.wear[slot] === id;
       b.onclick = () => change((s) => withPet(s, slot, s.wear[slot] === id ? null : id));
       return b;
-    }, ([id]) => state.wear[slot] === id, true);
+    });
     if (!rows.length) $('rides').append(el('p', { className: 'vnone', textContent: `No ${kind} found.` }));
   }
   for (const b of $('rides').children) if (b.now) b.setAttribute('aria-pressed', b.now());
+  watchRows($('rides'));
 }
 function drawRiders() {
   const now = seatShown === 'rider' ? personOf(state) : state.party[seatShown], at = seatShown, key = now && whoKey(now), listed = new Set(), q = $('findride').value.trim().toLowerCase();
@@ -1212,7 +1408,7 @@ function drawRoom() {
   const off = state.bare;
   let opened = false;
   $('bare').setAttribute('aria-checked', !off);
-  chips($('roomkind'), Object.entries(ROOM).map(([k, x]) => [k, x.name]), roomKind, (v) => { roomKind = v; drawRoom(); });
+  chips($('roomkind'), Object.entries(ROOM).map(([k, x]) => [k, x.name]), roomKind, (v) => { if (v === roomKind) toPicked($('rooms')); else { roomKind = v; drawRoom(); } });
   // the pictures stay in place while only the choice changes
   if (roomDrawn !== roomKind) {
     roomDrawn = roomKind;
@@ -1226,34 +1422,31 @@ function drawRoom() {
   }
   for (const b of $('rooms').children) { b.disabled = off; b.setAttribute('aria-pressed', !off && +b.dataset.id === state[roomKind]); }
   for (const b of $('roomkind').children) { b.disabled = off; if (off) b.setAttribute('aria-pressed', false); }
-  if (opened) showPicked($('rooms'), true);
+  // a new list opens from its first row, never scrolled to the chosen one
+  if (opened) toList($('rooms'));
 }
 let gearDrawn = '';
 const order = new Intl.Collator('en', { numeric: true });
-// long lists: builds the rows around the chosen one, then more each time an end of them comes near.
-// `even`: all rows have one height, so an empty space can stand for the ones above
+// long lists: builds the first rows, then more each time the end of them comes near
 const STEP = 90, more = new Map();
-function fill(list, rows, make, chosen, even) {
-  const at = rows.findIndex(chosen), above = el('i', { className: 'vend' }), end = el('i', { className: 'vend' }), columns = getComputedStyle(list).gridTemplateColumns.split(' ').length;
-  let first = even && at > STEP ? Math.floor((at - 40) / columns) * columns : 0, last = first;
+function fill(list, rows, make) {
+  const end = el('i', { className: 'vend' });
+  let last = 0;
   if (more.has(list)) more.get(list).disconnect();
-  const build = (from, to) => rows.slice(from, to).map((row) => { const b = make(row); b.setAttribute('aria-pressed', b.now()); return b; });
-  const down = (to) => { end.before(...build(last, to)); last = to; if (last >= rows.length) end.remove(); };
-  const up = (from) => { above.after(...build(from, first)); first = from; if (first) lift(); else above.remove(); };
-  const lift = () => { const [x, y] = [list.querySelector('button'), parseFloat(getComputedStyle(list).rowGap)]; above.style.height = `${first / columns * (x.offsetHeight + y) - y}px`; };
+  const down = (to) => { end.before(...rows.slice(last, to).map((row) => { const b = make(row); b.setAttribute('aria-pressed', b.now()); return b; })); last = to; if (last >= rows.length) end.remove(); watchRows(list); };
   const watch = new IntersectionObserver((all) => {
-    for (const { target, isIntersecting } of all) {
-      if (!isIntersecting || !target.isConnected) continue;
-      if (target === end) down(last + STEP); else up(Math.max(0, first - Math.floor(STEP / columns) * columns));
+    for (const { isIntersecting } of all) {
+      if (!isIntersecting || !end.isConnected) continue;
+      down(last + STEP);
       // still in sight after adding: look again
-      if (target.isConnected) { watch.unobserve(target); watch.observe(target); }
+      if (end.isConnected) { watch.unobserve(end); watch.observe(end); }
     }
-  }, { root: getComputedStyle(list).overflowY === 'auto' ? list : list.closest('.vpane'), rootMargin: '900px 0px' });
+  }, { root: list.closest('.vpane'), rootMargin: '900px 0px' });
   more.set(list, watch);
-  list.replaceChildren(...(first ? [above] : []), end);
-  down(Math.max(first + STEP, at + 40));
-  if (first) lift();
-  for (const x of [above, end]) if (x.isConnected) watch.observe(x);
+  list.more = () => { if (!end.isConnected) return false; down(last + STEP); return true; };
+  list.replaceChildren(end);
+  down(STEP);
+  if (end.isConnected) watch.observe(end);
 }
 function drawGear() {
   const slid = $('slots').scrollLeft;
@@ -1263,7 +1456,7 @@ function drawGear() {
     const open = el('button', { type: 'button', className: 'vslotopen', title: it ? (from ? `Part of ${it.name}` : it.name) : '' }, it ? (it.icon ? icon(it) : el('span', { className: 'vslotmark', textContent: '✓' })) : el('span', { className: 'vslotmark', textContent: '–' }), el('span', { textContent: name }));
     open.setAttribute('aria-pressed', slot === slotShown);
     open.setAttribute('aria-label', it ? `${name}: ${from ? 'part of ' : ''}${it.name}` : `${name}: empty`);
-    open.onclick = () => { slotShown = slot; $('find').value = ''; drawGear(); const now = $('slots').children[SLOTS.findIndex(([k]) => k === slot)]; now.firstChild.focus({ preventScroll: true }); slideTo($('slots'), now); showPicked($('gear'), true); };
+    open.onclick = () => { if (slotShown === slot && !$('find').value) { toPicked($('gear')); return; } slotShown = slot; $('find').value = ''; drawGear(); const now = $('slots').children[SLOTS.findIndex(([k]) => k === slot)]; now.firstChild.focus({ preventScroll: true }); slideTo($('slots'), now); toList($('gear')); };
     const box = el('div', { className: 'vslot' }, open);
     if (from) box.classList.add('covered');
     if (id) {
@@ -1287,15 +1480,16 @@ function drawGear() {
       .sort((a, b) => order.compare(a[1].name, b[1].name));
     if (cover) rows.unshift([cover, M.items[cover]]);
     fill($('gear'), rows, ([id, it]) => {
-      const name = el('span', { textContent: it.name }), b = el('button', { type: 'button', className: 'vitem' }, icon(it), name);
+      const name = el('span', { textContent: it.name }), b = pickRow('vitem', icon(it), el('span', { className: 'vroll' }, name));
       b.onpointerenter = () => { b.title = cut(name) ? it.name : ''; };
       b.now = () => state.wear[it.slot] === id;
       b.onclick = () => change((s) => { if (state.wear[it.slot] === id) delete s.wear[it.slot]; else wearItem(s, id); });
       return b;
-    }, ([id, it]) => state.wear[it.slot] === id, true);
+    });
     if (!rows.length) $('gear').append(el('p', { className: 'vnone', textContent: 'No items found.' }));
   }
   for (const b of $('gear').children) if (b.now) b.setAttribute('aria-pressed', b.now());
+  watchRows($('gear'));
 }
 // is this name cut with …? asked on hover, because the panel's width decides
 const cut = (name) => name.scrollWidth > name.clientWidth || name.scrollHeight > name.clientHeight + 1;
@@ -1447,12 +1641,12 @@ async function share(code, button) {
 
 /* ---------- panel size: width beside the viewer, height below it on small screens ---------- */
 const SIZE_KEY = 'eco-viewer-panel';
-const LIMITS = { wide: { viewer: 420, side: 460 }, stacked: { viewer: 340, side: 160 } };
+const LIMITS = { wide: { viewer: 420, side: 460 }, stacked: { viewer: 180, side: 160 }, short: { viewer: 300, side: 280 } };
 let sideShare = {};
 try { sideShare = JSON.parse(localStorage.getItem(SIZE_KEY)) || {}; } catch { /* storage blocked: the size lasts for this visit */ }
 function splitter() {
   const app = document.querySelector('.vapp'), bar = $('split'), panel = document.querySelector('.vpanel');
-  const mode = () => (STACKED.matches ? 'stacked' : 'wide');
+  const mode = () => (STACKED.matches ? 'stacked' : NARROW.matches ? 'short' : 'wide');
   const room = () => (STACKED.matches ? app.clientHeight - bar.offsetHeight : app.clientWidth - bar.offsetWidth);
   const now = () => (STACKED.matches ? panel.offsetHeight : panel.offsetWidth);
   const range = () => {
@@ -1543,6 +1737,7 @@ function drawExport() {
 function tabs() {
   const all = [...document.querySelectorAll('[role=tab]')];
   const show = (t) => {
+    const again = t.getAttribute('aria-selected') === 'true';
     for (const x of all) {
       x.setAttribute('aria-selected', x === t);
       x.tabIndex = x === t ? 0 : -1;
@@ -1552,8 +1747,8 @@ function tabs() {
     if (list === 'gear') drawGear();
     // opens at the kind that is out
     if (list === 'rides') { if (PETS_AT[seatShown]) seatShown = rideOf(state) ? 'mount' : petOf(state) ? 'partner' : seatShown; drawRide(); }
-    if (list && !$(list).hidden) showPicked($(list));
-   
+    // the open tab tapped again glides back to the top; another tab opens at its top at once
+    $(t.getAttribute('aria-controls')).scrollTo({ top: 0, behavior: again && !matchMedia('(prefers-reduced-motion: reduce)').matches ? 'smooth' : 'auto' });
   };
   for (const [i, t] of all.entries()) {
     t.onclick = () => show(t);
@@ -1575,39 +1770,87 @@ function wire() {
   splitter();
   tabs();
   drawExport();
-  $('pose').onchange = (e) => change((s) => { s.pose = +e.target.value; });
+  popMenu({ button: $('pose'), menu: $('posemenu'), root: $('pose').parentElement, items: () => [...$('posemenu').querySelectorAll('[role="option"]')], current: (o) => o.getAttribute('aria-selected') === 'true', pick: (o) => { poseAt = +o.dataset.value; poseText(); change((s) => { s.pose = poseAt; }); } });
+  let poseWidth = 0;
+  new ResizeObserver(([e]) => { if (e.contentRect.width !== poseWidth) { poseWidth = e.contentRect.width; poseText(); } }).observe($('posetext').parentElement);
+  still.onchange = () => { poseText(); rollAll(); };
+  document.fonts?.ready.then(() => { poseText(); rollAll(); });
+  rowRolls($('gear'));
+  rowRolls($('rides'));
+  rowRolls($('heads'));
   $('bare').onclick = () => change((s) => { s.bare = !s.bare; });
-  $('find').oninput = () => { drawGear(); $('gear').scrollTop = 0; };
+  $('find').oninput = () => { drawGear(); toList($('gear')); };
   $('job').append(...Object.entries(M.jobNames).sort((a, b) => order.compare(a[1], b[1])).map(([value, textContent]) => el('option', { value, textContent })));
-  $('job').onchange = () => { $('job').classList.toggle('on', !!$('job').value); drawGear(); showPicked($('gear'), true); };
-  $('findhair').oninput = () => { drawHeads(); $('pane-character').scrollTop = 0; };
-  $('unfindhair').onclick = () => { $('findhair').value = ''; drawHeads(); showPicked($('heads'), true); $('findhair').focus({ preventScroll: true }); };
-  $('unfind').onclick = () => { $('find').value = ''; drawGear(); showPicked($('gear'), true); $('find').focus({ preventScroll: true }); };
+  $('job').onchange = () => { $('job').classList.toggle('on', !!$('job').value); drawGear(); toList($('gear')); };
+  $('findhair').oninput = () => { drawHeads(); toList($('heads')); };
+  $('unfindhair').onclick = () => { $('findhair').value = ''; drawHeads(); toList($('heads')); $('findhair').focus({ preventScroll: true }); };
+  $('unfind').onclick = () => { $('find').value = ''; drawGear(); toList($('gear')); $('find').focus({ preventScroll: true }); };
   $('unride').onclick = () => { if (!PETS_AT[seatShown]) seatShown = 'mount'; change((s) => { withPet(s); s.party = []; }); };
   $('strip').onclick = () => change((s) => { s.wear = keepPet(s.wear, {}); });
-  $('findride').oninput = () => { drawRide(); $('rides').scrollTop = $('riders').scrollTop = 0; };
-  $('unfindride').onclick = () => { $('findride').value = ''; drawRide(); showPicked($(PETS_AT[seatShown] ? 'rides' : 'riders'), true); $('findride').focus({ preventScroll: true }); };
-  $('seatcount').onchange = () => { $('seatcount').classList.toggle('on', !!$('seatcount').value); drawRide(); showPicked($('rides'), true); };
+  $('findride').oninput = () => { drawRide(); toList($(PETS_AT[seatShown] ? 'rides' : 'riders')); };
+  $('unfindride').onclick = () => { $('findride').value = ''; drawRide(); toList($(PETS_AT[seatShown] ? 'rides' : 'riders')); $('findride').focus({ preventScroll: true }); };
+  $('seatcount').onchange = () => { $('seatcount').classList.toggle('on', !!$('seatcount').value); drawRide(); toList($('rides')); };
   $('keepride').onclick = () => $('keep').onclick();
+  const root = document.documentElement, full = $('full');
+  const showFull = (on) => {
+    root.classList.toggle('vfull', on);
+    full.classList.toggle('on', on);
+    full.title = on ? 'Exit full screen' : 'Full screen';
+    full.setAttribute('aria-label', full.title);
+    full.setAttribute('aria-pressed', on);
+  };
+  full.onclick = async () => {
+    if (root.classList.contains('vfull')) {
+      if (document.fullscreenElement) await document.exitFullscreen().catch(() => {});
+      showFull(false);
+      return;
+    }
+    showFull(true);
+    // refused or missing (iPhone Safari): the class still fills the window
+    if (root.requestFullscreen) await root.requestFullscreen({ navigationUI: 'hide' }).catch(() => {});
+  };
+  document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement) showFull(false); });
+  addEventListener('keydown', (e) => { if (e.key === 'Escape' && root.classList.contains('vfull') && !document.fullscreenElement && !document.querySelector('dialog[open]')) showFull(false); });
   $('undo').onclick = () => step(past, future);
   $('redo').onclick = () => step(future, past);
   const setPlay = (on) => { playing = on; $('play').setAttribute('aria-label', on ? 'Pause' : 'Play'); $('play').classList.toggle('on', on); $('player').classList.toggle('paused', !on); };
   $('play').onclick = () => setPlay(!playing);
   $('seek').oninput = (e) => { setPlay(false); clock = +e.target.value; };
   setPlay(true);
-  for (const b of document.querySelectorAll('[data-view]')) b.onclick = () => look(b.dataset.view);
+  popMenu({ button: $('angle'), menu: $('anglemenu'), root: $('angles'), items: () => [...$('anglemenu').children], current: (b) => b.getAttribute('aria-checked') === 'true', pick: (b) => look(b.dataset.view) });
   const showCamera = (on) => {
     $('camera').classList.toggle('off', !on);
     $('camtoggle').classList.toggle('on', on);
     $('camtoggle').title = on ? 'Hide camera buttons' : 'Show camera buttons';
     $('camtoggle').setAttribute('aria-label', $('camtoggle').title);
   };
-  let cameraShown = true;
-  try { cameraShown = localStorage.getItem('eco-viewer-camera') !== 'off'; } catch { /* storage blocked: shown */ }
+  let cameraShown = false;
+  try { cameraShown = localStorage.getItem('eco-viewer-camera') === 'on'; } catch { /* storage blocked: hidden */ }
   showCamera(cameraShown);
+  // both bottom bars fold away to show the whole character
+  const showBars = (on) => {
+    $('bars').classList.toggle('low', !on);
+    for (const id of ['player', 'angles']) $(id).inert = !on;
+    if (!on) for (const m of menus) m(false);
+    const b = $('barstoggle');
+    b.title = on ? 'Hide controls' : 'Show controls';
+    b.setAttribute('aria-label', b.title);
+    b.setAttribute('aria-expanded', on);
+    b.classList.toggle('on', on);
+  };
+  let barsShown = false;
+  try { barsShown = localStorage.getItem('eco-viewer-bars') === 'on'; } catch { /* storage blocked: folded */ }
+  showBars(barsShown);
+  $('barstoggle').onclick = () => {
+    $('barstoggle').classList.add('live');
+    const on = $('bars').classList.contains('low');
+    showBars(on);
+    try { localStorage.setItem('eco-viewer-bars', on ? 'on' : 'off'); } catch { /* lasts for this visit */ }
+  };
   $('camtoggle').onclick = () => {
     const on = $('camera').classList.contains('off');
     $('camera').classList.add('moving');
+    $('camtoggle').classList.add('live');
     showCamera(on);
     try { localStorage.setItem('eco-viewer-camera', on ? 'on' : 'off'); } catch { /* lasts for this visit */ }
   };

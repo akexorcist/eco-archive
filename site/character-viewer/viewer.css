@@ -10,6 +10,8 @@
 @media (min-width: 840px) { .viewerpage :is(.vapp, .drawer) { height: calc(100dvh - 72px - var(--consent-h, 0px)); } }
 .vapp button, .vapp select, .vapp input { font: inherit; color: inherit; }
 .vapp button { cursor: pointer; border: 0; background: none; }
+.vapp .vpick { cursor: pointer; }
+.vpick img, .vpick .vpic { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
 .vapp :focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
 .vstage { container-type: size; position: relative; min-width: 0; background: var(--surface-container-high); overflow: hidden; }
 /* a long press must not select the controls or open the browser's menu */
@@ -21,7 +23,26 @@
 .vicon:disabled { opacity: 0.45; cursor: default; }
 .vicon svg { width: 24px; height: 24px; fill: currentColor; }
 .vtop { position: absolute; top: 16px; left: 16px; display: flex; gap: 8px; }
-#camtoggle:not(.on) .vshut, #camtoggle.on .vopen { display: none; }
+#full .vexit, #full.on .venter { display: none; }
+#full.on .vexit { display: block; }
+/* full screen: the whole page goes full screen where the browser allows it; the class alone fills the window on iPhone Safari */
+html.vfull { overflow: hidden; }
+html.vfull :is(.topbar, .drawer, .scrim, .skip) { display: none !important; }
+html.vfull .viewerpage .content { position: fixed; inset: 0; z-index: 33; box-sizing: border-box; padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); background: var(--surface); }
+html.vfull .viewerpage .vapp { height: 100%; }
+html.vfull .vtip { z-index: 34; }
+/* two icons stacked: the old one fades out turning a little, the new one turns in after it */
+.vflip > svg { grid-area: 1 / 1; transition: opacity 120ms cubic-bezier(0.2, 0, 0, 1) 70ms, transform 210ms cubic-bezier(0.2, 0, 0, 1); }
+.vflip:not(.on) > .vb, .vflip.on > .va { opacity: 0; transition: opacity 90ms cubic-bezier(0.4, 0, 1, 1), transform 210ms cubic-bezier(0.2, 0, 0, 1); }
+.vflip:not(.on) > .vb { transform: rotate(calc(-1 * var(--turn, 90deg))); }
+.vflip.on > .va { transform: rotate(var(--turn, 90deg)); }
+#barstoggle { --turn: 45deg; }
+/* the page opens on the right icon without a spin */
+.vflip:not(.live) > svg { transition: none; }
+@media (prefers-reduced-motion: reduce) {
+  .vflip > svg { transform: none !important; transition: opacity 100ms !important; }
+  .vflip:not(.live) > svg { transition: none !important; }
+}
 #cammode .vmovemark, #cammode.move .vturnmark { display: none; }
 #cammode.move .vmovemark { display: block; }
 /* zoom beside a cross of arrows, with the hide button in the corner of the cross */
@@ -56,17 +77,62 @@
 .vtoast { bottom: 88px; max-width: 80%; }
 .vbar { position: absolute; left: 16px; right: 16px; bottom: 16px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; pointer-events: none; }
 .vbar > * { pointer-events: auto; }
+.vrow { display: flex; align-items: center; gap: 8px; pointer-events: none; }
+.vrow > * { pointer-events: auto; }
+#barstoggle { flex: none; }
+/* hidden: both bars fade out moving a short way left; the toggle stays put */
+.vbar :is(.vplay, .vviews) { transition: transform 200ms cubic-bezier(0.2, 0, 0, 1), opacity 200ms cubic-bezier(0.2, 0, 0, 1), visibility 0s; }
+.vbar.low :is(.vplay, .vviews) { transform: translateX(-20px); opacity: 0; visibility: hidden; transition: transform 200ms cubic-bezier(0.4, 0, 1, 1), opacity 200ms cubic-bezier(0.4, 0, 1, 1), visibility 0s 200ms; }
+@media (prefers-reduced-motion: reduce) {
+  .vbar :is(.vplay, .vviews) { transform: none !important; transition: opacity 150ms, visibility 0s; }
+  .vbar.low :is(.vplay, .vviews) { transition: opacity 150ms, visibility 0s 150ms; }
+}
+/* one chip names the angle; its choices open above it */
+.vviews { position: relative; }
+.vangle { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 10px 0 12px; border-radius: 20px; white-space: nowrap; }
+.vangle:hover, .vangle[aria-expanded="true"] { background: var(--surface-container-highest); }
+.vangle svg { width: 20px; height: 20px; flex: none; }
+.vangle .vlens { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.vangle .vup { fill: currentColor; color: var(--on-surface-variant); transition: transform 160ms; }
+.vangle[aria-expanded="false"] .vup { transform: rotate(180deg); }
+.vmenu { position: fixed; inset: auto; z-index: 40; margin: 0; border: 0; color: inherit; box-sizing: border-box; display: flex; flex-direction: column; padding: 4px; border-radius: 16px; background: var(--surface-container); box-shadow: 0 2px 8px rgb(0 0 0 / 0.2); overflow-y: auto; }
+.vmenu[hidden] { display: none; }
+.vmenu :is(button, [role="option"]) { min-height: 40px; padding: 0 14px; border-radius: 12px; text-align: left; white-space: nowrap; cursor: pointer; }
+.vmenu :is(button, [role="option"]):hover, .vmenu :is(button, [role="option"]):focus-visible { background: var(--surface-container-highest); }
+.vmenu :is(button, [role="option"]):focus { outline: none; }
+.vmenu :is(button[aria-checked="true"], [aria-selected="true"]) { background: var(--primary-container); color: var(--on-primary-container); }
+.vmenu :is(button[aria-checked="true"], [aria-selected="true"]):is(:hover, :focus-visible) { background: color-mix(in srgb, var(--primary-container) 86%, var(--on-primary-container)); }
+@media (prefers-reduced-motion: reduce) { .vangle .vup, .vposebtn .vup { transition: none; } }
+/* the pose list: long names wrap, each group's name stays on top while its poses are in view */
+/* a gradient, not a plain colour: Chromium let the plain one bleed below a scrolled list */
+.vposemenu { display: block; width: max-content; padding-top: 0; overscroll-behavior: contain; scroll-padding-top: 36px; background: linear-gradient(var(--surface-container), var(--surface-container)); }
+.vposemenu [role="option"] { display: flex; align-items: center; padding: 8px 14px; box-sizing: border-box; white-space: normal; overflow-wrap: anywhere; line-height: 1.3; }
+.vposemenu > [role="option"]:first-child { margin-top: 4px; }
+.vposemenu .vgroup { position: sticky; top: 0; z-index: 1; padding: 12px 14px 6px; background: var(--surface-container); color: var(--primary); font-size: 14px; font-weight: 600; cursor: default; user-select: none; -webkit-user-select: none; }
+.vposemenu [role="group"] + [role="group"] .vgroup { padding-top: 16px; }
 .vplay, .vviews { display: flex; align-items: center; gap: 8px; padding: 6px 12px 6px 6px; border-radius: 28px; background: var(--surface-container); }
 .vplay { gap: 0; padding-right: 6px; }
-.vplay select { width: 150px; margin-left: 4px; }
+.vplay #play { width: 40px; height: 40px; border-radius: 20px; }
+.vplay { --pw: clamp(120px, 100cqw - 392px, 260px); }
+.vpose { position: relative; display: flex; flex: none; min-width: 0; }
+.vposebtn { display: flex; align-items: center; gap: 4px; width: var(--pw); height: 40px; margin-left: 4px; padding: 0 6px 0 12px; border-radius: 20px; color: var(--on-surface); text-align: left; }
+.vposebtn:hover, .vposebtn[aria-expanded="true"] { background: var(--surface-container-highest); }
+.vposebtn .vroll { flex: 1; }
+.vposebtn .vup { width: 20px; height: 20px; flex: none; fill: currentColor; color: var(--on-surface-variant); transition: transform 160ms; }
+.vposebtn[aria-expanded="false"] .vup { transform: rotate(180deg); }
+.vroll { display: flex; min-width: 0; overflow: hidden; }
+.vroll span { display: block; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.vroll.run { -webkit-mask-image: linear-gradient(90deg, transparent, #000 8px, #000 calc(100% - 8px), transparent); mask-image: linear-gradient(90deg, transparent, #000 8px, #000 calc(100% - 8px), transparent); }
+.vroll.run span { flex: none; overflow: visible; text-overflow: clip; will-change: transform; }
+.vroll .vdup { display: inline; margin-left: 40px; user-select: none; -webkit-user-select: none; will-change: auto; }
 /* the seek bar shows only while paused; its width opens and closes the container */
 .vseek { width: 0; opacity: 0; visibility: hidden; overflow: hidden; display: flex; transition: width 280ms cubic-bezier(0.2, 0, 0, 1), opacity 200ms, visibility 0s 280ms; }
-.vplay.paused .vseek { width: min(300px, 100cqw - 238px); opacity: 1; visibility: visible; transition: width 280ms cubic-bezier(0.2, 0, 0, 1), opacity 200ms 80ms, visibility 0s; }
-.vseek input { width: calc(min(300px, 100cqw - 238px) - 28px); margin: 12px 18px 12px 10px; flex: none !important; }
+.vplay.paused .vseek { width: min(300px, 100cqw - 88px - var(--pw)); opacity: 1; visibility: visible; transition: width 280ms cubic-bezier(0.2, 0, 0, 1), opacity 200ms 80ms, visibility 0s; }
+/* the track fills the container, so the knob and green part stay with it while it animates */
+.vplay .vseek input { width: auto; min-width: 0; margin: 0 18px 0 10px; flex: 1 1 0 !important; }
 @media (prefers-reduced-motion: reduce) { .vseek, .vplay.paused .vseek { transition: none; } }
 .vviews { padding: 6px; gap: 4px; }
-.vplay select { min-width: 0; max-width: 170px; height: 40px; border: 0; background: transparent; color: var(--on-surface); }
-.vplay select :is(option, optgroup), .vfield option { background: var(--surface-container); color: var(--on-surface); }
+.vfield option { background: var(--surface-container); color: var(--on-surface); }
 .vplay input { flex: 1; min-width: 60px; }
 /* own track: the browser's has a border. The green part ends under the middle of the 16px knob */
 #seek { --fill: calc(8px + var(--at, 0) * (100% - 16px)); appearance: none; -webkit-appearance: none; height: 20px; padding: 0; border: 0; border-radius: 10px; background: none; cursor: pointer; }
@@ -90,11 +156,9 @@
 .vtabs svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .vpane { flex: 1; min-height: 0; overflow-y: auto; margin-inline: -6px; padding: 24px 6px 28px; scroll-padding: 8px; }
 /* inside their own scrolling boxes the focus ring goes on the inside */
-.vapp .vitem:focus-visible, .vapp .vslots button:focus-visible { outline-offset: -2px; }
-#pane-equipment:not([hidden]), #pane-ride:not([hidden]), #pane-scenes:not([hidden]) { display: flex; flex-direction: column; padding-bottom: 0; }
-#pane-equipment > :not(.vgear), #pane-ride > :not(.vgear, .vheads), #pane-scenes > :not(.vrooms) { flex: none; }
+.vapp .vslots button:focus-visible { outline-offset: -2px; }
 .vpanel { display: flex; flex-direction: column; min-height: 0; min-width: 0; padding: 24px 28px 0 14px; background: var(--surface-container-low); }
-.vpanel h1 { margin: 0; font-size: 24px; line-height: 1.25; color: var(--primary); }
+.vpanel h1 { margin: 0; font-size: var(--fs-24, 24px); line-height: 1.25; color: var(--primary); }
 .vhead { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 10px; }
 .vhead .vfield { margin: 0; }
 .vhead .vtext { flex: none; }
@@ -102,12 +166,12 @@
 .vchip { min-height: 40px; padding: 0 14px; border-radius: 20px; }
 .vchip:has(.vmark) { display: inline-flex; align-items: center; gap: 8px; }
 .vmark { flex: none; image-rendering: pixelated; }
-.vpane h2 { margin: 0 0 10px; font-size: 18px; line-height: 1.3; }
+.vpane h2 { margin: 0 0 10px; font-size: var(--fs-18, 18px); line-height: 1.3; }
 .vpane .vchips + h2 { margin-top: 24px; }
 .vchips .vchip { box-shadow: inset 0 0 0 1px var(--outline-variant); }
 .vapp .vchip:not([aria-pressed="true"]):hover { background: var(--surface-container-highest); }
 .vapp .vchip[aria-pressed="true"] { background: var(--primary-container); color: var(--on-primary-container); box-shadow: none; }
-.vslots { flex: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 6px 4px; margin-bottom: 14px; }
+.vslots { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 6px 4px; margin-bottom: 14px; }
 /* passengers start their own row under the mount and its rider */
 .vnewrow { grid-column-start: 1; }
 .vslot { position: relative; min-width: 0; }
@@ -149,18 +213,17 @@
 :is(#unfind, #unfindhair, #unfindride) svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
 .vapp :is(#unfind, #unfindhair, #unfindride):hover { background: var(--surface-container-highest); }
 .vapp :is(#unfind, #unfindhair, #unfindride):focus-visible { outline-offset: -2px; }
-/* only the item list scrolls, so search and slots stay in reach */
-.vapp .vgear { flex: 1 1 0; min-height: 160px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); align-content: start; gap: 2px 8px; overflow-y: auto; padding-bottom: 20px; }
+.vapp .vgear { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); align-content: start; gap: 2px 8px; }
 .vapp .vitem { min-width: 0; display: flex; align-items: center; gap: 12px; width: 100%; min-height: 48px; padding: 6px 10px; border-radius: 10px; text-align: left; }
 .vitem img { flex: none; image-rendering: pixelated; }
-.vitem span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.vitem > span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .vapp .vitem .vseats { flex: none; color: var(--on-surface-variant); }
 .vapp .vitem[aria-pressed="true"] .vseats { color: inherit; }
 /* seats and the characters to put in them */
 .vapp .vslotopen .vthumb { width: 56px; height: 38px; aspect-ratio: auto; border-radius: 0; background: none; }
 .vapp .vslotopen .vthumb canvas { width: 100%; height: 38px; object-fit: cover; object-position: 50% 42%; }
 .vapp .vslotopen:has(.vthumb) { gap: 0; }
-.vapp #riders { flex: 1 1 0; min-height: 160px; grid-auto-rows: max-content; align-content: start; overflow-y: auto; margin-inline: -6px; padding: 6px 6px 20px; }
+.vapp #riders { grid-auto-rows: max-content; }
 .vheads.person .vpic { aspect-ratio: 5 / 6; }
 .vheads.person .vname { margin: 0 0 10px; text-align: center; }
 #noriders p { margin: 0 0 14px; color: var(--on-surface-variant); }
@@ -173,12 +236,9 @@
 .vapp .vchip[aria-pressed="true"]:hover { background: color-mix(in srgb, var(--primary-container) 86%, var(--on-primary-container)); }
 /* own arrow: the browser's sits tight against the edge and ignores the padding */
 .vapp select { appearance: none; -webkit-appearance: none; cursor: pointer; text-overflow: ellipsis; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%238c8c8c'%3E%3Cpath d='M7.4 8.6 12 13.2l4.6-4.6L18 10l-6 6-6-6z'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-size: 24px; background-position: right 10px center; padding-right: 42px; }
-.vapp .vplay select { padding-left: 8px; padding-right: 34px; background-position: right 6px center; border-radius: 20px; }
-.vapp .vplay select:hover { background-color: var(--surface-container-highest); }
 .vnone { margin: 8px 10px; color: var(--on-surface-variant); }
 .vrow { display: flex; gap: 10px; max-width: 360px; }
-#pane-character .vkeep { position: sticky; z-index: 1; top: -24px; margin: -10px -6px 0; padding: 10px 6px 12px; background: var(--surface-container-low); }
-.vparts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.vparts { display: grid; margin-bottom: 12px; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
 .vapp .vpart { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; align-content: center; gap: 4px; min-width: 0; height: 88px; margin: 0; padding: 6px 2px; border-radius: 12px; background: var(--surface-container-high); }
 .vapp .vpart:hover { background: var(--surface-container-highest); }
 .vapp .vpart[aria-pressed="true"] { background: var(--primary-container); color: var(--on-primary-container); }
@@ -196,6 +256,8 @@
 .vapp .vheads .vlook { display: block; min-width: 0; margin: 0; padding: 0; border-radius: 12px; background: var(--surface-container-high); overflow: hidden; }
 .vheads .vpic { border-radius: 0; background: none; }
 .vheads.hair .vpic { aspect-ratio: 5 / 6; }
+.vheads .vcap { box-sizing: border-box; height: calc(1.3em + 12px); padding: 4px 8px 8px; line-height: 1.3; text-align: center; }
+.vapp .vheads .vlook[aria-pressed="true"] .vcap { color: var(--on-primary-container); }
 .vapp .vheads .vlook:hover { background: var(--surface-container-highest); }
 .vapp .vheads .vlook[aria-pressed="true"] { background: var(--primary-container); box-shadow: 0 0 0 3px var(--primary-container); }
 .vapp .vbtn { flex: 1; min-height: 44px; padding: 0 16px; border-radius: 22px; background: var(--primary); color: var(--on-primary); }
@@ -206,7 +268,7 @@
 .vcheck:hover i { border-color: var(--primary); }
 .vcheck[aria-checked="true"] i { border-color: var(--primary); background: var(--primary); }
 .vcheck[aria-checked="true"] svg { display: block; }
-.vapp .vrooms { flex: 1 1 0; min-height: 160px; display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); grid-auto-rows: max-content; scroll-padding: 8px; align-content: start; gap: 10px; overflow-y: auto; margin-inline: -6px; padding: 6px 6px 20px; }
+.vapp .vrooms { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); grid-auto-rows: max-content; align-content: start; gap: 10px; padding-top: 6px; }
 .vapp .vroom { display: flex; flex-direction: column; min-width: 0; padding: 0; border-radius: 12px; overflow: hidden; text-align: left; background: var(--surface-container-high); }
 .vroom img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
 .vroom span { padding: 8px 10px 10px; line-height: 1.3; overflow-wrap: anywhere; }
@@ -218,12 +280,12 @@
 .vapp .vbtn.wide { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; max-width: 360px; min-height: 48px; }
 .vbtn svg { flex: none; width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .vpane .vbtn + h2 { margin-top: 28px; }
-.vpane h3 { margin: 0 0 8px; font-size: 16px; font-weight: 400; line-height: 1.3; color: var(--on-surface-variant); }
+.vpane h3 { margin: 0 0 8px; font-size: var(--fs-16, 16px); font-weight: 400; line-height: 1.3; color: var(--on-surface-variant); }
 .vapp .vtext { min-height: 40px; padding: 0 6px; color: var(--secondary); }
 .vask { box-sizing: border-box; width: min(420px, calc(100vw - 32px)); padding: 24px; border: 0; border-radius: 20px; background: var(--surface-container-high); color: var(--on-surface); }
 .vask::backdrop { background: rgb(0 0 0 / 0.6); }
 .vask form { margin: 0; }
-.vask h2 { margin: 0 0 18px; font-size: 22px; line-height: 1.3; color: var(--primary); overflow-wrap: anywhere; }
+.vask h2 { margin: 0 0 18px; font-size: var(--fs-22, 22px); line-height: 1.3; color: var(--primary); overflow-wrap: anywhere; }
 .vask .vfield { display: block; margin: 0; height: 48px; max-height: 40vh; padding: 11px 14px; font: inherit; line-height: 24px; resize: none; overflow-wrap: anywhere; }
 .vask .vfield[hidden] { display: none; }
 .vwrong { margin: 10px 0 0; color: var(--error); }
@@ -232,7 +294,7 @@
 .vswap[hidden] { display: none; }
 .vswap figure { margin: 0; min-width: 0; }
 .vswap .vpic { border-radius: 12px; }
-.vswap figcaption { margin-top: 8px; text-align: center; font-size: 16px; color: var(--on-surface); }
+.vswap figcaption { margin-top: 8px; text-align: center; font-size: var(--fs-16, 16px); color: var(--on-surface); }
 .vaskacts { display: flex; justify-content: flex-end; gap: 12px; margin-top: 24px; }
 .vapp .vaskacts .vtext { color: var(--on-surface); min-height: 44px; padding: 0 16px; border-radius: 22px; }
 .vapp .vaskacts .vtext:hover { background: var(--surface-container-highest); }
@@ -269,9 +331,6 @@
 /* squares where the picture is see-through; JPG saves black there */
 .vpreview canvas { display: block; margin-inline: auto; border-radius: 14px; background: repeating-conic-gradient(#3d3d3d 0 25%, #2b2b2b 0 50%) 0 0 / 20px 20px; }
 .vpreview.solid canvas { background: #000; }
-/* the picture's edges over the view; the rest is dimmed */
-.vcrop { position: absolute; box-sizing: border-box; outline: 2px solid #fff; outline-offset: -2px; box-shadow: 0 0 0 2000px rgb(0 0 0 / 0.55); pointer-events: none; }
-.vcrop[hidden] { display: none; }
 .vopt { display: flex; align-items: center; gap: 12px; max-width: 332px; margin: 0 auto 10px; }
 .vpane .vopt h3 { flex: none; width: 88px; margin: 0; }
 .vopt .vchips { margin: 0; }
@@ -285,36 +344,35 @@
 .vtick path { stroke-dasharray: 1; animation: vtick 0.3s 0.08s ease-out backwards; }
 @keyframes vtick { from { stroke-dashoffset: 1; } }
 @media (prefers-reduced-motion: reduce) { .vact svg, .vouts .line svg { transition: none; } .vtick path { animation: none; } }
-.vouts { position: sticky; bottom: 0; max-width: 332px; margin: 8px auto 0; padding: 10px 0 24px; background: var(--surface-container-low); }
+.vouts { max-width: 332px; margin: 8px auto 0; padding: 10px 0 24px; }
 .vapp .vouts .vbtn.wide { flex: 1; display: flex; width: auto; padding: 0 16px; border-radius: 24px; }
 .vapp .vouts .vbtn[hidden] { display: none; }
 .vapp .vopen:focus-visible { outline-offset: -2px; }
+/* a phone on its side keeps the panel beside the view, or the view would be a thin strip; same query as SHORT in viewer.js */
 @container viewer (max-width: 860px) {
-  .vapp { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) 24px var(--side, 38dvh); }
-  .vsplit, .vapp.sizing { cursor: row-resize; }
-  .vsplit::before { width: 48px; height: 4px; }
-  .vpanel { padding: 0 24px; }
+  @media not ((orientation: landscape) and (max-height: 500px)) {
+    .vapp { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) 24px var(--side, 38dvh); }
+    .vsplit, .vapp.sizing { cursor: row-resize; }
+    .vsplit::before { width: 48px; height: 4px; }
+    .vpanel { padding: 0 24px; }
+  }
+  @media (orientation: landscape) and (max-height: 500px) {
+    .vapp { grid-template-columns: minmax(0, 1fr) 14px var(--side, clamp(320px, 43cqi, 400px)); }
+    .vpanel { padding: 0 12px 0 8px; }
+  }
   .vpanel h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .vtabs { margin: 0; }
   .vrow { gap: 8px; }
   .vapp .vbtn { padding: 0 10px; white-space: nowrap; }
-  /* the character is right above the panel */
-  #pane-export { padding-top: 10px; }
-  .vpreview { display: none; }
-  .vopt, .vouts { max-width: 400px; }
-  .vopt { margin-bottom: 6px; }
-  .vouts { margin-top: 0; padding: 4px 0 12px; }
   #pane-character { padding-top: 14px; }
   #body { padding-top: 6px; }
-  #pane-character .vkeep { top: -14px; margin-top: -8px; padding: 8px 6px; }
   /* all five stay in sight: as wide as the screen allows, and taller than the slots to make up for it */
-  .vparts { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .vparts { grid-template-columns: repeat(5, minmax(0, 1fr)); margin-bottom: 8px; }
   .vapp .vpart { height: 84px; }
   .vhuename { margin: 0 0 4px; }
   /* one row that slides sideways, to leave the height to the items */
   .vapp .vslots { display: flex; overflow-x: auto; scrollbar-width: none; }
   .vslot, .vapp .vclear { flex: 0 0 96px; }
-  /* search and slots stay, only the items scroll; a panel dragged very low scrolls as a whole */
   #pane-equipment, #pane-ride { padding-top: 14px; }
   .vsearch { margin-bottom: 12px; }
   .vapp .vslots { margin-bottom: 8px; }
@@ -322,10 +380,6 @@
   /* cards far enough apart for a thumb */
   .vapp #riders { row-gap: 18px; margin-top: 8px; }
   .vapp .vslotopen { height: 72px; gap: 2px; padding: 4px 6px; }
-  .vapp .vgear { min-height: 100px; }
-  /* the pictures are too tall for a list of their own: the whole tab scrolls */
-  .vapp .vrooms { flex: none; overflow: visible; }
-  #pane-scenes .vkeep { position: sticky; z-index: 1; top: -24px; margin: -8px -6px 0; padding: 8px 6px 0; background: var(--surface-container-low); }
   .vbar { left: 8px; right: 8px; bottom: 8px; }
   /* a little smaller, to stay off the character */
   .vcam { --b: 40px; gap: 6px; top: 8px; right: 8px; }
@@ -338,6 +392,14 @@
 @container (max-width: 380px) {
   .vviews { gap: 0; }
   .vviews .vchip { padding: 0 9px; }
-  .vtop { gap: 4px; }
-  .vcam { --b: 36px; }
+}
+/* too narrow for the top buttons and the camera buttons side by side */
+@container (max-width: 350px) { .vtop { flex-direction: column; } }
+/* phone text: the site's phone scale (site.css), also for a phone on its side; fields stay 16px or iOS zooms in on focus */
+@media (orientation: landscape) and (max-height: 500px) {
+  .vapp { --fs-body: 14px; --fs-16: 12px; --fs-18: 14px; --fs-20: 16px; --fs-22: 17px; --fs-24: 19px; --fs-28: 22px; }
+}
+@media (max-width: 599px), (orientation: landscape) and (max-height: 500px) {
+  .vapp { font-size: var(--fs-body); }
+  .vapp :is(input, select, textarea, #job, #pose, .vposemenu [role="option"]) { font-size: 16px; }
 }
