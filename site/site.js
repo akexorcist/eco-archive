@@ -746,6 +746,8 @@
       if (b.width < 120 && pin.closest('.lf-mmframe')) { box = pin.closest('.lf-mmframe'); b = box.getBoundingClientRect(); }
       // elsewhere (an NPC block's narrow map, e.g. the 20x70 Secret Passage) the label may stick out past the map, 180px around its centre
       else if (b.width < 120) { var c = b.left + b.width / 2; b = { left: c - 90, right: c + 90, width: 180 }; }
+      var vw = document.documentElement.clientWidth;
+      if (b.left < 0 || b.right > vw) { var bl = Math.max(b.left, 0), br = Math.min(b.right, vw); b = { left: bl, right: br, width: Math.max(br - bl, 0) }; }
       if (!b.width || !p.width) return;
       var cs = getComputedStyle(pin, '::after');
       if (cs.display === 'none' || cs.content === 'none') return;

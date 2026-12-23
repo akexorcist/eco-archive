@@ -292,10 +292,10 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 - [data/dem-parts.json](data/dem-parts.json): DEM parts from the DEM Parts page (229 entries)
 - [data/demic-chips.json](data/demic-chips.json): DEMIC chips (940 entries)
 - [data/dual-jobs.json](data/dual-jobs.json): Dual job systems (12 entries)
-- [data/equipment.json](data/equipment.json): Weapons and armor from the Weapons & Armor page (10870 entries)
+- [data/equipment.json](data/equipment.json): Weapons and armor from the Weapons & Armor page (10785 entries)
 - [data/fishing.json](data/fishing.json): Fishing catches (192 entries)
 - [data/iris-cards.json](data/iris-cards.json): Iris cards (1040 entries)
-- [data/items.json](data/items.json): Every item in the game data (28725 entries)
+- [data/items.json](data/items.json): Every item in the game data (28639 entries)
 - [data/jobs.json](data/jobs.json): Every job (52 entries)
 - [data/maps.json](data/maps.json): Every map (206 entries)
 - [data/marionettes.json](data/marionettes.json): Marionettes and golems (56 entries)
@@ -314,7 +314,7 @@ One small page per entry for tools that read only the start of a page. People us
 
 - [Database hub](db/index.html): all per-entry indexes
 - [Monsters index](db/monster/index.html): 1461 pages
-- [Items index](db/item/index.html): 28724 pages
+- [Items index](db/item/index.html): 28638 pages
 - [Recipes index](db/recipe/index.html): 1751 pages
 - [NPCs index](db/npc/index.html): 1377 pages
 - [Maps index](db/map/index.html): 206 pages

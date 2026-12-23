@@ -1822,6 +1822,8 @@ details.sagacard .sagajp > summary:hover { background: color-mix(in srgb, var(--
 .lf-head .lf-lv { justify-self: end; }
 .lf-row[hidden] { display: none; }
 .lf-row + .lf-row { border-top: 1px solid var(--outline-variant); }
+/* offscreen closed rows skip layout, so a width change (sidebar toggle, resize) only lays out the rows on screen; open rows stay unclipped */
+.lf-row:not([open]) { content-visibility: auto; contain-intrinsic-size: auto 53px; }
 .lf-row > summary { cursor: pointer; list-style: none; }
 .lf-row > summary::-webkit-details-marker { display: none; }
 .lf-row > summary:hover { background: color-mix(in srgb, var(--on-surface) 6%, transparent); }
@@ -1882,6 +1884,8 @@ details.sagacard .sagajp > summary:hover { background: color-mix(in srgb, var(--
 /* the one allowed use of --primary in the component: section titles match the site's headings (user, 2026-11-19) */
 .lf-sech { margin: 0 0 6px; color: var(--primary); font-size: var(--fs-17); font-weight: 600; line-height: 1.3; }
 .lf-sec .lf-dl dt { min-width: 7.5em; }
+/* Shops Stock with condition groups: long labels ("Swordsman, … only") wrap instead of squeezing the item column */
+.lf-dl.lf-dl-cond { grid-template-columns: fit-content(15em) minmax(0, 1fr); }
 .lf-body .lf-v, .lf-body .lf-num, .lf-body .lf-price { font-weight: 600; color: var(--on-surface); }
 .lf-body .lf-num.lf-zero { color: var(--on-surface-variant); font-weight: 400; }
 .lf-body .lf-plus { color: var(--lf-plus); }
@@ -1922,6 +1926,8 @@ details.sagacard .sagajp > summary:hover { background: color-mix(in srgb, var(--
   .lf-empty { padding: 20px 16px; }
   .lf-body .lf-cols, .lf-body .lf-cols.lf-wide { grid-template-columns: minmax(0, 1fr); }
   .lf-dl { grid-template-columns: minmax(0, max-content) minmax(0, 1fr); gap: 6px 12px; }
+  .lf-dl.lf-dl-cond { grid-template-columns: minmax(0, 1fr); gap: 2px 0; }
+  .lf-dl.lf-dl-cond > dd + dt { margin-top: 8px; }
 }
 /* .lf-grid (Monsters): closed-row columns from --lf-grid / --lf-grid-phone on the .lf root; non-name columns are fixed blocks packed right */
 .lf.lf-grid .lf-head, .lf.lf-grid .lf-row > summary { grid-template-columns: var(--lf-grid); }
@@ -1966,8 +1972,9 @@ details.sagacard .sagajp > summary:hover { background: color-mix(in srgb, var(--
 /* a big page's row details loading from assets/rows/ (site.js), or failed with a retry */
 .lf-rowmsg { align-items: center; }
 .lf-rowmsg p { margin: 0; }
-/* a .lf page with no "On this page" column: the list takes that width too, like .cgal (wide screens only); a .lf page with a TOC keeps the normal 3 columns */
-@media (min-width: 1200px) { .frame:has(.lf):not(:has(> .toc)) { grid-template-columns: 300px minmax(0, 1fr); } }
+/* a page with no "On this page" column gets no empty TOC rail (wide screens only), and its list drops the 1100px cap to fill the content column; a page with a TOC keeps the normal 3 columns */
+@media (min-width: 1200px) { .frame:not(:has(> .toc)) { grid-template-columns: 300px minmax(0, 1fr); } }
+.frame:not(:has(> .toc)) .lf { max-width: none; }
 /* Maps (trial, 2026-11-21): the list fills the content column instead of the 1100px cap */
 .lf.lf-maps { max-width: none; }
 /* Maps: World tabs above the filter bar; the map pictures (minimap with pins + world crop, one 256px box each) full width above the sections */
@@ -2215,7 +2222,7 @@ details.sagacard .sagajp > summary:hover { background: color-mix(in srgb, var(--
 .spotscene figure.mm .mmbox { width: 184px !important; height: 184px !important; }
 .spotscene figure.mm figcaption { display: none; }
 .spotscene figure.scene img, .spotscene figure.scene.solo img { width: 276px; max-width: 100%; height: 184px; object-fit: cover; border-radius: 8px; display: block; }
-@media (max-width: 599px) { .spotscene figure.scene img, .spotscene figure.scene.solo img { width: 100%; height: auto; aspect-ratio: 3 / 2; } }
+@media (max-width: 599px) { .spotscene figure.scene { flex: 1 1 100%; min-width: 0; } .spotscene figure.scene img, .spotscene figure.scene.solo img { width: 100%; height: auto; aspect-ratio: 3 / 2; } }
 /* Light Tower floor map: collapsible diagram of all 29 floors, one line per connected floor pair, numbered portal dots, hover/tap fades the unconnected (2026-11-25) */
 details.ltmap-wrap { margin: 16px 0; }
 details.ltmap-wrap > summary { cursor: pointer; font-size: inherit; color: var(--secondary); font-weight: 400; width: max-content; max-width: 100%; }
@@ -2413,6 +2420,8 @@ td:has(a.ent.inicon-only) { white-space: nowrap; }
   #menubtn { display: inline-grid; margin-right: 4px; }
   html.nav-collapsed .frame { grid-template-columns: minmax(0, 1fr) 260px; padding-left: clamp(16px, 3vw, 48px); }
   html.nav-collapsed .home .frame { grid-template-columns: minmax(0, 1fr); }
+  /* no TOC column: main is the only grid item, so 1 track; must outrank .frame:has(.lf):not(:has(> .toc)) or main lands in the 300px drawer track */
+  html.nav-collapsed .frame:not(:has(> .toc)) { grid-template-columns: minmax(0, 1fr); }
   html.nav-collapsed .drawer { display: none; }
 }
 @media (min-width: 840px) and (max-width: 1199px) {

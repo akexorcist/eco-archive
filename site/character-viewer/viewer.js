@@ -3,6 +3,7 @@ import { OrbitControls } from './lib/OrbitControls.js';
 import { GLTFLoader } from './lib/GLTFLoader.js';
 import { ALONE, poseNumber, writeCode, readCode, writeGroup, readGroup } from './look-code.js';
 import { openData } from './data.js';
+import { asset, picture as art, resources } from './resources.js';
 
 // on the published page: https://eco-assets.akexorcist.dev/viewer/
 const HOME = document.documentElement.dataset.home || '', ASSETS = document.documentElement.dataset.assets || `${HOME}assets/`;
@@ -68,7 +69,7 @@ function loadEnd() {
   load.leave = setTimeout(() => $('loading').classList.remove('on'), performance.now() - load.since > 180 ? 450 : 0);
 }
 async function fetchBin(path, base = ASSETS, heard) {
-  const r = await fetch(base + path);
+  const r = await (base === ASSETS ? asset(base + path) : fetch(base + path));
   if (!r.ok) throw new Error(`${path}: ${r.status}`);
   const b = await (heard && r.body ? new Response(r.body.pipeThrough(new TransformStream({ transform(part, out) { heard(part.byteLength); out.enqueue(part); } }))) : r).arrayBuffer();
   bytes += b.byteLength;
@@ -1004,7 +1005,7 @@ function say(text) { $('toast').textContent = text; $('toast').hidden = false; c
 // the game's own race and gender marks, at twice their pixel size
 function mark(name) {
   const [w, h] = M.marks[name];
-  return el('img', { alt: '', src: `${ASSETS}icon/${name}.webp`, className: 'vmark', width: w * 2, height: h * 2 });
+  return art(el('img', { alt: '', className: 'vmark', width: w * 2, height: h * 2 }), `${ASSETS}icon/${name}.webp`);
 }
 function chips(box, items, active, pick) {
   box.replaceChildren(...items.map(([v, label, icon]) => { const b = el('button', { type: 'button', className: 'vchip', textContent: label }); if (icon) b.prepend(mark(icon)); b.setAttribute('aria-pressed', v === active); b.onclick = () => pick(v); return b; }));
@@ -1222,7 +1223,7 @@ function draw() {
   drawRide();
   markPresets();
 }
-const icon = (it) => (!it.icon ? el('span', { className: 'vnoicon' }) : el('img', { src: `${ASSETS}${M.file('icon/' + it.icon)}.webp`, alt: '', width: 32, height: 32, loading: 'lazy' }));
+const icon = (it) => (!it.icon ? el('span', { className: 'vnoicon' }) : art(el('img', { alt: '', width: 32, height: 32, loading: 'lazy' }), `${ASSETS}${M.file('icon/' + it.icon)}.webp`));
 // scrolls back up to where the list starts if the tab is further down
 function toList(list) {
   const view = list.closest('.vpane');
@@ -1493,7 +1494,7 @@ function drawRoom() {
   if (roomDrawn !== roomKind) {
     roomDrawn = roomKind;
     $('rooms').replaceChildren(...M.rooms[roomKind].map((x) => {
-      const b = el('button', { type: 'button', className: 'vroom' }, el('img', { src: `${ASSETS}${M.file('room/' + x.id)}.webp`, alt: '', width: 240, height: 160, loading: 'lazy' }), el('span', { textContent: x.name }));
+      const b = el('button', { type: 'button', className: 'vroom' }, art(el('img', { alt: '', width: 240, height: 160, loading: 'lazy' }), `${ASSETS}${M.file('room/' + x.id)}.webp`), el('span', { textContent: x.name }));
       b.dataset.id = x.id;
       b.onclick = () => change((s) => { s[roomKind] = x.id; });
       return b;
@@ -1728,7 +1729,7 @@ async function share(code, button) {
 
 /* ---------- panel size: width beside the viewer, height below it on small screens ---------- */
 const SIZE_KEY = 'eco-viewer-panel';
-const LIMITS = { wide: { viewer: 420, side: 460 }, stacked: { viewer: 180, side: 160 }, short: { viewer: 300, side: 280 } };
+const LIMITS = { wide: { viewer: 420, side: 460 }, stacked: { viewer: 180, side: 200 }, short: { viewer: 300, side: 280 } };
 let sideShare = {};
 try { sideShare = JSON.parse(localStorage.getItem(SIZE_KEY)) || {}; } catch { /* storage blocked: the size lasts for this visit */ }
 function splitter() {
@@ -2009,6 +2010,7 @@ async function start() {
   M = openData(JSON.parse(new TextDecoder().decode(await fetchBin(document.documentElement.dataset.look, `${HOME}assets/`, (n) => { got += n; progress(0.35 * Math.min(1, got / 2.8e6)); }))));
   load.from = load.at;
   wire();
+  resources({ M, ASSETS, sizesFile: `${HOME}assets/${document.documentElement.dataset.sizes}`, slots: SLOTS, demSlots: DEM_SLOTS, say });
   size();
   look('front', true);
   let first = fresh();
