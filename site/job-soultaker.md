@@ -32,7 +32,7 @@ Change jobs through the [Rebirth Quest](quest-reincarnation.md).
 **Job Lv 6 MATK Communion Active buff/debuff · Max Lv 5**
 
 - Consumes up to 100 SP and grants maximum M.ATK to valid same-map party members.
-- Final bonus is floor(SP consumed x scaling rate) , so the listed bonus assumes the full 100 SP is consumed.
+- Final bonus is floor(SP consumed x scaling rate), so the listed bonus assumes the full 100 SP is consumed.
 - In PvP, the skill uses the reduced PvP scaling shown in the table.
 
 | Lv | Cast time | Cooldown | SP consumed | Scaling rate | Max M.ATK bonus | PvP scaling rate | PvP max M.ATK bonus |
@@ -136,7 +136,7 @@ Change jobs through the [Rebirth Quest](quest-reincarnation.md).
 |---|---|---|---|---|---|---|---|
 | 1 | 45 | 4.5 sec | 2 sec | 10 sec | 4.6 sec | 6 | 100% |
 | 2 | 52 | 4 sec | 2 sec | 10 sec | 4.6 sec | 6 | 150% |
-| 3 | 59 | 3.5 sec | 2 sec | 15 sec | 5.0 sec | 8 | 200% |
+| 3 | 59 | 3.5 sec | 2 sec | 15 sec | 5 sec | 8 | 200% |
 | 4 | 66 | 3 sec | 2 sec | 20 sec | 5.7 sec | 9 | 250% |
 | 5 | 73 | 2.5 sec | 2 sec | 20 sec | 6.4 sec | 10 | 300% |
 
@@ -198,11 +198,11 @@ Change jobs through the [Rebirth Quest](quest-reincarnation.md).
 
 ### Weapons
 
-**Hammer** 150 items **Staff** 148 items **Axe** 124 items **Shield** 114 items **Short Sword** 90 items
+**Hammer** 144 items **Staff** 142 items **Axe** 124 items **Shield** 114 items **Short Sword** 85 items
 
 ### Armor
 
-**All armor for Soul Taker** 7,647 items
+**All armor for Soul Taker** 7,616 items
 
 ### Job outfits
 

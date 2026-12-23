@@ -170,7 +170,7 @@ Strikes one target with Dark physical damage.
 
 - Places a Dark mark on a walkable ground cell.
 - The mark can hold nearby enemies with Stiffness while waiting, except PvP targets are immune to the waiting Stiffness.
-- When triggered by Dark Pain , each mark deals Dark magical damage in a 3x3 area and is removed.
+- When triggered by Dark Pain, each mark deals Dark magical damage in a 3x3 area and is removed.
 - The caster can keep a limited number of marks based on skill level.
 
 | Lv | MP | SP | Cast time | Cooldown | Mark duration | Max marks | Waiting Stiffness chance |
@@ -294,7 +294,7 @@ Allows currently casting magic skills to be cancelled.
 
 - Deals Neutral magical damage, then attempts to apply Stun, Confusion, Slow, Frozen, Silence, Stone, and Poison if the hit deals damage.
 - Each status starts from the base chance shown below.
-- If the caster has learned the matching Mystic status skill, that specific status gains an additional 2% x that Mystic skill level .
+- If the caster has learned the matching Mystic status skill, that specific status gains an additional 2% x that Mystic skill level.
 
 | Lv | MP | Cast time | Cooldown | Damage rate | Base chance per status | Duration |
 |---|---|---|---|---|---|---|
@@ -330,11 +330,11 @@ Deals Dark magical damage to enemies around the caster.
 
 ### Weapons
 
-**Other Weapon** 212 items **Hammer** 149 items **Staff** 147 items **Shield** 114 items **Short Sword** 89 items
+**Other Weapon** 212 items **Hammer** 143 items **Staff** 141 items **Shield** 114 items **Short Sword** 84 items
 
 ### Armor
 
-**All armor for Cabalist** 7,632 items
+**All armor for Cabalist** 7,601 items
 
 ### Job outfits
 

@@ -113,7 +113,7 @@ Reduces the chance that the character is chosen as the possession target when an
 
 | Lv | SP | Cast time | Cooldown | Hits | Damage per hit |
 |---|---|---|---|---|---|
-| 1 | 6 | 0.9 sec | 1.0 sec | 2 | 110% |
+| 1 | 6 | 0.9 sec | 1 sec | 2 | 110% |
 | 2 | 12 | 1.3 sec | 0.9 sec | 3 | 110% |
 | 3 | 18 | 1.7 sec | 0.8 sec | 4 | 115% |
 | 4 | 24 | 2.1 sec | 0.7 sec | 5 | 115% |
@@ -190,7 +190,7 @@ Applies Min Atk Down, Max Atk Down.
 
 **Job Lv 32 Double Up Active self-buff · Max Lv 1**
 
-- For 60 seconds, empowers the next supported skill: Multi Throw , Random Heal , Roulette Heal , Card Boomerang , or Coin Shot .
+- For 60 seconds, empowers the next supported skill: Multi Throw, Random Heal, Roulette Heal, Card Boomerang, or Coin Shot.
 - The empowered skill costs double MP/SP, doubles its damage or recovery rate, and consumes Double Up.
 - Double Up itself starts a 10 second reuse timer.
 
@@ -217,11 +217,11 @@ Applies Min Atk Down, Max Atk Down.
 - Deals a 100% physical hit.
 - If the attack affects the target, it cancels the target's current skill cast.
 
-| Lv | SP | Cast time | Cooldown | Damage rate | Cast cancel |
-|---|---|---|---|---|---|
-| 1 | 20 | 0 sec | 0 sec | 100% | On affected target |
-| 2 | 22 | 0 sec | 0 sec | 100% | On affected target |
-| 3 | 24 | 0 sec | 0 sec | 100% | On affected target |
+| Lv | SP | Cast time | Cooldown | Damage rate |
+|---|---|---|---|---|
+| 1 | 20 | 0 sec | 0 sec | 100% |
+| 2 | 22 | 0 sec | 0 sec | 100% |
+| 3 | 24 | 0 sec | 0 sec | 100% |
 
 **Job Lv 40 Trick Dice Active skill · Max Lv 1**
 
@@ -277,11 +277,11 @@ Triggers an unpredictable effect.
 
 ### Weapons
 
-**Other Weapon** 216 items **Hammer** 169 items **Axe** 122 items **Book** 36 items **Throwing** 21 items
+**Other Weapon** 216 items **Hammer** 163 items **Axe** 122 items **Book** 36 items **Throwing** 21 items
 
 ### Armor
 
-**All armor for Gambler** 7,677 items
+**All armor for Gambler** 7,646 items
 
 ### Job outfits
 

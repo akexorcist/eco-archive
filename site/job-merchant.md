@@ -137,7 +137,7 @@ A basic single-target blow attack.
 | 2 | 5 | 1.3 sec | 0 sec | 170% |
 | 3 | 6 | 1.2 sec | 0 sec | 200% |
 | 4 | 7 | 1.1 sec | 0 sec | 230% |
-| 5 | 8 | 1.0 sec | 0 sec | 260% |
+| 5 | 8 | 1 sec | 0 sec | 260% |
 
 **Job Lv 12 Bargaining Passive · Max Lv 10**
 
@@ -213,7 +213,7 @@ Raises the target's physical and magical attack stats for a limited time.
 | 1 | 5 | 1.5 sec | 0.5 sec | 60 sec | +5 | +2 | +1 |
 | 2 | 10 | 1.5 sec | 1 sec | 90 sec | +8 | +4 | +2 |
 | 3 | 15 | 1.5 sec | 1.5 sec | 120 sec | +12 | +6 | +3 |
-| 4 | 20 | 1.5 sec | 2 sec | 150 sec | +17 | +7 | +4 |
+| 4 | 20 | 1.5 sec | 2 sec | 150 sec | +17 | +8 | +4 |
 | 5 | 25 | 1.5 sec | 2.5 sec | 180 sec | +23 | +10 | +5 |
 
 **Job Lv 28 Banishing Blow Active physical attack · Max Lv 5**
@@ -222,11 +222,11 @@ Deals blow damage and knocks the target back 2 cells if damage is dealt.
 
 | Lv | SP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|
-| 1 | 5 | 1.4 sec | 1.0 sec | 150% |
-| 2 | 5 | 1.3 sec | 1.0 sec | 180% |
+| 1 | 5 | 1.4 sec | 1 sec | 150% |
+| 2 | 5 | 1.3 sec | 1 sec | 180% |
 | 3 | 7 | 1.2 sec | 0.9 sec | 210% |
 | 4 | 7 | 1.1 sec | 0.9 sec | 240% |
-| 5 | 9 | 1.0 sec | 0.8 sec | 270% |
+| 5 | 9 | 1 sec | 0.8 sec | 270% |
 
 **Job Lv 30 Iron Fortress Active self-buff · Max Lv 3**
 
@@ -282,11 +282,11 @@ Increases maximum weight by a percentage.
 
 ### Weapons
 
-**Other Weapon** 217 items **Hammer** 169 items **Book** 36 items
+**Other Weapon** 217 items **Hammer** 163 items **Book** 36 items
 
 ### Armor
 
-**All armor for Merchant** 7,623 items
+**All armor for Merchant** 7,592 items
 
 ### Job outfits
 

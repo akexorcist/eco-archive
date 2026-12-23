@@ -195,11 +195,11 @@ Applies AGIUp, DEXUp; area: 3x3.
 
 ### Weapons
 
-**Hammer** 171 items **Axe** 124 items **Shield** 99 items **Short Sword** 90 items **Rope** 37 items **Throwing** 23 items
+**Hammer** 165 items **Axe** 124 items **Shield** 99 items **Short Sword** 85 items **Rope** 32 items **Throwing** 23 items
 
 ### Armor
 
-**All armor for Strider** 7,636 items
+**All armor for Strider** 7,605 items
 
 ### Job outfits
 

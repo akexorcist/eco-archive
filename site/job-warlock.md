@@ -40,10 +40,10 @@ Deals Dark magical damage to one target.
 | Lv | MP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|
 | 1 | 10 | 0.8 sec | 1.2 sec | 120% |
-| 2 | 14 | 1.4 sec | 1.4 sec | 140% |
-| 3 | 18 | 2.0 sec | 1.6 sec | 160% |
-| 4 | 22 | 2.6 sec | 1.8 sec | 180% |
-| 5 | 26 | 3.2 sec | 2.0 sec | 200% |
+| 2 | 12 | 1.4 sec | 1.4 sec | 140% |
+| 3 | 14 | 2 sec | 1.6 sec | 160% |
+| 4 | 16 | 2.6 sec | 1.8 sec | 180% |
+| 5 | 18 | 3.2 sec | 2 sec | 200% |
 
 **Job Lv 3 Increase Maximum MP Passive · Max Lv 5**
 
@@ -104,7 +104,7 @@ A basic single-target blow attack.
 | 2 | 5 | 1.3 sec | 0 sec | 170% |
 | 3 | 6 | 1.2 sec | 0 sec | 200% |
 | 4 | 7 | 1.1 sec | 0 sec | 230% |
-| 5 | 8 | 1.0 sec | 0 sec | 260% |
+| 5 | 8 | 1 sec | 0 sec | 260% |
 
 **Job Lv 12 Undead Knowledge Passive · Max Lv 1**
 
@@ -119,11 +119,11 @@ A basic single-target blow attack.
 
 | Lv | MP | Cast time | Cooldown | Chance | Duration |
 |---|---|---|---|---|---|
-| 1 | 18 | 1.0 sec | 1.5 sec | 20% | 4.0 sec |
+| 1 | 18 | 1 sec | 1.5 sec | 20% | 4 sec |
 | 2 | 25 | 1.25 sec | 1.5 sec | 30% | 4.5 sec |
-| 3 | 32 | 1.5 sec | 1.5 sec | 40% | 5.0 sec |
+| 3 | 32 | 1.5 sec | 1.5 sec | 40% | 5 sec |
 | 4 | 39 | 1.75 sec | 1.5 sec | 50% | 5.5 sec |
-| 5 | 46 | 2.0 sec | 1.5 sec | 60% | 6.0 sec |
+| 5 | 46 | 2 sec | 1.5 sec | 60% | 6 sec |
 
 **Job Lv 16 Mystic Confusion Active · Max Lv 5**
 
@@ -132,11 +132,11 @@ A basic single-target blow attack.
 
 | Lv | MP | Cast time | Cooldown | Chance | Duration |
 |---|---|---|---|---|---|
-| 1 | 16 | 1.0 sec | 1.5 sec | 20% | 4.0 sec |
+| 1 | 16 | 1 sec | 1.5 sec | 20% | 4 sec |
 | 2 | 22 | 1.25 sec | 1.5 sec | 30% | 4.5 sec |
-| 3 | 28 | 1.5 sec | 1.5 sec | 40% | 5.0 sec |
+| 3 | 28 | 1.5 sec | 1.5 sec | 40% | 5 sec |
 | 4 | 34 | 1.75 sec | 1.5 sec | 50% | 5.5 sec |
-| 5 | 40 | 2.0 sec | 1.5 sec | 60% | 6.0 sec |
+| 5 | 40 | 2 sec | 1.5 sec | 60% | 6 sec |
 
 **Job Lv 16 Parry Active self-buff · Max Lv 5**
 
@@ -145,11 +145,11 @@ A basic single-target blow attack.
 
 | Lv | SP | Cast time | Cooldown | Duration | Avoid chance |
 |---|---|---|---|---|---|
-| 1 | 9 | 1.0 sec | 0.5 sec | 9 sec | 30% |
-| 2 | 13 | 1.0 sec | 0.5 sec | 13 sec | 30% |
-| 3 | 17 | 1.0 sec | 0.5 sec | 17 sec | 30% |
-| 4 | 21 | 1.0 sec | 0.5 sec | 21 sec | 30% |
-| 5 | 25 | 1.0 sec | 0.5 sec | 25 sec | 30% |
+| 1 | 9 | 1 sec | 0.5 sec | 9 sec | 30% |
+| 2 | 13 | 1 sec | 0.5 sec | 13 sec | 30% |
+| 3 | 17 | 1 sec | 0.5 sec | 17 sec | 30% |
+| 4 | 21 | 1 sec | 0.5 sec | 21 sec | 30% |
+| 5 | 25 | 1 sec | 0.5 sec | 25 sec | 30% |
 
 **Job Lv 18 Counterattack Active self-buff · Max Lv 5**
 
@@ -173,10 +173,10 @@ A basic single-target blow attack.
 
 | Lv | SP | Cast time | Cooldown | Stiffness duration |
 |---|---|---|---|---|
-| 1 | 3 | 1.0 sec | 1.5 sec | 6 sec |
-| 2 | 6 | 0.9 sec | 2.0 sec | 7 sec |
+| 1 | 3 | 1 sec | 1.5 sec | 6 sec |
+| 2 | 6 | 0.9 sec | 2 sec | 7 sec |
 | 3 | 12 | 0.8 sec | 2.5 sec | 8 sec |
-| 4 | 21 | 0.7 sec | 3.0 sec | 9 sec |
+| 4 | 21 | 0.7 sec | 3 sec | 9 sec |
 | 5 | 33 | 0.5 sec | 3.5 sec | 10 sec |
 
 **Job Lv 21 Increase Mace Accuracy Passive · Max Lv 5**
@@ -199,11 +199,11 @@ A basic single-target blow attack.
 
 | Lv | MP | Cast time | Cooldown | Chance | Duration |
 |---|---|---|---|---|---|
-| 1 | 15 | 1.0 sec | 1.5 sec | 20% | 4.0 sec |
+| 1 | 15 | 1 sec | 1.5 sec | 20% | 4 sec |
 | 2 | 20 | 1.25 sec | 1.5 sec | 30% | 4.5 sec |
-| 3 | 25 | 1.5 sec | 1.5 sec | 40% | 5.0 sec |
+| 3 | 25 | 1.5 sec | 1.5 sec | 40% | 5 sec |
 | 4 | 30 | 1.75 sec | 1.5 sec | 50% | 5.5 sec |
-| 5 | 35 | 2.0 sec | 1.5 sec | 60% | 6.0 sec |
+| 5 | 35 | 2 sec | 1.5 sec | 60% | 6 sec |
 
 **Job Lv 26 Mystic Freeze Active · Max Lv 5**
 
@@ -212,11 +212,11 @@ A basic single-target blow attack.
 
 | Lv | MP | Cast time | Cooldown | Chance | Duration |
 |---|---|---|---|---|---|
-| 1 | 16 | 1.0 sec | 1.5 sec | 20% | 4.0 sec |
+| 1 | 16 | 1 sec | 1.5 sec | 20% | 4 sec |
 | 2 | 22 | 1.25 sec | 1.5 sec | 30% | 4.5 sec |
-| 3 | 28 | 1.5 sec | 1.5 sec | 40% | 5.0 sec |
+| 3 | 28 | 1.5 sec | 1.5 sec | 40% | 5 sec |
 | 4 | 34 | 1.75 sec | 1.5 sec | 50% | 5.5 sec |
-| 5 | 40 | 2.0 sec | 1.5 sec | 60% | 6.0 sec |
+| 5 | 40 | 2 sec | 1.5 sec | 60% | 6 sec |
 
 **Job Lv 27 Mystic Silence Active · Max Lv 5**
 
@@ -225,11 +225,11 @@ A basic single-target blow attack.
 
 | Lv | MP | Cast time | Cooldown | Chance | Duration |
 |---|---|---|---|---|---|
-| 1 | 15 | 1.0 sec | 1.5 sec | 20% | 4.0 sec |
+| 1 | 15 | 1 sec | 1.5 sec | 20% | 4 sec |
 | 2 | 20 | 1.25 sec | 1.5 sec | 30% | 4.5 sec |
-| 3 | 25 | 1.5 sec | 1.5 sec | 40% | 5.0 sec |
+| 3 | 25 | 1.5 sec | 1.5 sec | 40% | 5 sec |
 | 4 | 30 | 1.75 sec | 1.5 sec | 50% | 5.5 sec |
-| 5 | 35 | 2.0 sec | 1.5 sec | 60% | 6.0 sec |
+| 5 | 35 | 2 sec | 1.5 sec | 60% | 6 sec |
 
 **Job Lv 30 Chaos Widow Active · Max Lv 5**
 
@@ -238,9 +238,9 @@ Deals Dark magical damage to one target.
 | Lv | MP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|
 | 1 | 30 | 0.5 sec | 0 sec | 135% |
-| 2 | 35 | 1.0 sec | 0 sec | 160% |
+| 2 | 35 | 1 sec | 0 sec | 160% |
 | 3 | 40 | 1.5 sec | 0 sec | 185% |
-| 4 | 45 | 2.0 sec | 0 sec | 210% |
+| 4 | 45 | 2 sec | 0 sec | 210% |
 | 5 | 50 | 2.5 sec | 0 sec | 235% |
 
 **Job Lv 32 Dark Shield Active (support) · Max Lv 5**
@@ -251,15 +251,15 @@ Deals Dark magical damage to one target.
 | Lv | MP | Cast time | Cooldown | Elemental DEF | Duration |
 |---|---|---|---|---|---|
 | 1 | 10 | 0.5 sec | 2.5 sec | +5 | 20 sec |
-| 2 | 15 | 0.5 sec | 2.0 sec | +10 | 40 sec |
+| 2 | 15 | 0.5 sec | 2 sec | +10 | 40 sec |
 | 3 | 20 | 0.5 sec | 1.5 sec | +15 | 60 sec |
-| 4 | 25 | 0.5 sec | 1.0 sec | +20 | 100 sec |
+| 4 | 25 | 0.5 sec | 1 sec | +20 | 100 sec |
 | 5 | 30 | 0.5 sec | 0.5 sec | +25 | 150 sec |
 
 **Job Lv 35 Dark Weapon Active buff · Max Lv 5**
 
 - Adds Dark element ATK to the target's weapon for 50 seconds.
-- If the target has Shadow Worshipper , Dark Weapon gains additional Dark ATK and may also add Dark element DEF.
+- If the target has Shadow Worshipper, Dark Weapon gains additional Dark ATK and may also add Dark element DEF.
 
 | Lv | MP | Cast time | Cooldown | Dark ATK | Duration |
 |---|---|---|---|---|---|
@@ -276,11 +276,11 @@ Deals Dark magical damage to one target.
 
 | Lv | MP | Cast time | Cooldown | Chance | Duration |
 |---|---|---|---|---|---|
-| 1 | 16 | 1.0 sec | 1.5 sec | 20% | 4.0 sec |
+| 1 | 16 | 1 sec | 1.5 sec | 20% | 4 sec |
 | 2 | 22 | 1.25 sec | 1.5 sec | 30% | 4.5 sec |
-| 3 | 28 | 1.5 sec | 1.5 sec | 40% | 5.0 sec |
+| 3 | 28 | 1.5 sec | 1.5 sec | 40% | 5 sec |
 | 4 | 34 | 1.75 sec | 1.5 sec | 50% | 5.5 sec |
-| 5 | 40 | 2.0 sec | 1.5 sec | 60% | 6.0 sec |
+| 5 | 40 | 2 sec | 1.5 sec | 60% | 6 sec |
 
 **Job Lv 38 Shield Mastery Passive · Max Lv 5**
 
@@ -303,11 +303,11 @@ Deals Dark magical damage to one target.
 
 | Lv | MP | Cast time | Cooldown | Total damage rate before split |
 |---|---|---|---|---|
-| 1 | 13 | 1.0 sec | 1.0 sec | 110% Dark |
+| 1 | 13 | 1 sec | 1 sec | 110% Dark |
 | 2 | 21 | 1.5 sec | 1.25 sec | 180% Dark |
-| 3 | 29 | 2.0 sec | 1.5 sec | 250% Dark |
+| 3 | 29 | 2 sec | 1.5 sec | 250% Dark |
 | 4 | 37 | 2.5 sec | 1.75 sec | 320% Dark |
-| 5 | 45 | 3.0 sec | 2.0 sec | 390% Dark |
+| 5 | 45 | 3 sec | 2 sec | 390% Dark |
 
 **Job Lv 45 Mystic Poison Active · Max Lv 5**
 
@@ -316,11 +316,11 @@ Deals Dark magical damage to one target.
 
 | Lv | MP | Cast time | Cooldown | Chance | Duration |
 |---|---|---|---|---|---|
-| 1 | 12 | 1.0 sec | 1.5 sec | 20% | 4.0 sec |
+| 1 | 12 | 1 sec | 1.5 sec | 20% | 4 sec |
 | 2 | 16 | 1.25 sec | 1.5 sec | 30% | 4.5 sec |
-| 3 | 20 | 1.5 sec | 1.5 sec | 40% | 5.0 sec |
+| 3 | 20 | 1.5 sec | 1.5 sec | 40% | 5 sec |
 | 4 | 24 | 1.75 sec | 1.5 sec | 50% | 5.5 sec |
-| 5 | 28 | 2.0 sec | 1.5 sec | 60% | 6.0 sec |
+| 5 | 28 | 2 sec | 1.5 sec | 60% | 6 sec |
 
 **Job Lv 50 Dark Ball Active · Max Lv 5**
 
@@ -329,21 +329,21 @@ Deals Dark magical damage to one target.
 
 | Lv | MP | Cast time | Cooldown | Damage rate | Knockback |
 |---|---|---|---|---|---|
-| 1 | 18 | 1.5 sec | 1.0 sec | 190% | 5 cells |
-| 2 | 21 | 1.8 sec | 1.0 sec | 135% | 2 cells |
-| 3 | 24 | 2.1 sec | 1.0 sec | 185% | 2 cells |
-| 4 | 27 | 2.4 sec | 1.0 sec | 145% | 1 cells |
-| 5 | 30 | 2.8 sec | 1.0 sec | 215% | 1 cells |
+| 1 | 18 | 1.5 sec | 1 sec | 190% | 5 cells |
+| 2 | 21 | 1.8 sec | 1 sec | 135% | 2 cells |
+| 3 | 24 | 2.1 sec | 1 sec | 185% | 2 cells |
+| 4 | 27 | 2.4 sec | 1 sec | 145% | 1 cells |
+| 5 | 30 | 2.8 sec | 1 sec | 215% | 1 cells |
 
 ## Equipment
 
 ### Weapons
 
-**Other Weapon** 213 items **Hammer** 149 items **Staff** 147 items **Shield** 114 items **Short Sword** 89 items
+**Other Weapon** 213 items **Hammer** 143 items **Staff** 141 items **Shield** 114 items **Short Sword** 84 items
 
 ### Armor
 
-**All armor for Warlock** 7,583 items
+**All armor for Warlock** 7,552 items
 
 ### Job outfits
 

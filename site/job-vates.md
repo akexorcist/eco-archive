@@ -39,10 +39,10 @@ A light magic job that heals, cures and attacks, with low physical power.
 | Lv | MP | Cast time | Cooldown | Healing power |
 |---|---|---|---|---|
 | 1 | 7 | 0.5 sec | 0.5 sec | 100% |
-| 2 | 10 | 1.0 sec | 0.5 sec | 170% |
-| 3 | 13 | 1.5 sec | 0.5 sec | 230% |
-| 4 | 16 | 2.0 sec | 0.5 sec | 270% |
-| 5 | 19 | 2.5 sec | 0.5 sec | 300% |
+| 2 | 14 | 1 sec | 0.5 sec | 170% |
+| 3 | 21 | 1.5 sec | 0.5 sec | 230% |
+| 4 | 28 | 2 sec | 0.5 sec | 270% |
+| 5 | 35 | 2.5 sec | 0.5 sec | 300% |
 
 **Job Lv 3 Increase Maximum MP Passive · Max Lv 5**
 
@@ -75,19 +75,19 @@ Deals Holy magical damage to one target.
 
 | Lv | MP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|
-| 1 | 8 | 1.0 sec | 1.0 sec | 120% |
-| 2 | 10 | 1.5 sec | 1.0 sec | 145% |
-| 3 | 12 | 2.0 sec | 1.0 sec | 170% |
-| 4 | 14 | 2.5 sec | 1.0 sec | 195% |
-| 5 | 16 | 3.0 sec | 1.0 sec | 220% |
+| 1 | 8 | 1 sec | 1 sec | 120% |
+| 2 | 10 | 1.5 sec | 1 sec | 145% |
+| 3 | 12 | 2 sec | 1 sec | 170% |
+| 4 | 14 | 2.5 sec | 1 sec | 195% |
+| 5 | 16 | 3 sec | 1 sec | 220% |
 
 **Job Lv 8 Cure Sleep Active (support) · Max Lv 1**
 
 Removes Sleep from the target if that status is currently active.
 
-| Lv | MP | Cast time | Cooldown | Effect |
-|---|---|---|---|---|
-| 1 | 5 | 0.5 sec | 0.5 sec | Cures Sleep |
+| Lv | MP | Cast time | Cooldown |
+|---|---|---|---|
+| 1 | 5 | 0.5 sec | 0.5 sec |
 
 **Job Lv 9 Mace Mastery Passive · Max Lv 5**
 
@@ -105,17 +105,17 @@ Improves minimum ATK and S.HIT while using mace-compatible weapon types.
 
 Removes Poison from the target if that status is currently active.
 
-| Lv | MP | Cast time | Cooldown | Effect |
-|---|---|---|---|---|
-| 1 | 5 | 0.5 sec | 0.5 sec | Cures Poison |
+| Lv | MP | Cast time | Cooldown |
+|---|---|---|---|
+| 1 | 5 | 0.5 sec | 0.5 sec |
 
 **Job Lv 12 Cure Stun Active · Max Lv 1**
 
 Removes Stun from the target if that status is currently active.
 
-| Lv | MP | Cast time | Cooldown | Effect |
-|---|---|---|---|---|
-| 1 | 5 | 0.5 sec | 0.5 sec | Cures Stun |
+| Lv | MP | Cast time | Cooldown |
+|---|---|---|---|
+| 1 | 5 | 0.5 sec | 0.5 sec |
 
 **Job Lv 12 Undead Knowledge Passive · Max Lv 1**
 
@@ -129,19 +129,19 @@ Grants resistance against Stone.
 
 | Lv | MP | Cast time | Cooldown | Duration |
 |---|---|---|---|---|
-| 1 | 7 | 0.5 sec | 2.0 sec | 1,320.0 sec |
-| 2 | 10 | 0.5 sec | 2.0 sec | 1,440.0 sec |
-| 3 | 13 | 0.5 sec | 2.0 sec | 1,560.0 sec |
-| 4 | 16 | 0.5 sec | 2.0 sec | 1,680.0 sec |
-| 5 | 19 | 0.5 sec | 2.0 sec | 1,800.0 sec |
+| 1 | 7 | 0.5 sec | 2 sec | 1,320 sec |
+| 2 | 10 | 0.5 sec | 2 sec | 1,440 sec |
+| 3 | 13 | 0.5 sec | 2 sec | 1,560 sec |
+| 4 | 16 | 0.5 sec | 2 sec | 1,680 sec |
+| 5 | 19 | 0.5 sec | 2 sec | 1,800 sec |
 
 **Job Lv 15 Cure Silence Active · Max Lv 1**
 
 Removes Silence from the target if that status is currently active.
 
-| Lv | MP | Cast time | Cooldown | Effect |
-|---|---|---|---|---|
-| 1 | 5 | 0.5 sec | 0.5 sec | Cures Silence |
+| Lv | MP | Cast time | Cooldown |
+|---|---|---|---|
+| 1 | 5 | 0.5 sec | 0.5 sec |
 
 **Job Lv 16 Increase Poison Resistance Active (support) · Max Lv 5**
 
@@ -149,27 +149,27 @@ Grants resistance against Poison.
 
 | Lv | MP | Cast time | Cooldown | Duration |
 |---|---|---|---|---|
-| 1 | 7 | 0.5 sec | 2.0 sec | 1,320.0 sec |
-| 2 | 10 | 0.5 sec | 2.0 sec | 1,440.0 sec |
-| 3 | 13 | 0.5 sec | 2.0 sec | 1,560.0 sec |
-| 4 | 16 | 0.5 sec | 2.0 sec | 1,680.0 sec |
-| 5 | 19 | 0.5 sec | 2.0 sec | 1,800.0 sec |
+| 1 | 7 | 0.5 sec | 2 sec | 1,320 sec |
+| 2 | 10 | 0.5 sec | 2 sec | 1,440 sec |
+| 3 | 13 | 0.5 sec | 2 sec | 1,560 sec |
+| 4 | 16 | 0.5 sec | 2 sec | 1,680 sec |
+| 5 | 19 | 0.5 sec | 2 sec | 1,800 sec |
 
 **Job Lv 17 Cure Petrification Active · Max Lv 1**
 
 Removes Stone from the target if that status is currently active.
 
-| Lv | MP | Cast time | Cooldown | Effect |
-|---|---|---|---|---|
-| 1 | 5 | 1.0 sec | 0.5 sec | Cures Stone |
+| Lv | MP | Cast time | Cooldown |
+|---|---|---|---|
+| 1 | 5 | 1 sec | 0.5 sec |
 
 **Job Lv 18 Cure Confusion Active · Max Lv 1**
 
 Removes Confusion from the target if that status is currently active.
 
-| Lv | MP | Cast time | Cooldown | Effect |
-|---|---|---|---|---|
-| 1 | 5 | 0.5 sec | 0.5 sec | Cures Confusion |
+| Lv | MP | Cast time | Cooldown |
+|---|---|---|---|
+| 1 | 5 | 0.5 sec | 0.5 sec |
 
 **Job Lv 20 Increase Stun Resistance Active (support) · Max Lv 5**
 
@@ -177,11 +177,11 @@ Grants resistance against Stun.
 
 | Lv | MP | Cast time | Cooldown | Duration |
 |---|---|---|---|---|
-| 1 | 7 | 0.5 sec | 2.0 sec | 1,320.0 sec |
-| 2 | 10 | 0.5 sec | 2.0 sec | 1,440.0 sec |
-| 3 | 13 | 0.5 sec | 2.0 sec | 1,560.0 sec |
-| 4 | 16 | 0.5 sec | 2.0 sec | 1,680.0 sec |
-| 5 | 19 | 0.5 sec | 2.0 sec | 1,800.0 sec |
+| 1 | 7 | 0.5 sec | 2 sec | 1,320 sec |
+| 2 | 10 | 0.5 sec | 2 sec | 1,440 sec |
+| 3 | 13 | 0.5 sec | 2 sec | 1,560 sec |
+| 4 | 16 | 0.5 sec | 2 sec | 1,680 sec |
+| 5 | 19 | 0.5 sec | 2 sec | 1,800 sec |
 
 **Job Lv 21 Increase Mace Accuracy Passive · Max Lv 5**
 
@@ -202,11 +202,11 @@ Grants resistance against Slow.
 
 | Lv | MP | Cast time | Cooldown | Duration |
 |---|---|---|---|---|
-| 1 | 7 | 0.5 sec | 2.0 sec | 1,320.0 sec |
-| 2 | 10 | 0.5 sec | 2.0 sec | 1,440.0 sec |
-| 3 | 13 | 0.5 sec | 2.0 sec | 1,560.0 sec |
-| 4 | 16 | 0.5 sec | 2.0 sec | 1,680.0 sec |
-| 5 | 19 | 0.5 sec | 2.0 sec | 1,800.0 sec |
+| 1 | 7 | 0.5 sec | 2 sec | 1,320 sec |
+| 2 | 10 | 0.5 sec | 2 sec | 1,440 sec |
+| 3 | 13 | 0.5 sec | 2 sec | 1,560 sec |
+| 4 | 16 | 0.5 sec | 2 sec | 1,680 sec |
+| 5 | 19 | 0.5 sec | 2 sec | 1,800 sec |
 
 **Job Lv 22 Increase Silence Resistance Active (support) · Max Lv 5**
 
@@ -214,11 +214,11 @@ Grants resistance against Silence.
 
 | Lv | MP | Cast time | Cooldown | Duration |
 |---|---|---|---|---|
-| 1 | 7 | 0.5 sec | 2.0 sec | 1,320.0 sec |
-| 2 | 10 | 0.5 sec | 2.0 sec | 1,440.0 sec |
-| 3 | 13 | 0.5 sec | 2.0 sec | 1,560.0 sec |
-| 4 | 16 | 0.5 sec | 2.0 sec | 1,680.0 sec |
-| 5 | 19 | 0.5 sec | 2.0 sec | 1,800.0 sec |
+| 1 | 7 | 0.5 sec | 2 sec | 1,320 sec |
+| 2 | 10 | 0.5 sec | 2 sec | 1,440 sec |
+| 3 | 13 | 0.5 sec | 2 sec | 1,560 sec |
+| 4 | 16 | 0.5 sec | 2 sec | 1,680 sec |
+| 5 | 19 | 0.5 sec | 2 sec | 1,800 sec |
 
 **Job Lv 24 Increase Confusion Resistance Active (support) · Max Lv 5**
 
@@ -226,11 +226,11 @@ Grants resistance against Confusion.
 
 | Lv | MP | Cast time | Cooldown | Duration |
 |---|---|---|---|---|
-| 1 | 7 | 0.5 sec | 2.0 sec | 1,320.0 sec |
-| 2 | 10 | 0.5 sec | 2.0 sec | 1,440.0 sec |
-| 3 | 13 | 0.5 sec | 2.0 sec | 1,560.0 sec |
-| 4 | 16 | 0.5 sec | 2.0 sec | 1,680.0 sec |
-| 5 | 19 | 0.5 sec | 2.0 sec | 1,800.0 sec |
+| 1 | 7 | 0.5 sec | 2 sec | 1,320 sec |
+| 2 | 10 | 0.5 sec | 2 sec | 1,440 sec |
+| 3 | 13 | 0.5 sec | 2 sec | 1,560 sec |
+| 4 | 16 | 0.5 sec | 2 sec | 1,680 sec |
+| 5 | 19 | 0.5 sec | 2 sec | 1,800 sec |
 
 **Job Lv 26 Increase Sleep Resistance Active (support) · Max Lv 5**
 
@@ -238,19 +238,19 @@ Grants resistance against Sleep.
 
 | Lv | MP | Cast time | Cooldown | Duration |
 |---|---|---|---|---|
-| 1 | 7 | 0.5 sec | 2.0 sec | 1,320.0 sec |
-| 2 | 10 | 0.5 sec | 2.0 sec | 1,440.0 sec |
-| 3 | 13 | 0.5 sec | 2.0 sec | 1,560.0 sec |
-| 4 | 16 | 0.5 sec | 2.0 sec | 1,680.0 sec |
-| 5 | 19 | 0.5 sec | 2.0 sec | 1,800.0 sec |
+| 1 | 7 | 0.5 sec | 2 sec | 1,320 sec |
+| 2 | 10 | 0.5 sec | 2 sec | 1,440 sec |
+| 3 | 13 | 0.5 sec | 2 sec | 1,560 sec |
+| 4 | 16 | 0.5 sec | 2 sec | 1,680 sec |
+| 5 | 19 | 0.5 sec | 2 sec | 1,800 sec |
 
 **Job Lv 28 Cure Slow Active · Max Lv 1**
 
 Removes Slow from the target if that status is currently active.
 
-| Lv | MP | Cast time | Cooldown | Effect |
-|---|---|---|---|---|
-| 1 | 5 | 1.0 sec | 0.5 sec | Cures Slow |
+| Lv | MP | Cast time | Cooldown |
+|---|---|---|---|
+| 1 | 5 | 1 sec | 0.5 sec |
 
 **Job Lv 30 Resurrection Active · Max Lv 5**
 
@@ -259,11 +259,11 @@ Removes Slow from the target if that status is currently active.
 
 | Lv | MP | Cast time | Cooldown | Effect |
 |---|---|---|---|---|
-| 1 | 40 | 5.0 sec | 10.0 sec | Revive target, level 1 |
-| 2 | 50 | 4.5 sec | 8.0 sec | Revive target, level 2 |
-| 3 | 60 | 4.0 sec | 6.0 sec | Revive target, level 3 |
-| 4 | 70 | 3.5 sec | 4.0 sec | Revive target, level 4 |
-| 5 | 80 | 3.0 sec | 2.0 sec | Revive target, level 5 |
+| 1 | 40 | 5 sec | 10 sec | Revive target, level 1 |
+| 2 | 50 | 4.5 sec | 8 sec | Revive target, level 2 |
+| 3 | 60 | 4 sec | 6 sec | Revive target, level 3 |
+| 4 | 70 | 3.5 sec | 4 sec | Revive target, level 4 |
+| 5 | 80 | 3 sec | 2 sec | Revive target, level 5 |
 
 **Job Lv 32 Holy Shield Active (support) · Max Lv 5**
 
@@ -273,9 +273,9 @@ Removes Slow from the target if that status is currently active.
 | Lv | MP | Cast time | Cooldown | Elemental DEF | Duration |
 |---|---|---|---|---|---|
 | 1 | 10 | 0.5 sec | 2.5 sec | +5 | 20 sec |
-| 2 | 15 | 0.5 sec | 2.0 sec | +10 | 40 sec |
+| 2 | 15 | 0.5 sec | 2 sec | +10 | 40 sec |
 | 3 | 20 | 0.5 sec | 1.5 sec | +15 | 60 sec |
-| 4 | 25 | 0.5 sec | 1.0 sec | +20 | 100 sec |
+| 4 | 25 | 0.5 sec | 1 sec | +20 | 100 sec |
 | 5 | 30 | 0.5 sec | 0.5 sec | +25 | 150 sec |
 
 **Job Lv 34 Increase Frozen Resistance Active (support) · Max Lv 5**
@@ -284,11 +284,11 @@ Grants resistance against Frozen.
 
 | Lv | MP | Cast time | Cooldown | Duration |
 |---|---|---|---|---|
-| 1 | 7 | 0.5 sec | 2.0 sec | 1,320.0 sec |
-| 2 | 10 | 0.5 sec | 2.0 sec | 1,440.0 sec |
-| 3 | 13 | 0.5 sec | 2.0 sec | 1,560.0 sec |
-| 4 | 16 | 0.5 sec | 2.0 sec | 1,680.0 sec |
-| 5 | 19 | 0.5 sec | 2.0 sec | 1,800.0 sec |
+| 1 | 7 | 0.5 sec | 2 sec | 1,320 sec |
+| 2 | 10 | 0.5 sec | 2 sec | 1,440 sec |
+| 3 | 13 | 0.5 sec | 2 sec | 1,560 sec |
+| 4 | 16 | 0.5 sec | 2 sec | 1,680 sec |
+| 5 | 19 | 0.5 sec | 2 sec | 1,800 sec |
 
 **Job Lv 35 Holy Weapon Active (support) · Max Lv 5**
 
@@ -297,19 +297,19 @@ Grants resistance against Frozen.
 
 | Lv | MP | Cast time | Cooldown | Elemental ATK | Duration |
 |---|---|---|---|---|---|
-| 1 | 15 | 2.5 sec | 1.0 sec | +9 | 50.0 sec |
-| 2 | 15 | 2.5 sec | 1.0 sec | +13 | 50.0 sec |
-| 3 | 15 | 2.5 sec | 1.0 sec | +17 | 50.0 sec |
-| 4 | 15 | 2.5 sec | 1.0 sec | +21 | 50.0 sec |
-| 5 | 15 | 2.5 sec | 1.0 sec | +25 | 50.0 sec |
+| 1 | 15 | 2.5 sec | 1 sec | +9 | 50 sec |
+| 2 | 15 | 2.5 sec | 1 sec | +13 | 50 sec |
+| 3 | 15 | 2.5 sec | 1 sec | +17 | 50 sec |
+| 4 | 15 | 2.5 sec | 1 sec | +21 | 50 sec |
+| 5 | 15 | 2.5 sec | 1 sec | +25 | 50 sec |
 
 **Job Lv 37 Cure Frozen Active · Max Lv 1**
 
 Removes Frozen from the target if that status is currently active.
 
-| Lv | MP | Cast time | Cooldown | Effect |
-|---|---|---|---|---|
-| 1 | 5 | 1.0 sec | 0.5 sec | Cures Frozen |
+| Lv | MP | Cast time | Cooldown |
+|---|---|---|---|
+| 1 | 5 | 1 sec | 0.5 sec |
 
 **Job Lv 40 Turn Undead Active · Max Lv 5**
 
@@ -318,11 +318,11 @@ Removes Frozen from the target if that status is currently active.
 
 | Lv | MP | Cast time | Cooldown | Damage multiplier |
 |---|---|---|---|---|
-| 1 | 15 | 1.0 sec | 1.0 sec | 240% |
-| 2 | 20 | 1.25 sec | 1.0 sec | 290% |
-| 3 | 25 | 1.25 sec | 1.0 sec | 350% |
-| 4 | 30 | 1.5 sec | 1.0 sec | 420% |
-| 5 | 35 | 1.5 sec | 1.0 sec | 500% |
+| 1 | 15 | 1 sec | 1 sec | 240% |
+| 2 | 20 | 1.25 sec | 1 sec | 290% |
+| 3 | 25 | 1.25 sec | 1 sec | 350% |
+| 4 | 30 | 1.5 sec | 1 sec | 420% |
+| 5 | 35 | 1.5 sec | 1 sec | 500% |
 
 **Job Lv 50 Holy Ball Active · Max Lv 5**
 
@@ -331,21 +331,21 @@ Removes Frozen from the target if that status is currently active.
 
 | Lv | MP | Cast time | Cooldown | Damage rate | Knockback |
 |---|---|---|---|---|---|
-| 1 | 18 | 1.5 sec | 1.0 sec | 190% | 5 cells |
-| 2 | 21 | 1.8 sec | 1.0 sec | 135% | 2 cells |
-| 3 | 24 | 2.1 sec | 1.0 sec | 185% | 2 cells |
-| 4 | 27 | 2.4 sec | 1.0 sec | 145% | 1 cells |
-| 5 | 30 | 2.8 sec | 1.0 sec | 215% | 1 cells |
+| 1 | 18 | 1.5 sec | 1 sec | 190% | 5 cells |
+| 2 | 21 | 1.8 sec | 1 sec | 135% | 2 cells |
+| 3 | 24 | 2.1 sec | 1 sec | 185% | 2 cells |
+| 4 | 27 | 2.4 sec | 1 sec | 145% | 1 cells |
+| 5 | 30 | 2.8 sec | 1 sec | 215% | 1 cells |
 
 ## Equipment
 
 ### Weapons
 
-**Other Weapon** 213 items **Staff** 147 items
+**Other Weapon** 213 items **Staff** 141 items
 
 ### Armor
 
-**All armor for Vates** 7,578 items
+**All armor for Vates** 7,547 items
 
 ### Job outfits
 

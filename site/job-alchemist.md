@@ -170,14 +170,6 @@ Orders all current partners to stop attacking and clear their current attack tar
 - Allows the character to use food items on partners that normally only accept pet food.
 - This lets food recovery items be force-fed to a partner target.
 
-| Lv | Effect |
-|---|---|
-| 1 | Allows food use on partners |
-| 2 | Allows food use on partners |
-| 3 | Allows food use on partners |
-| 4 | Allows food use on partners |
-| 5 | Allows food use on partners |
-
 **Job Lv 10 First Aid Active skill · Max Lv 5**
 
 Consumes 1 [First Aid](crafting.html#recipe:575) item and heals the target for a percentage of the target's maximum HP.
@@ -293,7 +285,7 @@ Opens the Chemical Preparation synthesis interface for the selected skill level.
 **Job Lv 25 Plant Healing Active skill · Max Lv 5**
 
 - Commands a nearby living plant partner to cast healing on one target.
-- If the caster has learned Harvest Master , plant healing is increased by an additional 80% per Harvest Master level.
+- If the caster has learned Harvest Master, plant healing is increased by an additional 80% per Harvest Master level.
 
 | Lv | SP | Cast time | Cooldown | Healing rate |
 |---|---|---|---|---|
@@ -309,11 +301,11 @@ Opens the Chemical Preparation synthesis interface for the selected skill level.
 - The possession target's next attack becomes a critical hit, then the buff is consumed.
 - Critical Encouragement cancels Battle Encouragement and Defense Encouragement on the same target.
 
-| Lv | MP | SP | Cast time | Cooldown | Duration | Effect |
-|---|---|---|---|---|---|---|
-| 1 | 2 | 2 | 2 sec | 0.5 sec | 30 sec | Next attack is critical |
-| 2 | 5 | 5 | 1.5 sec | 0.5 sec | 30 sec | Next attack is critical |
-| 3 | 10 | 10 | 1 sec | 0.5 sec | 30 sec | Next attack is critical |
+| Lv | MP | SP | Cast time | Cooldown | Duration |
+|---|---|---|---|---|---|
+| 1 | 2 | 2 | 2 sec | 0.5 sec | 30 sec |
+| 2 | 5 | 5 | 1.5 sec | 0.5 sec | 30 sec |
+| 3 | 10 | 10 | 1 sec | 0.5 sec | 30 sec |
 
 **Job Lv 30 Alchemist Spirit Passive · Max Lv 1**
 
@@ -428,11 +420,11 @@ Increases the success rate of equipment reinforcement when using Magic Crystal m
 
 ### Weapons
 
-**Other Weapon** 213 items **Hammer** 173 items **Axe** 122 items **Spear** 45 items
+**Other Weapon** 213 items **Hammer** 167 items **Axe** 122 items **Spear** 45 items
 
 ### Armor
 
-**All armor for Alchemist** 7,616 items
+**All armor for Alchemist** 7,585 items
 
 ### Job outfits
 

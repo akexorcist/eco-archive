@@ -79,7 +79,7 @@ Reduces monster aggro generated from the character's damage.
 | 2 | 40 | 0 sec | 0 sec | 60 sec | 20% |
 | 3 | 40 | 0 sec | 0 sec | 75 sec | 30% |
 | 4 | 40 | 0 sec | 0 sec | 90 sec | 40% |
-| 5 | 40 | 0 sec | 0 sec | 105 sec | 50% |
+| 5 | 40 | 0 sec | 0 sec | 120 sec | 50% |
 
 **Job Lv 23 Revenge Trigger Passive · Max Lv 5**
 
@@ -191,11 +191,11 @@ Reduces monster aggro generated from the character's damage.
 
 ### Weapons
 
-**Hammer** 171 items **Shield** 132 items **Bow** 90 items **Short Sword** 82 items **Gun** 80 items **Dual Guns** 70 items **Rifle** 37 items
+**Hammer** 165 items **Shield** 132 items **Bow** 85 items **Short Sword** 78 items **Gun** 76 items **Dual Guns** 70 items **Rifle** 37 items
 
 ### Armor
 
-**All armor for Hawkeye** 7,612 items
+**All armor for Hawkeye** 7,581 items
 
 ### Job outfits
 

@@ -86,10 +86,6 @@ Opens a partner pose selection and makes the active partner perform the chosen l
 - Unlock-style passive for using supported ride partners.
 - It adds no combat stats by itself.
 
-| Lv | Effect |
-|---|---|
-| 1 | Unlock/marker passive; no direct combat stat bonus |
-
 **Job Lv 14 Encouragement Active buff · Max Lv 1**
 
 Raises the target's minimum and maximum ATK for 60 seconds.
@@ -143,11 +139,11 @@ Applies Delay Cancel to the active partner for 20 seconds, increasing partner at
 
 ### Weapons
 
-**Other Weapon** 213 items **Hammer** 172 items **Axe** 124 items **Shield** 99 items **Short Sword** 90 items **Rope** 37 items **Throwing** 23 items
+**Other Weapon** 213 items **Hammer** 166 items **Axe** 124 items **Shield** 99 items **Short Sword** 85 items **Rope** 32 items **Throwing** 23 items
 
 ### Armor
 
-**All armor for Breeder** 7,092 items
+**All armor for Breeder** 7,066 items
 
 ### Job outfits
 

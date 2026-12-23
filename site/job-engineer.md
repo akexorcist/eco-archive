@@ -51,10 +51,6 @@ Opens the Machinery Repair Kit Craft synthesis interface for the selected skill 
 
 Allows the character to equip and ride robot-type ride partners.
 
-| Lv | Effect |
-|---|---|
-| 1 | Unlocks robot ride partner equipment. |
-
 **Job Lv 7 Increase Robot Power Regeneration Passive · Max Lv 5**
 
 - Passive effect.
@@ -297,11 +293,11 @@ Changes monster aggro; applies Confusion; area: 5x5.
 
 ### Weapons
 
-**Other Weapon** 212 items **Hammer** 181 items **Axe** 122 items
+**Other Weapon** 212 items **Hammer** 175 items **Axe** 122 items
 
 ### Armor
 
-**All armor for Engineer (Machinery)** 7,622 items
+**All armor for Engineer (Machinery)** 7,591 items
 
 ### Job outfits
 

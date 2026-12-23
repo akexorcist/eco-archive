@@ -261,11 +261,11 @@ Reduces cast time and cooldown for skills that require an instrument.
 
 ### Weapons
 
-**Other Weapon** 212 items **Staff** 147 items **Strings** 49 items
+**Other Weapon** 212 items **Staff** 141 items **Strings** 45 items
 
 ### Armor
 
-**All armor for Bard** 7,631 items
+**All armor for Bard** 7,600 items
 
 ### Job outfits
 

@@ -118,7 +118,7 @@ A basic single-target blow attack.
 | 2 | 5 | 1.3 sec | 0 sec | 170% |
 | 3 | 6 | 1.2 sec | 0 sec | 200% |
 | 4 | 7 | 1.1 sec | 0 sec | 230% |
-| 5 | 8 | 1.0 sec | 0 sec | 260% |
+| 5 | 8 | 1 sec | 0 sec | 260% |
 
 **Job Lv 12 Bonfire Active field support · Max Lv 3**
 
@@ -167,11 +167,11 @@ A basic single-target blow attack.
 
 | Lv | SP | Cast time | Cooldown | Duration | Avoid chance |
 |---|---|---|---|---|---|
-| 1 | 9 | 1.0 sec | 0.5 sec | 9 sec | 30% |
-| 2 | 13 | 1.0 sec | 0.5 sec | 13 sec | 30% |
-| 3 | 17 | 1.0 sec | 0.5 sec | 17 sec | 30% |
-| 4 | 21 | 1.0 sec | 0.5 sec | 21 sec | 30% |
-| 5 | 25 | 1.0 sec | 0.5 sec | 25 sec | 30% |
+| 1 | 9 | 1 sec | 0.5 sec | 9 sec | 30% |
+| 2 | 13 | 1 sec | 0.5 sec | 13 sec | 30% |
+| 3 | 17 | 1 sec | 0.5 sec | 17 sec | 30% |
+| 4 | 21 | 1 sec | 0.5 sec | 21 sec | 30% |
+| 5 | 25 | 1 sec | 0.5 sec | 25 sec | 30% |
 
 **Job Lv 18 Counterattack Active self-buff · Max Lv 5**
 
@@ -195,10 +195,10 @@ A basic single-target blow attack.
 
 | Lv | SP | Cast time | Cooldown | Stiffness duration |
 |---|---|---|---|---|
-| 1 | 3 | 1.0 sec | 1.5 sec | 6 sec |
-| 2 | 6 | 0.9 sec | 2.0 sec | 7 sec |
+| 1 | 3 | 1 sec | 1.5 sec | 6 sec |
+| 2 | 6 | 0.9 sec | 2 sec | 7 sec |
 | 3 | 12 | 0.8 sec | 2.5 sec | 8 sec |
-| 4 | 21 | 0.7 sec | 3.0 sec | 9 sec |
+| 4 | 21 | 0.7 sec | 3 sec | 9 sec |
 | 5 | 33 | 0.5 sec | 3.5 sec | 10 sec |
 
 **Job Lv 20 Item Refining Active utility skill · Max Lv 3**
@@ -231,11 +231,11 @@ Deals blow damage and knocks the target back 2 cells if damage is dealt.
 
 | Lv | SP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|
-| 1 | 5 | 1.4 sec | 1.0 sec | 150% |
-| 2 | 5 | 1.3 sec | 1.0 sec | 180% |
+| 1 | 5 | 1.4 sec | 1 sec | 150% |
+| 2 | 5 | 1.3 sec | 1 sec | 180% |
 | 3 | 7 | 1.2 sec | 0.9 sec | 210% |
 | 4 | 7 | 1.1 sec | 0.9 sec | 240% |
-| 5 | 9 | 1.0 sec | 0.8 sec | 270% |
+| 5 | 9 | 1 sec | 0.8 sec | 270% |
 
 **Job Lv 30 Craft Metal Repair Kit Active utility skill · Max Lv 5**
 
@@ -268,11 +268,11 @@ Opens synthesis for metal repair kits.
 
 | Lv | MP | Cast time | Cooldown | Wall duration |
 |---|---|---|---|---|
-| 1 | 8 | 2.5 sec | 2.0 sec | 60 sec |
-| 2 | 16 | 2.5 sec | 2.0 sec | 60 sec |
-| 3 | 32 | 2.5 sec | 2.0 sec | 60 sec |
-| 4 | 64 | 2.5 sec | 2.0 sec | 60 sec |
-| 5 | 128 | 2.5 sec | 2.0 sec | 60 sec |
+| 1 | 8 | 2.5 sec | 2 sec | 60 sec |
+| 2 | 16 | 2.5 sec | 2 sec | 60 sec |
+| 3 | 32 | 2.5 sec | 2 sec | 60 sec |
+| 4 | 64 | 2.5 sec | 2 sec | 60 sec |
+| 5 | 128 | 2.5 sec | 2 sec | 60 sec |
 
 **Job Lv 40 Increase Maximum Weight Passive · Max Lv 5**
 
@@ -328,11 +328,11 @@ Throws a stone at a target, dealing physical damage and having a fixed chance to
 
 ### Weapons
 
-**Other Weapon** 213 items **Hammer** 181 items
+**Other Weapon** 213 items **Hammer** 175 items
 
 ### Armor
 
-**All armor for Miner (Tatarabe)** 7,568 items
+**All armor for Miner (Tatarabe)** 7,537 items
 
 ### Job outfits
 

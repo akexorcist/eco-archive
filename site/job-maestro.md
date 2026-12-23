@@ -155,7 +155,7 @@ Changes monster aggro.
 
 **Job Lv 47 Limit Exceed Active robot buff · Max Lv 5**
 
-- Activates each learned Maneuver skill that is not already active or overheated: Maneuver Attack , Maneuver Defense , and Maneuver Speed .
+- Activates each learned Maneuver skill that is not already active or overheated: Maneuver Attack, Maneuver Defense, and Maneuver Speed.
 - Each activated Maneuver uses that Maneuver's learned level, then adds the Limit Exceed bonus rate below.
 - When the activated Maneuver ends, its overheat penalty is based on the learned Maneuver level, but the overheat duration uses the Limit Exceed duration below.
 
@@ -183,11 +183,11 @@ Deals physical damage; applies Actor Skill, Activator, Stiffness, Slow, Confusio
 
 ### Weapons
 
-**Hammer** 183 items **Axe** 124 items
+**Hammer** 177 items **Axe** 124 items
 
 ### Armor
 
-**All armor for Maestro** 7,629 items
+**All armor for Maestro** 7,598 items
 
 ### Job outfits
 

@@ -208,8 +208,8 @@ Removes magical walls placed on the ground.
 | 1 | 12 | 1 sec | 1 sec | 15 sec | MAG -6, INT -6, DEX -8 | MATK -14%, M.DEF -14% |
 | 2 | 14 | 1 sec | 1 sec | 20 sec | MAG -7, INT -7, DEX -10 | MATK -18%, M.DEF -18% |
 | 3 | 16 | 1 sec | 1 sec | 25 sec | MAG -9, INT -9, DEX -12 | MATK -22%, M.DEF -22% |
-| 4 | 18 | 1 sec | 1 sec | 30 sec | MAG -11, INT -11, DEX -14 | MATK -26%, M.DEF -26% |
-| 5 | 20 | 1 sec | 1 sec | 35 sec | MAG -12, INT -12, DEX -16 | MATK -30%, M.DEF -30% |
+| 4 | 18 | 1 sec | 1 sec | 27 sec | MAG -11, INT -11, DEX -14 | MATK -26%, M.DEF -26% |
+| 5 | 20 | 1 sec | 1 sec | 30 sec | MAG -12, INT -12, DEX -16 | MATK -30%, M.DEF -30% |
 
 **Job Lv 33 Debilitist Active debuff · Max Lv 5**
 
@@ -222,8 +222,8 @@ Removes magical walls placed on the ground.
 | 1 | 12 | 1 sec | 1 sec | 15 sec | VIT -6, STR -5, AGI -9 | ATK/S.HIT -14%, DEF -14% |
 | 2 | 14 | 1 sec | 1 sec | 20 sec | VIT -7, STR -6, AGI -12 | ATK/S.HIT -18%, DEF -18% |
 | 3 | 16 | 1 sec | 1 sec | 25 sec | VIT -9, STR -7, AGI -14 | ATK/S.HIT -22%, DEF -22% |
-| 4 | 18 | 1 sec | 1 sec | 30 sec | VIT -11, STR -8, AGI -16 | ATK/S.HIT -26%, DEF -26% |
-| 5 | 20 | 1 sec | 1 sec | 35 sec | VIT -12, STR -10, AGI -18 | ATK/S.HIT -30%, DEF -30% |
+| 4 | 18 | 1 sec | 1 sec | 27 sec | VIT -11, STR -8, AGI -16 | ATK/S.HIT -26%, DEF -26% |
+| 5 | 20 | 1 sec | 1 sec | 30 sec | VIT -12, STR -10, AGI -18 | ATK/S.HIT -30%, DEF -30% |
 
 **Job Lv 38 Overclock Active buff · Max Lv 5**
 
@@ -297,11 +297,11 @@ Deals Neutral magical damage to one target, but calculates the target's defense 
 
 ### Weapons
 
-**Other Weapon** 212 items **Staff** 147 items **Book** 60 items
+**Other Weapon** 212 items **Staff** 141 items **Book** 56 items
 
 ### Armor
 
-**All armor for Sorcerer** 7,643 items
+**All armor for Sorcerer** 7,612 items
 
 ### Job outfits
 

@@ -455,7 +455,9 @@ html.vfull .vtip { z-index: 34; }
 .vressel { flex: 1; color: var(--on-surface-variant); font-variant-numeric: tabular-nums; }
 .vapp .vresact { --tone: var(--error); flex: none; display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border-radius: 20px; color: var(--tone); }
 .vapp #resget { --tone: var(--primary); }
-.vapp #resget.busy { --tone: var(--on-surface); }
+.vapp #resget.busy { --tone: var(--error); background: var(--error); color: var(--surface); }
+.vapp #resget.busy:hover { background: color-mix(in srgb, var(--surface) 8%, var(--error)); }
+.vapp #resget.busy:active { background: color-mix(in srgb, var(--surface) 12%, var(--error)); }
 .vapp .vresact:hover:not(:disabled) { background: color-mix(in srgb, var(--tone) 8%, transparent); }
 .vresact svg { grid-area: 1 / 1; width: 22px; height: 22px; fill: currentColor; }
 #resget:not(.busy) .vresstop, #resget.busy .vresgo { display: none; }

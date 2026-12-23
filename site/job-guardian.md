@@ -160,9 +160,9 @@ Improves ATK, S.HIT, and critical hit while using a sword, spear, or rapier.
 | Lv | SP | Cast time | Cooldown | Duration | Block chance | Block reduction | Attacker Stun chance | Stun duration |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 15 | 1 sec | 1.5 sec | 30 sec | 15% | 10% + Shield Mastery bonus | 5% | 1.5 sec |
-| 2 | 25 | 1 sec | 1.5 sec | 60 sec | 25% | 16% + Shield Mastery bonus | 10% | 2.0 sec |
+| 2 | 25 | 1 sec | 1.5 sec | 60 sec | 25% | 16% + Shield Mastery bonus | 10% | 2 sec |
 | 3 | 35 | 1 sec | 1.5 sec | 90 sec | 35% | 22% + Shield Mastery bonus | 15% | 2.5 sec |
-| 4 | 45 | 1 sec | 1.5 sec | 120 sec | 65% | 28% + Shield Mastery bonus | 20% | 3.0 sec |
+| 4 | 45 | 1 sec | 1.5 sec | 120 sec | 65% | 28% + Shield Mastery bonus | 20% | 3 sec |
 | 5 | 55 | 1 sec | 1.5 sec | 150 sec | 75% | 34% + Shield Mastery bonus | 25% | 3.5 sec |
 
 **Job Lv 47 Fortress Circle Active physical attack · Max Lv 5**
@@ -177,7 +177,7 @@ Improves ATK, S.HIT, and critical hit while using a sword, spear, or rapier.
 | 1 | 20 | 20 | 2.5 sec | 5 sec | 5 sec | 1 sec | 2% Max HP |
 | 2 | 30 | 30 | 2.5 sec | 5 sec | 5 sec | 1 sec | 4% Max HP |
 | 3 | 40 | 40 | 2.5 sec | 5 sec | 8 sec | 0.5 sec | 1% Max HP |
-| 4 | 50 | 50 | 3.0 sec | 5 sec | 10 sec | 1 sec | 4% Max HP |
+| 4 | 50 | 50 | 3 sec | 5 sec | 10 sec | 1 sec | 4% Max HP |
 | 5 | 60 | 60 | 3.5 sec | 5 sec | 13 sec | 1 sec | 5% Max HP |
 
 **Job Lv 50 Light of Darkness Active physical attack · Max Lv 4**
@@ -185,7 +185,7 @@ Improves ATK, S.HIT, and critical hit while using a sword, spear, or rapier.
 - Faces the selected ground point and strikes enemies in a 3-wide, 5-cell line in front of the user.
 - Lv1 and Lv3 are Holy; Lv2 and Lv4 are Dark.
 - PvP halves the damage rate.
-- After use, it opens combo routes to Shield Impact and Spiral Spear .
+- After use, it opens combo routes to Shield Impact and Spiral Spear.
 
 | Lv | MP | SP | Cast time | Cooldown | Element | Damage rate | PvP damage rate |
 |---|---|---|---|---|---|---|---|
@@ -198,11 +198,11 @@ Improves ATK, S.HIT, and critical hit while using a sword, spear, or rapier.
 
 ### Weapons
 
-**Hammer** 171 items **Shield** 140 items **Sword** 136 items **Spear** 113 items **Short Sword** 90 items **Rapier** 33 items
+**Hammer** 165 items **Shield** 140 items **Sword** 136 items **Spear** 108 items **Short Sword** 85 items **Rapier** 33 items
 
 ### Armor
 
-**All armor for Guardian** 7,610 items
+**All armor for Guardian** 7,579 items
 
 ### Job outfits
 

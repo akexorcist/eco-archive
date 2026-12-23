@@ -100,7 +100,7 @@ Improves ATK, S.HIT, and critical hit while using a sword or axe.
 **Job Lv 25 Large Wheels Active physical attack · Max Lv 5**
 
 - Hits enemies in a 5x5 area around the user, knocks damaged targets back 3 cells, and may apply Slow for 5 seconds.
-- If the user has Gravity , Slow chance gains +4% per Gravity Lv.
+- If the user has Gravity, Slow chance gains +4% per Gravity Lv.
 - If the user has Tornado Attack, Large Wheels gains extra damage.
 
 | Lv | SP | Cast time | Cooldown | Damage rate | Slow chance |
@@ -159,16 +159,16 @@ Improves ATK, S.HIT, and critical hit while using a sword or axe.
 
 | Lv | SP | Cast time | Cooldown | Reuse timer | Damage rate | PvP damage rate | Stun chance | Stun duration |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 90 | 2 sec | 2 sec | 1 sec | 800% | 400% | 25% | 1.0 sec |
+| 1 | 90 | 2 sec | 2 sec | 1 sec | 800% | 400% | 25% | 1 sec |
 | 2 | 104 | 2 sec | 1.5 sec | 1 sec | 1,100% | 550% | 40% | 1.25 sec |
 | 3 | 117 | 1.5 sec | 1.5 sec | 1.5 sec | 1,400% | 700% | 55% | 1.5 sec |
 | 4 | 131 | 1.5 sec | 1 sec | 1.5 sec | 1,700% | 850% | 70% | 1.75 sec |
-| 5 | 144 | 1 sec | 1 sec | 2 sec | 2,000% | 1,000% | 85% | 2.0 sec |
+| 5 | 144 | 1 sec | 1 sec | 2 sec | 2,000% | 1,000% | 85% | 2 sec |
 
 **Job Lv 47 Kensei Passive · Max Lv 5**
 
 - Enhances sword combo routes and adds bonus damage to specific slash skills.
-- The Kensei bonus for Quick Slash combos, behead-style skills, Omnislash , Brandish , and Specter Sword is halved in PvP; God Speed Slash applies its PvP reduction after its Kensei bonus is added.
+- The Kensei bonus for Quick Slash combos, behead-style skills, Omnislash, Brandish, and Specter Sword is halved in PvP; God Speed Slash applies its PvP reduction after its Kensei bonus is added.
 
 | Affected skill group | Kensei bonus | Extra combo routes enabled |
 |---|---|---|
@@ -199,11 +199,11 @@ Improves ATK, S.HIT, and critical hit while using a sword or axe.
 
 ### Weapons
 
-**Sword** 191 items **Hammer** 171 items **Shield** 132 items **Axe** 124 items **Short Sword** 82 items
+**Sword** 186 items **Hammer** 165 items **Shield** 132 items **Axe** 124 items **Short Sword** 78 items
 
 ### Armor
 
-**All armor for Gladiator** 7,607 items
+**All armor for Gladiator** 7,576 items
 
 ### Job outfits
 

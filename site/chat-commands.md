@@ -17,7 +17,96 @@ Slash commands you type in the chat box.
 | `/ui\_macro` | Macro window |
 | `/ui\_system` | System window |
 | `/ui\_commentlist` | Advertisement window |
+| `/ui\_comment` | Advertisement post window |
+| `/ui\_party` | Community window, Party tab |
+| `/ui\_ring` | Community window, Ring tab |
+| `/ui\_map` | Mini-Map |
+| `/ui\_worldmap` | World Map |
+| `/ui\_main` | Main window |
+| `/ui\_partner` | Partner Information window |
+| `/ui\_simple\_ai` | Easy AI Setting window |
+| `/ui\_custom\_ai` | AI Custom Setting window |
+| `/ui\_anotherbook` | Another Book window |
+| `/ui\_statusicon` | Status Display Setting window |
+| `/ui\_title` | Title window |
 | `/help` | Help |
+
+## Position and actions
+
+| Command | Does |
+|---|---|
+| `/where` | Shows your map and position (x, y) in the chat log |
+| `/dir R` | Turns you right |
+| `/dir L` | Turns you left |
+| `/dir` + 0 to 7 | Turns you to a direction |
+| `/scrshot` | Takes a screenshot |
+| `/ssmode` | Screenshot Mode on or off |
+| `/useskill` | Uses a skill (written for you when you drop a skill into a macro) |
+| `/useitem` | Uses an item (written for you when you drop an item into a macro) |
+
+## Chat
+
+| Command | Switches the chat box to |
+|---|---|
+| `/chat\_o` | Open Chat |
+| `/chat\_p` | Party Chat |
+| `/chat\_r` | Ring Chat |
+| `/chat\_w` | Whisper |
+| `/chat\_c` | Chat Room |
+| `/chat\_m` | Mini Game Chat Room |
+| `/chat\_nv` | Job Chat NV |
+| `/chat\_ft` | Job Chat FT |
+| `/chat\_su` | Job Chat SU |
+| `/chat\_bp` | Job Chat BP |
+| `/chat\_dem` | Job Chat DEM |
+
+| Command | Does |
+|---|---|
+| `/chatroomtitle` + text | Changes your chat room name |
+| `/chatroomtext` + text | Changes your chat room explanation |
+
+## Partner AI
+
+| Command | Sets the AI to |
+|---|---|
+| `/simple\_ai 0` | Attack |
+| `/simple\_ai 1` | Protect Master |
+| `/simple\_ai 2` | Follow |
+| `/simple\_ai 3` | Custom 1 |
+| `/simple\_ai 4` | Custom 2 |
+
+## Shortcut tool
+
+| Command | Shows |
+|---|---|
+| `/ui\_sc\_alt` | Alt set (type again for the normal set) |
+| `/ui\_sc\_ctrl` | Ctrl set (type again for the normal set) |
+| `/ui\_sc\_def` | Normal set |
+
+## Voice
+
+| Command | Does |
+|---|---|
+| `/vc\_play` | Plays the voice |
+| `/vc\_stop` | Stops the voice |
+| `/vc\_next` | Plays the next voice |
+| `/vc\_back` | Plays the previous voice |
+| `/vc\_end` | Plays the latest voice |
+
+## Options
+
+| Command | Sets |
+|---|---|
+| `/ui\_snap` | Auto Window Arrange on or off |
+| `/changecamera` | Reset Camera Mode on or off |
+| `/snaptype` + 0, 1 or 2 | Auto Target |
+| `/shadowtype` + 0, 1 or 2 | Shadow Graphic |
+| `/outlinetype 0` | Graphic Outline off |
+| `/outlinetype 1` | Graphic Outline on |
+| `/renderlevel` + 0, 1 or 2 | Effect Range |
+| `/setrenderrange 0` + number | Character Graphic Range |
+| `/setrenderrange 1` + number | Shadow Graphic Range |
+| `/setrenderrange 2` + number | Map Object Graphic Range |
 
 ## Free emotes
 
@@ -276,3 +365,73 @@ Slash commands you type in the chat box.
 |---|---|
 | `/dance1` | Dance |
 | `/backflip` | Backflip |
+
+## Emotion icons
+
+| Command | Emotion |
+|---|---|
+| `/\*surprised1` | Surprised1 |
+| `/\*anger1` | Anger1 |
+| `/\*anger2` | Anger2 |
+| `/\*smile` | Smile |
+| `/\*note` | Note |
+| `/\*sweat1` | Sweat1 |
+| `/\*sweat2` | Sweat2 |
+| `/\*sweat3` | Sweat3 |
+| `/\*line` | Line |
+| `/\*stone` | Stone |
+| `/\*scissors` | Scissors |
+| `/\*paper` | Paper |
+| `/\*startle``/\*starle` | Startle |
+| `/\*daze` | Daze |
+| `/\*surprised2` | Surprised2 |
+| `/\*thx` | Thanks |
+| `/\*sorry` | Sorry |
+| `/\*ok?` | OK? |
+| `/\*ok!` | OK! |
+| `/\*allright` | Allright |
+| `/\*fight` | Fight |
+| `/\*help` | Help |
+
+### **EX Emotion**
+
+| Command | Emotion |
+|---|---|
+| `/\*happy` | Happy |
+| `/\*anger3` | Anger3 |
+| `/\*tears` | Tears |
+| `/\*fun` | Fun |
+| `/\*e\_shy` | Awawawa |
+| `/\*e\_cute` | Cute |
+| `/\*e\_angry` | That's the worst |
+| `/\*e\_poem` | Here's a verse |
+| `/\*e\_protect` | I'll protect you |
+| `/\*e\_doya` | How's that |
+| `/\*e\_sad` | Sniffle... |
+| `/\*e\_anything` | I'll do anything |
+| `/\*e\_support` | I will support you |
+| `/\*e\_uzu` | Restless |
+| `/\*e\_help` | Help me~ |
+| `/\*e\_friend` | Always... we'll be friends! |
+| `/\*e\_prayer` | Prayer |
+| `/\*e\_heal` | Shall I Heal? |
+| `/\*e\_gj!` | Good Job! |
+| `/\*e\_pokapoka` | Pokapoka |
+| `/\*e\_morelove` | Not enough love! |
+| `/\*e\_riseki` | Away from keyboard |
+| `/\*e\_dunno` | I don’t know nya~ |
+| `/\*e\_alsolove` | That’s also love |
+| `/\*e\_gimon` | Question |
+| `/\*e\_issyo` | I’ll go with you |
+| `/\*e\_thx` | Thank you |
+| `/\*e\_bye` | Bye |
+
+## Partner-linked motions
+
+Only with a partner that has linked motions.
+
+| Command | Motion |
+|---|---|
+| `/combi1` | Partner-Linked Motion 1 |
+| `/combi2` | Partner-Linked Motion 2 |
+| `/combi3` | Partner-Linked Motion 3 |

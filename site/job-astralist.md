@@ -56,7 +56,7 @@ Change jobs through the [Rebirth Quest](quest-reincarnation.md).
 | 2 | 22 | 0 sec | 0 sec | 90 sec | +2.4 | +0.6 |
 | 3 | 28 | 0 sec | 0 sec | 120 sec | +2.6 | +0.65 |
 | 4 | 34 | 0 sec | 0 sec | 150 sec | +2.8 | +0.7 |
-| 5 | 40 | 0 sec | 0 sec | 180 sec | +3.0 | +0.75 |
+| 5 | 40 | 0 sec | 0 sec | 180 sec | +3 | +0.75 |
 
 **Job Lv 13 Transbody Active self-buff · Max Lv 5**
 
@@ -152,7 +152,7 @@ Applies Time Span.
 **Job Lv 45 Wind Explosion Active · Max Lv 5**
 
 - Deals Wind magical damage to enemies in a 7x7 area around the selected ground point.
-- The damage rate gains +50% per learned level of Chain Lightning and +50% per learned level of Icicle Tempest .
+- The damage rate gains +50% per learned level of Chain Lightning and +50% per learned level of Icicle Tempest.
 
 | Lv | MP | Cast time | Cooldown | Area | Base damage rate |
 |---|---|---|---|---|---|
@@ -194,11 +194,11 @@ Applies Time Span.
 
 ### Weapons
 
-**Staff** 151 items **Book** 61 items
+**Staff** 145 items **Book** 57 items
 
 ### Armor
 
-**All armor for Astralist** 7,657 items
+**All armor for Astralist** 7,626 items
 
 ### Job outfits
 

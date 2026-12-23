@@ -69,22 +69,18 @@ Gardener skills cost no skill points. You learn each one automatically when you 
 - Damages plant-type enemies around the caster.
 - The attack checks a 3x3 area and only affects valid plant targets.
 
-| Lv | SP | Cast time | Cooldown | Area | Target | Damage |
-|---|---|---|---|---|---|---|
-| 1 | 6 | 0.5 sec | 1 sec | 3x3 | Plant enemies only | 10 fixed Neutral damage |
-| 2 | 6 | 0.5 sec | 1 sec | 3x3 | Plant enemies only | 10 fixed Neutral damage |
-| 3 | 6 | 0.5 sec | 1 sec | 3x3 | Plant enemies only | 10 fixed Neutral damage |
-| 4 | 6 | 0.5 sec | 1 sec | 3x3 | Plant enemies only | 10 fixed Neutral damage |
-| 5 | 6 | 0.5 sec | 1 sec | 3x3 | Plant enemies only | 10 fixed Neutral damage |
+| Lv | SP | Cast time | Cooldown | Area | Damage |
+|---|---|---|---|---|---|
+| 1 | 6 | 0.5 sec | 1 sec | 3x3 | 10 fixed Neutral damage |
+| 2 | 6 | 0.5 sec | 1 sec | 3x3 | 10 fixed Neutral damage |
+| 3 | 6 | 0.5 sec | 1 sec | 3x3 | 10 fixed Neutral damage |
+| 4 | 6 | 0.5 sec | 1 sec | 3x3 | 10 fixed Neutral damage |
+| 5 | 6 | 0.5 sec | 1 sec | 3x3 | 10 fixed Neutral damage |
 
 **Job Lv 10 Morg Fuel Storage Passive · Max Lv 1**
 
 - Unlock-style passive for additional Morg fuel storage.
 - It adds no combat stats by itself.
-
-| Lv | Effect |
-|---|---|
-| 1 | Unlock/marker passive; no direct combat stat bonus |
 
 **Job Lv 10 Seed Create Active crafting skill · Max Lv 5**
 
@@ -122,27 +118,15 @@ Opens horticulture synthesis for gardening goods.
 - Unlock-style passive for special results or options during Horticulture Craft.
 - It adds no combat stats by itself.
 
-| Lv | Effect |
-|---|---|
-| 1 | Unlock/marker passive; no direct combat stat bonus |
-
 **Job Lv 23 Topiary Passive · Max Lv 1**
 
 - Unlock-style passive for topiary-related garden features.
 - It adds no combat stats by itself.
 
-| Lv | Effect |
-|---|---|
-| 1 | Unlock/marker passive; no direct combat stat bonus |
-
 **Job Lv 25 Gardening Passive · Max Lv 1**
 
 - Unlock-style passive for growing plants in the airship garden.
 - It adds no combat stats by itself.
-
-| Lv | Effect |
-|---|---|
-| 1 | Unlock/marker passive; no direct combat stat bonus |
 
 **Job Lv 28 Weather Control Active airship utility · Max Lv 1**
 
@@ -174,11 +158,11 @@ The cast is accepted, but the skill handler action is empty, so it does not curr
 
 ### Weapons
 
-**Other Weapon** 212 items **Hammer** 176 items **Axe** 124 items **Spear** 46 items
+**Other Weapon** 212 items **Hammer** 170 items **Axe** 124 items **Spear** 46 items
 
 ### Armor
 
-**All armor for Gardener** 7,084 items
+**All armor for Gardener** 7,058 items
 
 ### Job outfits
 

@@ -80,7 +80,7 @@ Orders all current partners to stop attacking and clear their current attack tar
 **Job Lv 5 Thorn Trap Active trap · Max Lv 5**
 
 - Places a one-time thorn trap at the caster's position.
-- It triggers on an enemy, cannot miss, deals physical damage using the caster's trap damage modifier from Increase Trap Damage , and may inflict Slow.
+- It triggers on an enemy, cannot miss, deals physical damage using the caster's trap damage modifier from Increase Trap Damage, and may inflict Slow.
 
 | Lv | SP | Cast time | Cooldown | Trap duration | Base damage rate | Slow chance | Slow duration |
 |---|---|---|---|---|---|---|---|
@@ -129,7 +129,7 @@ Orders the summoned dog to perform a slash attack.
 **Job Lv 15 Thornbush Trap Active trap · Max Lv 5**
 
 - Places a one-time thornbush trap at the caster's position.
-- It triggers on an enemy, cannot miss, deals physical damage using the caster's trap damage modifier from Increase Trap Damage , and may inflict Stiffness.
+- It triggers on an enemy, cannot miss, deals physical damage using the caster's trap damage modifier from Increase Trap Damage, and may inflict Stiffness.
 
 | Lv | SP | Cast time | Cooldown | Trap duration | Base damage rate | Stiffness chance | Stiffness duration |
 |---|---|---|---|---|---|---|---|
@@ -207,11 +207,11 @@ If the target is between the user and the dog, a stronger attack is triggered.
 - The possession target's next attack becomes a critical hit, then the buff is consumed.
 - Critical Encouragement cancels Battle Encouragement and Defense Encouragement on the same target.
 
-| Lv | MP | SP | Cast time | Cooldown | Duration | Effect |
-|---|---|---|---|---|---|---|
-| 1 | 2 | 2 | 2 sec | 0.5 sec | 30 sec | Next attack is critical |
-| 2 | 5 | 5 | 1.5 sec | 0.5 sec | 30 sec | Next attack is critical |
-| 3 | 10 | 10 | 1 sec | 0.5 sec | 30 sec | Next attack is critical |
+| Lv | MP | SP | Cast time | Cooldown | Duration |
+|---|---|---|---|---|---|
+| 1 | 2 | 2 | 2 sec | 0.5 sec | 30 sec |
+| 2 | 5 | 5 | 1.5 sec | 0.5 sec | 30 sec |
+| 3 | 10 | 10 | 1 sec | 0.5 sec | 30 sec |
 
 **Job Lv 30 Cave Cover Active self-buff · Max Lv 3**
 
@@ -344,11 +344,11 @@ Deals physical damage and may reduce the target's S.HIT and L.HIT if the hit dea
 
 ### Weapons
 
-**Hammer** 169 items **Axe** 122 items **Shield** 99 items **Short Sword** 89 items **Rope** 36 items **Throwing** 23 items
+**Hammer** 163 items **Axe** 122 items **Shield** 99 items **Short Sword** 84 items **Rope** 31 items **Throwing** 23 items
 
 ### Armor
 
-**All armor for Explorer** 7,629 items
+**All armor for Explorer** 7,598 items
 
 ### Job outfits
 

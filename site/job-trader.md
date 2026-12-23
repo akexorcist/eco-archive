@@ -115,10 +115,6 @@ Orders all current partners to stop attacking and clear their current attack tar
 - When a Human monster is defeated, matching knowledge allows the monster's special drop table to be checked before common drops.
 - Stealing-style skills that use knowledge checks can also pull from the special drop table when this knowledge matches.
 
-| Lv | Monster type |
-|---|---|
-| 1 | Human |
-
 **Job Lv 15 Escape Passive · Max Lv 5**
 
 - When a monster's normal attack deals exactly 1 damage and the user's HP is at or below the listed threshold, Escape grants a temporary movement speed boost and reduces S.AVOID by 30.
@@ -148,7 +144,7 @@ Orders all current partners to stop attacking and clear their current attack tar
 **Job Lv 18 Physical Training Passive · Max Lv 5**
 
 - Converts the character's current carried weight into additional minimum blow ATK while a handbag is equipped in the right hand.
-- Final bonus: floor(current carried weight x 10 / (20 - Physical Training Lv - Handbag Mastery Lv)) .
+- Final bonus: floor(current carried weight x 10 / (20 - Physical Training Lv - Handbag Mastery Lv)).
 
 | Lv | Formula without Handbag Mastery | With Handbag Mastery Lv 5 |
 |---|---|---|
@@ -216,11 +212,11 @@ Improves HP recovery for owned mercenary partners that match the supported human
 - The possession target's next attack becomes a critical hit, then the buff is consumed.
 - Critical Encouragement cancels Battle Encouragement and Defense Encouragement on the same target.
 
-| Lv | MP | SP | Cast time | Cooldown | Duration | Effect |
-|---|---|---|---|---|---|---|
-| 1 | 2 | 2 | 2 sec | 0.5 sec | 30 sec | Next attack is critical |
-| 2 | 5 | 5 | 1.5 sec | 0.5 sec | 30 sec | Next attack is critical |
-| 3 | 10 | 10 | 1 sec | 0.5 sec | 30 sec | Next attack is critical |
+| Lv | MP | SP | Cast time | Cooldown | Duration |
+|---|---|---|---|---|---|
+| 1 | 2 | 2 | 2 sec | 0.5 sec | 30 sec |
+| 2 | 5 | 5 | 1.5 sec | 0.5 sec | 30 sec |
+| 3 | 10 | 10 | 1 sec | 0.5 sec | 30 sec |
 
 **Job Lv 30 Instigation Active debuff · Max Lv 5**
 
@@ -252,10 +248,6 @@ Improves HP recovery for owned mercenary partners that match the supported human
 
 - Flags the character as having merchant connections.
 - This is checked by several NPCs and travel routes, allowing access or reduced restrictions where those NPC scripts accept Networking.
-
-| Lv | Effect |
-|---|---|
-| 1 | Enables Networking checks for supported NPCs, border guards, travel routes, and related shortcuts. |
 
 **Job Lv 35 Human Analysis Active debuff · Max Lv 3**
 
@@ -339,11 +331,11 @@ Increases the success rate of equipment reinforcement when using Critical Crysta
 
 ### Weapons
 
-**Other Weapon** 216 items **Hammer** 169 items **Axe** 122 items **Book** 36 items
+**Other Weapon** 216 items **Hammer** 163 items **Axe** 122 items **Book** 36 items
 
 ### Armor
 
-**All armor for Trader** 7,677 items
+**All armor for Trader** 7,646 items
 
 ### Job outfits
 

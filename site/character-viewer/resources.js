@@ -169,7 +169,8 @@ export function groupFiles(M, slots, demSlots) {
 /* ---------- the dialog ---------- */
 const $ = (id) => document.getElementById(id);
 const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
-const mb = (n) => (n >= 1e9 ? `${+(n / 1073741824).toFixed(2)} GB` : n && n < 104858 ? `${Math.max(1, Math.round(n / 1024))} KB` : `${+(n / 1048576).toFixed(n < 1048576 * 10 ? 1 : 0)} MB`);
+const num = (x, digits = 0) => x.toLocaleString('en-US', { maximumFractionDigits: digits });
+const mb = (n) => (n >= 1e9 ? `${num(n / 1073741824, 2)} GB` : n && n < 104858 ? `${num(Math.max(1, Math.round(n / 1024)))} KB` : `${num(n / 1048576, n < 1048576 * 10 ? 1 : 0)} MB`);
 const TICK = '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 const SPIN = '<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" pathLength="100"/></svg>';
 
@@ -282,8 +283,7 @@ export function resources({ M, ASSETS, sizesFile, slots, demSlots, say }) {
       }
       for (const [id, name, files, total, entries, done] of all()) {
         const { b, state, weight, counted } = rows.get(id);
-        const n = (x) => x.toLocaleString('en-US');
-        counted.textContent = `${n(done)}/${n(entries.length)}`;
+        counted.textContent = `${num(done)} / ${num(entries.length)}`;
         let got = 0, gotBytes = 0;
         for (const f of files) if (have.has(f)) { got++; gotBytes += bytes(f); }
         const on = picked.has(id), full = files.size > 0 && got === files.size, running = job && job.kind === 'get' && job.ids.has(id);
@@ -292,12 +292,12 @@ export function resources({ M, ASSETS, sizesFile, slots, demSlots, say }) {
         state.textContent = full ? 'Downloaded' : running ? `Downloading ${mb(gotBytes)}` : got ? `${mb(gotBytes)} downloaded` : 'Not downloaded';
         state.dataset.state = full ? 'full' : got || running ? 'part' : 'none';
         weight.textContent = mb(total);
-        b.setAttribute('aria-label', `${name}, ${n(done)} of ${n(entries.length)} downloaded, ${mb(total)}, ${state.textContent}`);
+        b.setAttribute('aria-label', `${name}, ${num(done)} of ${num(entries.length)} downloaded, ${mb(total)}, ${state.textContent}`);
       }
       const extra = [...have].filter((f) => !inGroups().has(f));
       $('resother').hidden = !extra.length;
       $('resothersize').textContent = mb(sum(extra));
-      $('resotherstate').textContent = `${extra.length} ${extra.length === 1 ? 'file' : 'files'}`;
+      $('resotherstate').textContent = `${num(extra.length)} ${extra.length === 1 ? 'file' : 'files'}`;
       $('resotherdel').disabled = busy;
     }
     const sel = all().filter(([id]) => picked.has(id)), files = new Set(sel.flatMap(([, , f]) => [...f]));
@@ -310,13 +310,13 @@ export function resources({ M, ASSETS, sizesFile, slots, demSlots, say }) {
     $('resdel').disabled = busy || !held;
     const get = $('resget');
     get.classList.toggle('busy', busy);
-    get.title = busy ? 'Cancel' : 'Download';
+    get.title = busy ? 'Cancel download' : 'Download';
     get.setAttribute('aria-label', get.title);
     get.disabled = !busy && (!have || !missing.length);
     $('resrun').hidden = !job;
     if (job) {
       $('resrun').style.setProperty('--at', (job.total ? job.doneBytes / job.total : job.done / Math.max(1, job.count)).toFixed(4));
-      $('resruntext').textContent = job.kind === 'get' ? `${mb(job.doneBytes)} of ${mb(job.total)}, ${job.done} of ${job.count} files` : `${job.done} of ${job.count} files`;
+      $('resruntext').textContent = job.kind === 'get' ? `${mb(job.doneBytes)} / ${mb(job.total)}, ${num(job.done)} / ${num(job.count)} files` : `${num(job.done)} / ${num(job.count)} files`;
     }
     $('reswrong').textContent = have ? wrong : '';
     $('resused').textContent = have ? `${mb(Math.max(0, used))} used` : '';
@@ -357,7 +357,7 @@ export function resources({ M, ASSETS, sizesFile, slots, demSlots, say }) {
     await Promise.all(Array.from({ length: RUNNERS }, runner));
     const { full, failed } = job, cancelled = stop.signal.aborted && !full;
     job = null;
-    wrong = full ? 'Not enough storage space.' : failed ? `${failed} ${failed === 1 ? 'file' : 'files'} could not be downloaded.` : '';
+    wrong = full ? 'Not enough storage space.' : failed ? `${num(failed)} ${failed === 1 ? 'file' : 'files'} could not be downloaded.` : '';
     draw();
     if (!dialog.open && !cancelled) say(wrong || 'Download finished');
   }

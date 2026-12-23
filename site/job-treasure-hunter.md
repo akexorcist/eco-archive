@@ -47,7 +47,7 @@ Unlocks a container and retrieves the item inside.
 **Job Lv 10 Whip Mastery Passive · Max Lv 5**
 
 - Raises minimum ATK and S.HIT while a rope is equipped in the right hand.
-- Final S.HIT bonus: base bonus + floor(base S.HIT x scaling rate) .
+- Final S.HIT bonus: base bonus + floor(base S.HIT x scaling rate).
 
 | Lv | Minimum ATK | Base S.HIT | S.HIT scaling rate |
 |---|---|---|---|
@@ -237,7 +237,7 @@ Escapes from inside a dungeon to the outside.
 
 **Job Lv 50 Sonic Whip Active combo skill · Max Lv 5**
 
-- Starts a whip combo: it auto-casts Pull Whip , then Whiplash , then Whip Dance .
+- Starts a whip combo: it auto-casts Pull Whip, then Whiplash, then Whip Dance.
 - After the combo delay, valid enemies in a 3x3 area around the original target are knocked back 2 cells.
 
 | Lv | SP | Cast time | Cooldown | Auto-cast sequence | Final knockback |
@@ -252,11 +252,11 @@ Escapes from inside a dungeon to the outside.
 
 ### Weapons
 
-**Hammer** 169 items **Axe** 122 items **Shield** 99 items **Short Sword** 89 items **Rope** 36 items **Throwing** 23 items
+**Hammer** 163 items **Axe** 122 items **Shield** 99 items **Short Sword** 84 items **Rope** 31 items **Throwing** 23 items
 
 ### Armor
 
-**All armor for Treasure Hunter** 7,629 items
+**All armor for Treasure Hunter** 7,598 items
 
 ### Job outfits
 

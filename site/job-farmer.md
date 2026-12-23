@@ -125,7 +125,7 @@ A basic single-target blow attack.
 | 2 | 5 | 1.3 sec | 0 sec | 170% |
 | 3 | 6 | 1.2 sec | 0 sec | 200% |
 | 4 | 7 | 1.1 sec | 0 sec | 230% |
-| 5 | 8 | 1.0 sec | 0 sec | 260% |
+| 5 | 8 | 1 sec | 0 sec | 260% |
 
 **Job Lv 10 Wood Knowledge Passive · Max Lv 1**
 
@@ -262,11 +262,11 @@ Deals blow damage and knocks the target back 2 cells if damage is dealt.
 
 | Lv | SP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|
-| 1 | 5 | 1.4 sec | 1.0 sec | 150% |
-| 2 | 5 | 1.3 sec | 1.0 sec | 180% |
+| 1 | 5 | 1.4 sec | 1 sec | 150% |
+| 2 | 5 | 1.3 sec | 1 sec | 180% |
 | 3 | 7 | 1.2 sec | 0.9 sec | 210% |
 | 4 | 7 | 1.1 sec | 0.9 sec | 240% |
-| 5 | 9 | 1.0 sec | 0.8 sec | 270% |
+| 5 | 9 | 1 sec | 0.8 sec | 270% |
 
 **Job Lv 30 Woodwork Repair Kit Craft Active utility skill · Max Lv 5**
 
@@ -334,11 +334,11 @@ Opens synthesis for bow construction recipes.
 
 ### Weapons
 
-**Other Weapon** 213 items **Hammer** 173 items **Axe** 122 items **Spear** 45 items
+**Other Weapon** 213 items **Hammer** 167 items **Axe** 122 items **Spear** 45 items
 
 ### Armor
 
-**All armor for Farmer** 7,558 items
+**All armor for Farmer** 7,527 items
 
 ### Job outfits
 

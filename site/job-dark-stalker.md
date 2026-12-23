@@ -46,7 +46,7 @@ Increases damage dealt to Fairy/Element-type monsters.
 **Job Lv 7 Dark Weapon Active buff · Max Lv 5**
 
 - Adds Dark element ATK to the target's weapon for 50 seconds.
-- If the target has Shadow Worshipper , Dark Weapon gains additional Dark ATK and may also add Dark element DEF.
+- If the target has Shadow Worshipper, Dark Weapon gains additional Dark ATK and may also add Dark element DEF.
 
 | Lv | MP | Cast time | Cooldown | Dark ATK | Duration |
 |---|---|---|---|---|---|
@@ -253,11 +253,11 @@ Deals Dark physical damage and may trigger an additional Dark magical follow-up 
 
 ### Weapons
 
-**Other Weapon** 212 items **Hammer** 169 items **Shield** 140 items **Sword** 135 items **Spear** 111 items **Short Sword** 89 items **Rapier** 32 items
+**Other Weapon** 212 items **Hammer** 163 items **Shield** 140 items **Sword** 135 items **Spear** 106 items **Short Sword** 84 items **Rapier** 32 items
 
 ### Armor
 
-**All armor for Dark Stalker** 7,601 items
+**All armor for Dark Stalker** 7,570 items
 
 ### Job outfits
 

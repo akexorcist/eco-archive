@@ -71,7 +71,7 @@ Deals physical damage; can knock the target back.
 
 **Job Lv 11 Martial Arts Mastery Passive · Max Lv 3**
 
-- Lv 3 strengthens Barrage and Wild Dance .
+- Lv 3 strengthens Barrage and Wild Dance.
 - Lv 1-2 are learned normally but do not add a stat bonus or modify those skills in the current combat handling.
 
 | Lv | Effect |
@@ -289,11 +289,11 @@ Consumes [Trap Tool](materials.html#item:10021901) durability and starts a four-
 
 ### Weapons
 
-**Other Weapon** 212 items **Hammer** 169 items **Shield** 133 items **Short Sword** 94 items **Gun** 79 items **Claw** 59 items **Throwing** 23 items
+**Other Weapon** 212 items **Hammer** 163 items **Shield** 133 items **Short Sword** 89 items **Gun** 75 items **Claw** 54 items **Throwing** 23 items
 
 ### Armor
 
-**All armor for Commando** 7,599 items
+**All armor for Commando** 7,568 items
 
 ### Job outfits
 

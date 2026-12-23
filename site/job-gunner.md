@@ -268,11 +268,11 @@ Consumes 5 bullets and deals a heavy ranged physical shot to one target.
 
 ### Weapons
 
-**Other Weapon** 212 items **Hammer** 169 items **Shield** 132 items **Short Sword** 81 items **Gun** 79 items **Dual Guns** 69 items **Rifle** 36 items
+**Other Weapon** 212 items **Hammer** 163 items **Shield** 132 items **Short Sword** 77 items **Gun** 75 items **Dual Guns** 69 items **Rifle** 36 items
 
 ### Armor
 
-**All armor for Gunner** 7,597 items
+**All armor for Gunner** 7,566 items
 
 ### Job outfits
 

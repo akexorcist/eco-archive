@@ -351,11 +351,11 @@ Allows currently casting magic skills to be cancelled.
 
 ### Weapons
 
-**Other Weapon** 212 items **Staff** 150 items **Book** 60 items
+**Other Weapon** 212 items **Staff** 144 items **Book** 56 items
 
 ### Armor
 
-**All armor for Elementalist** 7,649 items
+**All armor for Elementalist** 7,618 items
 
 ### Job outfits
 

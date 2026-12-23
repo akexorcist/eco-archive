@@ -34,10 +34,10 @@ Deals Fire magical damage to one target.
 | Lv | MP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|
 | 1 | 10 | 0.8 sec | 1.2 sec | 115% |
-| 2 | 14 | 1.4 sec | 1.4 sec | 135% |
-| 3 | 18 | 2.0 sec | 1.6 sec | 155% |
-| 4 | 22 | 2.6 sec | 1.8 sec | 175% |
-| 5 | 26 | 3.2 sec | 2.0 sec | 200% |
+| 2 | 12 | 1.4 sec | 1.4 sec | 135% |
+| 3 | 14 | 2 sec | 1.6 sec | 155% |
+| 4 | 16 | 2.6 sec | 1.8 sec | 175% |
+| 5 | 18 | 3.2 sec | 2 sec | 200% |
 
 **Job Lv 2 Ice Arrow Active · Max Lv 5**
 
@@ -47,7 +47,7 @@ Deals Water magical damage to one target.
 |---|---|---|---|---|
 | 1 | 10 | 0.8 sec | 0.5 sec | 115% |
 | 2 | 12 | 1.4 sec | 0.6 sec | 135% |
-| 3 | 14 | 2.0 sec | 0.7 sec | 155% |
+| 3 | 14 | 2 sec | 0.7 sec | 155% |
 | 4 | 16 | 2.6 sec | 0.8 sec | 175% |
 | 5 | 18 | 3.2 sec | 0.9 sec | 200% |
 
@@ -59,7 +59,7 @@ Deals Earth magical damage to one target.
 |---|---|---|---|---|
 | 1 | 10 | 0.8 sec | 0.5 sec | 115% |
 | 2 | 12 | 1.4 sec | 0.6 sec | 135% |
-| 3 | 14 | 2.0 sec | 0.7 sec | 155% |
+| 3 | 14 | 2 sec | 0.7 sec | 155% |
 | 4 | 16 | 2.6 sec | 0.8 sec | 175% |
 | 5 | 18 | 3.2 sec | 0.9 sec | 200% |
 
@@ -84,7 +84,7 @@ Deals Wind magical damage to one target.
 |---|---|---|---|---|
 | 1 | 10 | 0.8 sec | 0.5 sec | 115% |
 | 2 | 12 | 1.4 sec | 0.6 sec | 135% |
-| 3 | 14 | 2.0 sec | 0.7 sec | 155% |
+| 3 | 14 | 2 sec | 0.7 sec | 155% |
 | 4 | 16 | 2.6 sec | 0.8 sec | 175% |
 | 5 | 18 | 3.2 sec | 0.9 sec | 200% |
 
@@ -125,11 +125,11 @@ Improves minimum ATK and S.HIT while using mace-compatible weapon types.
 
 | Lv | MP | Cast time | Cooldown | Elemental ATK | Duration |
 |---|---|---|---|---|---|
-| 1 | 15 | 2.5 sec | 0.5 sec | +9 | 50.0 sec |
-| 2 | 15 | 2.5 sec | 0.5 sec | +13 | 50.0 sec |
-| 3 | 15 | 2.5 sec | 0.5 sec | +17 | 50.0 sec |
-| 4 | 15 | 2.5 sec | 0.5 sec | +21 | 50.0 sec |
-| 5 | 15 | 2.5 sec | 0.5 sec | +25 | 50.0 sec |
+| 1 | 15 | 2.5 sec | 0.5 sec | +9 | 50 sec |
+| 2 | 15 | 2.5 sec | 0.5 sec | +13 | 50 sec |
+| 3 | 15 | 2.5 sec | 0.5 sec | +17 | 50 sec |
+| 4 | 15 | 2.5 sec | 0.5 sec | +21 | 50 sec |
+| 5 | 15 | 2.5 sec | 0.5 sec | +25 | 50 sec |
 
 **Job Lv 16 Weapon Chill Active (support) · Max Lv 5**
 
@@ -138,11 +138,11 @@ Improves minimum ATK and S.HIT while using mace-compatible weapon types.
 
 | Lv | MP | Cast time | Cooldown | Elemental ATK | Duration |
 |---|---|---|---|---|---|
-| 1 | 15 | 2.5 sec | 0.5 sec | +9 | 50.0 sec |
-| 2 | 15 | 2.5 sec | 0.5 sec | +13 | 50.0 sec |
-| 3 | 15 | 2.5 sec | 0.5 sec | +17 | 50.0 sec |
-| 4 | 15 | 2.5 sec | 0.5 sec | +21 | 50.0 sec |
-| 5 | 15 | 2.5 sec | 0.5 sec | +25 | 50.0 sec |
+| 1 | 15 | 2.5 sec | 0.5 sec | +9 | 50 sec |
+| 2 | 15 | 2.5 sec | 0.5 sec | +13 | 50 sec |
+| 3 | 15 | 2.5 sec | 0.5 sec | +17 | 50 sec |
+| 4 | 15 | 2.5 sec | 0.5 sec | +21 | 50 sec |
+| 5 | 15 | 2.5 sec | 0.5 sec | +25 | 50 sec |
 
 **Job Lv 18 Earthen Weapon Active (support) · Max Lv 5**
 
@@ -151,11 +151,11 @@ Improves minimum ATK and S.HIT while using mace-compatible weapon types.
 
 | Lv | MP | Cast time | Cooldown | Elemental ATK | Duration |
 |---|---|---|---|---|---|
-| 1 | 15 | 2.5 sec | 0.5 sec | +9 | 50.0 sec |
-| 2 | 15 | 2.5 sec | 0.5 sec | +13 | 50.0 sec |
-| 3 | 15 | 2.5 sec | 0.5 sec | +17 | 50.0 sec |
-| 4 | 15 | 2.5 sec | 0.5 sec | +21 | 50.0 sec |
-| 5 | 15 | 2.5 sec | 0.5 sec | +25 | 50.0 sec |
+| 1 | 15 | 2.5 sec | 0.5 sec | +9 | 50 sec |
+| 2 | 15 | 2.5 sec | 0.5 sec | +13 | 50 sec |
+| 3 | 15 | 2.5 sec | 0.5 sec | +17 | 50 sec |
+| 4 | 15 | 2.5 sec | 0.5 sec | +21 | 50 sec |
+| 5 | 15 | 2.5 sec | 0.5 sec | +25 | 50 sec |
 
 **Job Lv 20 Weapon Gale Active (support) · Max Lv 5**
 
@@ -164,11 +164,11 @@ Improves minimum ATK and S.HIT while using mace-compatible weapon types.
 
 | Lv | MP | Cast time | Cooldown | Elemental ATK | Duration |
 |---|---|---|---|---|---|
-| 1 | 15 | 2.5 sec | 0.5 sec | +9 | 50.0 sec |
-| 2 | 15 | 2.5 sec | 0.5 sec | +13 | 50.0 sec |
-| 3 | 15 | 2.5 sec | 0.5 sec | +17 | 50.0 sec |
-| 4 | 15 | 2.5 sec | 0.5 sec | +21 | 50.0 sec |
-| 5 | 15 | 2.5 sec | 0.5 sec | +25 | 50.0 sec |
+| 1 | 15 | 2.5 sec | 0.5 sec | +9 | 50 sec |
+| 2 | 15 | 2.5 sec | 0.5 sec | +13 | 50 sec |
+| 3 | 15 | 2.5 sec | 0.5 sec | +17 | 50 sec |
+| 4 | 15 | 2.5 sec | 0.5 sec | +21 | 50 sec |
+| 5 | 15 | 2.5 sec | 0.5 sec | +25 | 50 sec |
 
 **Job Lv 21 Increase Mace Accuracy Passive · Max Lv 5**
 
@@ -190,8 +190,8 @@ Improves minimum ATK and S.HIT while using mace-compatible weapon types.
 
 | Lv | MP | Cast time | Cooldown | Elemental DEF | Duration |
 |---|---|---|---|---|---|
-| 1 | 10 | 0.5 sec | 0.5 sec | +5 | 20 sec |
-| 2 | 15 | 0.5 sec | 0.5 sec | +10 | 40 sec |
+| 1 | 10 | 0.5 sec | 0.5 sec | +5 | 15 sec |
+| 2 | 15 | 0.5 sec | 0.5 sec | +10 | 35 sec |
 | 3 | 20 | 0.5 sec | 0.5 sec | +15 | 60 sec |
 | 4 | 25 | 0.5 sec | 0.5 sec | +20 | 100 sec |
 | 5 | 30 | 0.5 sec | 0.5 sec | +25 | 150 sec |
@@ -203,8 +203,8 @@ Improves minimum ATK and S.HIT while using mace-compatible weapon types.
 
 | Lv | MP | Cast time | Cooldown | Elemental DEF | Duration |
 |---|---|---|---|---|---|
-| 1 | 10 | 0.5 sec | 0.5 sec | +5 | 20 sec |
-| 2 | 15 | 0.5 sec | 0.5 sec | +10 | 40 sec |
+| 1 | 10 | 0.5 sec | 0.5 sec | +5 | 15 sec |
+| 2 | 15 | 0.5 sec | 0.5 sec | +10 | 35 sec |
 | 3 | 20 | 0.5 sec | 0.5 sec | +15 | 60 sec |
 | 4 | 25 | 0.5 sec | 0.5 sec | +20 | 100 sec |
 | 5 | 30 | 0.5 sec | 0.5 sec | +25 | 150 sec |
@@ -213,9 +213,9 @@ Improves minimum ATK and S.HIT while using mace-compatible weapon types.
 
 Checks the target's elemental property.
 
-| Lv | MP | Cast time | Cooldown | Effect |
-|---|---|---|---|---|
-| 1 | 4 | 0.5 sec | 0 sec | Displays target element |
+| Lv | MP | Cast time | Cooldown |
+|---|---|---|---|
+| 1 | 4 | 0.5 sec | 0 sec |
 
 **Job Lv 26 Earth Shield Active (support) · Max Lv 5**
 
@@ -224,8 +224,8 @@ Checks the target's elemental property.
 
 | Lv | MP | Cast time | Cooldown | Elemental DEF | Duration |
 |---|---|---|---|---|---|
-| 1 | 10 | 0.5 sec | 0.5 sec | +5 | 20 sec |
-| 2 | 15 | 0.5 sec | 0.5 sec | +10 | 40 sec |
+| 1 | 10 | 0.5 sec | 0.5 sec | +5 | 15 sec |
+| 2 | 15 | 0.5 sec | 0.5 sec | +10 | 35 sec |
 | 3 | 20 | 0.5 sec | 0.5 sec | +15 | 60 sec |
 | 4 | 25 | 0.5 sec | 0.5 sec | +20 | 100 sec |
 | 5 | 30 | 0.5 sec | 0.5 sec | +25 | 150 sec |
@@ -237,8 +237,8 @@ Checks the target's elemental property.
 
 | Lv | MP | Cast time | Cooldown | Elemental DEF | Duration |
 |---|---|---|---|---|---|
-| 1 | 10 | 0.5 sec | 0.5 sec | +5 | 20 sec |
-| 2 | 15 | 0.5 sec | 0.5 sec | +10 | 40 sec |
+| 1 | 10 | 0.5 sec | 0.5 sec | +5 | 15 sec |
+| 2 | 15 | 0.5 sec | 0.5 sec | +10 | 35 sec |
 | 3 | 20 | 0.5 sec | 0.5 sec | +15 | 60 sec |
 | 4 | 25 | 0.5 sec | 0.5 sec | +20 | 100 sec |
 | 5 | 30 | 0.5 sec | 0.5 sec | +25 | 150 sec |
@@ -251,11 +251,11 @@ Checks the target's elemental property.
 
 | Lv | MP | Cast time | Cooldown | Wall duration |
 |---|---|---|---|---|
-| 1 | 8 | 2.5 sec | 2.0 sec | 60 sec |
-| 2 | 16 | 2.5 sec | 2.0 sec | 60 sec |
-| 3 | 32 | 2.5 sec | 2.0 sec | 60 sec |
-| 4 | 64 | 2.5 sec | 2.0 sec | 60 sec |
-| 5 | 128 | 2.5 sec | 2.0 sec | 60 sec |
+| 1 | 8 | 2.5 sec | 2 sec | 60 sec |
+| 2 | 16 | 2.5 sec | 2 sec | 60 sec |
+| 3 | 32 | 2.5 sec | 2 sec | 60 sec |
+| 4 | 64 | 2.5 sec | 2 sec | 60 sec |
+| 5 | 128 | 2.5 sec | 2 sec | 60 sec |
 
 **Job Lv 37 Wall of Flames Active · Max Lv 5**
 
@@ -265,11 +265,11 @@ Checks the target's elemental property.
 
 | Lv | MP | Cast time | Cooldown | Damage per hit | Max hits | Wall duration |
 |---|---|---|---|---|---|---|
-| 1 | 12 | 1.0 sec | 1.2 sec | 25% Fire | 4 | 10 sec |
+| 1 | 12 | 1 sec | 1.2 sec | 25% Fire | 4 | 10 sec |
 | 2 | 16 | 1.5 sec | 0.9 sec | 30% Fire | 5 | 11 sec |
-| 3 | 20 | 2.0 sec | 0.6 sec | 35% Fire | 6 | 12 sec |
+| 3 | 20 | 2 sec | 0.6 sec | 35% Fire | 6 | 12 sec |
 | 4 | 24 | 2.5 sec | 0.3 sec | 40% Fire | 7 | 13 sec |
-| 5 | 28 | 3.0 sec | 0.1 sec | 45% Fire | 8 | 14 sec |
+| 5 | 28 | 3 sec | 0.1 sec | 45% Fire | 8 | 14 sec |
 
 **Job Lv 40 Aqua Blast Active · Max Lv 5**
 
@@ -278,11 +278,11 @@ Checks the target's elemental property.
 
 | Lv | MP | Cast time | Cooldown | Total damage rate before split |
 |---|---|---|---|---|
-| 1 | 10 | 1.0 sec | 0.5 sec | 110% Water |
+| 1 | 10 | 1 sec | 0.5 sec | 110% Water |
 | 2 | 17 | 1.5 sec | 0.6 sec | 180% Water |
-| 3 | 24 | 2.0 sec | 0.8 sec | 250% Water |
+| 3 | 24 | 2 sec | 0.8 sec | 250% Water |
 | 4 | 31 | 2.5 sec | 0.8 sec | 320% Water |
-| 5 | 38 | 3.0 sec | 0.9 sec | 390% Water |
+| 5 | 38 | 3 sec | 0.9 sec | 390% Water |
 
 **Job Lv 40 Crag Blast Active · Max Lv 5**
 
@@ -291,11 +291,11 @@ Checks the target's elemental property.
 
 | Lv | MP | Cast time | Cooldown | Total damage rate before split |
 |---|---|---|---|---|
-| 1 | 10 | 1.0 sec | 0.5 sec | 110% Earth |
+| 1 | 10 | 1 sec | 0.5 sec | 110% Earth |
 | 2 | 17 | 1.5 sec | 0.6 sec | 180% Earth |
-| 3 | 24 | 2.0 sec | 0.8 sec | 250% Earth |
+| 3 | 24 | 2 sec | 0.8 sec | 250% Earth |
 | 4 | 31 | 2.5 sec | 0.8 sec | 320% Earth |
-| 5 | 38 | 3.0 sec | 0.9 sec | 390% Earth |
+| 5 | 38 | 3 sec | 0.9 sec | 390% Earth |
 
 **Job Lv 40 Fire Blast Active · Max Lv 5**
 
@@ -304,11 +304,11 @@ Checks the target's elemental property.
 
 | Lv | MP | Cast time | Cooldown | Total damage rate before split |
 |---|---|---|---|---|
-| 1 | 10 | 1.0 sec | 0.5 sec | 110% Fire |
+| 1 | 10 | 1 sec | 0.5 sec | 110% Fire |
 | 2 | 17 | 1.5 sec | 0.6 sec | 180% Fire |
-| 3 | 24 | 2.0 sec | 0.8 sec | 250% Fire |
+| 3 | 24 | 2 sec | 0.8 sec | 250% Fire |
 | 4 | 31 | 2.5 sec | 0.8 sec | 320% Fire |
-| 5 | 38 | 3.0 sec | 0.9 sec | 390% Fire |
+| 5 | 38 | 3 sec | 0.9 sec | 390% Fire |
 
 **Job Lv 40 Lightning Blast Active · Max Lv 5**
 
@@ -317,11 +317,11 @@ Checks the target's elemental property.
 
 | Lv | MP | Cast time | Cooldown | Total damage rate before split |
 |---|---|---|---|---|
-| 1 | 10 | 1.0 sec | 0.5 sec | 110% Wind |
+| 1 | 10 | 1 sec | 0.5 sec | 110% Wind |
 | 2 | 17 | 1.5 sec | 0.6 sec | 180% Wind |
-| 3 | 24 | 2.0 sec | 0.8 sec | 250% Wind |
+| 3 | 24 | 2 sec | 0.8 sec | 250% Wind |
 | 4 | 31 | 2.5 sec | 0.8 sec | 320% Wind |
-| 5 | 38 | 3.0 sec | 0.9 sec | 390% Wind |
+| 5 | 38 | 3 sec | 0.9 sec | 390% Wind |
 
 **Job Lv 50 Fairy Prayer Active · Max Lv 5**
 
@@ -330,21 +330,21 @@ Checks the target's elemental property.
 
 | Lv | MP | Cast time | Cooldown | Area | Element value | Duration |
 |---|---|---|---|---|---|---|
-| 1 | 5 | 2.0 sec | 1.0 sec | 3x3 | +10 | 60 sec |
-| 2 | 12 | 3.0 sec | 1.0 sec | 3x3 | +20 | 60 sec |
-| 3 | 22 | 4.0 sec | 1.0 sec | 3x3 | +30 | 60 sec |
-| 4 | 35 | 5.0 sec | 1.0 sec | 3x3 | +40 | 60 sec |
-| 5 | 48 | 6.0 sec | 1.0 sec | 3x3 | +50 | 60 sec |
+| 1 | 5 | 2 sec | 1 sec | 3x3 | +10 | 60 sec |
+| 2 | 12 | 3 sec | 1 sec | 3x3 | +20 | 60 sec |
+| 3 | 22 | 4 sec | 1 sec | 3x3 | +30 | 60 sec |
+| 4 | 35 | 5 sec | 1 sec | 3x3 | +40 | 60 sec |
+| 5 | 48 | 6 sec | 1 sec | 3x3 | +50 | 60 sec |
 
 ## Equipment
 
 ### Weapons
 
-**Other Weapon** 213 items **Staff** 150 items **Book** 60 items
+**Other Weapon** 213 items **Staff** 144 items **Book** 56 items
 
 ### Armor
 
-**All armor for Shaman** 7,588 items
+**All armor for Shaman** 7,557 items
 
 ### Job outfits
 

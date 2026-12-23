@@ -149,9 +149,9 @@ When damaging a player character, also deals Neutral fixed damage to that target
 | Lv | MP | SP | Cast time | Cooldown | Reuse | Stiffness chance | Stiffness duration | PvP chance | PvP duration | Instant death chance |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 2 | 13 | 2.5 sec | 1.5 sec | 5 sec | 25% | 3 sec | 25% | 6 sec | 1% |
-| 2 | 4 | 16 | 2.0 sec | 1.0 sec | 8 sec | 40% | 4 sec | 30% | 5 sec | 1% |
+| 2 | 4 | 16 | 2 sec | 1 sec | 8 sec | 40% | 4 sec | 30% | 5 sec | 1% |
 | 3 | 6 | 19 | 1.5 sec | 0.5 sec | 10 sec | 55% | 5 sec | 35% | 4 sec | 2% |
-| 4 | 8 | 22 | 1.0 sec | 0.5 sec | 13 sec | 70% | 6 sec | 40% | 3 sec | 2% |
+| 4 | 8 | 22 | 1 sec | 0.5 sec | 13 sec | 70% | 6 sec | 40% | 3 sec | 2% |
 | 5 | 10 | 25 | 0.5 sec | 0.5 sec | 15 sec | 85% | 8 sec | 45% | 2 sec | 3% |
 
 **Job Lv 45 Poison Master Passive · Max Lv 5**
@@ -196,11 +196,11 @@ When damaging a player character, also deals Neutral fixed damage to that target
 
 ### Weapons
 
-**Hammer** 171 items **Shield** 133 items **Short Sword** 95 items **Gun** 80 items **Claw** 60 items **Throwing** 23 items
+**Hammer** 165 items **Shield** 133 items **Short Sword** 90 items **Gun** 76 items **Claw** 55 items **Throwing** 23 items
 
 ### Armor
 
-**All armor for Eraser** 7,598 items
+**All armor for Eraser** 7,567 items
 
 ### Job outfits
 

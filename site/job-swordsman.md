@@ -37,9 +37,9 @@ A close-combat job with high attack and defense that can tank, depending on the 
 
 | Lv | SP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|
-| 1 | 4 | 1.0 sec | 0.5 sec | 140% |
-| 2 | 7 | 1.0 sec | 0.5 sec | 170% |
-| 3 | 10 | 1.0 sec | 0.5 sec | 200% |
+| 1 | 4 | 1 sec | 0.5 sec | 140% |
+| 2 | 7 | 1 sec | 0.5 sec | 170% |
+| 3 | 10 | 1 sec | 0.5 sec | 200% |
 | 4 | 13 | 0.5 sec | 0.5 sec | 230% |
 | 5 | 16 | 0.5 sec | 0.5 sec | 260% |
 
@@ -151,7 +151,7 @@ A basic single-target blow attack.
 | 2 | 5 | 1.3 sec | 0 sec | 170% |
 | 3 | 6 | 1.2 sec | 0 sec | 200% |
 | 4 | 7 | 1.1 sec | 0 sec | 230% |
-| 5 | 8 | 1.0 sec | 0 sec | 260% |
+| 5 | 8 | 1 sec | 0 sec | 260% |
 
 **Job Lv 12 Concentration Active self-buff · Max Lv 5**
 
@@ -159,11 +159,11 @@ Increases S.HIT.
 
 | Lv | MP | SP | Cast time | Cooldown | S.HIT |
 |---|---|---|---|---|---|
-| 1 | 3 | 3 | 1.0 sec | 1.0 sec | +6 |
-| 2 | 3 | 6 | 1.0 sec | 1.0 sec | +12 |
-| 3 | 3 | 9 | 1.0 sec | 1.0 sec | +18 |
-| 4 | 3 | 12 | 1.0 sec | 1.0 sec | +24 |
-| 5 | 3 | 15 | 1.0 sec | 1.0 sec | +30 |
+| 1 | 3 | 3 | 1 sec | 1 sec | +6 |
+| 2 | 3 | 6 | 1 sec | 1 sec | +12 |
+| 3 | 3 | 9 | 1 sec | 1 sec | +18 |
+| 4 | 3 | 12 | 1 sec | 1 sec | +24 |
+| 5 | 3 | 15 | 1 sec | 1 sec | +30 |
 
 **Job Lv 14 Blazing Spirit Sword Active self-buff · Max Lv 5**
 
@@ -171,11 +171,11 @@ Increases maximum ATK.
 
 | Lv | MP | SP | Cast time | Cooldown | Max ATK | Duration |
 |---|---|---|---|---|---|---|
-| 1 | 3 | 3 | 1.0 sec | 1.0 sec | +5 | 278 sec |
-| 2 | 3 | 6 | 1.0 sec | 1.0 sec | +9 | 276 sec |
-| 3 | 3 | 9 | 1.0 sec | 1.0 sec | +13 | 274 sec |
-| 4 | 3 | 12 | 1.0 sec | 1.0 sec | +17 | 272 sec |
-| 5 | 3 | 15 | 1.0 sec | 1.0 sec | +21 | 270 sec |
+| 1 | 3 | 3 | 1 sec | 1 sec | +5 | 260 sec |
+| 2 | 3 | 6 | 1 sec | 1 sec | +9 | 240 sec |
+| 3 | 3 | 9 | 1 sec | 1 sec | +13 | 220 sec |
+| 4 | 3 | 12 | 1 sec | 1 sec | +17 | 200 sec |
+| 5 | 3 | 15 | 1 sec | 1 sec | +20 | 180 sec |
 
 **Job Lv 15 Charge Active physical attack · Max Lv 5**
 
@@ -183,9 +183,9 @@ Deals blow damage and knocks the target backward.
 
 | Lv | SP | Cast time | Cooldown | Damage rate | Knockback |
 |---|---|---|---|---|---|
-| 1 | 5 | 1.0 sec | 1.0 sec | 130% | 2 cells |
-| 2 | 5 | 1.0 sec | 1.0 sec | 160% | 2 cells |
-| 3 | 10 | 1.0 sec | 1.0 sec | 190% | 3 cells |
+| 1 | 5 | 1 sec | 1 sec | 130% | 2 cells |
+| 2 | 5 | 1 sec | 1 sec | 160% | 2 cells |
+| 3 | 10 | 1 sec | 1 sec | 190% | 3 cells |
 | 4 | 10 | 0.5 sec | 0.5 sec | 220% | 3 cells |
 | 5 | 15 | 0.5 sec | 0.5 sec | 250% | 4 cells |
 
@@ -196,11 +196,11 @@ Deals blow damage and knocks the target backward.
 
 | Lv | SP | Cast time | Cooldown | Duration | Avoid chance |
 |---|---|---|---|---|---|
-| 1 | 9 | 1.0 sec | 0.5 sec | 9 sec | 30% |
-| 2 | 13 | 1.0 sec | 0.5 sec | 13 sec | 30% |
-| 3 | 17 | 1.0 sec | 0.5 sec | 17 sec | 30% |
-| 4 | 21 | 1.0 sec | 0.5 sec | 21 sec | 30% |
-| 5 | 25 | 1.0 sec | 0.5 sec | 25 sec | 30% |
+| 1 | 9 | 1 sec | 0.5 sec | 9 sec | 30% |
+| 2 | 13 | 1 sec | 0.5 sec | 13 sec | 30% |
+| 3 | 17 | 1 sec | 0.5 sec | 17 sec | 30% |
+| 4 | 21 | 1 sec | 0.5 sec | 21 sec | 30% |
+| 5 | 25 | 1 sec | 0.5 sec | 25 sec | 30% |
 
 **Job Lv 17 Provoke Active utility skill · Max Lv 5**
 
@@ -208,11 +208,11 @@ Adds monster aggro based on the target's maximum HP.
 
 | Lv | SP | Cast time | Cooldown | Added aggro |
 |---|---|---|---|---|
-| 1 | 3 | 1.0 sec | 0.5 sec | 5% of target Max HP |
-| 2 | 6 | 1.0 sec | 1.0 sec | 10% of target Max HP |
-| 3 | 9 | 1.0 sec | 1.5 sec | 15% of target Max HP |
-| 4 | 12 | 1.0 sec | 2.0 sec | 20% of target Max HP |
-| 5 | 15 | 1.0 sec | 2.5 sec | 25% of target Max HP |
+| 1 | 3 | 1 sec | 0.5 sec | 5% of target Max HP |
+| 2 | 6 | 1 sec | 1 sec | 10% of target Max HP |
+| 3 | 9 | 1 sec | 1.5 sec | 15% of target Max HP |
+| 4 | 12 | 1 sec | 2 sec | 20% of target Max HP |
+| 5 | 15 | 1 sec | 2.5 sec | 25% of target Max HP |
 
 **Job Lv 18 Counterattack Active self-buff · Max Lv 5**
 
@@ -236,10 +236,10 @@ Adds monster aggro based on the target's maximum HP.
 
 | Lv | SP | Cast time | Cooldown | Stiffness duration |
 |---|---|---|---|---|
-| 1 | 3 | 1.0 sec | 1.5 sec | 6 sec |
-| 2 | 6 | 0.9 sec | 2.0 sec | 7 sec |
+| 1 | 3 | 1 sec | 1.5 sec | 6 sec |
+| 2 | 6 | 0.9 sec | 2 sec | 7 sec |
 | 3 | 12 | 0.8 sec | 2.5 sec | 8 sec |
-| 4 | 21 | 0.7 sec | 3.0 sec | 9 sec |
+| 4 | 21 | 0.7 sec | 3 sec | 9 sec |
 | 5 | 33 | 0.5 sec | 3.5 sec | 10 sec |
 
 **Job Lv 21 Increase Axe Accuracy Passive · Max Lv 5**
@@ -274,11 +274,11 @@ Deals 150% blow damage and may apply Confusion.
 
 | Lv | MP | SP | Cast time | Cooldown | Confusion chance | Duration |
 |---|---|---|---|---|---|---|
-| 1 | 2 | 3 | 0.5 sec | 1.0 sec | 3% | 2 sec |
-| 2 | 2 | 3 | 0.75 sec | 1.0 sec | 6% | 3 sec |
-| 3 | 3 | 5 | 1.0 sec | 1.0 sec | 9% | 4 sec |
-| 4 | 3 | 5 | 1.25 sec | 1.0 sec | 12% | 5 sec |
-| 5 | 4 | 7 | 1.5 sec | 1.0 sec | 15% | 6 sec |
+| 1 | 2 | 3 | 0.5 sec | 1 sec | 3% | 2 sec |
+| 2 | 2 | 3 | 0.75 sec | 1 sec | 6% | 3 sec |
+| 3 | 3 | 5 | 1 sec | 1 sec | 9% | 4 sec |
+| 4 | 3 | 5 | 1.25 sec | 1 sec | 12% | 5 sec |
+| 5 | 4 | 7 | 1.5 sec | 1 sec | 15% | 6 sec |
 
 **Job Lv 24 Wrist Blow Active physical attack · Max Lv 5**
 
@@ -286,11 +286,11 @@ Deals 150% blow damage and may apply Stun.
 
 | Lv | MP | SP | Cast time | Cooldown | Stun chance | Duration |
 |---|---|---|---|---|---|---|
-| 1 | 2 | 3 | 0.5 sec | 1.0 sec | 5% | 2 sec |
-| 2 | 2 | 3 | 0.75 sec | 1.0 sec | 10% | 3 sec |
-| 3 | 3 | 5 | 1.0 sec | 1.0 sec | 15% | 4 sec |
-| 4 | 3 | 5 | 1.25 sec | 1.0 sec | 20% | 5 sec |
-| 5 | 4 | 7 | 1.5 sec | 1.0 sec | 25% | 6 sec |
+| 1 | 2 | 3 | 0.5 sec | 1 sec | 5% | 2 sec |
+| 2 | 2 | 3 | 0.75 sec | 1 sec | 10% | 3 sec |
+| 3 | 3 | 5 | 1 sec | 1 sec | 15% | 4 sec |
+| 4 | 3 | 5 | 1.25 sec | 1 sec | 20% | 5 sec |
+| 5 | 4 | 7 | 1.5 sec | 1 sec | 25% | 6 sec |
 
 **Job Lv 26 Leg Blow Active physical attack · Max Lv 5**
 
@@ -298,11 +298,11 @@ Deals 150% blow damage and may apply Slow.
 
 | Lv | MP | SP | Cast time | Cooldown | Slow chance | Duration |
 |---|---|---|---|---|---|---|
-| 1 | 2 | 3 | 0.5 sec | 1.0 sec | 5% | 2 sec |
-| 2 | 2 | 3 | 0.75 sec | 1.0 sec | 10% | 3 sec |
-| 3 | 3 | 5 | 1.0 sec | 1.0 sec | 15% | 4 sec |
-| 4 | 3 | 5 | 1.25 sec | 1.0 sec | 20% | 5 sec |
-| 5 | 4 | 7 | 1.5 sec | 1.0 sec | 25% | 6 sec |
+| 1 | 2 | 3 | 0.5 sec | 1 sec | 5% | 2 sec |
+| 2 | 2 | 3 | 0.75 sec | 1 sec | 10% | 3 sec |
+| 3 | 3 | 5 | 1 sec | 1 sec | 15% | 4 sec |
+| 4 | 3 | 5 | 1.25 sec | 1 sec | 20% | 5 sec |
+| 5 | 4 | 7 | 1.5 sec | 1 sec | 25% | 6 sec |
 
 **Job Lv 28 Banishing Blow Active physical attack · Max Lv 5**
 
@@ -310,11 +310,11 @@ Deals blow damage and knocks the target back 2 cells if damage is dealt.
 
 | Lv | SP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|
-| 1 | 5 | 1.4 sec | 1.0 sec | 150% |
-| 2 | 5 | 1.3 sec | 1.0 sec | 180% |
+| 1 | 5 | 1.4 sec | 1 sec | 150% |
+| 2 | 5 | 1.3 sec | 1 sec | 180% |
 | 3 | 7 | 1.2 sec | 0.9 sec | 210% |
 | 4 | 7 | 1.1 sec | 0.9 sec | 240% |
-| 5 | 9 | 1.0 sec | 0.8 sec | 270% |
+| 5 | 9 | 1 sec | 0.8 sec | 270% |
 
 **Job Lv 32 Sword Delay Cancel Active self-buff · Max Lv 3**
 
@@ -322,24 +322,24 @@ Removes existing delay cancel effects, then applies Sword Delay Cancel.
 
 | Lv | SP | Cast time | Cooldown | ASPD skill percentage bonus |
 |---|---|---|---|---|
-| 1 | 18 | Instant | 1.0 sec | +50% |
-| 2 | 27 | Instant | 1.0 sec | +75% |
-| 3 | 36 | Instant | 1.0 sec | +100% |
+| 1 | 18 | Instant | 1 sec | +50% |
+| 2 | 27 | Instant | 1 sec | +75% |
+| 3 | 36 | Instant | 1 sec | +100% |
 
 **Job Lv 34 Quick Slash Combo 2 Active physical attack · Max Lv 5**
 
 - Second step of the Swordsman combo chain.
-- It enables Quick Slash Combo 3 .
+- It enables Quick Slash Combo 3.
 - If the character has the later Kensei passive, the skill gains extra damage and opens additional higher-tier combo routes.
 - In PvP, only the Kensei bonus portion is reduced to 50% of its normal value.
 
 | Lv | SP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|
-| 1 | 3 | 1.0 sec | 2.0 sec | 150% |
-| 2 | 6 | 1.0 sec | 2.0 sec | 180% |
-| 3 | 9 | 1.0 sec | 2.0 sec | 210% |
-| 4 | 12 | 1.0 sec | 2.0 sec | 240% |
-| 5 | 15 | 1.0 sec | 2.0 sec | 270% |
+| 1 | 3 | 1 sec | 2 sec | 150% |
+| 2 | 6 | 1 sec | 2 sec | 180% |
+| 3 | 9 | 1 sec | 2 sec | 210% |
+| 4 | 12 | 1 sec | 2 sec | 240% |
+| 5 | 15 | 1 sec | 2 sec | 270% |
 
 **Job Lv 40 Horizontal Slash Active physical attack · Max Lv 5**
 
@@ -348,11 +348,11 @@ Removes existing delay cancel effects, then applies Sword Delay Cancel.
 
 | Lv | SP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|
-| 1 | 6 | 1.0 sec | 1.0 sec | 240% |
-| 2 | 12 | 1.0 sec | 1.0 sec | 270% |
-| 3 | 18 | 1.0 sec | 0.9 sec | 300% |
-| 4 | 24 | 1.0 sec | 0.9 sec | 330% |
-| 5 | 30 | 1.0 sec | 0.8 sec | 360% |
+| 1 | 6 | 1 sec | 1 sec | 240% |
+| 2 | 12 | 1 sec | 1 sec | 270% |
+| 3 | 18 | 1 sec | 0.9 sec | 300% |
+| 4 | 24 | 1 sec | 0.9 sec | 330% |
+| 5 | 30 | 1 sec | 0.8 sec | 360% |
 
 **Job Lv 50 Quick Slash Combo 3 Active physical attack · Max Lv 5**
 
@@ -362,21 +362,21 @@ Removes existing delay cancel effects, then applies Sword Delay Cancel.
 
 | Lv | SP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|
-| 1 | 2 | 3.0 sec | 0.5 sec | 170% |
-| 2 | 5 | 3.0 sec | 0.5 sec | 200% |
-| 3 | 8 | 3.0 sec | 0.5 sec | 230% |
-| 4 | 11 | 3.0 sec | 0.5 sec | 260% |
-| 5 | 14 | 3.0 sec | 0.5 sec | 290% |
+| 1 | 2 | 3 sec | 0.5 sec | 170% |
+| 2 | 5 | 3 sec | 0.5 sec | 200% |
+| 3 | 8 | 3 sec | 0.5 sec | 230% |
+| 4 | 11 | 3 sec | 0.5 sec | 260% |
+| 5 | 14 | 3 sec | 0.5 sec | 290% |
 
 ## Equipment
 
 ### Weapons
 
-**Other Weapon** 213 items **Sword** 189 items **Hammer** 169 items **Shield** 132 items **Axe** 122 items **Short Sword** 81 items
+**Other Weapon** 213 items **Sword** 184 items **Hammer** 163 items **Shield** 132 items **Axe** 122 items **Short Sword** 77 items
 
 ### Armor
 
-**All armor for Swordsman** 7,565 items
+**All armor for Swordsman** 7,534 items
 
 ### Job outfits
 

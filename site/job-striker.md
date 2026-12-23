@@ -215,8 +215,8 @@ Improves Bird-type partners owned by the character.
 
 - Consumes [Recovery Arrow](crafting.html#item:10026493) and restores HP, MP, and SP to one target.
 - The number of arrows consumed depends on the skill level and is capped by the number of Recovery Arrows available.
-- HP recovery formula: (150 + floor(caster Lv / 3)) x arrows consumed .
-- MP and SP recovery: 8 x arrows consumed .
+- HP recovery formula: (150 + floor(caster Lv / 3)) x arrows consumed.
+- MP and SP recovery: 8 x arrows consumed.
 
 | Lv | MP | SP | Cast time | Cooldown | Recovery Arrows consumed | MP/SP recovery |
 |---|---|---|---|---|---|---|
@@ -339,7 +339,7 @@ Increases physical damage against targets that currently have an abnormal status
 **Job Lv 40 Arrow Storm Active physical attack · Max Lv 5**
 
 - Consumes 1 arrow and deals physical damage to enemies in a 3x3 area around the target.
-- If the caster has learned Piercing Arrow , Arrow Storm gains an additional damage bonus of 15% + 15% x Piercing Arrow Lv .
+- If the caster has learned Piercing Arrow, Arrow Storm gains an additional damage bonus of 15% + 15% x Piercing Arrow Lv.
 
 | Lv | SP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|
@@ -389,11 +389,11 @@ Increases physical damage while the character is in a party.
 
 ### Weapons
 
-**Other Weapon** 212 items **Hammer** 169 items **Shield** 132 items **Bow** 88 items **Short Sword** 81 items
+**Other Weapon** 212 items **Hammer** 163 items **Shield** 132 items **Bow** 83 items **Short Sword** 77 items
 
 ### Armor
 
-**All armor for Striker** 7,597 items
+**All armor for Striker** 7,566 items
 
 ### Job outfits
 

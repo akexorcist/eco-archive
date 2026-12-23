@@ -97,16 +97,16 @@ Marks one enemy to take increased physical and magical damage while the debuff l
 
 **Job Lv 25 Perfect Riot Hammer Active self-buff · Max Lv 5**
 
-- Prepares the next Riot Hammer .
+- Prepares the next Riot Hammer.
 - When Riot Hammer is used while this buff is active, the buff is consumed and Riot Hammer cannot miss.
 
-| Lv | SP | Cast time | Cooldown | Buff duration | Next Riot Hammer |
-|---|---|---|---|---|---|
-| 1 | 58 | 5 sec | 1 sec | 2,008 sec | Cannot miss |
-| 2 | 67 | 4 sec | 1 sec | 2,008 sec | Cannot miss |
-| 3 | 73 | 3 sec | 1 sec | 2,008 sec | Cannot miss |
-| 4 | 78 | 2 sec | 1 sec | 2,008 sec | Cannot miss |
-| 5 | 82 | 1 sec | 1 sec | 2,008 sec | Cannot miss |
+| Lv | SP | Cast time | Cooldown | Buff duration |
+|---|---|---|---|---|
+| 1 | 58 | 5 sec | 1 sec | 10 sec |
+| 2 | 67 | 4 sec | 1 sec | 12 sec |
+| 3 | 73 | 3 sec | 1 sec | 14 sec |
+| 4 | 78 | 2 sec | 1 sec | 16 sec |
+| 5 | 82 | 1 sec | 1 sec | 18 sec |
 
 **Job Lv 30 Rhetoric Active party buff · Max Lv 5**
 
@@ -189,11 +189,11 @@ Deals physical damage; area: 5x5; PvP: effect is reduced to 50%.
 
 ### Weapons
 
-**Other Weapon** 214 items **Hammer** 171 items **Axe** 124 items **Book** 36 items **Throwing** 21 items
+**Other Weapon** 214 items **Hammer** 165 items **Axe** 124 items **Book** 36 items **Throwing** 21 items
 
 ### Armor
 
-**All armor for Royal Dealer** 7,698 items
+**All armor for Royal Dealer** 7,667 items
 
 ### Job outfits
 

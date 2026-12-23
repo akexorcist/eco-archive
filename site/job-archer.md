@@ -126,11 +126,11 @@ Increases L.HIT.
 
 | Lv | MP | SP | Cast time | Cooldown | L.HIT |
 |---|---|---|---|---|---|
-| 1 | 3 | 3 | 1.0 sec | 1.0 sec | +6 |
-| 2 | 3 | 6 | 1.0 sec | 1.0 sec | +12 |
-| 3 | 3 | 9 | 1.0 sec | 1.0 sec | +18 |
-| 4 | 3 | 12 | 1.0 sec | 1.0 sec | +24 |
-| 5 | 3 | 15 | 1.0 sec | 1.0 sec | +30 |
+| 1 | 3 | 3 | 1 sec | 1 sec | +6 |
+| 2 | 3 | 6 | 1 sec | 1 sec | +12 |
+| 3 | 3 | 9 | 1 sec | 1 sec | +18 |
+| 4 | 3 | 12 | 1 sec | 1 sec | +24 |
+| 5 | 3 | 15 | 1 sec | 1 sec | +30 |
 
 **Job Lv 9 Mace Mastery Passive · Max Lv 5**
 
@@ -154,7 +154,7 @@ A basic single-target blow attack.
 | 2 | 5 | 1.3 sec | 0 sec | 170% |
 | 3 | 6 | 1.2 sec | 0 sec | 200% |
 | 4 | 7 | 1.1 sec | 0 sec | 230% |
-| 5 | 8 | 1.0 sec | 0 sec | 260% |
+| 5 | 8 | 1 sec | 0 sec | 260% |
 
 **Job Lv 12 Concentration Active self-buff · Max Lv 5**
 
@@ -162,11 +162,11 @@ Increases S.HIT.
 
 | Lv | MP | SP | Cast time | Cooldown | S.HIT |
 |---|---|---|---|---|---|
-| 1 | 3 | 3 | 1.0 sec | 1.0 sec | +6 |
-| 2 | 3 | 6 | 1.0 sec | 1.0 sec | +12 |
-| 3 | 3 | 9 | 1.0 sec | 1.0 sec | +18 |
-| 4 | 3 | 12 | 1.0 sec | 1.0 sec | +24 |
-| 5 | 3 | 15 | 1.0 sec | 1.0 sec | +30 |
+| 1 | 3 | 3 | 1 sec | 1 sec | +6 |
+| 2 | 3 | 6 | 1 sec | 1 sec | +12 |
+| 3 | 3 | 9 | 1 sec | 1 sec | +18 |
+| 4 | 3 | 12 | 1 sec | 1 sec | +24 |
+| 5 | 3 | 15 | 1 sec | 1 sec | +30 |
 
 **Job Lv 15 Focused Arrow Active ranged physical attack · Max Lv 5**
 
@@ -174,11 +174,11 @@ Consumes 1 arrow, deals damage, knocks the target back 3 cells, and from Lv2 upw
 
 | Lv | SP | Cast time | Cooldown | Damage rate | Stiffness chance |
 |---|---|---|---|---|---|
-| 1 | 11 | 0.5 sec | 1.0 sec | 110% | - |
-| 2 | 12 | 0.55 sec | 1.0 sec | 120% | 24% |
-| 3 | 13 | 0.6 sec | 1.0 sec | 130% | 34% |
-| 4 | 14 | 0.65 sec | 1.0 sec | 140% | 44% |
-| 5 | 15 | 0.7 sec | 1.0 sec | 150% | 54% |
+| 1 | 11 | 0.5 sec | 1 sec | 100% | - |
+| 2 | 12 | 0.55 sec | 1 sec | 120% | 24% |
+| 3 | 13 | 0.6 sec | 1 sec | 130% | 34% |
+| 4 | 14 | 0.65 sec | 1 sec | 140% | 44% |
+| 5 | 15 | 0.7 sec | 1 sec | 150% | 54% |
 
 **Job Lv 17 Blaze Arrow Active ranged physical attack · Max Lv 5**
 
@@ -186,11 +186,11 @@ Element: Fire Consumes 1 arrow and deals Fire physical damage.
 
 | Lv | MP | SP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|---|
-| 1 | 2 | 3 | 3.0 sec | 1.0 sec | 150% |
-| 2 | 4 | 5 | 2.5 sec | 1.0 sec | 170% |
-| 3 | 6 | 7 | 2.0 sec | 1.0 sec | 190% |
-| 4 | 8 | 9 | 1.5 sec | 1.0 sec | 210% |
-| 5 | 10 | 11 | 1.0 sec | 1.0 sec | 230% |
+| 1 | 2 | 3 | 3 sec | 1 sec | 150% |
+| 2 | 4 | 5 | 2.5 sec | 1 sec | 170% |
+| 3 | 6 | 7 | 2 sec | 1 sec | 190% |
+| 4 | 8 | 9 | 1.5 sec | 1 sec | 210% |
+| 5 | 10 | 11 | 1 sec | 1 sec | 230% |
 
 **Job Lv 18 Aqua Arrow Active ranged physical attack · Max Lv 5**
 
@@ -198,11 +198,11 @@ Element: Water Consumes 1 arrow and deals Water physical damage.
 
 | Lv | MP | SP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|---|
-| 1 | 2 | 3 | 3.0 sec | 1.0 sec | 150% |
-| 2 | 4 | 5 | 2.5 sec | 1.0 sec | 170% |
-| 3 | 6 | 7 | 2.0 sec | 1.0 sec | 190% |
-| 4 | 8 | 9 | 1.5 sec | 1.0 sec | 210% |
-| 5 | 10 | 11 | 1.0 sec | 1.0 sec | 230% |
+| 1 | 2 | 3 | 3 sec | 1 sec | 150% |
+| 2 | 4 | 5 | 2.5 sec | 1 sec | 170% |
+| 3 | 6 | 7 | 2 sec | 1 sec | 190% |
+| 4 | 8 | 9 | 1.5 sec | 1 sec | 210% |
+| 5 | 10 | 11 | 1 sec | 1 sec | 230% |
 
 **Job Lv 19 Terra Arrow Active ranged physical attack · Max Lv 5**
 
@@ -210,11 +210,11 @@ Element: Earth Consumes 1 arrow and deals Earth physical damage.
 
 | Lv | MP | SP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|---|
-| 1 | 2 | 3 | 3.0 sec | 1.0 sec | 150% |
-| 2 | 4 | 5 | 2.5 sec | 1.0 sec | 170% |
-| 3 | 6 | 7 | 2.0 sec | 1.0 sec | 190% |
-| 4 | 8 | 9 | 1.5 sec | 1.0 sec | 210% |
-| 5 | 10 | 11 | 1.0 sec | 1.0 sec | 230% |
+| 1 | 2 | 3 | 3 sec | 1 sec | 150% |
+| 2 | 4 | 5 | 2.5 sec | 1 sec | 170% |
+| 3 | 6 | 7 | 2 sec | 1 sec | 190% |
+| 4 | 8 | 9 | 1.5 sec | 1 sec | 210% |
+| 5 | 10 | 11 | 1 sec | 1 sec | 230% |
 
 **Job Lv 20 Zephyr Arrow Active ranged physical attack · Max Lv 5**
 
@@ -222,11 +222,11 @@ Element: Wind Consumes 1 arrow and deals Wind physical damage.
 
 | Lv | MP | SP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|---|
-| 1 | 2 | 3 | 3.0 sec | 1.0 sec | 150% |
-| 2 | 4 | 5 | 2.5 sec | 1.0 sec | 170% |
-| 3 | 6 | 7 | 2.0 sec | 1.0 sec | 190% |
-| 4 | 8 | 9 | 1.5 sec | 1.0 sec | 210% |
-| 5 | 10 | 11 | 1.0 sec | 1.0 sec | 230% |
+| 1 | 2 | 3 | 3 sec | 1 sec | 150% |
+| 2 | 4 | 5 | 2.5 sec | 1 sec | 170% |
+| 3 | 6 | 7 | 2 sec | 1 sec | 190% |
+| 4 | 8 | 9 | 1.5 sec | 1 sec | 210% |
+| 5 | 10 | 11 | 1 sec | 1 sec | 230% |
 
 **Job Lv 22 Head Blow Active physical attack · Max Lv 5**
 
@@ -234,11 +234,11 @@ Deals 150% blow damage and may apply Confusion.
 
 | Lv | MP | SP | Cast time | Cooldown | Confusion chance | Duration |
 |---|---|---|---|---|---|---|
-| 1 | 2 | 3 | 0.5 sec | 1.0 sec | 3% | 2 sec |
-| 2 | 2 | 3 | 0.75 sec | 1.0 sec | 6% | 3 sec |
-| 3 | 3 | 5 | 1.0 sec | 1.0 sec | 9% | 4 sec |
-| 4 | 3 | 5 | 1.25 sec | 1.0 sec | 12% | 5 sec |
-| 5 | 4 | 7 | 1.5 sec | 1.0 sec | 15% | 6 sec |
+| 1 | 2 | 3 | 0.5 sec | 1 sec | 3% | 2 sec |
+| 2 | 2 | 3 | 0.75 sec | 1 sec | 6% | 3 sec |
+| 3 | 3 | 5 | 1 sec | 1 sec | 9% | 4 sec |
+| 4 | 3 | 5 | 1.25 sec | 1 sec | 12% | 5 sec |
+| 5 | 4 | 7 | 1.5 sec | 1 sec | 15% | 6 sec |
 
 **Job Lv 24 Wrist Blow Active physical attack · Max Lv 5**
 
@@ -246,11 +246,11 @@ Deals 150% blow damage and may apply Stun.
 
 | Lv | MP | SP | Cast time | Cooldown | Stun chance | Duration |
 |---|---|---|---|---|---|---|
-| 1 | 2 | 3 | 0.5 sec | 1.0 sec | 5% | 2 sec |
-| 2 | 2 | 3 | 0.75 sec | 1.0 sec | 10% | 3 sec |
-| 3 | 3 | 5 | 1.0 sec | 1.0 sec | 15% | 4 sec |
-| 4 | 3 | 5 | 1.25 sec | 1.0 sec | 20% | 5 sec |
-| 5 | 4 | 7 | 1.5 sec | 1.0 sec | 25% | 6 sec |
+| 1 | 2 | 3 | 0.5 sec | 1 sec | 5% | 2 sec |
+| 2 | 2 | 3 | 0.75 sec | 1 sec | 10% | 3 sec |
+| 3 | 3 | 5 | 1 sec | 1 sec | 15% | 4 sec |
+| 4 | 3 | 5 | 1.25 sec | 1 sec | 20% | 5 sec |
+| 5 | 4 | 7 | 1.5 sec | 1 sec | 25% | 6 sec |
 
 **Job Lv 26 Leg Blow Active physical attack · Max Lv 5**
 
@@ -258,11 +258,11 @@ Deals 150% blow damage and may apply Slow.
 
 | Lv | MP | SP | Cast time | Cooldown | Slow chance | Duration |
 |---|---|---|---|---|---|---|
-| 1 | 2 | 3 | 0.5 sec | 1.0 sec | 5% | 2 sec |
-| 2 | 2 | 3 | 0.75 sec | 1.0 sec | 10% | 3 sec |
-| 3 | 3 | 5 | 1.0 sec | 1.0 sec | 15% | 4 sec |
-| 4 | 3 | 5 | 1.25 sec | 1.0 sec | 20% | 5 sec |
-| 5 | 4 | 7 | 1.5 sec | 1.0 sec | 25% | 6 sec |
+| 1 | 2 | 3 | 0.5 sec | 1 sec | 5% | 2 sec |
+| 2 | 2 | 3 | 0.75 sec | 1 sec | 10% | 3 sec |
+| 3 | 3 | 5 | 1 sec | 1 sec | 15% | 4 sec |
+| 4 | 3 | 5 | 1.25 sec | 1 sec | 20% | 5 sec |
+| 5 | 4 | 7 | 1.5 sec | 1 sec | 25% | 6 sec |
 
 **Job Lv 28 Banishing Blow Active physical attack · Max Lv 5**
 
@@ -270,11 +270,11 @@ Deals blow damage and knocks the target back 2 cells if damage is dealt.
 
 | Lv | SP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|
-| 1 | 5 | 1.4 sec | 1.0 sec | 150% |
-| 2 | 5 | 1.3 sec | 1.0 sec | 180% |
+| 1 | 5 | 1.4 sec | 1 sec | 150% |
+| 2 | 5 | 1.3 sec | 1 sec | 180% |
 | 3 | 7 | 1.2 sec | 0.9 sec | 210% |
 | 4 | 7 | 1.1 sec | 0.9 sec | 240% |
-| 5 | 9 | 1.0 sec | 0.8 sec | 270% |
+| 5 | 9 | 1 sec | 0.8 sec | 270% |
 
 **Job Lv 30 Long Range Strategy Passive · Max Lv 5**
 
@@ -294,9 +294,9 @@ Removes existing delay cancel effects, then increases ASPD skill percentage.
 
 | Lv | SP | Cast time | Cooldown | ASPD skill percentage bonus |
 |---|---|---|---|---|
-| 1 | 18 | Instant | 1.0 sec | +50% |
-| 2 | 27 | Instant | 1.0 sec | +75% |
-| 3 | 36 | Instant | 1.0 sec | +100% |
+| 1 | 18 | Instant | 1 sec | +50% |
+| 2 | 27 | Instant | 1 sec | +75% |
+| 3 | 36 | Instant | 1 sec | +100% |
 
 **Job Lv 35 Double Shot Active ranged physical attack · Max Lv 5**
 
@@ -317,11 +317,11 @@ Consumes 2 arrows and hits the same target twice.
 
 | Lv | SP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|
-| 1 | 10 | 1.0 sec | 0 sec | 100% |
+| 1 | 10 | 1 sec | 0 sec | 100% |
 | 2 | 14 | 1.5 sec | 0 sec | 100% |
-| 3 | 18 | 2.0 sec | 0.5 sec | 100% |
+| 3 | 18 | 2 sec | 0.5 sec | 100% |
 | 4 | 22 | 2.5 sec | 0.5 sec | 100% |
-| 5 | 26 | 3.0 sec | 0.5 sec | 100% |
+| 5 | 26 | 3 sec | 0.5 sec | 100% |
 
 **Job Lv 50 Eagle Eye Active ranged physical attack · Max Lv 5**
 
@@ -339,11 +339,11 @@ A long-range attack with fixed 150% damage.
 
 ### Weapons
 
-**Other Weapon** 213 items **Hammer** 169 items **Shield** 132 items **Bow** 88 items **Short Sword** 81 items
+**Other Weapon** 213 items **Hammer** 163 items **Shield** 132 items **Bow** 83 items **Short Sword** 77 items
 
 ### Armor
 
-**All armor for Archer** 7,548 items
+**All armor for Archer** 7,517 items
 
 ### Job outfits
 

@@ -116,7 +116,7 @@ Opens the Fire Fairys Scroll synthesis interface for the selected skill level.
 | 2 | 24 | 2.25 sec | 1 sec | 450% |
 | 3 | 28 | 2.5 sec | 1 sec | 480% |
 | 4 | 32 | 2.75 sec | 1 sec | 510% |
-| 5 | 36 | 3 sec | 1 sec | 550% |
+| 5 | 36 | 3 sec | 1 sec | 560% |
 
 **Job Lv 22 Increase INT Active buff · Max Lv 3**
 
@@ -124,11 +124,11 @@ Opens the Fire Fairys Scroll synthesis interface for the selected skill level.
 - If the caster's INT is higher, the target gains the difference as bonus INT; otherwise the skill misses.
 - The buff can be reflected.
 
-| Lv | MP | Cast time | Cooldown | Duration | INT bonus |
-|---|---|---|---|---|---|
-| 1 | 14 | 1 sec | 1 sec | 15 sec | Caster INT - target INT |
-| 2 | 18 | 1 sec | 1 sec | 22 sec | Caster INT - target INT |
-| 3 | 22 | 1 sec | 1 sec | 30 sec | Caster INT - target INT |
+| Lv | MP | Cast time | Cooldown | Duration |
+|---|---|---|---|---|
+| 1 | 14 | 1 sec | 1 sec | 15 sec |
+| 2 | 18 | 1 sec | 1 sec | 22 sec |
+| 3 | 22 | 1 sec | 1 sec | 30 sec |
 
 **Job Lv 24 Energy Infect Active magic attack · Max Lv 5**
 
@@ -203,7 +203,7 @@ Reduces the chance that the character is chosen as the possession target when an
 |---|---|---|---|---|---|
 | 1 | 25 | 0.5 sec | 1.1 sec | 50% | 10 sec |
 | 2 | 35 | 0.75 sec | 1.3 sec | 55% | 12 sec |
-| 3 | 45 | 1 sec | 1.5 sec | 60% | 14 sec |
+| 3 | 45 | 1 sec | 1.5 sec | 60% | 15 sec |
 
 **Job Lv 40 Reflection Active buff · Max Lv 1**
 
@@ -258,11 +258,11 @@ Reduces the chance that the character is chosen as the possession target when an
 
 ### Weapons
 
-**Other Weapon** 212 items **Staff** 147 items **Book** 60 items
+**Other Weapon** 212 items **Staff** 141 items **Book** 56 items
 
 ### Armor
 
-**All armor for Sage** 7,643 items
+**All armor for Sage** 7,612 items
 
 ### Job outfits
 

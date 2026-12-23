@@ -92,13 +92,13 @@ Removes Reborn, Zombie, or Undead state from the target.
 - If the character has learned Heal, Auto Heal uses that Heal level; otherwise it uses a weaker Lv 1 Heal.
 - The passive is inactive while riding a partner.
 
-| Lv | Trigger HP range | Trigger chance | Auto-cast skill |
-|---|---|---|---|
-| 1 | 20% HP or lower | 40% | Heal on self |
-| 2 | 20% or lower, or 31%-40% HP | 40% | Heal on self |
-| 3 | 20% or lower, 31%-40% HP, or 51%-60% HP | 40% | Heal on self |
-| 4 | 20% or lower, 31%-40% HP, 51%-60% HP, or 61%-70% HP | 40% | Heal on self |
-| 5 | 20% or lower, 31%-40% HP, 51%-60% HP, 61%-70% HP, or 71%-80% HP | 40% | Heal on self |
+| Lv | Trigger HP range | Trigger chance |
+|---|---|---|
+| 1 | 20% HP or lower | 40% |
+| 2 | 20% or lower, or 31%-40% HP | 40% |
+| 3 | 20% or lower, 31%-40% HP, or 51%-60% HP | 40% |
+| 4 | 20% or lower, 31%-40% HP, 51%-60% HP, or 61%-70% HP | 40% |
+| 5 | 20% or lower, 31%-40% HP, 51%-60% HP, 61%-70% HP, or 71%-80% HP | 40% |
 
 **Job Lv 30 Angel Ring Active · Max Lv 5**
 
@@ -180,11 +180,11 @@ Applies Actor Skill, Max HPUp, Max MPUp, Max SPUp, Min Atk Up; area: 5x5.
 
 ### Weapons
 
-**Staff** 148 items **Strings** 50 items
+**Staff** 142 items **Strings** 46 items
 
 ### Armor
 
-**All armor for Cardinal** 7,640 items
+**All armor for Cardinal** 7,609 items
 
 ### Job outfits
 

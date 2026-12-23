@@ -163,13 +163,13 @@ Reduces incoming Slash-type physical damage while active.
 
 Deals physical damage in a forward spear pattern up to 2 cells ahead and knocks affected targets back 2 cells.
 
-| Lv | SP | Cast time | Cooldown | Area pattern | Knockback | Damage rate |
-|---|---|---|---|---|---|---|
-| 1 | 14 | 1 sec | 1 sec | Forward cone | 2 cells | 330% |
-| 2 | 18 | 1 sec | 1 sec | Forward cone | 2 cells | 360% |
-| 3 | 22 | 1 sec | 1 sec | Forward cone | 2 cells | 390% |
-| 4 | 26 | 1 sec | 1 sec | Forward cone | 2 cells | 420% |
-| 5 | 30 | 1 sec | 1 sec | Forward cone | 2 cells | 450% |
+| Lv | SP | Cast time | Cooldown | Knockback | Damage rate |
+|---|---|---|---|---|---|
+| 1 | 14 | 1 sec | 1 sec | 2 cells | 330% |
+| 2 | 18 | 1 sec | 1 sec | 2 cells | 360% |
+| 3 | 22 | 1 sec | 1 sec | 2 cells | 390% |
+| 4 | 26 | 1 sec | 1 sec | 2 cells | 420% |
+| 5 | 30 | 1 sec | 1 sec | 2 cells | 450% |
 
 **Job Lv 20 Defense Encouragement Active buff/debuff · Max Lv 5**
 
@@ -348,11 +348,11 @@ Performs three delayed physical hits against enemies in a straight line up to 4 
 
 ### Weapons
 
-**Other Weapon** 212 items **Hammer** 169 items **Shield** 140 items **Sword** 135 items **Spear** 111 items **Short Sword** 89 items **Rapier** 32 items
+**Other Weapon** 212 items **Hammer** 163 items **Shield** 140 items **Sword** 135 items **Spear** 106 items **Short Sword** 84 items **Rapier** 32 items
 
 ### Armor
 
-**All armor for Knight** 7,601 items
+**All armor for Knight** 7,570 items
 
 ### Job outfits
 

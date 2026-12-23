@@ -291,19 +291,19 @@ Increases S.AVOID, magic avoid, CSPD, and physical skill delay reduction for 60 
 |---|---|---|---|---|---|
 | 1 | 50 | 7 sec | 2 sec | 140% | 6 sec |
 | 2 | 58 | 7 sec | 2.5 sec | 185% | 7 sec |
-| 3 | 64 | 7 sec | 2.5 sec | 230% | 8 sec |
-| 4 | 72 | 7.5 sec | 2.5 sec | 275% | 9 sec |
-| 5 | 80 | 7.5 sec | 2.5 sec | 320% | 10 sec |
+| 3 | 64 | 7 sec | 2.5 sec | 232.5% | 8 sec |
+| 4 | 72 | 7.5 sec | 2.5 sec | 277.5% | 9 sec |
+| 5 | 80 | 7.5 sec | 2.5 sec | 325% | 10 sec |
 
 ## Equipment
 
 ### Weapons
 
-**Other Weapon** 212 items **Staff** 150 items **Book** 60 items
+**Other Weapon** 212 items **Staff** 144 items **Book** 56 items
 
 ### Armor
 
-**All armor for Enchanter** 7,649 items
+**All armor for Enchanter** 7,618 items
 
 ### Job outfits
 

@@ -23,14 +23,6 @@ Change jobs through the [Rebirth Quest](quest-reincarnation.md).
 - Registers Plus Element on the character, or on the riding partner while mounted.
 - Current combat damage calculation has a Plus Element damage slot, but this passive does not currently add a value to that slot by itself.
 
-| Lv | Current combat effect |
-|---|---|
-| 1 | No measurable damage bonus |
-| 2 | No measurable damage bonus |
-| 3 | No measurable damage bonus |
-| 4 | No measurable damage bonus |
-| 5 | No measurable damage bonus |
-
 **Job Lv 6 C.SPD Communion Active party buff · Max Lv 5**
 
 - Consumes up to 100 of the caster's current SP and converts the spent SP into C.SPD for valid party members on the same map.
@@ -110,13 +102,13 @@ Temporarily prevents the target's elemental defense buffs and innate elemental d
 - While active, it drains MP every second and ends when the character has no MP.
 - Casting the skill again while active turns it off.
 
-| Lv | MP | Cast time | Cooldown | MP drain per second | Magical damage blocked |
-|---|---|---|---|---|---|
-| 1 | 60 | 2.5 sec | 0 sec | 30 MP | M.DEF-based magic |
-| 2 | 80 | 2 sec | 0 sec | 25 MP | M.DEF-based magic |
-| 3 | 100 | 2 sec | 0 sec | 20 MP | M.DEF-based magic |
-| 4 | 120 | 2 sec | 0 sec | 15 MP | M.DEF-based magic |
-| 5 | 140 | 1.5 sec | 0 sec | 10 MP | M.DEF-based magic |
+| Lv | MP | Cast time | Cooldown | MP drain per second |
+|---|---|---|---|---|
+| 1 | 60 | 2.5 sec | 0 sec | 30 MP |
+| 2 | 80 | 2 sec | 0 sec | 25 MP |
+| 3 | 100 | 2 sec | 0 sec | 20 MP |
+| 4 | 120 | 2 sec | 0 sec | 15 MP |
+| 5 | 140 | 1.5 sec | 0 sec | 10 MP |
 
 **Job Lv 30 Force Bullet Active summon attack · Max Lv 5**
 
@@ -136,7 +128,7 @@ Temporarily prevents the target's elemental defense buffs and innate elemental d
 **Job Lv 35 Freak Blast Active magic attack · Max Lv 5**
 
 - Deals Neutral magical damage in a 5x5 area around the target.
-- If the caster has learned Energy Infect , the damage rate gains +70%.
+- If the caster has learned Energy Infect, the damage rate gains +70%.
 - On successful HP damage, it attempts to apply Silence, Poison, and Stone.
 - Mystic Silence, Mystic Poison, and Medusa increase the matching status chance by +12% per level normally, or +5% per level in PvP.
 
@@ -205,11 +197,11 @@ Temporarily prevents the target's elemental defense buffs and innate elemental d
 
 ### Weapons
 
-**Staff** 148 items **Book** 61 items
+**Staff** 142 items **Book** 57 items
 
 ### Armor
 
-**All armor for Force Master** 7,655 items
+**All armor for Force Master** 7,624 items
 
 ### Job outfits
 

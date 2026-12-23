@@ -46,10 +46,6 @@ Change jobs through the [Rebirth Quest](quest-reincarnation.md).
 - Allows equipping armor without matching the armor's job restriction, while still respecting race and gender restrictions.
 - This skill does not add a stat bonus by itself.
 
-| Lv | Effect |
-|---|---|
-| 1 | Ignore armor job restriction |
-
 **Job Lv 13 Hate Steal Active skill · Max Lv 5**
 
 - Moves the target monster's highest aggro value to the caster.
@@ -81,13 +77,13 @@ Change jobs through the [Rebirth Quest](quest-reincarnation.md).
 - When the stored damage reaches the level's charge limit, the buff ends, the caster's current cast is canceled, and the stored amount is released as fixed Neutral damage in a 5x5 area around the caster.
 - The skill itself has a 300-second reuse timer.
 
-| Lv | SP | Cast time | Cooldown | Duration | Charge limit | Release damage |
-|---|---|---|---|---|---|---|
-| 1 | 18 | 0.5 sec | 0 sec | 300 sec | 1,000 | Stored damage as fixed Neutral damage |
-| 2 | 28 | 0.5 sec | 0 sec | 300 sec | 3,000 | Stored damage as fixed Neutral damage |
-| 3 | 36 | 0.5 sec | 0 sec | 300 sec | 5,000 | Stored damage as fixed Neutral damage |
-| 4 | 42 | 0.5 sec | 0 sec | 300 sec | 7,000 | Stored damage as fixed Neutral damage |
-| 5 | 46 | 0.5 sec | 0 sec | 300 sec | 9,000 | Stored damage as fixed Neutral damage |
+| Lv | SP | Cast time | Cooldown | Duration | Charge limit |
+|---|---|---|---|---|---|
+| 1 | 18 | 0.5 sec | 0 sec | 300 sec | 1,000 |
+| 2 | 28 | 0.5 sec | 0 sec | 300 sec | 3,000 |
+| 3 | 36 | 0.5 sec | 0 sec | 300 sec | 5,000 |
+| 4 | 42 | 0.5 sec | 0 sec | 300 sec | 7,000 |
+| 5 | 46 | 0.5 sec | 0 sec | 300 sec | 9,000 |
 
 **Job Lv 25 Joker Arts Active physical attack · Max Lv 5**
 
@@ -182,11 +178,11 @@ Change jobs through the [Rebirth Quest](quest-reincarnation.md).
 
 ### Weapons
 
-**Other Weapon** 214 items **Hammer** 150 items **Shield** 103 items **Sword** 97 items **Short Sword** 43 items **Throwing** 13 items
+**Other Weapon** 214 items **Hammer** 144 items **Shield** 103 items **Sword** 97 items **Short Sword** 43 items **Throwing** 13 items
 
 ### Armor
 
-**All armor for Joker** 7,575 items
+**All armor for Joker** 7,544 items
 
 ### Job outfits
 

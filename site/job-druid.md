@@ -172,9 +172,9 @@ Increases physical and magical damage dealt to Undead-type targets.
 
 Allows the character to target and interact with transparent or hidden targets that would otherwise be ignored by targeting checks.
 
-| Lv | MP | Cast time | Cooldown | Effect |
-|---|---|---|---|---|
-| 1 | 30 | 1 sec | 0.5 sec | Reveal hidden/transparent targets for targeting |
+| Lv | MP | Cast time | Cooldown |
+|---|---|---|---|
+| 1 | 30 | 1 sec | 0.5 sec |
 
 **Job Lv 25 Holy Feather Active area buff · Max Lv 5**
 
@@ -335,11 +335,11 @@ Grants resistance flags against Confusion, Frozen, Stun, Poison, Silence, Sleep,
 
 ### Weapons
 
-**Other Weapon** 212 items **Staff** 147 items **Strings** 49 items
+**Other Weapon** 212 items **Staff** 141 items **Strings** 45 items
 
 ### Armor
 
-**All armor for Druid** 7,631 items
+**All armor for Druid** 7,600 items
 
 ### Job outfits
 

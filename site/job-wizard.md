@@ -35,9 +35,9 @@ Deals Neutral magical damage to one target.
 |---|---|---|---|---|
 | 1 | 10 | 0.8 sec | 1.2 sec | 140% |
 | 2 | 14 | 1.4 sec | 1.4 sec | 160% |
-| 3 | 18 | 2.0 sec | 1.6 sec | 180% |
+| 3 | 18 | 2 sec | 1.6 sec | 180% |
 | 4 | 22 | 2.6 sec | 1.8 sec | 200% |
-| 5 | 26 | 3.2 sec | 2.0 sec | 220% |
+| 5 | 26 | 3.2 sec | 2 sec | 220% |
 
 **Job Lv 3 Increase Maximum MP Passive · Max Lv 5**
 
@@ -89,7 +89,7 @@ Improves minimum ATK and S.HIT while using mace-compatible weapon types.
 
 | Lv | MP | Cast time | Cooldown | Area | Duration |
 |---|---|---|---|---|---|
-| 1 | 20 | 1.0 sec | 1.0 sec | 3x3 around caster | 1,800 sec |
+| 1 | 20 | 1 sec | 1 sec | 3x3 around caster | 1,800 sec |
 
 **Job Lv 14 Decoy Active · Max Lv 5**
 
@@ -98,11 +98,11 @@ Improves minimum ATK and S.HIT while using mace-compatible weapon types.
 
 | Lv | MP | Cast time | Cooldown | Duration |
 |---|---|---|---|---|
-| 1 | 5 | 2.0 sec | 1.0 sec | 10 sec |
-| 2 | 10 | 1.75 sec | 1.0 sec | 20 sec |
-| 3 | 15 | 1.5 sec | 1.0 sec | 30 sec |
-| 4 | 20 | 1.25 sec | 1.0 sec | 40 sec |
-| 5 | 25 | 1.0 sec | 1.0 sec | 50 sec |
+| 1 | 5 | 2 sec | 1 sec | 10 sec |
+| 2 | 10 | 1.75 sec | 1 sec | 20 sec |
+| 3 | 15 | 1.5 sec | 1 sec | 30 sec |
+| 4 | 20 | 1.25 sec | 1 sec | 40 sec |
+| 5 | 25 | 1 sec | 1 sec | 50 sec |
 
 **Job Lv 15 Energy Shock Active · Max Lv 5**
 
@@ -110,11 +110,11 @@ Deals Neutral magical damage to one target.
 
 | Lv | MP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|
-| 1 | 10 | 0 sec | 1.0 sec | 110% |
+| 1 | 10 | 0 sec | 1 sec | 110% |
 | 2 | 14 | 0 sec | 1.25 sec | 130% |
 | 3 | 18 | 0 sec | 1.5 sec | 150% |
 | 4 | 22 | 0 sec | 1.75 sec | 170% |
-| 5 | 26 | 0 sec | 2.0 sec | 190% |
+| 5 | 26 | 0 sec | 2 sec | 190% |
 
 **Job Lv 16 Mystic Silence Active · Max Lv 5**
 
@@ -123,11 +123,11 @@ Deals Neutral magical damage to one target.
 
 | Lv | MP | Cast time | Cooldown | Chance | Duration |
 |---|---|---|---|---|---|
-| 1 | 15 | 1.0 sec | 1.5 sec | 20% | 4.0 sec |
+| 1 | 15 | 1 sec | 1.5 sec | 20% | 4 sec |
 | 2 | 20 | 1.25 sec | 1.5 sec | 30% | 4.5 sec |
-| 3 | 25 | 1.5 sec | 1.5 sec | 40% | 5.0 sec |
+| 3 | 25 | 1.5 sec | 1.5 sec | 40% | 5 sec |
 | 4 | 30 | 1.75 sec | 1.5 sec | 50% | 5.5 sec |
-| 5 | 35 | 2.0 sec | 1.5 sec | 60% | 6.0 sec |
+| 5 | 35 | 2 sec | 1.5 sec | 60% | 6 sec |
 
 **Job Lv 18 Mystic Poison Active · Max Lv 5**
 
@@ -136,11 +136,11 @@ Deals Neutral magical damage to one target.
 
 | Lv | MP | Cast time | Cooldown | Chance | Duration |
 |---|---|---|---|---|---|
-| 1 | 12 | 1.0 sec | 1.5 sec | 20% | 4.0 sec |
+| 1 | 12 | 1 sec | 1.5 sec | 20% | 4 sec |
 | 2 | 16 | 1.25 sec | 1.5 sec | 30% | 4.5 sec |
-| 3 | 20 | 1.5 sec | 1.5 sec | 40% | 5.0 sec |
+| 3 | 20 | 1.5 sec | 1.5 sec | 40% | 5 sec |
 | 4 | 24 | 1.75 sec | 1.5 sec | 50% | 5.5 sec |
-| 5 | 28 | 2.0 sec | 1.5 sec | 60% | 6.0 sec |
+| 5 | 28 | 2 sec | 1.5 sec | 60% | 6 sec |
 
 **Job Lv 20 Energy Spear Active · Max Lv 5**
 
@@ -148,11 +148,11 @@ Deals Neutral magical damage to one target.
 
 | Lv | MP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|
-| 1 | 12 | 2.0 sec | 0 sec | 160% |
-| 2 | 16 | 3.0 sec | 0 sec | 200% |
-| 3 | 20 | 4.0 sec | 0 sec | 240% |
-| 4 | 24 | 5.0 sec | 0 sec | 280% |
-| 5 | 28 | 6.0 sec | 0 sec | 320% |
+| 1 | 12 | 2 sec | 0 sec | 160% |
+| 2 | 16 | 3 sec | 0 sec | 200% |
+| 3 | 20 | 4 sec | 0 sec | 240% |
+| 4 | 24 | 5 sec | 0 sec | 280% |
+| 5 | 28 | 6 sec | 0 sec | 320% |
 
 **Job Lv 21 Increase Mace Accuracy Passive · Max Lv 5**
 
@@ -174,7 +174,7 @@ Deals Neutral magical damage to one target.
 
 | Lv | MP | Cast time | Cooldown | Area | Duration |
 |---|---|---|---|---|---|
-| 1 | 20 | 1.0 sec | 1.0 sec | 3x3 around caster | 1,800 sec |
+| 1 | 20 | 1 sec | 1 sec | 3x3 around caster | 1,800 sec |
 
 **Job Lv 23 Medusa Eyes Active · Max Lv 5**
 
@@ -183,11 +183,11 @@ Deals Neutral magical damage to one target.
 
 | Lv | MP | Cast time | Cooldown | Chance | Duration |
 |---|---|---|---|---|---|
-| 1 | 16 | 1.0 sec | 1.5 sec | 20% | 4.0 sec |
+| 1 | 16 | 1 sec | 1.5 sec | 20% | 4 sec |
 | 2 | 22 | 1.25 sec | 1.5 sec | 30% | 4.5 sec |
-| 3 | 28 | 1.5 sec | 1.5 sec | 40% | 5.0 sec |
+| 3 | 28 | 1.5 sec | 1.5 sec | 40% | 5 sec |
 | 4 | 34 | 1.75 sec | 1.5 sec | 50% | 5.5 sec |
-| 5 | 40 | 2.0 sec | 1.5 sec | 60% | 6.0 sec |
+| 5 | 40 | 2 sec | 1.5 sec | 60% | 6 sec |
 
 **Job Lv 24 Energy Shield Active (support) · Max Lv 5**
 
@@ -195,11 +195,11 @@ Raises percentage DEF and additive DEF for 15 minutes.
 
 | Lv | MP | Cast time | Cooldown | DEF | Additive DEF | Duration |
 |---|---|---|---|---|---|---|
-| 1 | 23 | 1.0 sec | 5.0 sec | +3% | +5 | 900 sec |
-| 2 | 26 | 1.0 sec | 4.5 sec | +3% | +10 | 900 sec |
-| 3 | 29 | 1.0 sec | 4.0 sec | +6% | +10 | 900 sec |
-| 4 | 32 | 1.0 sec | 3.5 sec | +6% | +15 | 900 sec |
-| 5 | 35 | 1.0 sec | 3.0 sec | +9% | +15 | 900 sec |
+| 1 | 23 | 1 sec | 5 sec | +3% | +5 | 900 sec |
+| 2 | 26 | 1 sec | 4.5 sec | +3% | +10 | 900 sec |
+| 3 | 29 | 1 sec | 4 sec | +6% | +10 | 900 sec |
+| 4 | 32 | 1 sec | 3.5 sec | +6% | +15 | 900 sec |
+| 5 | 35 | 1 sec | 3 sec | +9% | +15 | 900 sec |
 
 **Job Lv 25 Sword Waltz Active · Max Lv 3**
 
@@ -207,9 +207,9 @@ Deals Neutral magical damage that is checked against the target's DEF.
 
 | Lv | MP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|
-| 1 | 25 | 2.0 sec | 1.0 sec | 200% |
-| 2 | 45 | 4.0 sec | 1.0 sec | 300% |
-| 3 | 65 | 6.0 sec | 1.0 sec | 400% |
+| 1 | 25 | 2 sec | 1 sec | 200% |
+| 2 | 45 | 4 sec | 1 sec | 300% |
+| 3 | 65 | 6 sec | 1 sec | 400% |
 
 **Job Lv 28 Magic Shield Active (support) · Max Lv 5**
 
@@ -217,11 +217,11 @@ Raises percentage M.DEF and additive M.DEF for 15 minutes.
 
 | Lv | MP | Cast time | Cooldown | M.DEF | Additive M.DEF | Duration |
 |---|---|---|---|---|---|---|
-| 1 | 23 | 1.0 sec | 5.0 sec | +4% | +5 | 900 sec |
-| 2 | 26 | 1.0 sec | 4.5 sec | +8% | +10 | 900 sec |
-| 3 | 29 | 1.0 sec | 4.0 sec | +12% | +10 | 900 sec |
-| 4 | 32 | 1.0 sec | 3.5 sec | +16% | +15 | 900 sec |
-| 5 | 35 | 1.0 sec | 3.0 sec | +20% | +15 | 900 sec |
+| 1 | 23 | 1 sec | 5 sec | +4% | +5 | 900 sec |
+| 2 | 26 | 1 sec | 4.5 sec | +8% | +10 | 900 sec |
+| 3 | 29 | 1 sec | 4 sec | +12% | +10 | 900 sec |
+| 4 | 32 | 1 sec | 3.5 sec | +16% | +15 | 900 sec |
+| 5 | 35 | 1 sec | 3 sec | +20% | +15 | 900 sec |
 
 **Job Lv 30 Aqua Lung Active · Max Lv 1**
 
@@ -230,7 +230,7 @@ Raises percentage M.DEF and additive M.DEF for 15 minutes.
 
 | Lv | MP | Cast time | Cooldown | Area | Duration |
 |---|---|---|---|---|---|
-| 1 | 20 | 1.0 sec | 1.0 sec | 3x3 around caster | 1,800 sec |
+| 1 | 20 | 1 sec | 1 sec | 3x3 around caster | 1,800 sec |
 
 **Job Lv 32 Soul Perfection Active · Max Lv 5**
 
@@ -240,11 +240,11 @@ Raises percentage M.DEF and additive M.DEF for 15 minutes.
 
 | Lv | MP | Cast time | Cooldown | Wall duration |
 |---|---|---|---|---|
-| 1 | 12 | 3.0 sec | 2.5 sec | 10 sec |
+| 1 | 12 | 3 sec | 2.5 sec | 10 sec |
 | 2 | 16 | 2.5 sec | 2.25 sec | 13 sec |
-| 3 | 20 | 2.0 sec | 2.0 sec | 15 sec |
+| 3 | 20 | 2 sec | 2 sec | 15 sec |
 | 4 | 24 | 1.5 sec | 1.75 sec | 18 sec |
-| 5 | 28 | 1.0 sec | 1.5 sec | 20 sec |
+| 5 | 28 | 1 sec | 1.5 sec | 20 sec |
 
 **Job Lv 40 Energy Blast Active · Max Lv 5**
 
@@ -253,11 +253,11 @@ Raises percentage M.DEF and additive M.DEF for 15 minutes.
 
 | Lv | MP | Cast time | Cooldown | Total damage rate before split |
 |---|---|---|---|---|
-| 1 | 10 | 1.0 sec | 1.0 sec | 190% Neutral |
+| 1 | 10 | 1 sec | 1 sec | 190% Neutral |
 | 2 | 17 | 1.5 sec | 1.25 sec | 260% Neutral |
-| 3 | 24 | 2.0 sec | 1.5 sec | 330% Neutral |
+| 3 | 24 | 2 sec | 1.5 sec | 330% Neutral |
 | 4 | 31 | 2.5 sec | 1.75 sec | 400% Neutral |
-| 5 | 38 | 3.0 sec | 2.0 sec | 470% Neutral |
+| 5 | 38 | 3 sec | 2 sec | 470% Neutral |
 
 **Job Lv 50 Magic Ball Active · Max Lv 5**
 
@@ -266,21 +266,21 @@ Raises percentage M.DEF and additive M.DEF for 15 minutes.
 
 | Lv | MP | Cast time | Cooldown | Damage rate | Knockback |
 |---|---|---|---|---|---|
-| 1 | 28 | 1.6 sec | 1.0 sec | 190% | 5 cells |
-| 2 | 31 | 1.8 sec | 1.0 sec | 135% | 2 cells |
-| 3 | 34 | 2.0 sec | 1.0 sec | 185% | 2 cells |
-| 4 | 37 | 2.2 sec | 1.0 sec | 145% | 1 cells |
-| 5 | 40 | 2.4 sec | 1.0 sec | 215% | 1 cells |
+| 1 | 28 | 1.6 sec | 1 sec | 190% | 5 cells |
+| 2 | 31 | 1.8 sec | 1 sec | 135% | 2 cells |
+| 3 | 34 | 2 sec | 1 sec | 185% | 2 cells |
+| 4 | 37 | 2.2 sec | 1 sec | 145% | 1 cells |
+| 5 | 40 | 2.4 sec | 1 sec | 215% | 1 cells |
 
 ## Equipment
 
 ### Weapons
 
-**Other Weapon** 213 items **Staff** 147 items **Book** 60 items
+**Other Weapon** 213 items **Staff** 141 items **Book** 56 items
 
 ### Armor
 
-**All armor for Wizard** 7,587 items
+**All armor for Wizard** 7,556 items
 
 ### Job outfits
 

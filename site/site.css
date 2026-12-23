@@ -2320,7 +2320,8 @@ details.mview-wrap > summary:focus-visible { outline: 3px solid var(--primary); 
 .copybtn .i { width: 18px; height: 18px; fill: currentColor; }
 .copybtn.done { color: var(--primary); }
 /* Chat Commands: every table on the page shares one width and the same first column */
-table.cmds { width: min(100%, 640px); table-layout: fixed; }
+table.cmds { width: 100%; table-layout: fixed; }
+.tablewrap:has(> table.cmds) { max-width: 640px; }
 table.cmds th:first-child, table.cmds td:first-child { width: 280px; }
 /* Maps: an indoor room's name above its NPC lines in the NPCs column */
 .lf-sech.lf-floorh { margin: 8px 0 6px 12px; font-size: var(--fs-16); font-weight: 600; color: var(--on-surface-variant); }

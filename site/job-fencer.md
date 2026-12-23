@@ -36,11 +36,11 @@ A basic weapon attack that deals stab damage.
 
 | Lv | SP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|
-| 1 | 3 | 1.0 sec | 1.0 sec | 130% |
-| 2 | 4 | 1.0 sec | 1.0 sec | 150% |
-| 3 | 5 | 1.0 sec | 1.0 sec | 170% |
-| 4 | 6 | 1.0 sec | 1.0 sec | 190% |
-| 5 | 7 | 1.0 sec | 1.0 sec | 210% |
+| 1 | 3 | 1 sec | 1 sec | 130% |
+| 2 | 4 | 1 sec | 1 sec | 150% |
+| 3 | 5 | 1 sec | 1 sec | 170% |
+| 4 | 6 | 1 sec | 1 sec | 190% |
+| 5 | 7 | 1 sec | 1 sec | 210% |
 
 **Job Lv 2 Increase Maximum HP Passive · Max Lv 5**
 
@@ -150,7 +150,7 @@ A basic single-target blow attack.
 | 2 | 5 | 1.3 sec | 0 sec | 170% |
 | 3 | 6 | 1.2 sec | 0 sec | 200% |
 | 4 | 7 | 1.1 sec | 0 sec | 230% |
-| 5 | 8 | 1.0 sec | 0 sec | 260% |
+| 5 | 8 | 1 sec | 0 sec | 260% |
 
 **Job Lv 12 Concentration Active self-buff · Max Lv 5**
 
@@ -158,11 +158,11 @@ Increases S.HIT.
 
 | Lv | MP | SP | Cast time | Cooldown | S.HIT |
 |---|---|---|---|---|---|
-| 1 | 3 | 3 | 1.0 sec | 1.0 sec | +6 |
-| 2 | 3 | 6 | 1.0 sec | 1.0 sec | +12 |
-| 3 | 3 | 9 | 1.0 sec | 1.0 sec | +18 |
-| 4 | 3 | 12 | 1.0 sec | 1.0 sec | +24 |
-| 5 | 3 | 15 | 1.0 sec | 1.0 sec | +30 |
+| 1 | 3 | 3 | 1 sec | 1 sec | +6 |
+| 2 | 3 | 6 | 1 sec | 1 sec | +12 |
+| 3 | 3 | 9 | 1 sec | 1 sec | +18 |
+| 4 | 3 | 12 | 1 sec | 1 sec | +24 |
+| 5 | 3 | 15 | 1 sec | 1 sec | +30 |
 
 **Job Lv 14 High Guard Active self-buff · Max Lv 5**
 
@@ -170,11 +170,11 @@ Raises DEF, bonus DEF, MDEF, and bonus MDEF for a duration that becomes shorter 
 
 | Lv | MP | SP | Cast time | Cooldown | Duration | DEF | Additive DEF | MDEF | Additive M.DEF |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 3 | 5 | 1.0 sec | 1.0 sec | 260 sec | +5% | +10 | +4% | +9 |
-| 2 | 3 | 8 | 1.0 sec | 1.0 sec | 240 sec | +5% | +12 | +4% | +11 |
-| 3 | 3 | 11 | 1.0 sec | 1.0 sec | 220 sec | +8% | +14 | +7% | +13 |
-| 4 | 3 | 14 | 1.0 sec | 1.0 sec | 200 sec | +8% | +16 | +7% | +15 |
-| 5 | 3 | 17 | 1.0 sec | 1.0 sec | 180 sec | +11% | +18 | +10% | +17 |
+| 1 | 3 | 5 | 1 sec | 1 sec | 260 sec | +5% | +10 | +4% | +9 |
+| 2 | 3 | 8 | 1 sec | 1 sec | 240 sec | +5% | +12 | +4% | +11 |
+| 3 | 3 | 11 | 1 sec | 1 sec | 220 sec | +8% | +14 | +7% | +13 |
+| 4 | 3 | 14 | 1 sec | 1 sec | 200 sec | +8% | +16 | +7% | +15 |
+| 5 | 3 | 17 | 1 sec | 1 sec | 180 sec | +11% | +18 | +10% | +17 |
 
 **Job Lv 15 Charge Active physical attack · Max Lv 5**
 
@@ -182,9 +182,9 @@ Deals blow damage and knocks the target backward.
 
 | Lv | SP | Cast time | Cooldown | Damage rate | Knockback |
 |---|---|---|---|---|---|
-| 1 | 5 | 1.0 sec | 1.0 sec | 130% | 2 cells |
-| 2 | 5 | 1.0 sec | 1.0 sec | 160% | 2 cells |
-| 3 | 10 | 1.0 sec | 1.0 sec | 190% | 3 cells |
+| 1 | 5 | 1 sec | 1 sec | 130% | 2 cells |
+| 2 | 5 | 1 sec | 1 sec | 160% | 2 cells |
+| 3 | 10 | 1 sec | 1 sec | 190% | 3 cells |
 | 4 | 10 | 0.5 sec | 0.5 sec | 220% | 3 cells |
 | 5 | 15 | 0.5 sec | 0.5 sec | 250% | 4 cells |
 
@@ -195,11 +195,11 @@ Deals blow damage and knocks the target backward.
 
 | Lv | SP | Cast time | Cooldown | Duration | Avoid chance |
 |---|---|---|---|---|---|
-| 1 | 9 | 1.0 sec | 0.5 sec | 9 sec | 30% |
-| 2 | 13 | 1.0 sec | 0.5 sec | 13 sec | 30% |
-| 3 | 17 | 1.0 sec | 0.5 sec | 17 sec | 30% |
-| 4 | 21 | 1.0 sec | 0.5 sec | 21 sec | 30% |
-| 5 | 25 | 1.0 sec | 0.5 sec | 25 sec | 30% |
+| 1 | 9 | 1 sec | 0.5 sec | 9 sec | 30% |
+| 2 | 13 | 1 sec | 0.5 sec | 13 sec | 30% |
+| 3 | 17 | 1 sec | 0.5 sec | 17 sec | 30% |
+| 4 | 21 | 1 sec | 0.5 sec | 21 sec | 30% |
+| 5 | 25 | 1 sec | 0.5 sec | 25 sec | 30% |
 
 **Job Lv 18 Counterattack Active self-buff · Max Lv 5**
 
@@ -223,10 +223,10 @@ Deals blow damage and knocks the target backward.
 
 | Lv | SP | Cast time | Cooldown | Stiffness duration |
 |---|---|---|---|---|
-| 1 | 3 | 1.0 sec | 1.5 sec | 6 sec |
-| 2 | 6 | 0.9 sec | 2.0 sec | 7 sec |
+| 1 | 3 | 1 sec | 1.5 sec | 6 sec |
+| 2 | 6 | 0.9 sec | 2 sec | 7 sec |
 | 3 | 12 | 0.8 sec | 2.5 sec | 8 sec |
-| 4 | 21 | 0.7 sec | 3.0 sec | 9 sec |
+| 4 | 21 | 0.7 sec | 3 sec | 9 sec |
 | 5 | 33 | 0.5 sec | 3.5 sec | 10 sec |
 
 **Job Lv 21 Increase Spear Accuracy Passive · Max Lv 5**
@@ -262,11 +262,11 @@ Deals 150% blow damage and may apply Confusion.
 
 | Lv | MP | SP | Cast time | Cooldown | Confusion chance | Duration |
 |---|---|---|---|---|---|---|
-| 1 | 2 | 3 | 0.5 sec | 1.0 sec | 3% | 2 sec |
-| 2 | 2 | 3 | 0.75 sec | 1.0 sec | 6% | 3 sec |
-| 3 | 3 | 5 | 1.0 sec | 1.0 sec | 9% | 4 sec |
-| 4 | 3 | 5 | 1.25 sec | 1.0 sec | 12% | 5 sec |
-| 5 | 4 | 7 | 1.5 sec | 1.0 sec | 15% | 6 sec |
+| 1 | 2 | 3 | 0.5 sec | 1 sec | 3% | 2 sec |
+| 2 | 2 | 3 | 0.75 sec | 1 sec | 6% | 3 sec |
+| 3 | 3 | 5 | 1 sec | 1 sec | 9% | 4 sec |
+| 4 | 3 | 5 | 1.25 sec | 1 sec | 12% | 5 sec |
+| 5 | 4 | 7 | 1.5 sec | 1 sec | 15% | 6 sec |
 
 **Job Lv 24 Wrist Blow Active physical attack · Max Lv 5**
 
@@ -274,11 +274,11 @@ Deals 150% blow damage and may apply Stun.
 
 | Lv | MP | SP | Cast time | Cooldown | Stun chance | Duration |
 |---|---|---|---|---|---|---|
-| 1 | 2 | 3 | 0.5 sec | 1.0 sec | 5% | 2 sec |
-| 2 | 2 | 3 | 0.75 sec | 1.0 sec | 10% | 3 sec |
-| 3 | 3 | 5 | 1.0 sec | 1.0 sec | 15% | 4 sec |
-| 4 | 3 | 5 | 1.25 sec | 1.0 sec | 20% | 5 sec |
-| 5 | 4 | 7 | 1.5 sec | 1.0 sec | 25% | 6 sec |
+| 1 | 2 | 3 | 0.5 sec | 1 sec | 5% | 2 sec |
+| 2 | 2 | 3 | 0.75 sec | 1 sec | 10% | 3 sec |
+| 3 | 3 | 5 | 1 sec | 1 sec | 15% | 4 sec |
+| 4 | 3 | 5 | 1.25 sec | 1 sec | 20% | 5 sec |
+| 5 | 4 | 7 | 1.5 sec | 1 sec | 25% | 6 sec |
 
 **Job Lv 26 Leg Blow Active physical attack · Max Lv 5**
 
@@ -286,11 +286,11 @@ Deals 150% blow damage and may apply Slow.
 
 | Lv | MP | SP | Cast time | Cooldown | Slow chance | Duration |
 |---|---|---|---|---|---|---|
-| 1 | 2 | 3 | 0.5 sec | 1.0 sec | 5% | 2 sec |
-| 2 | 2 | 3 | 0.75 sec | 1.0 sec | 10% | 3 sec |
-| 3 | 3 | 5 | 1.0 sec | 1.0 sec | 15% | 4 sec |
-| 4 | 3 | 5 | 1.25 sec | 1.0 sec | 20% | 5 sec |
-| 5 | 4 | 7 | 1.5 sec | 1.0 sec | 25% | 6 sec |
+| 1 | 2 | 3 | 0.5 sec | 1 sec | 5% | 2 sec |
+| 2 | 2 | 3 | 0.75 sec | 1 sec | 10% | 3 sec |
+| 3 | 3 | 5 | 1 sec | 1 sec | 15% | 4 sec |
+| 4 | 3 | 5 | 1.25 sec | 1 sec | 20% | 5 sec |
+| 5 | 4 | 7 | 1.5 sec | 1 sec | 25% | 6 sec |
 
 **Job Lv 28 Banishing Blow Active physical attack · Max Lv 5**
 
@@ -298,11 +298,11 @@ Deals blow damage and knocks the target back 2 cells if damage is dealt.
 
 | Lv | SP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|
-| 1 | 5 | 1.4 sec | 1.0 sec | 150% |
-| 2 | 5 | 1.3 sec | 1.0 sec | 180% |
+| 1 | 5 | 1.4 sec | 1 sec | 150% |
+| 2 | 5 | 1.3 sec | 1 sec | 180% |
 | 3 | 7 | 1.2 sec | 0.9 sec | 210% |
 | 4 | 7 | 1.1 sec | 0.9 sec | 240% |
-| 5 | 9 | 1.0 sec | 0.8 sec | 270% |
+| 5 | 9 | 1 sec | 0.8 sec | 270% |
 
 **Job Lv 30 Furious Charge Active physical attack · Max Lv 5**
 
@@ -311,11 +311,11 @@ Deals blow damage and knocks the target back 2 cells if damage is dealt.
 
 | Lv | SP | Cast time | Cooldown | Normal damage | Wall-hit damage |
 |---|---|---|---|---|---|
-| 1 | 8 | 2.0 sec | 1.0 sec | 160% | 310% |
-| 2 | 12 | 2.25 sec | 1.0 sec | 210% | 375% |
-| 3 | 16 | 2.5 sec | 1.0 sec | 260% | 440% |
-| 4 | 20 | 2.75 sec | 1.0 sec | 310% | 505% |
-| 5 | 24 | 3.0 sec | 1.0 sec | 360% | 570% |
+| 1 | 8 | 2 sec | 1 sec | 160% | 310% |
+| 2 | 12 | 2.25 sec | 1 sec | 210% | 375% |
+| 3 | 16 | 2.5 sec | 1 sec | 260% | 440% |
+| 4 | 20 | 2.75 sec | 1 sec | 310% | 505% |
+| 5 | 24 | 3 sec | 1 sec | 360% | 570% |
 
 **Job Lv 32 Spear Delay Cancel Active self-buff · Max Lv 3**
 
@@ -323,9 +323,9 @@ Removes existing delay cancel effects, then applies Spear Delay Cancel.
 
 | Lv | SP | Cast time | Cooldown | ASPD skill percentage bonus |
 |---|---|---|---|---|
-| 1 | 18 | Instant | 1.0 sec | +50% |
-| 2 | 27 | Instant | 1.0 sec | +75% |
-| 3 | 36 | Instant | 1.0 sec | +100% |
+| 1 | 18 | Instant | 1 sec | +50% |
+| 2 | 27 | Instant | 1 sec | +75% |
+| 3 | 36 | Instant | 1 sec | +100% |
 
 **Job Lv 34 Increase Defense Passive · Max Lv 5**
 
@@ -359,21 +359,21 @@ Reduces incoming stab-type attack damage for a short duration.
 
 | Lv | SP | Cast time | Cooldown | Duration | Stab damage reduction |
 |---|---|---|---|---|---|
-| 1 | 8 | 1.0 sec | 1.0 sec | 10 sec | 25% |
-| 2 | 10 | 1.0 sec | 1.0 sec | 12.5 sec | 30% |
-| 3 | 12 | 1.0 sec | 1.0 sec | 15 sec | 35% |
-| 4 | 15 | 1.0 sec | 1.0 sec | 17.5 sec | 40% |
-| 5 | 18 | 1.0 sec | 1.0 sec | 20 sec | 45% |
+| 1 | 8 | 1 sec | 1 sec | 10 sec | 25% |
+| 2 | 10 | 1 sec | 1 sec | 12.5 sec | 30% |
+| 3 | 12 | 1 sec | 1 sec | 15 sec | 35% |
+| 4 | 15 | 1 sec | 1 sec | 17.5 sec | 40% |
+| 5 | 18 | 1 sec | 1 sec | 20 sec | 45% |
 
 ## Equipment
 
 ### Weapons
 
-**Other Weapon** 213 items **Hammer** 169 items **Shield** 140 items **Sword** 135 items **Spear** 111 items **Short Sword** 89 items **Rapier** 32 items
+**Other Weapon** 213 items **Hammer** 163 items **Shield** 140 items **Sword** 135 items **Spear** 106 items **Short Sword** 84 items **Rapier** 32 items
 
 ### Armor
 
-**All armor for Fencer** 7,564 items
+**All armor for Fencer** 7,533 items
 
 ### Job outfits
 

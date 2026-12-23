@@ -242,11 +242,11 @@ Opens the Staff Crafting synthesis interface for the selected skill level.
 - The possession target's next attack becomes a critical hit, then the buff is consumed.
 - Critical Encouragement cancels Battle Encouragement and Defense Encouragement on the same target.
 
-| Lv | MP | SP | Cast time | Cooldown | Duration | Effect |
-|---|---|---|---|---|---|---|
-| 1 | 2 | 2 | 2 sec | 0.5 sec | 30 sec | Next attack is critical |
-| 2 | 5 | 5 | 1.5 sec | 0.5 sec | 30 sec | Next attack is critical |
-| 3 | 10 | 10 | 1 sec | 0.5 sec | 30 sec | Next attack is critical |
+| Lv | MP | SP | Cast time | Cooldown | Duration |
+|---|---|---|---|---|---|
+| 1 | 2 | 2 | 2 sec | 0.5 sec | 30 sec |
+| 2 | 5 | 5 | 1.5 sec | 0.5 sec | 30 sec |
+| 3 | 10 | 10 | 1 sec | 0.5 sec | 30 sec |
 
 **Job Lv 30 Blacksmith Spirit Passive · Max Lv 1**
 
@@ -361,11 +361,11 @@ Increases the caster's final physical damage while active.
 
 ### Weapons
 
-**Other Weapon** 212 items **Hammer** 181 items **Axe** 122 items
+**Other Weapon** 212 items **Hammer** 175 items **Axe** 122 items
 
 ### Armor
 
-**All armor for Blacksmith** 7,622 items
+**All armor for Blacksmith** 7,591 items
 
 ### Job outfits
 

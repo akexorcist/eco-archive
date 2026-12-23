@@ -143,7 +143,7 @@ A basic single-target blow attack.
 | 2 | 5 | 1.3 sec | 0 sec | 170% |
 | 3 | 6 | 1.2 sec | 0 sec | 200% |
 | 4 | 7 | 1.1 sec | 0 sec | 230% |
-| 5 | 8 | 1.0 sec | 0 sec | 260% |
+| 5 | 8 | 1 sec | 0 sec | 260% |
 
 **Job Lv 12 Bird Knowledge Passive · Max Lv 1**
 
@@ -249,11 +249,11 @@ Deals blow damage and knocks the target back 2 cells if damage is dealt.
 
 | Lv | SP | Cast time | Cooldown | Damage rate |
 |---|---|---|---|---|
-| 1 | 5 | 1.4 sec | 1.0 sec | 150% |
-| 2 | 5 | 1.3 sec | 1.0 sec | 180% |
+| 1 | 5 | 1.4 sec | 1 sec | 150% |
+| 2 | 5 | 1.3 sec | 1 sec | 180% |
 | 3 | 7 | 1.2 sec | 0.9 sec | 210% |
 | 4 | 7 | 1.1 sec | 0.9 sec | 240% |
-| 5 | 9 | 1.0 sec | 0.8 sec | 270% |
+| 5 | 9 | 1 sec | 0.8 sec | 270% |
 
 **Job Lv 30 Treasure Chest Knowledge Passive · Max Lv 1**
 
@@ -311,11 +311,11 @@ Opens treasure boxes and timber boxes in the character's inventory, then rolls t
 
 ### Weapons
 
-**Hammer** 169 items **Shield** 99 items **Short Sword** 89 items **Throwing** 23 items
+**Hammer** 163 items **Shield** 99 items **Short Sword** 84 items **Throwing** 23 items
 
 ### Armor
 
-**All armor for Ranger** 7,571 items
+**All armor for Ranger** 7,540 items
 
 ### Job outfits
 

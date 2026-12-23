@@ -57,7 +57,7 @@ Switch from your Expert job through [Job Switching](job-switching.md).
 
 **Job Lv 9 Increase Summon HP Passive · Max Lv 3**
 
-- Increases the maximum HP of monsters created by Undead Summon .
+- Increases the maximum HP of monsters created by Undead Summon.
 - The bonus is applied when the summon is created.
 
 | Lv | Summon Max HP bonus |
@@ -68,7 +68,7 @@ Switch from your Expert job through [Job Switching](job-switching.md).
 
 **Job Lv 11 Increase Summon's Magic Passive · Max Lv 3**
 
-- Improves the magic stats of monsters created by Undead Summon .
+- Improves the magic stats of monsters created by Undead Summon.
 - The bonus is applied when the summon is created.
 
 | Lv | Min/Max M.ATK bonus | M.DEF | Additive M.DEF |
@@ -79,7 +79,7 @@ Switch from your Expert job through [Job Switching](job-switching.md).
 
 **Job Lv 13 Increase Summon's Physical Passive · Max Lv 3**
 
-- Improves the physical attack stats of monsters created by Undead Summon .
+- Improves the physical attack stats of monsters created by Undead Summon.
 - The summon also receives an ASPD bonus based on the level of Undead Summon used.
 
 | Lv | Min/Max ATK bonus |
@@ -213,9 +213,9 @@ Increases physical damage dealt to targets that currently have an abnormal statu
 
 | Lv | MP | Cast time | Cooldown | Damage rate | Flare chance | Flare damage per tick |
 |---|---|---|---|---|---|---|
-| 1 | 25 | 1 sec | 1 sec | 500% | 15% | 0.9% Max HP, cap 300 |
-| 2 | 36 | 1.3 sec | 1 sec | 650% | 25% | 1.2% Max HP, cap 300 |
-| 3 | 45 | 1.6 sec | 1 sec | 800% | 35% | 1.5% Max HP, cap 300 |
+| 1 | 18 | 1 sec | 1 sec | 500% | 15% | 0.9% Max HP, cap 300 |
+| 2 | 22 | 1.3 sec | 1 sec | 650% | 25% | 1.2% Max HP, cap 300 |
+| 3 | 26 | 1.6 sec | 1 sec | 800% | 35% | 1.5% Max HP, cap 300 |
 
 **Job Lv 35 Terror Active · Max Lv 5**
 
@@ -244,7 +244,7 @@ Increases physical damage dealt to targets that currently have an abnormal statu
 | 2 | 25 | 4.5 sec | 0.5 sec | 30 sec | +40% |
 | 3 | 30 | 5 sec | 0.5 sec | 40 sec | +60% |
 | 4 | 35 | 5.5 sec | 0.5 sec | 50 sec | +80% |
-| 5 | 40 | 6 sec | 0.5 sec | 60 sec | +100% |
+| 5 | 40 | 6 sec | 0.5 sec | 60 sec | +95% |
 
 **Job Lv 42 Evaporate Active skill · Max Lv 5**
 
@@ -291,11 +291,11 @@ Increases physical damage dealt to targets that currently have an abnormal statu
 
 ### Weapons
 
-**Other Weapon** 212 items **Hammer** 149 items **Staff** 147 items **Shield** 114 items **Short Sword** 89 items
+**Other Weapon** 212 items **Hammer** 143 items **Staff** 141 items **Shield** 114 items **Short Sword** 84 items
 
 ### Armor
 
-**All armor for Necromancer** 7,632 items
+**All armor for Necromancer** 7,601 items
 
 ### Job outfits
 

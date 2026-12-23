@@ -135,16 +135,18 @@ Consumes 1 [Poison Needdle](crafting.html#item:10038102), deals physical damage,
 | 4 | 7 | 1 sec | 0.5 sec | 100% | 45% | 10 sec |
 | 5 | 8 | 1 sec | 0.5 sec | 100% | 50% | 10 sec |
 
-**Job Lv 13 Intoxicative Defense Active self-buff · Max Lv 3**
+**Job Lv 13 Intoxicative Defense Active self-buff · Max Lv 5**
 
 - Consumes 1 [Assassin Potion](shops.html#npc:11000017) and increases DEF and Additive DEF.
-- Without Increase Poison Chance , the caster may also be Poisoned for 7 seconds; with Increase Poison Chance learned, the buff lasts longer, gains extra DEF scaling, and the self-Poison chance becomes 0%.
+- Without Increase Poison Chance, the caster may also be Poisoned for 7 seconds; with Increase Poison Chance learned, the buff lasts longer, gains extra DEF scaling, and the self-Poison chance becomes 0%.
 
 | Lv | SP | Cast time | Cooldown | Duration | DEF scaling | Additive DEF | Self-Poison chance |
 |---|---|---|---|---|---|---|---|
-| 1 | 6 | 0 sec | 0 sec | 150 sec | 4% of base DEF | +10 | 30% |
-| 2 | 10 | 0 sec | 0 sec | 150 sec | 7% of base DEF | +12 | 35% |
-| 3 | 14 | 0 sec | 0 sec | 150 sec | 10% of base DEF | +14 | 40% |
+| 1 | 4 | 0 sec | 0 sec | 150 sec | 4% of base DEF | +10 | 30% |
+| 2 | 5 | 0 sec | 0 sec | 150 sec | 7% of base DEF | +12 | 35% |
+| 3 | 6 | 0 sec | 0 sec | 150 sec | 10% of base DEF | +14 | 40% |
+| 4 | 7 | 0 sec | 0 sec | 150 sec | 13% of base DEF | +16 |  |
+| 5 | 8 | 0 sec | 0 sec | 150 sec | 16% of base DEF | +18 |  |
 
 **Job Lv 15 Increase Poison Resistance Passive · Max Lv 5**
 
@@ -167,7 +169,7 @@ Improves L.HIT while using a throwing weapon or card.
 | 1 | +4 |
 | 2 | +8 |
 | 3 | +12 |
-| 4 | +16 |
+| 4 | +17 |
 | 5 | +20 |
 
 **Job Lv 18 Utsusemi Skin Shed Active movement buff · Max Lv 5**
@@ -175,13 +177,13 @@ Improves L.HIT while using a throwing weapon or card.
 - Marks a ground position for 5 seconds.
 - When the caster is hit while the mark is active, the hit is negated, the caster blinks to the marked position, the buff ends, and this skill receives a 9 second cooldown.
 
-| Lv | MP | Cast time | Cooldown | Buff duration | Blink trigger |
-|---|---|---|---|---|---|
-| 1 | 20 | 0 sec | 0 sec | 5 sec | On hit |
-| 2 | 24 | 0 sec | 0 sec | 5 sec | On hit |
-| 3 | 28 | 0 sec | 0 sec | 5 sec | On hit |
-| 4 | 32 | 0 sec | 0 sec | 5 sec | On hit |
-| 5 | 36 | 0 sec | 0 sec | 5 sec | On hit |
+| Lv | MP | Cast time | Cooldown | Buff duration |
+|---|---|---|---|---|
+| 1 | 20 | 0 sec | 0 sec | 5 sec |
+| 2 | 24 | 0 sec | 0 sec | 5 sec |
+| 3 | 28 | 0 sec | 0 sec | 5 sec |
+| 4 | 32 | 0 sec | 0 sec | 5 sec |
+| 5 | 36 | 0 sec | 0 sec | 5 sec |
 
 **Job Lv 20 Cloaking Active self-buff · Max Lv 3**
 
@@ -208,16 +210,18 @@ Deals physical damage; applies Stiffness.
 | 4 | 14 | 0 sec | 5 sec | 110% (350% from behind) |
 | 5 | 16 | 0 sec | 6 sec | 110% (400% from behind) |
 
-**Job Lv 23 Intoxicative Onslaught Active self-buff · Max Lv 3**
+**Job Lv 23 Intoxicative Onslaught Active self-buff · Max Lv 5**
 
 - Consumes 1 [Assassin Potion](shops.html#npc:11000017), increases minimum and maximum ATK from the caster's base ATK, and may Poison the caster for 7 seconds.
 - If Increase Poison Chance is learned, the buff lasts longer, gains extra ATK scaling, and the Poison chance becomes 0%.
 
-| Lv | SP | Cast time | Cooldown | Duration | Min/Max ATK scaling | Poison chance |
-|---|---|---|---|---|---|---|
-| 1 | 6 | 0 sec | 0 sec | 270 sec | 7% of base ATK | 30% |
-| 2 | 10 | 0 sec | 0 sec | 240 sec | 9% of base ATK | 35% |
-| 3 | 14 | 0 sec | 0 sec | 210 sec | 11% of base ATK | 40% |
+| Lv | MP | SP | Cast time | Cooldown | Duration | Min/Max ATK scaling | Poison chance |
+|---|---|---|---|---|---|---|---|
+| 1 | 3 | 4 | 0 sec | 0 sec | 270 sec | 7% of base ATK | 30% |
+| 2 | 3 | 5 | 0 sec | 0 sec | 240 sec | 9% of base ATK | 35% |
+| 3 | 3 | 6 | 0 sec | 0 sec | 210 sec | 11% of base ATK | 40% |
+| 4 | 3 | 7 | 0 sec | 0 sec | 180 sec | 13% of base ATK |  |
+| 5 | 3 | 8 | 0 sec | 0 sec | 150 sec | 15% of base ATK |  |
 
 **Job Lv 25 Apply Poison Active self-buff · Max Lv 3**
 
@@ -283,7 +287,7 @@ Increases damage dealt by critical hits.
 **Job Lv 35 Intoxicative Berserk Active self-buff · Max Lv 3**
 
 - Consumes 1 [Assassin Potion](shops.html#npc:11000017), removes any existing delay-cancel buff, then increases ASPD.
-- Without Increase Poison Chance , the caster may also be Poisoned for 7 seconds; with Increase Poison Chance learned, the ASPD buff lasts longer and the self-Poison chance is reduced.
+- Without Increase Poison Chance, the caster may also be Poisoned for 7 seconds; with Increase Poison Chance learned, the ASPD buff lasts longer and the self-Poison chance is reduced.
 
 | Lv | SP | Cast time | Cooldown | Duration | ASPD bonus | Self-Poison chance |
 |---|---|---|---|---|---|---|
@@ -332,7 +336,7 @@ Increases physical damage while the character is in a party.
 
 | Lv | S.AVOID scaling rate | L.AVOID scaling rate |
 |---|---|---|
-| 1 | 5% | 8% |
+| 1 | 5% | 6% |
 | 2 | 7% | 8% |
 | 3 | 11% | 10% |
 
@@ -352,11 +356,11 @@ Deals physical damage; can knock the target back; applies Stun.
 
 ### Weapons
 
-**Other Weapon** 212 items **Hammer** 169 items **Shield** 133 items **Short Sword** 94 items **Claw** 59 items **Throwing** 23 items
+**Other Weapon** 212 items **Hammer** 163 items **Shield** 133 items **Short Sword** 89 items **Claw** 54 items **Throwing** 23 items
 
 ### Armor
 
-**All armor for Assassin** 7,599 items
+**All armor for Assassin** 7,568 items
 
 ### Job outfits
 

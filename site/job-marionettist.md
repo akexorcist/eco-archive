@@ -69,7 +69,7 @@ Applies Partner, Activator, Immobile.
 
 **Job Lv 13 Inner Soul Passive · Max Lv 1**
 
-- Allows the character to act normally after using Marionette Summon .
+- Allows the character to act normally after using Marionette Summon.
 - Without Inner Soul, Marionette Summon makes the caster immobile for 20 seconds.
 
 | Lv | Effect |
@@ -191,10 +191,6 @@ Allows the user to merge with a Marionette Tiny summoned by Marionette Summon.
 
 Allows the character to switch directly from the current marionette form into a different marionette form without first canceling the current one.
 
-| Lv | Effect |
-|---|---|
-| 1 | Allows direct marionette form swapping while already transformed. |
-
 **Job Lv 41 Marionette Discharge Active · Max Lv 3**
 
 Deals magical damage; applies Stiffness.
@@ -211,13 +207,13 @@ Deals magical damage; applies Stiffness.
 - It also lets Marionette Cross Element skills receive their paired-marionette bonus even when the required paired marionette is not nearby.
 - Final MATK bonus: floor(base MATK x scaling rate)
 
-| Lv | MATK scaling | Cross Element support |
-|---|---|---|
-| 1 | 5% | Paired-marionette bonus enabled |
-| 2 | 10% | Paired-marionette bonus enabled |
-| 3 | 15% | Paired-marionette bonus enabled |
-| 4 | 20% | Paired-marionette bonus enabled |
-| 5 | 25% | Paired-marionette bonus enabled |
+| Lv | MATK scaling |
+|---|---|
+| 1 | 5% |
+| 2 | 10% |
+| 3 | 15% |
+| 4 | 20% |
+| 5 | 25% |
 
 **Job Lv 50 Marionette King (Earth) Active skill · Max Lv 3**
 
@@ -263,11 +259,11 @@ Changes monster aggro.
 
 ### Weapons
 
-**Other Weapon** 213 items **Hammer** 173 items **Axe** 122 items **Spear** 45 items
+**Other Weapon** 213 items **Hammer** 167 items **Axe** 122 items **Spear** 45 items
 
 ### Armor
 
-**All armor for Marionettist** 7,616 items
+**All armor for Marionettist** 7,585 items
 
 ### Job outfits
 
