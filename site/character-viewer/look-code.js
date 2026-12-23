@@ -10,6 +10,8 @@
    Passengers of a mount follow as codes of their own after a '-', with no room, and their seat number (1-4) in the place of the pose.
    Codes from before the rooms have an 8-bit scene instead (0 = no scene) and are still read. */
 export const ALONE = 16000;
+// pose 25 was offered as the first attack but is the game's idle looking right: it opens the attack it was meant to be
+export const poseNumber = (n) => (n % ALONE === 25 ? n + 1 : n);
 const DIGITS = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz', HEAD_BITS = 38, HAIR_HEAD_BITS = 78, OLD_HEAD_BITS = 26, ITEM_BITS = 27;
 const FORM_HEAD_BITS = HEAD_BITS + 1, FORM_HAIR_HEAD_BITS = HAIR_HEAD_BITS + 1;
 

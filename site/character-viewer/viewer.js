@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import { OrbitControls } from './lib/OrbitControls.js';
 import { GLTFLoader } from './lib/GLTFLoader.js';
-import { ALONE, writeCode, readCode, writeGroup, readGroup } from './look-code.js';
+import { ALONE, poseNumber, writeCode, readCode, writeGroup, readGroup } from './look-code.js';
 import { openData } from './data.js';
 
 // on the published page: https://eco-assets.akexorcist.dev/viewer/
@@ -244,7 +244,8 @@ const seated = (s) => seatsOf(s).map((n, i) => [n, s.party[i]]);
 // a character without its mount or partner, passengers, room and pose
 function personOf({ race, gender, machina, hair, tail, hue, face, wear }) { const { ride, pet, ...worn } = wear; return { race, gender, machina: !!machina, hair, tail, hue, face, wear: worn }; }
 // on a mount the pose is a column of the game's motion table; every attack looks the same there, and emotes are not possible
-const rideCol = (s) => { const p = M.poses[s.pose]; return p.by ? Math.min(p.n, 25) : 1; };
+const RIDE_COLS = [1, 4, 6, 7, 26];
+const rideCol = (s) => { const p = M.poses[s.pose]; return !p.by ? 1 : RIDE_COLS.includes(p.n) ? p.n : p.n === 27 || p.n === 28 ? 26 : 1; };
 // the game puts weapons away for the riding motions
 const handsFree = (m) => (m >= 800 && m < 900) || (m >= 2000 && m < 2500) || m >= 8000;
 const isHover = (s) => { const leg = M.items[s.wear.dleg]; return !!leg && leg.look[LEGS] === 'null'; };
@@ -932,7 +933,7 @@ const encode = (s) => writeGroup({ ...whoCode(s), pose: isAlone(s) ? ALONE + rid
 function decode(text) {
   const code = text.trim().replace(/^.*#(look=)?/, '').replace(/^.*eco_/, '').replace(/( ?\(\d+\))?\.(png|jpe?g|webp)$/i, '');
   if (code.startsWith('WzE')) try { return decodeOld(code); } catch { /* a new code can start the same way */ }
-  const { look, party } = readGroup(code), alone = look.pose >= ALONE, s = { ...whoFrom(look), alone, pose: Math.max(0, M.poses.findIndex((x) => x.n === look.pose - (alone ? ALONE : 0))), ...roomOf(look.wall, look.floor), party: [] };
+  const { look, party } = readGroup(code), pose = poseNumber(look.pose), alone = pose >= ALONE, s = { ...whoFrom(look), alone, pose: Math.max(0, M.poses.findIndex((x) => x.n === pose - (alone ? ALONE : 0))), ...roomOf(look.wall, look.floor), party: [] };
   s.alone = isAlone(s);
   settlePose(s);
   delete s.wasPose;
@@ -952,12 +953,13 @@ function whoFrom({ race, gender, machina, items, head }) {
   clean(s);
   return s;
 }
-// codes made before the short form
+// codes made before the short form kept the list position, when the list began Stand, Battle stance, Walk, Run, and three attacks (idle-right, blow, slash)
+const OLD_POSE = [1, 4, 6, 7, 26, 26, 27];
 function decodeOld(code) {
   const a = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(code.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0))));
   const int = (v, n) => (Number.isInteger(v) && v >= 0 && v < n ? v : 0);
   if (!Array.isArray(a) || a[0] !== 1 || !Array.isArray(a[5])) throw new Error('bad code');
-  const s = { race: int(a[1], 4), gender: int(a[2], 2), machina: false, ...START_HEAD[int(a[2], 2)], pose: int(a[3], M.poses.length), ...roomOf(a[4] ? undefined : 0), wear: {}, party: [], alone: false };
+  const s = { race: int(a[1], 4), gender: int(a[2], 2), machina: false, ...START_HEAD[int(a[2], 2)], pose: a[3] in OLD_POSE ? M.poses.findIndex((p) => p.n === OLD_POSE[a[3]]) : int(a[3] + M.poses.findIndex((p) => !p.by) - OLD_POSE.length, M.poses.length), ...roomOf(a[4] ? undefined : 0), wear: {}, party: [], alone: false };
   for (const n of a[5].slice(0, 20)) { const id = M.same[n] || n; if (M.items[id]) wearItem(s, String(id)); }
   clean(s);
   return { state: s, name: String(a[6] || '').slice(0, NAME_MAX) };
@@ -1010,7 +1012,7 @@ function chips(box, items, active, pick) {
 let posesDrawn = null;
 function drawPoses() {
   // on a mount, or a partner alone: only the poses it has itself
-  const alone = isAlone(state), riding = !!rideOf(state) || alone, own = alone && petOf(state).moves, has = (p) => p.by && p.n <= 25 && (!own || !!own[p.n]);
+  const alone = isAlone(state), riding = !!rideOf(state) || alone, own = alone && petOf(state).moves, has = (p) => p.by && RIDE_COLS.includes(p.n) && (!own || !!own[p.n]);
   const machina = state.machina && M.poses.map((p, i) => !!machinaPick(state, i)), kind = riding ? M.poses.filter(has).map((p) => p.n).join() : machina ? 'm' + machina.map(Number).join('') : 'all';
   if (posesDrawn !== kind) {
     posesDrawn = kind;
@@ -1018,7 +1020,7 @@ function drawPoses() {
     M.poses.forEach((p, i) => {
       if ((riding && !has(p)) || (machina && !machina[i])) return;
       if (!groups.has(p.group)) groups.set(p.group, []);
-      const o = el('div', { className: 'vopt', tabIndex: -1, textContent: riding ? p.name.replace(' 1', '') : p.name });
+      const o = el('div', { className: 'vopt', tabIndex: -1, textContent: riding ? p.name.replace(' (Blow)', '') : p.name });
       o.setAttribute('role', 'option');
       o.dataset.value = i;
       groups.get(p.group).push(o);
@@ -1374,7 +1376,7 @@ function drawHeads() {
 /* ---------- pet: a partner beside the character, or a mount and who sits on it ---------- */
 // 'partner', 'mount', 'rider' or the place of a passenger in state.party
 let seatShown = 'partner', ridesDrawn = '', ridersSeen = null;
-const PETS_AT = { partner: { slot: 'pet', label: 'Partner', many: 'partners', all: () => M.pets }, mount: { slot: 'ride', label: 'Mount', many: 'mounts', all: () => M.rides } };
+const PETS_AT = { partner: { slot: 'pet', label: 'Partner', many: 'partners', all: () => M.pets }, mount: { slot: 'ride', label: 'Riding', many: 'riding pets', all: () => M.rides } };
 const whoKey = (who) => writeCode({ ...whoCode(who), pose: 0, wall: 0, floor: 0 });
 const standing = (who) => ({ ...who, party: [], pose: 0, bare: true, wall: ROOM.wall.start, floor: ROOM.floor.start });
 function whoPicture(who, take) {
