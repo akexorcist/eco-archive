@@ -1,16 +1,21 @@
 // Resources: the viewer's files kept in the browser (Cache Storage) by group.
 // Every asset file the viewer loads is kept here, so nothing is downloaded twice; the dialog downloads whole groups at once and deletes them.
 // File names never change content, so stored files stay valid.
-const STORE = 'eco-viewer-assets', RUNNERS = 6;
+// Chrome cannot list one cache that holds every file ("Operation too large"), so the files are spread over several caches
+const OLD = 'eco-viewer-assets', STORE = 'eco-viewer-assets-', SHARDS = 16, RUNNERS = 6;
 const usable = typeof caches !== 'undefined' && typeof window !== 'undefined' && window.isSecureContext;
-let box = null;
-const openStore = () => box || (box = caches.open(STORE));
+const boxes = [];
+const shardOf = (url) => { let h = 0; for (let i = 0; i < url.length; i++) h = (h * 31 + url.charCodeAt(i)) | 0; return (h >>> 0) % SHARDS; };
+const openShard = (i) => boxes[i] || (boxes[i] = caches.open(STORE + i));
+const openStore = (url) => openShard(shardOf(url));
+// the single cache of an earlier version: too big to list or to move quickly, so it is dropped
+if (usable) caches.delete(OLD).catch(() => {});
 // groups chosen in an earlier version: no longer used
 try { localStorage.removeItem('eco-viewer-kept'); } catch { /* nothing to clear */ }
 
 // a stored copy of a file, or null
 async function stored(url) {
-  try { return (await (await openStore()).match(url)) || null; } catch { return null; }
+  try { return (await (await openStore(url)).match(url)) || null; } catch { return null; }
 }
 
 // files newly stored, told to the dialog
@@ -18,7 +23,7 @@ const heard = new Set();
 const told = (url, n) => { for (const f of heard) f(url, n); };
 async function putIn(url, r) {
   try {
-    await (await openStore()).put(url, r);
+    await (await openStore(url)).put(url, r);
     told(url, +r.headers.get('content-length') || 0);
     return true;
   } catch (e) { return e || new Error('not stored'); }
@@ -226,10 +231,9 @@ export function resources({ M, ASSETS, sizesFile, slots, demSlots, say }) {
     for (const g of all()) g[3] = sum(g[2]);
     if (!have) {
       const found = new Set();
-      const store = await openStore();
-      for (const r of await store.keys()) if (r.url.startsWith(at)) found.add(r.url.slice(at.length));
+      for (let i = 0; i < SHARDS; i++) for (const r of await (await openShard(i)).keys()) if (r.url.startsWith(at)) found.add(r.url.slice(at.length));
       await Promise.all([...found].filter((f) => !size(f)).map(async (f) => {
-        const r = await store.match(at + f);
+        const r = await (await openStore(at + f)).match(at + f);
         if (r) extra.set(f, +r.headers.get('content-length') || (await r.blob()).size);
       }));
       for (const [f, n] of early) if (!found.has(f)) { found.add(f); if (!size(f)) extra.set(f, n); }
@@ -376,16 +380,15 @@ export function resources({ M, ASSETS, sizesFile, slots, demSlots, say }) {
     draw();
     try {
       if (drop.length === have.size) {
-        await caches.delete(STORE);
-        box = null;
+        await Promise.all(Array.from({ length: SHARDS }, (_, i) => caches.delete(STORE + i)));
+        boxes.length = 0;
         for (const f of have) lost(f);
         have.clear();
         used = 0;
       } else {
-        const store = await openStore();
         let next = 0;
         await Promise.all(Array.from({ length: 16 }, async () => {
-          while (next < drop.length) { const f = drop[next++]; await store.delete(at + f); if (have.delete(f)) { lost(f); used -= bytes(f); } job.done++; paint(); }
+          while (next < drop.length) { const f = drop[next++]; await (await openStore(at + f)).delete(at + f); if (have.delete(f)) { lost(f); used -= bytes(f); } job.done++; paint(); }
         }));
       }
     } catch { wrong = 'Some files could not be deleted.'; }
