@@ -5,7 +5,7 @@
 const OLD = 'eco-viewer-assets', STORE = 'eco-viewer-assets-', SHARDS = 16, RUNNERS = 6;
 const usable = typeof caches !== 'undefined' && typeof window !== 'undefined' && window.isSecureContext;
 const boxes = [];
-const shardOf = (url) => { let h = 0; for (let i = 0; i < url.length; i++) h = (h * 31 + url.charCodeAt(i)) | 0; return (h >>> 0) % SHARDS; };
+function shardOf(url) { let h = 0; for (let i = 0; i < url.length; i++) h = (h * 31 + url.charCodeAt(i)) | 0; return (h >>> 0) % SHARDS; }
 const openShard = (i) => boxes[i] || (boxes[i] = caches.open(STORE + i));
 const openStore = (url) => openShard(shardOf(url));
 // the single cache of an earlier version: too big to list or to move quickly, so it is dropped
@@ -177,7 +177,6 @@ const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.crea
 const num = (x, digits = 0) => x.toLocaleString('en-US', { maximumFractionDigits: digits });
 const mb = (n) => (n >= 1e9 ? `${num(n / 1073741824, 2)} GB` : n && n < 104858 ? `${num(Math.max(1, Math.round(n / 1024)))} KB` : `${num(n / 1048576, n < 1048576 * 10 ? 1 : 0)} MB`);
 const TICK = '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
-const SPIN = '<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" pathLength="100"/></svg>';
 
 export function resources({ M, ASSETS, sizesFile, slots, demSlots, say }) {
   const openers = document.querySelectorAll('.vresopen'), dialog = $('res');
@@ -225,17 +224,29 @@ export function resources({ M, ASSETS, sizesFile, slots, demSlots, say }) {
     if (dialog.open && !later) later = setTimeout(() => { later = 0; paint(); }, 250);
   });
 
+  // the loading step shown in the dialog: what is being done and how far along (0 to 1)
+  let step = { text: 'Reading the item list', at: 0 };
+  const shown = () => new Promise((r) => requestAnimationFrame(() => setTimeout(r)));
+  async function stepTo(text, at) { step = { text, at }; draw(); await shown(); }
   async function prepare() {
+    if (!groups) await stepTo('Reading the item list', 0);
     if (!groups) groups = groupFiles(M, slots, demSlots).map(([h, list]) => [h, list.map(([id, name, files, entries]) => [id, name, files, 0, entries, 0])]);
+    if (!sizes) await stepTo('Loading file sizes', 0.3);
     if (!sizes) sizes = await fetch(sizesFile).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
     for (const g of all()) g[3] = sum(g[2]);
     if (!have) {
       const found = new Set();
-      for (let i = 0; i < SHARDS; i++) for (const r of await (await openShard(i)).keys()) if (r.url.startsWith(at)) found.add(r.url.slice(at.length));
+      for (let i = 0; i < SHARDS; i++) {
+        await stepTo(`Checking downloaded files, ${num(found.size)} found`, 0.4 + 0.55 * i / SHARDS);
+        for (const r of await (await openShard(i)).keys()) if (r.url.startsWith(at)) found.add(r.url.slice(at.length));
+      }
+      await stepTo(`Counting downloaded items, ${num(found.size)} files`, 0.95);
       await Promise.all([...found].filter((f) => !size(f)).map(async (f) => {
         const r = await (await openStore(at + f)).match(at + f);
         if (r) extra.set(f, +r.headers.get('content-length') || (await r.blob()).size);
       }));
+      // a shown bar fills up and stays full a moment before the list replaces it
+      if (slow) { step = { ...step, at: 1 }; draw(); await new Promise((r) => setTimeout(r, 450)); }
       for (const [f, n] of early) if (!found.has(f)) { found.add(f); if (!size(f)) extra.set(f, n); }
       early.clear();
       have = found;
@@ -254,10 +265,14 @@ export function resources({ M, ASSETS, sizesFile, slots, demSlots, say }) {
       const wait = wrong ? 'wrong' : slow ? 'slow' : '';
       if (list.dataset.wait !== wait) {
         list.dataset.wait = wait;
-        const spin = el('i', { className: 'vresspin', innerHTML: SPIN }), text = el('p', { textContent: wrong || 'Loading…' });
-        spin.setAttribute('aria-hidden', 'true');
+        const bar = el('i', { className: 'vresbar' }), text = el('p', { textContent: wrong });
+        bar.setAttribute('aria-hidden', 'true');
         text.setAttribute('role', wrong ? 'alert' : 'status');
-        list.replaceChildren(...(wrong ? [el('div', { className: 'vreswait' }, text)] : slow ? [el('div', { className: 'vreswait' }, spin, text)] : []));
+        list.replaceChildren(...(wrong ? [el('div', { className: 'vreswait' }, text)] : slow ? [el('div', { className: 'vreswait vresload' }, bar, text)] : []));
+      }
+      if (wait === 'slow') {
+        list.querySelector('p').textContent = step.text;
+        list.querySelector('.vresbar').style.setProperty('--at', step.at.toFixed(3));
       }
     } else {
       if (!rows.size) {
