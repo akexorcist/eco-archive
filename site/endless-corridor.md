@@ -312,7 +312,7 @@ The **Abyss Floor** lies below Endless Corridor B101F and starts at **B102F**.
 ### How to enter
 
 - You need all of these:
-   - The **Endless Corridor Lower 6** mission cleared (see [Lower floors](#lower-floors)).
+   - The **Endless Corridor Lower 6** mission cleared (see [Lower floors](#lower-floors-b72f-b101f)).
    - Base Lv 90+ and a Chronicle job, or a DEM that cleared the [Lv. 100 Parts](quest-lv100-parts.md) event.
    - A team.
 - Talk to the **Abyss Investigator Rohmer** on **Endless Corridor B41F** to go to the **Abyss Floor Lobby 1**.

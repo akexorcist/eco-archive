@@ -192,7 +192,8 @@
     if (!q) { list.hidden = true; input.setAttribute('aria-expanded', 'false'); return; }
     var hits = index.map(function (p) {
       var t = norm(p.t), a = norm(p.a || '');
-      var score = t.indexOf(q) === 0 ? 3 : t.indexOf(q) >= 0 ? 2 : a.indexOf(q) >= 0 ? 1 : 0;
+      // a page's whole other name or keyword comes before a title that only contains the words
+      var score = t.indexOf(q) === 0 ? 3 : (', ' + a + ', ').indexOf(', ' + q + ', ') >= 0 ? 2.5 : t.indexOf(q) >= 0 ? 2 : a.indexOf(q) >= 0 ? 1 : 0;
       return { p: p, s: score };
     }).filter(function (x) { return x.s; }).sort(function (x, y) { return y.s - x.s || x.p.t.localeCompare(y.p.t); }).slice(0, 8);
     if (!hits.length) list.innerHTML = '<li class="none" role="option" aria-disabled="true">No pages found</li>';

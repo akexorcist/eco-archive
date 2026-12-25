@@ -37,7 +37,7 @@ The weekly war against the DEM in the Dominion World, also called **OD War**, an
 - A win:
    - Starts the Strategy Battle the same day
    - Gives players who fought well a priority entry to it, 5 minutes before normal registration
-   - Starts a [CP shop](#cp-shops) discount from the next day
+   - Starts a [CP shop](cp.md#cp-shops) discount from the next day
 - A loss:
    - Pays less EXP and CP
    - Cancels that day's Strategy Battle

@@ -1,6 +1,8 @@
-# Home
+# Emil Chronicle Online Archive
 
 Source page: [index.html](index.html)
+
+An unofficial wiki for Emil Chronicle Online (ECO)
 
 ## Start here
 
