@@ -2,8 +2,9 @@ import * as THREE from 'three';
 import { OrbitControls } from './lib/OrbitControls.js';
 import { GLTFLoader } from './lib/GLTFLoader.js';
 import { ALONE, poseNumber, writeCode, readCode, writeGroup, readGroup } from './look-code.js';
-import { openData } from './data.js';
+import { effectFiles, openData } from './data.js';
 import { asset, picture as art, resources } from './resources.js';
+import { playEffect } from './effects.js';
 
 // on the published page: https://eco-assets.akexorcist.dev/viewer/
 const HOME = document.documentElement.dataset.home || '', ASSETS = document.documentElement.dataset.assets || `${HOME}assets/`;
@@ -14,7 +15,7 @@ const DEM_ORDER = ['dbody', 'dleg', 'darm', 'dhead', 'dback'];
 // chr_act_tbl.csv rows of a Machina DEM: bare hands, and the hover rows 11 after the two-legged ones
 const MACHINA_HANDS = 87, HOVER_STEP = 11, LEGS = 3;
 const SLOTS = [['head', 'Head'], ['face', 'Face'], ['neck', 'Neck'], ['upper', 'Top'], ['lower', 'Bottom'], ['socks', 'Socks'], ['shoes', 'Shoes'],
-  ['back', 'Back'], ['right', 'Right hand'], ['left', 'Left hand']];
+  ['back', 'Back'], ['right', 'Right hand'], ['left', 'Left hand'], ['effect', 'Effect']];
 // possession seats of a mount, by the game's numbers
 const SEAT_NAMES = { 1: 'Right hand', 2: 'Left hand', 3: 'Chest', 4: 'Armor' };
 const WEAR_ORDER = ['socks', 'lower', 'upper', 'shoes', 'neck', 'back', 'left', 'right', 'face', 'head'];
@@ -80,7 +81,7 @@ const KEEP = { 'tex/': 260, 'geo/': 160 };
 function trim(kind) {
   const keys = [...cache.keys()].filter((k) => k.startsWith(kind)), over = keys.length - KEEP[kind];
   if (over < 40) return;
-  const worn = new Set(shown ? allParts(shown).flatMap((p) => ['geo/' + p.name, ...Object.values(p.tex).map((t) => 'tex/' + t.name)]) : []);
+  const worn = new Set(shown ? allParts(shown).flatMap((p) => ['geo/' + p.name, ...Object.values(p.tex).map((t) => 'tex/' + t.name)]).concat(allFigures(shown).flatMap((f) => (f.parts.effect ? f.parts.effect.files : []))) : []);
   for (const key of keys.slice(0, over)) {
     if (worn.has(key)) continue;
     cache.get(key).then((x) => {
@@ -244,9 +245,12 @@ const seatsOf = (s) => (rideOf(s) ? Object.keys(rideOf(s).seats).map(Number) : [
 const seated = (s) => seatsOf(s).map((n, i) => [n, s.party[i]]);
 // a character without its mount or partner, passengers, room and pose
 function personOf({ race, gender, machina, hair, tail, hue, face, wear }) { const { ride, pet, ...worn } = wear; return { race, gender, machina: !!machina, hair, tail, hue, face, wear: worn }; }
+// Run while a back familiar's Ignition skill works: only for the familiars that have it, each with its own motion
+const RUN = 7, IGNITION = 60;
+const ignited = (s) => { const it = !s.machina && M.items[s.wear.back]; return (it && M.poses.find((p) => p.n === IGNITION).by[it.motion]) || null; };
 // on a mount the pose is a column of the game's motion table; every attack looks the same there, and emotes are not possible
 const RIDE_COLS = [1, 4, 6, 7, 26];
-const rideCol = (s) => { const p = M.poses[s.pose]; return !p.by ? 1 : RIDE_COLS.includes(p.n) ? p.n : p.n === 27 || p.n === 28 ? 26 : 1; };
+const rideCol = (s) => { const p = M.poses[s.pose]; return !p.by ? 1 : p.n === IGNITION ? RUN : RIDE_COLS.includes(p.n) ? p.n : p.n === 27 || p.n === 28 ? 26 : 1; };
 // the game puts weapons away for the riding motions
 const handsFree = (m) => (m >= 800 && m < 900) || (m >= 2000 && m < 2500) || m >= 8000;
 const isHover = (s) => { const leg = M.items[s.wear.dleg]; return !!leg && leg.look[LEGS] === 'null'; };
@@ -291,6 +295,7 @@ function lookCodes(s, motion) {
 // the motion of pose i in Machina form, or nothing when the Machina form has no such motion (dem_act_tbl.csv puts most emotes back to standing)
 function machinaPick(s, i) {
   const p = M.poses[i], arm = M.items[s.wear.darm], hover = isHover(s), type = arm && p.by && p.by[arm.motion] ? arm.motion : MACHINA_HANDS, still = hover ? '900' : '111';
+  if (p.n === IGNITION) return null;
   let m = p.m || p.by[hover && p.by[type + HOVER_STEP] ? type + HOVER_STEP : type];
   const alt = M.demActs[m];
   if (hover ? !/^9\d\d$/.test(m) : !M.moves('00_30', m)) { m = alt && alt[+hover]; if (m === still) return null; }
@@ -305,6 +310,7 @@ function settlePose(s) {
     if (s.pose === 0) s.pose = s.wasPose;
     delete s.wasPose;
   }
+  if (M.poses[s.pose].n === IGNITION && !ignited(s)) s.pose = M.poses.findIndex((p) => p.n === RUN);
   return s;
 }
 function motionId(s) {
@@ -312,6 +318,7 @@ function motionId(s) {
   if (s.machina) return machinaMotion(s);
   const p = M.poses[s.pose];
   if (p.m) return p.m;
+  if (p.n === IGNITION) return ignited(s);
   const held = M.items[s.wear.right];
   const id = p.by[held ? held.motion : 0] || p.by[0];
   return M.moves(`0${s.gender}_00`, id) ? id : p.by[0];
@@ -333,7 +340,8 @@ async function loadMount(s) {
 async function loadPet(s) {
   const pet = petOf(s);
   if (!pet) return null;
-  const { scale, middle } = pet, stand = isAlone(s) ? [0, 0] : pet.stand;
+  // some partners, such as a Catty, float at the character's shoulder; everyone else stands beside it
+  const alone = isAlone(s), worn = pet.worn && !alone, { scale } = pet, middle = worn ? [0, 0] : pet.middle, stand = worn || alone ? [0, 0] : pet.stand;
   // some partners are dressed characters
   if (pet.look) return Object.assign(await loadJoined(pet.look, pet.by[rideCol(s)], `${plainBody(pet.look[0][1])}_00`), { scale, middle, stand });
   const [geo, tex, anim] = await Promise.all([loadGeo(pet.geo), loadTextures(pet.tex), loadAnim(pet.moves[rideCol(s)] || pet.moves[1])]);
@@ -348,7 +356,18 @@ async function loadParts(s) {
   return list;
 }
 // `riding` is the motion a seat gives
-const loadBody = (s, riding) => { const codes = lookCodes(s, riding); return loadJoined(codes, riding || motionId(s), bareOf(s, codes), s.machina); };
+async function loadBody(s, riding) {
+  const codes = lookCodes(s, riding), [list, effect] = await Promise.all([loadJoined(codes, riding || motionId(s), bareOf(s, codes), s.machina), loadEffect(s)]);
+  return Object.assign(list, { effect });
+}
+// like its clothes, a DEM's effect waits for its normal form
+async function loadEffect(s) {
+  const it = !s.machina && M.items[s.wear.effect];
+  if (!it) return null;
+  const tree = M.effects[it.motion], [geos, texs] = effectFiles(tree), all = (names, load) => Promise.all(names.map(async (n) => [n, await load(n)]));
+  const [geo, tex] = await Promise.all([all(geos, loadGeo), all(texs, loadTexture)]);
+  return { tree, geo: new Map(geo), tex: new Map(tex), files: [...geos.map((n) => 'geo/' + n), ...texs.map((n) => 'tex/' + n)] };
+}
 // the shape whose attachment points heads and bags use: the bare body, or in Machina form the body part (else the arm, else any part)
 function bareOf(s, codes) {
   if (!s.machina) return `${modelOf(s)}_00_00`;
@@ -421,11 +440,14 @@ function assemble(list, group) {
   // where heads, hats and bags attach: always the bare body's points. Clothes and shoes carry their own copies, at other heights
   const points = !skel || !list.bare ? [] : list.bare.filter((b) => /^s\d\d$/.test(b.name) && b.parent >= 0)
     .map((b) => ({ name: b.name, on: skel.geo.bones.findIndex((x) => x.name === list.bare[b.parent].name), bind: b.bind })).filter((x) => x.on >= 0);
-  return { parts: list, skel, points, mount, pet, party: (list.party || []).map((p) => ({ seat: p.seat, figure: assemble(p.list, group) })) };
+  return { parts: list, skel, points, mount, pet, effect: list.effect && playEffect(list.effect, group), party: (list.party || []).map((p) => ({ seat: p.seat, figure: assemble(p.list, group) })) };
 }
 const allFigures = (f) => [f, ...(f.mount ? [f.mount] : []), ...(f.pet ? [f.pet] : []), ...f.party.map((p) => p.figure)];
 const allParts = (f) => allFigures(f).flatMap((x) => x.parts);
-function takeApart(figure) { for (const p of allParts(figure)) for (const o of p.objects) { o.removeFromParent(); o.skeleton.dispose(); } }
+function takeApart(figure) {
+  for (const p of allParts(figure)) for (const o of p.objects) { o.removeFromParent(); o.skeleton.dispose(); }
+  for (const f of allFigures(figure)) if (f.effect) f.effect.end();
+}
 async function build(s) {
   const id = ++buildId, list = await loadParts(s);
   if (id !== buildId) return;
@@ -440,6 +462,8 @@ async function build(s) {
   $('seek').max = duration;
 }
 
+// effects run on their own time: a new pose doesn't start them again. They begin a few seconds in, when everything of them is out
+let glowing = 4000;
 const slotAt = new THREE.Matrix4(), tmp = new THREE.Matrix4(), ORIGIN = new THREE.Matrix4();
 // like the character's own attachment points, the seat is stored relative to the bone it hangs on
 const SEAT = 's_chara';
@@ -491,6 +515,7 @@ function pose(ms, figure = shown, from = ORIGIN) {
     // parts with no motion stay in their modelled pose
     p.bones.forEach((b, i) => b.matrixWorld.multiplyMatrices(slotAt, p.used && p.anim ? p.world[i] : tmp.copy(p.geo.bones[i].bind)));
   }
+  if (figure.effect) figure.effect.at(glowing, slots, from);
 }
 
 /* ---------- room ---------- */
@@ -719,6 +744,7 @@ function frame(now) {
   keepNear();
   if (playing) {
     clock += dt;
+    glowing += dt;
     $('seek').value = clock % duration;
   }
   $('seek').style.setProperty('--at', $('seek').value / $('seek').max);
@@ -1014,12 +1040,12 @@ let posesDrawn = null;
 function drawPoses() {
   // on a mount, or a partner alone: only the poses it has itself
   const alone = isAlone(state), riding = !!rideOf(state) || alone, own = alone && petOf(state).moves, has = (p) => p.by && RIDE_COLS.includes(p.n) && (!own || !!own[p.n]);
-  const machina = state.machina && M.poses.map((p, i) => !!machinaPick(state, i)), kind = riding ? M.poses.filter(has).map((p) => p.n).join() : machina ? 'm' + machina.map(Number).join('') : 'all';
+  const machina = state.machina && M.poses.map((p, i) => !!machinaPick(state, i)), kind = riding ? M.poses.filter(has).map((p) => p.n).join() : machina ? 'm' + machina.map(Number).join('') : ignited(state) ? 'ignited' : 'all';
   if (posesDrawn !== kind) {
     posesDrawn = kind;
     const groups = new Map(), rank = (g) => `${['Basic', 'Emotes'].indexOf(g) < 0 ? 2 : ['Basic', 'Emotes'].indexOf(g)} ${g}`;
     M.poses.forEach((p, i) => {
-      if ((riding && !has(p)) || (machina && !machina[i])) return;
+      if ((riding && !has(p)) || (machina && !machina[i]) || (p.n === IGNITION && !ignited(state))) return;
       if (!groups.has(p.group)) groups.set(p.group, []);
       const o = el('div', { className: 'vopt', tabIndex: -1, textContent: riding ? p.name.replace(' (Blow)', '') : p.name });
       o.setAttribute('role', 'option');

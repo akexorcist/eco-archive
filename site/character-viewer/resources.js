@@ -2,6 +2,8 @@
 // Every asset file the viewer loads is kept here, so nothing is downloaded twice; the dialog downloads whole groups at once and deletes them.
 // File names never change content, so stored files stay valid.
 // Chrome cannot list one cache that holds every file ("Operation too large"), so the files are spread over several caches
+import { effectFiles } from './data.js';
+
 const OLD = 'eco-viewer-assets', STORE = 'eco-viewer-assets-', SHARDS = 16, RUNNERS = 6;
 const usable = typeof caches !== 'undefined' && typeof window !== 'undefined' && window.isSecureContext;
 const boxes = [];
@@ -101,6 +103,12 @@ export function groupFiles(M, slots, demSlots) {
     .filter((v) => v && v !== 'null').map((v) => v.split('_')[0]));
   const bodyParts = Object.keys(M.parts).filter((prefix) => bodyKinds.has(prefix.split('_')[1]));
   function item(set, it) {
+    if (it.slot === 'effect') {
+      const [geos, texs] = effectFiles(M.effects[it.motion]);
+      for (const g of geos) put(set, 'geo', g, '.bin');
+      for (const t of texs) put(set, 'tex', t, '.webp');
+      return;
+    }
     const models = [...new Set(M.chars.filter((c) => it.races[c.race] && it.genders[c.gender]).map((c) => c.model))];
     for (const [col, v] of Object.entries(it.look)) {
       if (v === 'null') continue;

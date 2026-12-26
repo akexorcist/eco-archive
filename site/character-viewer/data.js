@@ -24,3 +24,13 @@ export function openData(raw) {
     // the file of an asset; a file that was replaced has a new name
     file: (path) => raw.moved[path] || path };
 }
+
+// the files of an effect: [shapes, textures]
+export function effectFiles(tree, geos = new Set(), texs = new Set()) {
+  for (const n of tree) {
+    if (n.g) { geos.add(n.g[0]); for (const [t] of Object.values(n.g[1])) texs.add(t); }
+    if (n.s) texs.add(n.s[0]);
+    if (n.c) effectFiles(n.c, geos, texs);
+  }
+  return [[...geos], [...texs]];
+}
