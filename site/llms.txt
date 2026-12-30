@@ -310,7 +310,7 @@ Every page is available as HTML (`page.html`) and as a clean Markdown copy (`pag
 
 ## Database (per-entry pages)
 
-One small page per entry for tools that read only the start of a page. People use the list pages above.
+One small page per entry for tools that read only the start of a page. People use the list pages above. The interactive list pages may be incomplete in a plain fetch, so use the JSON files or these pages instead.
 
 - [Database hub](db/index.html): all per-entry indexes
 - [Monsters index](db/monster/index.html): 1461 pages
